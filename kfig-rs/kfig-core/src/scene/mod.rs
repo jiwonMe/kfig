@@ -7,6 +7,7 @@ mod draw;
 mod draw_curves;
 mod draw_geom;
 mod draw_misc;
+mod draw_xsec;
 mod occluder;
 mod occluder_hull;
 mod proj;

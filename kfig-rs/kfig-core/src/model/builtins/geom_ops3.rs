@@ -273,10 +273,84 @@ pub fn sphere(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>
     Ok(Value::Sphere(Sphere { c: o.clone(), r }))
 }
 
-pub fn crosssection(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+fn kw_str(kw: &HashMap<String, KwArg>, key: &str) -> Option<String> {
+    match kw.get(key)? {
+        KwArg::Val(Value::Str(s)) => Some(s.clone()),
+        KwArg::Sign(s) => Some(s.clone()),
+        _ => None,
+    }
+}
+
+fn kw_list_nums(kw: &HashMap<String, KwArg>, key: &str) -> Vec<f64> {
+    let Some(k) = kw.get(key) else {
+        return vec![];
+    };
+    match k {
+        KwArg::Val(Value::List(items)) => items.iter().filter_map(|v| v.as_f64()).collect(),
+        KwArg::Val(Value::Array(a)) => a.clone(),
+        _ => vec![],
+    }
+}
+
+pub fn crosssection(
+    _: &Evaluator,
+    env: &Env,
+    args: &[Value],
+    kw: &HashMap<String, KwArg>,
+) -> Result<Value, KFigError> {
+    let fname = match &args[0] {
+        Value::Graph(g) => {
+            let n = g.f.name.clone();
+            if n.is_empty() {
+                "f".into()
+            } else {
+                n
+            }
+        }
+        Value::UserFn(uf) => uf.name.clone(),
+        Value::Str(s) => s.clone(),
+        _ => return Err(gerr("crosssection(f, a, b): f must be a defined function")),
+    };
+    match env.get(&fname) {
+        Some(Value::Graph(_)) | Some(Value::UserFn(_)) => {}
+        _ => return Err(gerr("crosssection(f, a, b): f must be a defined function")),
+    }
+    let a = args.get(1).and_then(|v| v.as_f64()).unwrap_or(0.0);
+    let b = args.get(2).and_then(|v| v.as_f64()).unwrap_or(1.0);
+    let shape = kw_str(kw, "shape").unwrap_or_else(|| "square".into());
+    let at: String = kw_list_nums(kw, "at")
+        .iter()
+        .map(|x| x.to_string())
+        .collect::<Vec<_>>()
+        .join(",");
+    let height = kw
+        .get("height")
+        .and_then(|k| match k {
+            KwArg::Val(v) => v.as_f64().map(|x| x.to_string()),
+            _ => None,
+        });
+    let lines = kw
+        .get("lines")
+        .map(|k| match k {
+            KwArg::Val(Value::Bool(b)) => *b,
+            _ => true,
+        })
+        .unwrap_or(true);
+    let mut data = HashMap::new();
+    data.insert("f".into(), fname);
+    data.insert("a".into(), a.to_string());
+    data.insert("b".into(), b.to_string());
+    data.insert("shape".into(), shape.to_string());
+    if !at.is_empty() {
+        data.insert("at".into(), at);
+    }
+    if let Some(h) = height {
+        data.insert("height".into(), h);
+    }
+    data.insert("lines".into(), if lines { "true" } else { "false" }.into());
     Ok(Value::Misc(crate::geom::Misc {
         kind: "xsec".into(),
-        data: HashMap::new(),
+        data,
     }))
 }
 

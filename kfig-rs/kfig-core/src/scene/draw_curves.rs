@@ -115,6 +115,7 @@ pub fn draw_misc(
     _ev: &Evaluator,
 ) -> Result<(), KFigError> {
     match m.kind.as_str() {
+        "xsec" => super::draw_xsec::misc_xsec(scene, &m.data, mods),
         "asset" => {
             scene.assets.push((st.clone(), m.clone()));
             Ok(())
