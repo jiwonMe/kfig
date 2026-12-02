@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -34,15 +34,15 @@
         <ul id="example-list" class="example-list"></ul>
       </aside>
       <section class="editor-pane">
-        <label for="source" class="sr-only">KFig source</label>
-        <textarea id="source" spellcheck="false" placeholder="Enter KFig source…"></textarea>
-        <div id="status" class="status" role="status" aria-live="polite"></div>
+        <label for="editor-mount" class="sr-only">KFig source</label>
+        <div id="editor-mount" class="editor-mount" role="textbox" aria-multiline="true"></div>
       </section>
       <section class="preview-pane">
         <div class="preview-toolbar">
           <button type="button" id="download-svg">Download SVG</button>
           <button type="button" id="download-png">Download PNG</button>
         </div>
+        <p id="preview-status" class="preview-status" role="status" aria-live="polite" hidden></p>
         <div id="preview" class="preview" aria-label="Rendered figure"></div>
       </section>
     </main>
