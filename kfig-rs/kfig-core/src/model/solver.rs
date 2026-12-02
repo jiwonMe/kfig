@@ -1,18 +1,3 @@
-use std::cell::Cell;
-use std::time::Instant;
-
-thread_local! {
-    static SOLVE_DEADLINE: Cell<Option<Instant>> = const { Cell::new(None) };
-}
-
-pub fn set_solve_deadline(deadline: Option<Instant>) {
-    SOLVE_DEADLINE.with(|c| c.set(deadline));
-}
-
-fn past_deadline() -> bool {
-    SOLVE_DEADLINE.with(|c| c.get().is_some_and(|d| Instant::now() >= d))
-}
-
 #[derive(Clone, Copy)]
 pub struct SolveOpts {
     pub max_iter: usize,
@@ -32,6 +17,9 @@ impl Default for SolveOpts {
     }
 }
 
+pub fn set_solve_deadline(_deadline: Option<std::time::Instant>) {}
+
+/// Dense LM aligned with Python `least_squares` nfev budgets (homotopy passes use `max_iter` as cap).
 pub fn lm_solve(
     mut resid: impl FnMut(&[f64]) -> Vec<f64>,
     x0: &[f64],
@@ -43,17 +31,13 @@ pub fn lm_solve(
         return Ok(x);
     }
     let mut lambda = 1e-3;
-    let eps = if n > 8 { 2e-4 } else { 1e-5 };
-    let budget = opts.max_iter.max(n + 2).min(80 + 12 * (n + 1));
+    let eps = 1e-5_f64.min(1e-3 / (n as f64).sqrt());
+    let budget = opts.max_iter.max(n + 5);
     let mut nfev = 0usize;
     let mut r0 = resid(&x);
     nfev += 1;
     let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
-    let outer = budget.saturating_div((n + 1) * 2).max(1);
-    for _ in 0..outer {
-        if past_deadline() || nfev >= budget {
-            break;
-        }
+    while nfev < budget {
         let m = r0.len();
         let mut j = vec![vec![0.0; n]; m];
         for jcol in 0..n {

@@ -3,6 +3,8 @@ use crate::scene::Label;
 
 #[path = "layout_gap.rs"]
 mod layout_gap;
+#[path = "layout_curve.rs"]
+mod layout_curve;
 #[path = "layout_place.rs"]
 mod layout_place;
 

@@ -20,6 +20,7 @@ image = { version = "0.25", default-features = false, features = ["png"] }
 resvg = "0.44"
 usvg = "0.44"
 tiny-skia = "0.11"
+rayon = "1.10"
 
 [[bin]]
 name = "kfig-solve"
@@ -32,6 +33,10 @@ path = "src/bin/kfig_render.rs"
 [[bin]]
 name = "kfig-coverage"
 path = "src/bin/kfig_coverage.rs"
+
+[[bin]]
+name = "kfig-coverage-one"
+path = "src/bin/kfig_coverage_one.rs"
 
 [lib]
 name = "kfig_core"

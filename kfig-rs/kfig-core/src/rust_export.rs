@@ -7,9 +7,9 @@ use crate::build;
 use crate::model::panel::solve_score::hard_cost;
 use crate::model::Panel;
 use crate::render::render_from_panels;
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 
-#[derive(Debug, Serialize, Clone)]
+#[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct FigureStatus {
     pub fid: String,
     pub solve_ok: bool,
@@ -53,14 +53,9 @@ pub fn solve_render_export(
         let mut panel = p.borrow_mut();
         let mut solved = false;
         let mut last_err = String::new();
-        for seed in [0u64, 1, 2, 3, 7, 11, 17] {
-            match panel.solve(20, seed) {
-                Ok(()) => {
-                    solved = true;
-                    break;
-                }
-                Err(e) => last_err = e.format(),
-            }
+        match panel.solve(30, 0) {
+            Ok(()) => solved = true,
+            Err(e) => last_err = e.format(),
         }
         if !solved {
             st.solve_ms = t0.elapsed().as_millis() as u64;
@@ -68,22 +63,10 @@ pub fn solve_render_export(
             return st;
         }
     }
-    let mut res = residual_of(&panels);
-    if res > 1e-4 {
-        use crate::model::set_solve_deadline;
-        use std::time::{Duration, Instant};
-        let extra = if res > 0.05 { 40 } else { 28 };
-        set_solve_deadline(Some(Instant::now() + Duration::from_secs(extra)));
-        for p in &panels {
-            let mut panel = p.borrow_mut();
-            let _ = panel.solve(15, 7);
-        }
-        set_solve_deadline(None);
-        res = residual_of(&panels);
-    }
+    let res = residual_of(&panels);
     st.solve_ms = t0.elapsed().as_millis() as u64;
     st.residual = Some(res);
-    st.solve_ok = res.is_finite() && res <= 1e-2;
+    st.solve_ok = res.is_finite() && res <= 1e-3;
     let t1 = Instant::now();
     let svg = match render_from_panels(&panels) {
         Ok(s) => s,

@@ -101,6 +101,17 @@ pub fn meet(ev: &Evaluator, env: &Env, args: &[Value], kw: &HashMap<String, KwAr
         }
     };
     cands.retain(|p| keep(p, a) && keep(p, b));
+    if cands.is_empty()
+        && matches!((a, b), (Value::Line(l1), Value::Line(l2)) if l1.kind != LineKind::Line && l2.kind != LineKind::Line)
+    {
+        if let (Value::Line(l1), Value::Line(l2)) = (a, b) {
+            if let Ok(mut pts) = line_line(l1, l2) {
+                if let Some(p) = pts.pop() {
+                    cands.push(p);
+                }
+            }
+        }
+    }
     if cands.is_empty() {
         return Err(gerr("the two objects do not meet"));
     }

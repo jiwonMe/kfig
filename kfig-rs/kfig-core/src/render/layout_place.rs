@@ -9,6 +9,10 @@ use super::{box_hits, offset_center, sample_obstacles};
 const DIRV: &[(&str, [f64; 2])] = &[
     ("left", [-1.0, 0.0]),
     ("right", [1.0, 0.0]),
+    ("top", [0.0, 1.0]),
+    ("bottom", [0.0, -1.0]),
+    ("above", [0.0, 1.0]),
+    ("below", [0.0, -1.0]),
     ("up", [0.0, 1.0]),
     ("down", [0.0, -1.0]),
     ("topleft", [-0.707, 0.707]),
@@ -90,6 +94,7 @@ pub fn place_all(
             "point" | "free" => place_point(i, labels, &obs, &ptarr, &boxes, &cost_box),
             "angle" => place_angle(i, labels, &boxes, &cost_box),
             "segment" => place_segment(i, labels, &center, &boxes, &cost_box),
+            "curve" => super::layout_curve::place_curve(i, labels, &obs, &boxes, &cost_box),
             _ => place_generic(i, labels, &center, &boxes, &cost_box),
         }
         if let Some(c) = &labels[i].center {
@@ -103,6 +108,8 @@ pub fn place_all(
                 match labels[i].kind.as_str() {
                     "point" | "free" => place_point(i, labels, &obs, &ptarr, &boxes, &cost_box),
                     "angle" => place_angle(i, labels, &boxes, &cost_box),
+                    "curve" => super::layout_curve::place_curve(i, labels, &obs, &boxes, &cost_box),
+                    "segment" => place_segment(i, labels, &center, &boxes, &cost_box),
                     _ => {}
                 }
                 if let Some(c) = &labels[i].center {

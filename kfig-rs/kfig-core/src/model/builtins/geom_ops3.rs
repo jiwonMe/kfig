@@ -181,17 +181,40 @@ pub fn axes(_: &Evaluator, _: &Env, args: &[Value], kw: &HashMap<String, KwArg>)
     }))
 }
 
-pub fn grid(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+pub fn grid(_: &Evaluator, _: &Env, args: &[Value], kw: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    let nx = args.first().and_then(|v| v.as_f64()).unwrap_or(1.0) as i32;
+    let ny = args.get(1).and_then(|v| v.as_f64()).unwrap_or(1.0) as i32;
+    let step = kw
+        .get("step")
+        .and_then(|k| match k {
+            KwArg::Val(v) => v.as_f64(),
+            _ => None,
+        })
+        .or_else(|| args.get(2).and_then(|v| v.as_f64()))
+        .unwrap_or(1.0);
+    let mut data = HashMap::new();
+    data.insert("nx".into(), nx.to_string());
+    data.insert("ny".into(), ny.to_string());
+    data.insert("step".into(), step.to_string());
     Ok(Value::Misc(crate::geom::Misc {
         kind: "grid".into(),
-        data: HashMap::new(),
+        data,
     }))
 }
 
 pub fn node(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    let g = args.first().ok_or_else(|| KFigError::new(0, "node needs grid"))?;
+    let step = match g {
+        Value::Misc(m) => m
+            .data
+            .get("step")
+            .and_then(|s| s.parse().ok())
+            .unwrap_or(1.0),
+        _ => 1.0,
+    };
     let i = args.get(1).and_then(|v| v.as_f64()).unwrap_or(0.0);
     let j = args.get(2).and_then(|v| v.as_f64()).unwrap_or(0.0);
-    Ok(value_point(v2(i, j)))
+    Ok(value_point(v2(i * step, j * step)))
 }
 
 pub fn roundtable(_: &Evaluator, _: &Env, args: &[Value], kw: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
