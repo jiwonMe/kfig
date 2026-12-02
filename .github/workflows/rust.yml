@@ -15,8 +15,11 @@ jobs:
         run: cargo test -p kfig-core --lib --tests --release
       - name: Build render tools
         run: cargo build -p kfig-core --release --bins
+      - name: Parity sheet deps
+        run: pip install cairosvg pillow
       - name: Parity contact sheet
         run: python3 tools/parity_sheet.py
+        timeout-minutes: 25
       - uses: actions/upload-artifact@v4
         with:
           name: parity-sheets
