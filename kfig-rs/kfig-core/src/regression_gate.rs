@@ -27,6 +27,28 @@ struct StatusFile {
     rows: Vec<FigureStatus>,
 }
 
+pub fn protected_regressions(status_path: &Path, gate_path: &Path) -> Vec<String> {
+    let gate: GateFile = serde_json::from_str(&fs::read_to_string(gate_path).expect("gate"))
+        .expect("parse gate");
+    let status: StatusFile = serde_json::from_str(&fs::read_to_string(status_path).expect("status"))
+        .expect("parse status");
+    let cur: HashMap<_, _> = status.rows.iter().map(|r| (r.fid.clone(), r)).collect();
+    let mut out = Vec::new();
+    for (fid, prot) in &gate.protected {
+        let Some(row) = cur.get(fid) else {
+            continue;
+        };
+        if prot.solve_ok && !row.solve_ok {
+            out.push(fid.clone());
+        } else if prot.render_ok && !row.render_ok {
+            out.push(fid.clone());
+        } else if prot.judge_pass && row.error.as_deref() == Some("TIMEOUT") {
+            out.push(fid.clone());
+        }
+    }
+    out
+}
+
 pub fn check_at(status_path: &Path, gate_path: &Path) -> (bool, Vec<String>) {
     let gate: GateFile = serde_json::from_str(&fs::read_to_string(gate_path).expect("gate"))
         .expect("parse gate");

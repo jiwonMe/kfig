@@ -56,7 +56,7 @@ pub fn solve_render_export(
         u64::from_str_radix(&format!("{:x}", h)[..8], 16).unwrap_or(0)
     };
     for p in &panels {
-        set_solve_deadline(Some(Instant::now() + Duration::from_secs(80)));
+        set_solve_deadline(Some(Instant::now() + Duration::from_secs(70)));
         let mut panel = p.borrow_mut();
         let mut best_x = None;
         let mut best_h = f64::INFINITY;

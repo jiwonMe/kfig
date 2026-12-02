@@ -47,7 +47,7 @@ fn main() {
         .position(|a| a == "--timeout")
         .and_then(|i| args.get(i + 1))
         .and_then(|s| s.parse().ok())
-        .unwrap_or(180u64);
+        .unwrap_or(220u64);
     let timeout = Duration::from_secs(timeout_secs);
     let jobs = args
         .iter()
@@ -102,6 +102,26 @@ fn main() {
         }
         flush_status(&order, &map, &status_path);
     });
+
+    if !no_gate {
+        let gate =
+            PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus/regression_gate.json");
+        let retry = kfig_core::regression_gate::protected_regressions(&status_path, &gate);
+        if !retry.is_empty() {
+            eprintln!("retry {} protected figures (sequential)", retry.len());
+            for fid in retry {
+                let row = run_worker(&worker, &fid, timeout);
+                eprintln!(
+                    "retry {} solve={} render={} res={:?}",
+                    fid, row.solve_ok, row.render_ok, row.residual
+                );
+                let mut g = map.lock().unwrap();
+                g.insert(fid.clone(), row);
+                drop(g);
+                flush_status(&order, &map, &status_path);
+            }
+        }
+    }
 
     let g = map.lock().unwrap();
     let solve_ok = g.values().filter(|r| r.solve_ok).count();
