@@ -4,6 +4,8 @@ mod geom_ops;
 mod geom_ops2;
 #[path = "geom_ops3.rs"]
 mod geom_ops3;
+#[path = "geom_piece.rs"]
+mod geom_piece;
 
 use geom_ops::*;
 use geom_ops2::*;
@@ -117,7 +119,7 @@ pub fn dispatch(name: &str, ev: &Evaluator, env: &Env, args: &[Value], kw: &Hash
         "top" => top(ev, env, args, kw),
         "region" => region(ev, env, args, kw),
         "between" => between(ev, env, args, kw),
-        "piece" => piece(ev, env, args, kw),
+        "piece" => geom_piece::piece(ev, env, args),
         "regular" => regular(ev, env, args, kw),
         "square" => square(ev, env, args, kw),
         "rectangle" => rectangle(ev, env, args, kw),

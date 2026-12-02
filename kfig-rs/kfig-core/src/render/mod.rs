@@ -3,6 +3,8 @@
 mod api;
 mod build_px;
 mod layout;
+#[path = "panels_layout.rs"]
+mod panels_layout;
 mod svg;
 
 pub use api::{render_panels, render_source};

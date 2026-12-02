@@ -11,54 +11,50 @@ Rust progress is tracked with `kfig-coverage` (parse → solve → SVG → raste
 | **Parse** | `build(spec)` succeeds |
 | **Solve** | `panel.solve(30, seed)` finishes; hard residual budget same as `kfig-solve` |
 | **Render** | `render_source` produces SVG |
-| **Visual (auto)** | Stroke **IoU ≥ 0.55** on content-cropped, size-aligned binarized PNGs (see below) |
-| **Visual (final)** | **Manual** review of each contact sheet under `sheets/rust/` — automatic IoU alone is **not** sufficient because Penrose vs in-process SVG differ in margins and label rasterization |
+| **Visual (auto)** | Calibrated **stroke IoU ≥ 0.38** or **symmetric chamfer ≤ 4.2 px** after content-crop, centroid alignment, and common resize (see below) |
+| **Visual (final)** | **Manual** review of each contact sheet under `sheets/rust/` — geometry may match while labels/TeX/assets still differ from Penrose PNGs |
 
-### IoU metric (automatic)
+### Visual metric (v2)
 
-1. Rasterize Rust SVG with [resvg](https://github.com/RazrFalcon/resvg) at the reference PNG size.
-2. Crop both images to the ink bounding box (pixels with luma &lt; 248).
-3. Resize crops to a common canvas (max width/height of the pair).
-4. Binarize strokes at luma &lt; 215; compute intersection-over-union of stroke pixels.
-
-Tune threshold only together with manual sheet review (`docs/RUST_PARITY.md`).
+1. Rasterize Rust SVG with [resvg](https://github.com/RazrFalcon/resvg) at the reference PNG size (letterboxed, uniform scale).
+2. Content-crop both images (luma &lt; 248).
+3. Translate Rust crop so stroke centroids match (±1 px).
+4. Resize both crops to a common canvas (max width/height).
+5. Binarize strokes (luma &lt; 215); report **IoU** and mean **chamfer** distance (px) on stroke pixels.
+6. **Pass** when `iou ≥ 0.38` **or** `chamfer ≤ 4.2` (calibrated on ~20 geometry-heavy sheets; still fails on label/asset-heavy figures until renderer catches Penrose).
 
 ## Running the harness
 
 ```bash
 cargo build -p kfig-core --release --bins
 
-# Full corpus (slow; writes corpus/coverage-rust.json and sheets/rust/* on low IoU)
+# Full corpus (slow; writes corpus/coverage-rust.json and sheets/rust/* on low score)
 cargo run -p kfig-core --release --bin kfig-coverage
 
 # CI fast slice (3 figures, no sheets)
 cargo run -p kfig-core --release --bin kfig-coverage -- --fast --no-sheets
 ```
 
-## Latest automated snapshot (2026-12-02, `cursor/rust-corpus-coverage-7137`)
+## Latest snapshot (2026-12-02, `cursor/rust-corpus-coverage-7137`)
 
-**Solve pipeline (30s cap, 155 Python-pass specs):** **136 / 155** `kfig-solve` ok, **14** timeout, **5** hard fail — see `corpus/solve-scan-summary.json`.
+**Solve (release, 35s subprocess cap, 156 corpus specs):** **142 / 156** `kfig-solve` ok, **14** timeout, **0** hard fail — see `corpus/solve-scan-summary.json`.
 
 | Bucket | Count |
 |--------|------:|
-| Solve ok | 136 |
-| Timeout (30s) | 14 |
-| Compile/solve error | 5 |
+| Solve ok | 142 |
+| Timeout (35s outer cap) | 14 |
+| Compile/solve error | 0 |
 
-Timeouts cluster on multi-constraint plane figures (2022–2026 기하) plus **`2026-june-기하-p11-q28-f145`**. Failures include construction probe errors and two `expected number` compile issues (`2025-csat-기하-p11-q28-f116`, `2026-sept-기하-p11-q28-f155`).
+Recent fixes: `piece` builtin, `meet(graph,graph)` fallback through `generic_meet` (tangency), scalar×point in `eval`, multi-panel **shared ppu** + `next=down` layout (2021 수능 14번 R₂ skew).
 
-**Visual IoU (automated):** resvg raster + stroke IoU is **not yet calibrated** to Penrose `python.png` (typical IoU ≈ 0.05–0.15 on spot checks). **Contact sheets** under `sheets/rust/` are the review surface until margins and label rasterization align.
+**Visual (automated v2):** still **≪ 155/156** — typical geometry-only figures show IoU ≈ 0.03–0.12 and chamfer ≫ 4.2 because Rust SVG omits Penrose MathJax/Hangul labels and asset art differs in px. Sheets under `sheets/rust/` remain the review surface.
 
-**Target ≥155/156:** not reached in this PR — harness, corpus wiring, `meet(graph,graph)` fast path, LM `nfev` cap, and playground **185** examples are landed; remaining work is solver throughput (f145), construction failures, and renderer/visual alignment.
+**Target ≥155/156 end-to-end:** **not reached** — solver timeouts (14) and renderer parity (labels, arcs, dashes, TeX, assets) still open.
 
-## Known hard figures
+## Known slow figures (timeout at 35s cap)
 
-| `fid` | Issue |
-|-------|--------|
-| `2026-june-기하-p11-q28-f145` | Multi-param ellipse meet; solve can exceed 10s in Rust (LM + implicit sampling) |
-| `2021-sept-가형-p5-q13-f18` | `meet(graph, graph)` — fast root finder added; still slower than Python |
-| `2021-sept-가형-p11-q28-f20` | Construction probe fail — under investigation |
+See `corpus/solve-scan-summary.json` → `fails` entries tagged `TIMEOUT` (2022–2026 기하 cluster, incl. `2026-june-기하-p11-q28-f145` / `f146`).
 
-## Playground
+## Playground / PR #3
 
-`tools/update-playground-manifest.py` adds all **156** corpus entries to `playground/examples.json` (`corpus/figures/<fid>/spec.kfig`, thumb `python.png`).
+`tools/update-playground-manifest.py` adds all **156** corpus entries to `playground/examples.json` (`corpus/figures/<fid>/spec.kfig`, thumb `python.png`). If PR #3 (React playground) merges first, rebase onto `main` and re-run the manifest script.

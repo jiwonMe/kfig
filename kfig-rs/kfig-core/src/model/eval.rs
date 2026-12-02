@@ -77,6 +77,22 @@ impl<'a> Evaluator<'a> {
                         }
                     }
                 }
+                if b.op == "*" {
+                    if let (Ok(s), Some(pb)) = (num_val(&a), as_vec(&bv)) {
+                        return Ok(Value::Point(scale_vec(&pb, s)));
+                    }
+                    if let (Some(pa), Ok(s)) = (as_vec(&a), num_val(&bv)) {
+                        return Ok(Value::Point(scale_vec(&pa, s)));
+                    }
+                }
+                if b.op == "/" {
+                    if let (Some(pa), Ok(s)) = (as_vec(&a), num_val(&bv)) {
+                        if s.abs() < 1e-18 {
+                            return Err(KFigError::new(0, "division by zero"));
+                        }
+                        return Ok(Value::Point(scale_vec(&pa, 1.0 / s)));
+                    }
+                }
                 let (af, bf) = (num_val(&a)?, num_val(&bv)?);
                 let out = match b.op.as_str() {
                     "+" => af + bf,
@@ -240,6 +256,10 @@ impl<'a> Evaluator<'a> {
     pub fn user_scalar(&self, f: &UserFn, x: f64) -> f64 {
         self.call_user_fn(f, x).ok().and_then(|v| v.as_f64()).unwrap_or(f64::NAN)
     }
+}
+
+fn scale_vec(p: &[f64], s: f64) -> Vec<f64> {
+    p.iter().map(|x| x * s).collect()
 }
 
 fn as_vec(v: &Value) -> Option<Vec<f64>> {

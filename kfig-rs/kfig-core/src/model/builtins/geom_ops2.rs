@@ -78,9 +78,14 @@ pub fn meet(ev: &Evaluator, env: &Env, args: &[Value], kw: &HashMap<String, KwAr
         (Value::Line(l), Value::Plane(p)) => {
             line_plane(l, &p.p, &p.n).map_err(|e| gerr(e.to_string()))?
         }
-        (Value::Graph(g1), Value::Graph(g2)) => {
-            meet_graph_graph(g1, g2, view).map_err(|e| gerr(e.to_string()))?
-        }
+        (Value::Graph(g1), Value::Graph(g2)) => match meet_graph_graph(g1, g2, view) {
+            Ok(v) if !v.is_empty() => v,
+            _ => {
+                let ga = GeoObject::Graph(g1.clone());
+                let gb = GeoObject::Graph(g2.clone());
+                generic_meet(&ga, &gb, view).map_err(|e| gerr(e.to_string()))?
+            }
+        },
         _ => {
             let (mut ca, mut cb) = (a, b);
             if matches!(ca, Value::Line(_)) && !matches!(cb, Value::Line(_)) {

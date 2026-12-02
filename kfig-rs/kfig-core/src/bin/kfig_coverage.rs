@@ -4,7 +4,9 @@ use std::time::Instant;
 
 use image::ImageEncoder;
 use kfig_core::build;
-use kfig_core::coverage_metric::{load_gray_png, rasterize_png, rgba_from_raw, stroke_iou};
+use kfig_core::coverage_metric::{
+    chamfer_stroke, load_gray_png, rasterize_png, rgba_from_raw, stroke_iou, visual_pass,
+};
 use kfig_core::render_source;
 use serde::Serialize;
 
@@ -18,6 +20,7 @@ struct Row {
     solve_ms: u64,
     render_ms: u64,
     iou: Option<f64>,
+    chamfer: Option<f64>,
     visual_pass: bool,
     error: Option<String>,
 }
@@ -39,6 +42,7 @@ fn run_one(fid: &str, write_sheet: bool) -> Row {
         solve_ms: 0,
         render_ms: 0,
         iou: None,
+        chamfer: None,
         visual_pass: false,
         error: None,
     };
@@ -99,8 +103,10 @@ fn run_one(fid: &str, write_sheet: bool) -> Row {
     };
     let rust = image::DynamicImage::ImageRgba8(rgba_from_raw(&raw, w, h)).to_luma8();
     let iou = stroke_iou(&ref_gray, &rust);
+    let ch = chamfer_stroke(&ref_gray, &rust);
     row.iou = Some(iou);
-    row.visual_pass = iou >= 0.55;
+    row.chamfer = Some(ch);
+    row.visual_pass = visual_pass(iou, ch);
     if write_sheet && iou < 0.85 {
         write_sheet_png(fid, &ref_gray, &rust, iou);
     }

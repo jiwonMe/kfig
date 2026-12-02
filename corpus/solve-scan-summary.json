@@ -1,86 +1,65 @@
 {
   "stats": {
-    "ok": 136,
+    "ok": 142,
     "timeout": 14,
-    "fail": 5
+    "fail": 0
   },
   "fails": [
     [
-      "2021-sept-가형-p11-q28-f20",
-      "solve: could not construct the figure for any starting configuration (a construction always fails)"
-    ],
-    [
-      "2022-csat-기하-p11-q28-f30",
+      "2022-csat-\uae30\ud558-p11-q28-f30",
       "TIMEOUT"
     ],
     [
-      "2022-csat-미적분-p12-q29-f35",
-      "solve: could not construct the figure for any starting configuration (a construction always fails)"
-    ],
-    [
-      "2022-june-기하-p11-q27-f39",
+      "2022-june-\uae30\ud558-p11-q27-f39",
       "TIMEOUT"
     ],
     [
-      "2022-june-기하-p12-q29-f41",
+      "2022-june-\uae30\ud558-p12-q29-f41",
       "TIMEOUT"
     ],
     [
-      "2022-sept-기하-p3-q10-f46",
-      "solve: could not construct the figure for any starting configuration (a construction always fails)"
-    ],
-    [
-      "2022-sept-기하-p8-q21-f48",
+      "2022-sept-\uae30\ud558-p3-q10-f46",
       "TIMEOUT"
     ],
     [
-      "2022-sept-기하-p10-q26-f49",
+      "2022-sept-\uae30\ud558-p8-q21-f48",
       "TIMEOUT"
     ],
     [
-      "2022-sept-기하-p11-q28-f51",
+      "2022-sept-\uae30\ud558-p10-q26-f49",
       "TIMEOUT"
     ],
     [
-      "2023-csat-기하-p11-q28-f61",
+      "2022-sept-\uae30\ud558-p11-q28-f51",
       "TIMEOUT"
     ],
     [
-      "2023-june-기하-p10-q26-f73",
+      "2023-csat-\uae30\ud558-p11-q28-f61",
       "TIMEOUT"
     ],
     [
-      "2023-june-기하-p12-q29-f75",
+      "2023-june-\uae30\ud558-p10-q26-f73",
       "TIMEOUT"
     ],
     [
-      "2023-sept-기하-p10-q25-f83",
+      "2023-june-\uae30\ud558-p12-q29-f75",
       "TIMEOUT"
     ],
     [
-      "2023-sept-기하-p11-q28-f85",
+      "2023-sept-\uae30\ud558-p10-q25-f83",
       "TIMEOUT"
     ],
     [
-      "2025-csat-기하-p11-q28-f116",
-      "solve: line 23: expected number"
-    ],
-    [
-      "2026-june-기하-p11-q28-f145",
+      "2023-sept-\uae30\ud558-p11-q28-f85",
       "TIMEOUT"
     ],
     [
-      "2026-june-기하-p12-q29-f146",
+      "2026-june-\uae30\ud558-p11-q28-f145",
       "TIMEOUT"
     ],
     [
-      "2026-sept-기하-p5-q14-f152",
+      "2026-june-\uae30\ud558-p12-q29-f146",
       "TIMEOUT"
-    ],
-    [
-      "2026-sept-기하-p11-q28-f155",
-      "solve: line 9: expected number"
     ]
-  ],
-  "n": 155
+  ]
 }

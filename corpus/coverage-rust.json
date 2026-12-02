@@ -2,14 +2,15 @@
   "pass_visual": 0,
   "rows": [
     {
+      "chamfer": 45.52682432972379,
       "error": null,
       "fid": "2021-csat-가형-p3-q9-f0",
-      "iou": 0.10178095951784946,
+      "iou": 0.03549577139017567,
       "parse_ok": true,
-      "render_ms": 1,
+      "render_ms": 2,
       "render_ok": true,
       "residual": null,
-      "solve_ms": 0,
+      "solve_ms": 1,
       "solve_ok": true,
       "visual_pass": false
     }

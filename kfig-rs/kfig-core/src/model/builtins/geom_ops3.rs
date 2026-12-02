@@ -360,9 +360,6 @@ pub fn between(ev: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwAr
     }))
 }
 
-pub fn piece(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
-    Err(gerr("piece"))
-}
 
 pub fn regular(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
     Ok(Value::Polygon(Polygon {
