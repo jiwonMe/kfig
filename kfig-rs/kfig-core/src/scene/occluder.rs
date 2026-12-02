@@ -1,5 +1,6 @@
 use crate::geom::{cross3, dot, norm, sub, unit, Point};
 
+use super::occluder_hull::Hull3d;
 use super::proj::Proj;
 
 pub trait OccluderTrait {
@@ -159,12 +160,16 @@ pub fn in_tri_2d(p: &[f64], a: &[f64], b: &[f64], c: &[f64]) -> bool {
 
 impl HullOcc {
     pub fn new(verts: &[Point], proj: Proj) -> Self {
-        let tris = convex_hull_tris(verts);
+        let tris = Hull3d::build(verts)
+            .map(|h| h.hull_tris())
+            .unwrap_or_default();
         Self { tris, proj }
     }
 
     pub fn edges(&self, verts: &[Point]) -> Vec<(Point, Point)> {
-        hull_visible_edges(verts)
+        Hull3d::build(verts)
+            .map(|h| h.hull_edges())
+            .unwrap_or_default()
     }
 }
 
@@ -193,61 +198,6 @@ impl OccluderTrait for HullOcc {
         }
         false
     }
-}
-
-fn convex_hull_tris(verts: &[Point]) -> Vec<(Point, Point, Point, Point)> {
-    if verts.len() < 4 {
-        return vec![];
-    }
-    let mut tris = Vec::new();
-    let c = centroid(verts);
-    for i in 0..verts.len() {
-        for j in i + 1..verts.len() {
-            for k in j + 1..verts.len() {
-                let a = &verts[i];
-                let b = &verts[j];
-                let d = &verts[k];
-                let mut n = cross3(&sub(b, a), &sub(d, a));
-                let nn = norm(&n);
-                if nn < 1e-12 {
-                    continue;
-                }
-                n = crate::geom::scale(&n, 1.0 / nn);
-                if dot(&n, &sub(a, &c)) < 0.0 {
-                    n = crate::geom::scale(&n, -1.0);
-                }
-                tris.push((a.clone(), b.clone(), d.clone(), n));
-            }
-        }
-    }
-    tris
-}
-
-fn centroid(verts: &[Point]) -> Point {
-    let mut c = vec![0.0; verts[0].len()];
-    for p in verts {
-        for i in 0..c.len().min(p.len()) {
-            c[i] += p[i];
-        }
-    }
-    for x in &mut c {
-        *x /= verts.len() as f64;
-    }
-    c
-}
-
-fn hull_visible_edges(verts: &[Point]) -> Vec<(Point, Point)> {
-    let mut edges = std::collections::HashSet::new();
-    let mut out = Vec::new();
-    for i in 0..verts.len() {
-        for j in i + 1..verts.len() {
-            let e = if i < j { (i, j) } else { (j, i) };
-            if edges.insert(e) {
-                out.push((verts[i].clone(), verts[j].clone()));
-            }
-        }
-    }
-    out
 }
 
 pub enum Occ {

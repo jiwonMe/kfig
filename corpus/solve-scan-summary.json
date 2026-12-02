@@ -1,8 +1,8 @@
 {
   "stats": {
-    "ok": 142,
-    "timeout": 14,
-    "fail": 0
+    "ok": 143,
+    "timeout": 12,
+    "fail": 1
   },
   "fails": [
     [
@@ -14,19 +14,11 @@
       "TIMEOUT"
     ],
     [
-      "2022-june-\uae30\ud558-p12-q29-f41",
-      "TIMEOUT"
-    ],
-    [
       "2022-sept-\uae30\ud558-p3-q10-f46",
       "TIMEOUT"
     ],
     [
       "2022-sept-\uae30\ud558-p8-q21-f48",
-      "TIMEOUT"
-    ],
-    [
-      "2022-sept-\uae30\ud558-p10-q26-f49",
       "TIMEOUT"
     ],
     [
@@ -40,6 +32,10 @@
     [
       "2023-june-\uae30\ud558-p10-q26-f73",
       "TIMEOUT"
+    ],
+    [
+      "2023-june-\uae30\ud558-p11-q27-f74",
+      "solve: line 12: the two objects do not meet"
     ],
     [
       "2023-june-\uae30\ud558-p12-q29-f75",

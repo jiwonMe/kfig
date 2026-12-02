@@ -121,6 +121,86 @@ pub fn lm_solve(
     Ok(x)
 }
 
+/// Gauss–Newton polish with backtracking (no LM damping; ignores solve deadline).
+pub fn gn_polish(
+    mut resid: impl FnMut(&[f64]) -> Vec<f64>,
+    x0: &[f64],
+    opts: SolveOpts,
+) -> Result<Vec<f64>, ()> {
+    let mut x = x0.to_vec();
+    let n = x.len();
+    if n == 0 {
+        return Ok(x);
+    }
+    let eps = 1e-6_f64.min(1e-3 / (n as f64).sqrt());
+    let budget = opts.max_iter.max(n + 5);
+    let mut nfev = 0usize;
+    let mut r0 = resid(&x);
+    nfev += 1;
+    let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
+    let tiny = 1e-14;
+    while nfev < budget {
+        let m = r0.len();
+        let mut j = vec![vec![0.0; n]; m];
+        for jcol in 0..n {
+            if nfev >= budget {
+                return Ok(x);
+            }
+            let mut xp = x.clone();
+            xp[jcol] += eps;
+            let rp = resid(&xp);
+            nfev += 1;
+            for i in 0..m {
+                j[i][jcol] = (rp[i] - r0[i]) / eps;
+            }
+        }
+        let mut jtj = vec![vec![0.0; n]; n];
+        let mut jtr = vec![0.0; n];
+        for i in 0..n {
+            for k in 0..n {
+                for row in 0..m {
+                    jtj[i][k] += j[row][i] * j[row][k];
+                }
+            }
+            for row in 0..m {
+                jtr[i] += j[row][i] * r0[row];
+            }
+            jtj[i][i] += tiny;
+        }
+        if jtr.iter().map(|v| v * v).sum::<f64>().sqrt() < opts.gtol && cost.sqrt() < opts.ftol {
+            return Ok(x);
+        }
+        let rhs: Vec<f64> = jtr.iter().map(|v| -*v).collect();
+        let dx = solve_sym(jtj, rhs)?;
+        let mut alpha = 1.0;
+        let mut improved = false;
+        while alpha > 1e-5 {
+            if nfev >= budget {
+                break;
+            }
+            let xnew: Vec<f64> = x.iter().zip(&dx).map(|(a, d)| a + alpha * d).collect();
+            let rnew = resid(&xnew);
+            nfev += 1;
+            let cnew = rnew.iter().map(|v| v * v).sum::<f64>();
+            if cnew < cost {
+                x = xnew;
+                r0 = rnew;
+                cost = cnew;
+                improved = true;
+                if cost.sqrt() < opts.ftol {
+                    return Ok(x);
+                }
+                break;
+            }
+            alpha *= 0.5;
+        }
+        if !improved {
+            return Ok(x);
+        }
+    }
+    Ok(x)
+}
+
 fn solve_sym(mut a: Vec<Vec<f64>>, mut b: Vec<f64>) -> Result<Vec<f64>, ()> {
     let n = b.len();
     let mut x = vec![0.0; n];

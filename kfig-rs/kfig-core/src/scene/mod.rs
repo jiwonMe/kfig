@@ -8,6 +8,7 @@ mod draw_curves;
 mod draw_geom;
 mod draw_misc;
 mod occluder;
+mod occluder_hull;
 mod proj;
 mod scene;
 mod style;

@@ -49,7 +49,7 @@ pub fn solve_render_export(
         }
     };
     let t0 = Instant::now();
-    set_solve_deadline(Some(t0 + Duration::from_secs(52)));
+    set_solve_deadline(Some(t0 + Duration::from_secs(58)));
     for p in &panels {
         let mut panel = p.borrow_mut();
         let mut solved = false;

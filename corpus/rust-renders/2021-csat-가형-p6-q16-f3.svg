@@ -19,10 +19,10 @@
 
 <text x="181.764" y="48.467" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">y</tspan>=2<tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="25%">x</tspan></text>
 
-<text x="197.832" y="241.320" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">n</tspan></text>
+<text x="130.696" y="262.170" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">n</tspan></text>
 
 <text x="206.148" y="99.317" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">n+1</tspan></text>
 
-<text x="130.696" y="262.170" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">n</tspan></text>
+<text x="197.832" y="241.320" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">n</tspan></text>
 
 </svg>

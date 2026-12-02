@@ -203,7 +203,13 @@ fn expand_angle_mark(
     let mut r = ARC_R;
     let a0 = (b[1] - a[1]).atan2(b[0] - a[0]);
     let a1 = (c[1] - a[1]).atan2(c[0] - a[0]);
-    let da = ((a1 - a0 + std::f64::consts::PI) % std::f64::consts::TAU) - std::f64::consts::PI;
+    let mut da = ((a1 - a0 + std::f64::consts::PI) % std::f64::consts::TAU) - std::f64::consts::PI;
+    if da.abs() > std::f64::consts::FRAC_PI_2 * 3.0 {
+        da = da - da.signum() * std::f64::consts::TAU;
+    }
+    if da.abs() < 1e-3 {
+        return;
+    }
     let narc = if mods.iter().any(|m| m == "triple") {
         3
     } else if mods.iter().any(|m| m == "double") {

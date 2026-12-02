@@ -18,6 +18,7 @@ use super::draw_geom::{draw_arc, draw_circle, draw_line, draw_polygon, draw_regi
 pub struct AxesState {
     pub x_range: Option<(f64, f64)>,
     pub y_range: Option<(f64, f64)>,
+    pub z_range: Option<(f64, f64)>,
     pub ratio: f64,
 }
 
@@ -37,6 +38,7 @@ impl AxesState {
         Self {
             x_range: parse_range("x"),
             y_range: parse_range("y"),
+            z_range: parse_range("z"),
             ratio,
         }
     }

@@ -15,13 +15,12 @@ const GREEK: &[(&str, &str)] = &[
     ("\\cos", "cos"),
     ("\\tan", "tan"),
     ("\\log", "log"),
-    ("\\sqrt", "√"),
 ];
 
 pub fn write_tex_text(out: &mut String, tex: &str, x: f64, y: f64, fs: f64, color: &str) {
   let tex = prepare_tex(tex);
   if let Some((num, den, rest)) = split_frac(&tex) {
-    let hf = fs * 0.55;
+    let hf = (fs * 0.58).max(11.0);
     let ynum = y - fs * 0.18;
     let yden = y + fs * 0.22;
     let lw = (num.len().max(den.len()) as f64 + 1.0).min(6.0) * fs * 0.22;
@@ -45,9 +44,10 @@ pub fn write_tex_text(out: &mut String, tex: &str, x: f64, y: f64, fs: f64, colo
     write_fragments(out, &prepare_tex(&den), hf);
     out.push_str("</text>\n");
     out.push_str("</g>\n");
-    if !rest.is_empty() {
-      write_tex_text(out, &rest, x + lw * 0.65, y, fs, color);
+    if rest.trim().is_empty() {
+      return;
     }
+    write_tex_text(out, &rest, x + lw * 0.65, y, fs, color);
     return;
   }
   out.push_str(&format!(
@@ -59,8 +59,25 @@ pub fn write_tex_text(out: &mut String, tex: &str, x: f64, y: f64, fs: f64, colo
 
 fn prepare_tex(tex: &str) -> String {
     let mut s = tex.to_string();
+    s = s.replace("\\left(", "(");
+    s = s.replace("\\right)", ")");
+    s = s.replace("\\left[", "[");
+    s = s.replace("\\right]", "]");
+    s = s.replace("\\left\\{", "{");
+    s = s.replace("\\right\\}", "}");
+    s = s.replace("\\left", "").replace("\\right", "");
+    expand_sqrt_cmd(&mut s);
     for (k, v) in GREEK {
+        if k.len() <= 2 {
+            continue;
+        }
         s = s.replace(k, v);
+    }
+    for (k, v) in GREEK {
+        if k.len() > 2 {
+            continue;
+        }
+        s = replace_token(&s, k, v);
     }
     for mac in ["mathrm", "mathbf", "mathit", "text", "boldsymbol", "operatorname"] {
         let needle = format!(r"\{}", mac);
@@ -72,9 +89,40 @@ fn prepare_tex(tex: &str) -> String {
             }
         }
     }
-    s = s.replace("\\left", "").replace("\\right", "");
     expand_sqrt(&mut s);
     s
+}
+
+fn replace_token(s: &str, token: &str, rep: &str) -> String {
+    let mut out = String::new();
+    let mut i = 0;
+    while let Some(j) = s[i..].find(token) {
+        let at = i + j;
+        let prev = s.as_bytes().get(at.wrapping_sub(1)).copied();
+        if prev == Some(b'\\') {
+            out.push_str(&s[i..at]);
+            i = at;
+            continue;
+        }
+        out.push_str(&s[i..at]);
+        out.push_str(rep);
+        i = at + token.len();
+    }
+    out.push_str(&s[i..]);
+    out
+}
+
+fn expand_sqrt_cmd(s: &mut String) {
+    while let Some(i) = s.find(r"\sqrt{") {
+        if let Some((inner, end)) = brace_after(&s[i + 5..]) {
+            let inner = prepare_tex(&inner);
+            let rep = format!("√({inner})");
+            let cut = i + 5 + end;
+            *s = format!("{}{}{}", &s[..i], rep, &s[cut..]);
+        } else {
+            break;
+        }
+    }
 }
 
 fn expand_sqrt(s: &mut String) {

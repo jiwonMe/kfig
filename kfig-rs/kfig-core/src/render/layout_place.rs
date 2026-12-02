@@ -173,6 +173,13 @@ fn place_point(
             if onaxis == Some("y") && labels[i].data.dir.is_none() {
                 ex += 14.0 * (0.0_f64).max(u[0] + 0.2);
             }
+            if onaxis == Some("O") && labels[i].data.dir.is_none() {
+                gdir = v2(-0.707, -0.707);
+                ex += 90.0 * dev;
+            }
+            if labels[i].data.dir.is_some() && onaxis != Some("O") {
+                ex += 40.0 * dev;
+            }
             let cst = cost_box(&c, l, ex, ptarr, boxes, Some(i));
             if cst < best.0 {
                 best = (cst, c);
