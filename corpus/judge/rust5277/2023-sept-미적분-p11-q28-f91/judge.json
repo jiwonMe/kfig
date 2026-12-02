@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p11-q28-f91",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p11-q28-f91.png",
+ "residual": 1.0248668483411521e-08,
+ "solve_ms": 29,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the entire quarter disk is shaded instead of only triangles CDP and DAE, so f(θ) and g(θ) regions are not distinguished. The g(θ) label sits below the axis outside its triangle. Labels are upright roman rather than italic f, g, θ. The θ angle arc is tiny or barely visible. Point positions differ somewhat: C is placed nearer B, and the proportions of P and D are slightly off.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the entire quarter disk is shaded instead of only triangles CDP and DAE, so f(θ) and g(θ) regions are not distinguished. The g(θ) label sits below the axis outside its triangle instead of inside triangle DAE. The labels are upright roman instead of italic. The θ angle arc is tiny and barely visible. Point P sits at a somewhat higher angle than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the entire quarter disk is shaded instead of only triangles CDP and DAE, so f(θ) and g(θ) regions are not distinguished. The g(θ) label sits below the axis outside its triangle. Labels are upright roman rather than italic f, g, θ. The θ angle arc is tiny or barely visible. Point positions differ somewhat: C is placed nearer B, and the proportions of P and D are slightly off. | j2: Shading is wrong: the entire quarter disk is shaded instead of only triangles CDP and DAE, so f(θ) and g(θ) regions are not distinguished. The g(θ) label sits below the axis outside its triangle instead of inside triangle DAE. The labels are upright roman instead of italic. The θ angle arc is tiny and barely visible. Point P sits at a somewhat higher angle than in the original."
+}

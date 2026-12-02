@@ -1,0 +1,17 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": false,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p7-q20-f106.png",
+ "residual": 1.6671965981039911,
+ "solve_ms": 171,
+ "render_ms": 3,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=1.6671965981039911"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p10-q26-f154.png",
+ "residual": -0.0,
+ "solve_ms": 9,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Completely wrong shape: the original is a flat rectangular box (cuboid) with a bold space diagonal FH, but the re-drawing is a distorted polyhedron with many extra diagonal edges; vertex positions are scrambled (F at the top, D at the bottom-left, etc.); the box structure is lost; the dashed hidden edges do not correspond to the original; the bold segment FH is placed wrongly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Image 2 is not the flat rectangular box (cuboid) of the original. It is a distorted polyhedron with many extra diagonal edges. Vertex positions are completely scrambled (F at top, D at bottom-left, etc.). The thick segment is drawn as F–H at the top, where it should be the long diagonal FH across the box. Hidden-edge dashing does not match the original. Labels are attached to the wrong vertices, and E sits on top of edge lines. The figure is unusable as a replacement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Completely wrong shape: the original is a flat rectangular box (cuboid) with a bold space diagonal FH, but the re-drawing is a distorted polyhedron with many extra diagonal edges; vertex positions are scrambled (F at the top, D at the bottom-left, etc.); the box structure is lost; the dashed hidden edges do not correspond to the original; the bold segment FH is placed wrongly. | j2: Image 2 is not the flat rectangular box (cuboid) of the original. It is a distorted polyhedron with many extra diagonal edges. Vertex positions are completely scrambled (F at top, D at bottom-left, etc.). The thick segment is drawn as F–H at the top, where it should be the long diagonal FH across the box. Hidden-edge dashing does not match the original. Labels are attached to the wrong vertices, and E sits on top of edge lines. The figure is unusable as a replacement."
+}

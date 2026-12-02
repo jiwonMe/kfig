@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-기하-p5-q13-f124",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p5-q13-f124.png",
+ "residual": 7.771561172376097e-16,
+ "solve_ms": 2746,
+ "render_ms": 77,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve label 'y=1/4x^3+1/2x' is garbled: the fractions overlap into an unreadable glyph cluster. Labels use upright serif text instead of KICE italic math (y, x, A, B, m). The 'O' label is placed left of the origin instead of to the right. The 'y' axis label sits below the arrow tip. The curve label is detached and far from the curve. Line weights are thin compared with the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Cubic label 'y=1/4x^3+1/2x' is garbled: the fractions are collapsed and overlapping, so it is unreadable. Labels use upright plain text instead of math italics (y, x, A, B). Curve label is detached and far from the curve. Line weights are thinner than the original. Proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label 'y=1/4x^3+1/2x' is garbled: the fractions overlap into an unreadable glyph cluster. Labels use upright serif text instead of KICE italic math (y, x, A, B, m). The 'O' label is placed left of the origin instead of to the right. The 'y' axis label sits below the arrow tip. The curve label is detached and far from the curve. Line weights are thin compared with the original. | j2: Cubic label 'y=1/4x^3+1/2x' is garbled: the fractions are collapsed and overlapping, so it is unreadable. Labels use upright plain text instead of math italics (y, x, A, B). Curve label is detached and far from the curve. Line weights are thinner than the original. Proportions are slightly compressed."
+}

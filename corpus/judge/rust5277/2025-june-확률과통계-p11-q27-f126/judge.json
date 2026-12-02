@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are simple folding chairs, not the armchair-style folding lawn chairs of the original (no armrests). Number font is a plain sans/serif instead of the bold serif numerals, and 6 and 5 are upright rather than rotated with the chair backs. The chair legs and frames look awkward and don't connect convincingly. The shaded floor ellipse is larger and darker than the original's soft shadow. The arrangement of six chairs in a circle facing inward, with the same numbers in the same positions, is preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn as simple folding chairs without armrests instead of the original's camp/armchair style. Chair 4 and chair 2 have their backs at the top, so their orientation relative to the circle looks off. The front two chairs face inward but are much smaller and differ in proportion. The shaded floor ellipse is larger and more prominent than in the original. Number labels use a different font style. All six chairs and the labels 4, 2, 6, 5 are present, with the bottom two chairs unlabeled as in the original, so the arrangement is conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Chairs are simple folding chairs, not the armchair-style folding lawn chairs of the original (no armrests). Number font is a plain sans/serif instead of the bold serif numerals, and 6 and 5 are upright rather than rotated with the chair backs. The chair legs and frames look awkward and don't connect convincingly. The shaded floor ellipse is larger and darker than the original's soft shadow. The arrangement of six chairs in a circle facing inward, with the same numbers in the same positions, is preserved. | j2: Chairs are drawn as simple folding chairs without armrests instead of the original's camp/armchair style. Chair 4 and chair 2 have their backs at the top, so their orientation relative to the circle looks off. The front two chairs face inward but are much smaller and differ in proportion. The shaded floor ellipse is larger and more prominent than in the original. Number labels use a different font style. All six chairs and the labels 4, 2, 6, 5 are present, with the bottom two chairs unlabeled as in the original, so the arrangement is conveyed."
+}

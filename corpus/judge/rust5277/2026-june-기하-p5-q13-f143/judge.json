@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q13-f143.png",
+ "residual": 2.8042266999105612e-09,
+ "solve_ms": 28469,
+ "render_ms": 101,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Labels B and C are missing. The line label y=(1/3)x-2/3 is garbled, with the fraction rendered as overlapping text. Labels use upright plain font instead of math italic. A thick segment on the y-axis is drawn as the A boundary. The A arrow is straight instead of curved. The x-axis does not extend as far left as in the original. Proportions are narrower than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Line label y=(1/3)x-2/3 is garbled: the fraction renders as overlapping '12/33' glyphs, so it is unreadable. Region labels B and C are missing. A's arrow points onto the y-axis edge instead of into region A. The segment of the y-axis bounding region A is drawn as a thick dark line. Labels use upright non-math fonts instead of italic math. The 'y' axis label overlaps the curve. The parabola is narrower and the plot is shifted, giving a different aspect ratio.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Labels B and C are missing. The line label y=(1/3)x-2/3 is garbled, with the fraction rendered as overlapping text. Labels use upright plain font instead of math italic. A thick segment on the y-axis is drawn as the A boundary. The A arrow is straight instead of curved. The x-axis does not extend as far left as in the original. Proportions are narrower than the original. | j2: Line label y=(1/3)x-2/3 is garbled: the fraction renders as overlapping '12/33' glyphs, so it is unreadable. Region labels B and C are missing. A's arrow points onto the y-axis edge instead of into region A. The segment of the y-axis bounding region A is drawn as a thick dark line. Labels use upright non-math fonts instead of italic math. The 'y' axis label overlaps the curve. The parabola is narrower and the plot is shifted, giving a different aspect ratio."
+}

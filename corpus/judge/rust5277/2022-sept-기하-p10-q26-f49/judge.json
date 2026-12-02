@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p10-q26-f49",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p10-q26-f49.png",
+ "residual": 8.622752167855939e-10,
+ "solve_ms": 54617,
+ "render_ms": 729,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The curve label y²=4px is placed inside the figure next to the middle of the curve instead of at the upper right end of the curve. Labels use upright text rather than italic math (x, y, p). The right-angle mark at B is small. The leftward extent of the x-axis and other proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label y²=4px is placed in the middle of the figure near the curve below A instead of at the upper-right end of the curve. Labels use an upright non-italic font. Proportions are slightly different: the figure is narrower, and the curve and A sit relatively lower and further right. The original's tight framing has extra whitespace instead.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The curve label y²=4px is placed inside the figure next to the middle of the curve instead of at the upper right end of the curve. Labels use upright text rather than italic math (x, y, p). The right-angle mark at B is small. The leftward extent of the x-axis and other proportions differ slightly. | j2: Curve label y²=4px is placed in the middle of the figure near the curve below A instead of at the upper-right end of the curve. Labels use an upright non-italic font. Proportions are slightly different: the figure is narrower, and the curve and A sit relatively lower and further right. The original's tight framing has extra whitespace instead."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p10-q26-f89.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 29,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "Solid is not drawn: the original shows a closed solid with square cross-sections, top edges, a curved top and a dashed hidden edge, but the redraw has only three separate flat panels. The vertical heights and the relationship to the curve are wrong. The curve's peak and shape differ from the original. The equation label y=sqrt(kx/(2x^2+1)) is garbled and overlapping, and it sits on the wrong side near O. The x=1 and x=2 labels are placed on the panels instead of at the ends of the lines. Labels use a non-italic font. The darker shading on the middle cross-section is missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing: image 1 shows a shaded block with square cross-sections, back and top faces and a dashed hidden edge, while image 2 shows only three separate flat panels. The curve's peak and shape differ from the original. The equation label y=√(kx/(2x²+1)) is garbled and placed at upper left, far from the curve. The x=1 and x=2 labels sit inside the figure near the panels instead of at the ends of the lines. Axis labels use non-italic font. The upward y-axis label placement and the overall proportions differ.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Solid is not drawn: the original shows a closed solid with square cross-sections, top edges, a curved top and a dashed hidden edge, but the redraw has only three separate flat panels. The vertical heights and the relationship to the curve are wrong. The curve's peak and shape differ from the original. The equation label y=sqrt(kx/(2x^2+1)) is garbled and overlapping, and it sits on the wrong side near O. The x=1 and x=2 labels are placed on the panels instead of at the ends of the lines. Labels use a non-italic font. The darker shading on the middle cross-section is missing. | j2: The solid is missing: image 1 shows a shaded block with square cross-sections, back and top faces and a dashed hidden edge, while image 2 shows only three separate flat panels. The curve's peak and shape differ from the original. The equation label y=√(kx/(2x²+1)) is garbled and placed at upper left, far from the curve. The x=1 and x=2 labels sit inside the figure near the panels instead of at the ends of the lines. Axis labels use non-italic font. The upward y-axis label placement and the overall proportions differ."
+}

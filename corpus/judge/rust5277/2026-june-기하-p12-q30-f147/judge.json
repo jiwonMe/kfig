@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p12-q30-f147",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p12-q30-f147.png",
+ "residual": 4.00550400520834e-12,
+ "solve_ms": 13,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Labels sit diagonally above/below the corners rather than beside them; slightly thinner lines and more margin than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Vertex labels sit diagonally off the corners (above/below) rather than level beside them as in the original; slightly thinner line weight; extra whitespace margin",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels sit diagonally above/below the corners rather than beside them; slightly thinner lines and more margin than the original. | j2: Vertex labels sit diagonally off the corners (above/below) rather than level beside them as in the original; slightly thinner line weight; extra whitespace margin"
+}

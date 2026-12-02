@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p12-q29-f86.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "no gray shading on spheres (original shades both); axis labels x,y,z set upright rather than italic math font; O label placed right of the z-axis instead of left; large sphere relatively smaller and the axes extend proportionally further; the small sphere's lower dashed cap ellipse is drawn somewhat differently; the parts of the axes inside the spheres are not dashed/hidden consistently with the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 7.0,
+   "problems": "Gray sphere shading from the original is missing (spheres drawn unfilled); axis labels x, y, z are upright roman instead of italic; O label sits to the right of the z-axis instead of the left; overall figure slightly smaller relative to the axes, but the configuration (two tangent spheres, centers, equators, dashed z-axis inside) matches.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: no gray shading on spheres (original shades both); axis labels x,y,z set upright rather than italic math font; O label placed right of the z-axis instead of left; large sphere relatively smaller and the axes extend proportionally further; the small sphere's lower dashed cap ellipse is drawn somewhat differently; the parts of the axes inside the spheres are not dashed/hidden consistently with the original. | j2: Gray sphere shading from the original is missing (spheres drawn unfilled); axis labels x, y, z are upright roman instead of italic; O label sits to the right of the z-axis instead of the left; overall figure slightly smaller relative to the axes, but the configuration (two tangent spheres, centers, equators, dashed z-axis inside) matches."
+}

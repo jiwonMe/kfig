@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": 1.594436429147036e-16,
+ "solve_ms": 1,
+ "render_ms": 40,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The dashed guide lines from the peak (b, c) to the axes are missing: no horizontal dashed line to c and no vertical dashed line to b. Labels are upright roman instead of italic math (y, c, b, a, x). The c label sits close to the y label, nearly colliding, and is not aligned with the peak height. The figure is drawn smaller, with a lot of whitespace around it.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The dashed guide lines from the peak to c on the y-axis and to b on the x-axis are missing. The labels are upright roman rather than italic math. The c label nearly collides with the y label near the top of the axis. The vertical proportion is compressed: the peak is short relative to the axis extent, and the y-axis extends further below than above. The overall figure is small, with lots of whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The dashed guide lines from the peak (b, c) to the axes are missing: no horizontal dashed line to c and no vertical dashed line to b. Labels are upright roman instead of italic math (y, c, b, a, x). The c label sits close to the y label, nearly colliding, and is not aligned with the peak height. The figure is drawn smaller, with a lot of whitespace around it. | j2: The dashed guide lines from the peak to c on the y-axis and to b on the x-axis are missing. The labels are upright roman rather than italic math. The c label nearly collides with the y label near the top of the axis. The vertical proportion is compressed: the peak is short relative to the axis extent, and the y-axis extends further below than above. The overall figure is small, with lots of whitespace."
+}

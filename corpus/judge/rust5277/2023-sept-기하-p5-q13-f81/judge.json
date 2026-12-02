@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p5-q13-f81.png",
+ "residual": 0.00012468229640362838,
+ "solve_ms": 116,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The 3/4π angle label is misplaced: it sits below segment OB, far from the angle, and renders as a garbled tiny fraction with a wrong π glyph. The angle arc at E is drawn as a nearly full circle instead of a small arc marking the angle AEC on the upper-left side. Label E is placed above-left of the intersection instead of below-right as in the original. Line weights are thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The 3/4π angle label is misplaced below the diameter near O–B, and it is broken: tiny, overlapping glyphs with a wrong π glyph. The angle arc is drawn as a near-full circle around E instead of a small arc marking the angle on the upper-left side. Label E is on the wrong side of the intersection (upper-left instead of lower-right). Line weights are thinner than in the original, and the semicircle is slightly less bold.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 3/4π angle label is misplaced: it sits below segment OB, far from the angle, and renders as a garbled tiny fraction with a wrong π glyph. The angle arc at E is drawn as a nearly full circle instead of a small arc marking the angle AEC on the upper-left side. Label E is placed above-left of the intersection instead of below-right as in the original. Line weights are thinner than the original. | j2: The 3/4π angle label is misplaced below the diameter near O–B, and it is broken: tiny, overlapping glyphs with a wrong π glyph. The angle arc is drawn as a near-full circle around E instead of a small arc marking the angle on the upper-left side. Label E is on the wrong side of the intersection (upper-left instead of lower-right). Line weights are thinner than in the original, and the semicircle is slightly less bold."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p11-q28-f13",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p11-q28-f13.png",
+ "residual": 1.9679854108696613e-07,
+ "solve_ms": 165,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The figure is flipped vertically: A and D sit below BC instead of above it. In the original, the arc is a small arc centered at B through H; here it is drawn as a large near-full circle centered at M, which is wrong. The dashed arcs and their length labels '1' and '2' are missing. The f(θ) label is placed outside the shaded triangle, near C. The overall proportions differ, with the triangle much smaller relative to the canvas. The fonts are not the KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The figure is flipped vertically: A, H and D lie below BC instead of above it. A full circle centred at M is drawn in place of the arc centred at B. The dashed dimension arcs labelled 1 and 2 are missing. The f(θ) label sits outside the shaded region near C. Point C lies inside the circle region and the overall configuration does not match the original. The arc from H to D is missing. The labels use an upright font rather than the italic math style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The figure is flipped vertically: A and D sit below BC instead of above it. In the original, the arc is a small arc centered at B through H; here it is drawn as a large near-full circle centered at M, which is wrong. The dashed arcs and their length labels '1' and '2' are missing. The f(θ) label is placed outside the shaded triangle, near C. The overall proportions differ, with the triangle much smaller relative to the canvas. The fonts are not the KICE style. | j2: The figure is flipped vertically: A, H and D lie below BC instead of above it. A full circle centred at M is drawn in place of the arc centred at B. The dashed dimension arcs labelled 1 and 2 are missing. The f(θ) label sits outside the shaded region near C. Point C lies inside the circle region and the overall configuration does not match the original. The arc from H to D is missing. The labels use an upright font rather than the italic math style."
+}

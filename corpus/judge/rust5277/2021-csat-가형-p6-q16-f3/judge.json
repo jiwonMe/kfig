@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p6-q16-f3",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p6-q16-f3.png",
+ "residual": 0.0,
+ "solve_ms": 3,
+ "render_ms": 71,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "All dashed guide lines are missing: the horizontals from P_n and P_{n+1} to the y-axis, the verticals from P_n and P_{n+1} down to the x-axis, and the segment P_nQ_n. As a result, Q_n floats with no attached geometry. The label a_{n+1} collides with the x-axis label 'x'. The y=2^x label sits over the end of the line rather than the curve. Labels use non-italic DejaVu-style fonts instead of KICE italic math. Line weights are thinner than the original's.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 3.0,
+   "problems": "All dashed guide lines are missing: the verticals from P_n and P_{n+1} down to a_n and a_{n+1}, the horizontals to the y-axis, and the segment P_nQ_n. Because of this, Q_n floats with no point or lines attached. The a_{n+1} label collides with the x axis label. Labels use an upright sans font with tiny subscripts instead of italic math, and y=2^x is not italic. The line extends beyond P_{n+1} oddly and the curve proportions differ. Overall the figure does not match the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All dashed guide lines are missing: the horizontals from P_n and P_{n+1} to the y-axis, the verticals from P_n and P_{n+1} down to the x-axis, and the segment P_nQ_n. As a result, Q_n floats with no attached geometry. The label a_{n+1} collides with the x-axis label 'x'. The y=2^x label sits over the end of the line rather than the curve. Labels use non-italic DejaVu-style fonts instead of KICE italic math. Line weights are thinner than the original's. | j2: All dashed guide lines are missing: the verticals from P_n and P_{n+1} down to a_n and a_{n+1}, the horizontals to the y-axis, and the segment P_nQ_n. Because of this, Q_n floats with no point or lines attached. The a_{n+1} label collides with the x axis label. Labels use an upright sans font with tiny subscripts instead of italic math, and y=2^x is not italic. The line extends beyond P_{n+1} oddly and the curve proportions differ. Overall the figure does not match the KICE style."
+}

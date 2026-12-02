@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p10-q26-f55.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 84,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The equation label y=√((3x+1)/x²) is garbled into overlapping fragments ('³x+1', '√)'), so it cannot be read. The x=1 and x=2 labels sit in the middle of the figure on the wrong lines instead of at the left ends of their lines. The y label collides with the curve. The solid's proportions are off: the cross-section square is too small relative to the curved top. The darker shading of the square cross-section is missing, and the solid's shading is much lighter than the original. The dashed vertical line and the parabola-like base curve are drawn in a distorted way. Labels use a plain upright sans font instead of math italic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Equation label for y=sqrt((3x+1)/x^2) is garbled and its glyphs overlap each other. The x=1 and x=2 labels are placed in the wrong positions, mid-figure rather than at the ends of the lines. The y label collides with the curve and the box. The cross-section square is not shaded darker. The front face shading and overall proportions differ. The curve on the far plane does not match. The x-axis direction and the O placement look off. Labels use a non-italic serif font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The equation label y=√((3x+1)/x²) is garbled into overlapping fragments ('³x+1', '√)'), so it cannot be read. The x=1 and x=2 labels sit in the middle of the figure on the wrong lines instead of at the left ends of their lines. The y label collides with the curve. The solid's proportions are off: the cross-section square is too small relative to the curved top. The darker shading of the square cross-section is missing, and the solid's shading is much lighter than the original. The dashed vertical line and the parabola-like base curve are drawn in a distorted way. Labels use a plain upright sans font instead of math italic. | j2: Equation label for y=sqrt((3x+1)/x^2) is garbled and its glyphs overlap each other. The x=1 and x=2 labels are placed in the wrong positions, mid-figure rather than at the ends of the lines. The y label collides with the curve and the box. The cross-section square is not shaded darker. The front face shading and overall proportions differ. The curve on the far plane does not match. The x-axis direction and the O placement look off. Labels use a non-italic serif font."
+}

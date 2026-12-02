@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p8-q21-f82.png",
+ "residual": 1.2387831088243115e-06,
+ "solve_ms": 83,
+ "render_ms": 302,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Q label sits on the left of the intersection instead of the right, and Q is placed lower and farther left relative to C. Label A is above the x-axis instead of below it. Label C is on the left of the line rather than the right. The left line starts lower. Fonts are upright sans/serif rather than italic for x, y and 2^x.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Q is labeled on the left of the intersection instead of the right; A is placed above the x-axis instead of below; C is on the left of its line instead of the right; labels use upright serif font rather than KICE italic math (y=2^x, x, y); line weights are thinner than the original; the left line is shorter at the top and the overall proportions differ slightly",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Q label sits on the left of the intersection instead of the right, and Q is placed lower and farther left relative to C. Label A is above the x-axis instead of below it. Label C is on the left of the line rather than the right. The left line starts lower. Fonts are upright sans/serif rather than italic for x, y and 2^x. | j2: Q is labeled on the left of the intersection instead of the right; A is placed above the x-axis instead of below; C is on the left of its line instead of the right; labels use upright serif font rather than KICE italic math (y=2^x, x, y); line weights are thinner than the original; the left line is shorter at the top and the overall proportions differ slightly"
+}

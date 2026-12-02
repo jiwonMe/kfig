@@ -1,0 +1,17 @@
+{
+ "fid": "2023-june-기하-p12-q29-f75",
+ "solve_ok": false,
+ "render_ok": false,
+ "status_render_ok": false,
+ "png_exists": true,
+ "error": "TIMEOUT",
+ "render_path": null,
+ "residual": null,
+ "solve_ms": 60000,
+ "render_ms": 0,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "render_fail",
+ "problems": "status render_ok=false error=TIMEOUT"
+}

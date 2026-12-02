@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p7-q17-f10",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p7-q17-f10.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts odd cards high and even cards low. Cards in the redraw are smaller relative to the figure width. Numerals are smaller and use a different font. Tilt angles differ somewhat from the original. Same seven cards numbered 1–7 with drop shadows.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Zigzag pattern is inverted: in the original, odd cards (1,3,5,7) sit low and even cards (2,4,6) sit high, while the redraw places odd cards high and even cards low. The cards are also smaller with tighter spacing, and the rotations differ from the original. The numerals are smaller and use a different font than the original's large serif digits. The figure is compressed horizontally and leaves extra whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts odd cards high and even cards low. Cards in the redraw are smaller relative to the figure width. Numerals are smaller and use a different font. Tilt angles differ somewhat from the original. Same seven cards numbered 1–7 with drop shadows. | j2: Zigzag pattern is inverted: in the original, odd cards (1,3,5,7) sit low and even cards (2,4,6) sit high, while the redraw places odd cards high and even cards low. The cards are also smaller with tighter spacing, and the rotations differ from the original. The numerals are smaller and use a different font than the original's large serif digits. The figure is compressed horizontally and leaves extra whitespace."
+}

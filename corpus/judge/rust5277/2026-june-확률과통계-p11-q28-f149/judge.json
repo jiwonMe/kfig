@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-확률과통계-p11-q28-f149",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-확률과통계-p11-q28-f149.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Boxes are noticeably shallower and less deep than in the original, so the depth recedes much less. The ball cluster is smaller relative to the boxes. The overall figure is compressed and small within a large canvas with lots of empty margin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls use flat gray fill instead of the original's gradient shading; boxes are slightly shallower in depth relative to the front face; the back vertical edges of A and B may extend slightly past the occluding edge of the next box; the figure is drawn smaller overall",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Boxes are noticeably shallower and less deep than in the original, so the depth recedes much less. The ball cluster is smaller relative to the boxes. The overall figure is compressed and small within a large canvas with lots of empty margin. | j2: Balls use flat gray fill instead of the original's gradient shading; boxes are slightly shallower in depth relative to the front face; the back vertical edges of A and B may extend slightly past the occluding edge of the next box; the figure is drawn smaller overall"
+}

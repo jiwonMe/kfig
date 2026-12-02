@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q9-f0.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The up/down arrangement of the cards differs from the original. In the original, A is low, B high, C low, D high, E low, 1 high, 2 low, 3 high and 4 low. The redraw reverses this zigzag: A, C, E, 2 and 4 are high while B, D, 1 and 3 are low. The card rotations also differ from the original. The cards are smaller and sit closer together, so the figure is more compact and occupies less of the width. The label font looks different, closer to a serif DejaVu than Computer Modern. Card count and labels are correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Up/down zigzag pattern is reversed or altered: the original has A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low, while the redraw has A high, B low, C high, D low, etc. Cards are smaller relative to the canvas, which leaves a lot of empty margin. Card tilts differ from the original. Letter font is lighter and smaller than in the original. All nine cards and their labels are present, with rounded corners and drop shadows.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The up/down arrangement of the cards differs from the original. In the original, A is low, B high, C low, D high, E low, 1 high, 2 low, 3 high and 4 low. The redraw reverses this zigzag: A, C, E, 2 and 4 are high while B, D, 1 and 3 are low. The card rotations also differ from the original. The cards are smaller and sit closer together, so the figure is more compact and occupies less of the width. The label font looks different, closer to a serif DejaVu than Computer Modern. Card count and labels are correct. | j2: Up/down zigzag pattern is reversed or altered: the original has A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low, while the redraw has A high, B low, C high, D low, etc. Cards are smaller relative to the canvas, which leaves a lot of empty margin. Card tilts differ from the original. Letter font is lighter and smaller than in the original. All nine cards and their labels are present, with rounded corners and drop shadows."
+}

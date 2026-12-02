@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-기하-p4-q12-f123",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p4-q12-f123.png",
+ "residual": 1.3110179608588624e-10,
+ "solve_ms": 7,
+ "render_ms": 137,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "O label is placed below-right of the origin instead of above-left; A label sits above the line instead of below-right; the y=2^x label floats above the plot, away from the curve; labels use a sans/upright font with no italics, and 1-2^-x is written with a hyphen instead of a minus sign; vertical lines are shorter at the top, so the y=2^x curve exits above B differently; the figure is narrower overall, with slightly altered proportions",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Vertical lines through C and A, and the y-axis, do not extend above B as they do in the original. Figure is vertically stretched relative to the original. Label A is placed above-left of the point instead of below-right. Label O is placed below-left of the origin instead of above-left. The y=2^x label sits above the curve end rather than to the right of it. Labels use an upright sans/serif font with a hyphen instead of italic math with a minus sign. Line weights are thinner and less KICE-like.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: O label is placed below-right of the origin instead of above-left; A label sits above the line instead of below-right; the y=2^x label floats above the plot, away from the curve; labels use a sans/upright font with no italics, and 1-2^-x is written with a hyphen instead of a minus sign; vertical lines are shorter at the top, so the y=2^x curve exits above B differently; the figure is narrower overall, with slightly altered proportions | j2: Vertical lines through C and A, and the y-axis, do not extend above B as they do in the original. Figure is vertically stretched relative to the original. Label A is placed above-left of the point instead of below-right. Label O is placed below-left of the origin instead of above-left. The y=2^x label sits above the curve end rather than to the right of it. Labels use an upright sans/serif font with a hyphen instead of italic math with a minus sign. Line weights are thinner and less KICE-like."
+}

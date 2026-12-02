@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-미적분-p11-q27-f150.png",
+ "residual": 5.920802410622167e-08,
+ "solve_ms": 148,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The semicircle is drawn as a narrow arch rather than a wide flat semicircle. P and Q sit near the top, so PQ is very short, whereas in the original PQ is long and close to AB; the trapezoid proportions are wrong. The label f(θ) is placed outside, below A, instead of inside the dark region. The label 2 sits next to B instead of at the middle of the dashed arc. The dark shading is light gray rather than dark.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The original is a wide semicircular arc. Its chord PQ sits close to AB, giving a wide trapezoid with θ about 75°. The redraw has P and Q near the top of the arc, so the trapezoid is narrow with θ about 50°, which changes the configuration. The f(θ) label sits outside the figure below A instead of inside the dark region. The label 2 sits near B instead of at the midpoint of the dashed curve. The overall figure is small with large blank margins. The dark shading is lighter than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The semicircle is drawn as a narrow arch rather than a wide flat semicircle. P and Q sit near the top, so PQ is very short, whereas in the original PQ is long and close to AB; the trapezoid proportions are wrong. The label f(θ) is placed outside, below A, instead of inside the dark region. The label 2 sits next to B instead of at the middle of the dashed arc. The dark shading is light gray rather than dark. | j2: The original is a wide semicircular arc. Its chord PQ sits close to AB, giving a wide trapezoid with θ about 75°. The redraw has P and Q near the top of the arc, so the trapezoid is narrow with θ about 50°, which changes the configuration. The f(θ) label sits outside the figure below A instead of inside the dark region. The label 2 sits near B instead of at the midpoint of the dashed curve. The overall figure is small with large blank margins. The dark shading is lighter than in the original."
+}

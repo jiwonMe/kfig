@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p11-q28-f155",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p11-q28-f155.png",
+ "residual": -0.0,
+ "solve_ms": 1,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "S label is upright rather than italic and sits touching/very close to the sphere outline instead of standing clear outside it; no gray radial shading on the sphere; O label is slightly small; the ellipse is a bit flatter/deeper in proportion",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Label S is upright rather than italic and sits touching the sphere outline instead of standing clear outside it at the upper right. The equator ellipse is taller in the redraw (about 0.53 of the radius versus about 0.3 in the original), so the sphere looks tilted more. The original's soft gray sphere shading is missing. The diameter endpoints differ slightly from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: S label is upright rather than italic and sits touching/very close to the sphere outline instead of standing clear outside it; no gray radial shading on the sphere; O label is slightly small; the ellipse is a bit flatter/deeper in proportion | j2: Label S is upright rather than italic and sits touching the sphere outline instead of standing clear outside it at the upper right. The equator ellipse is taller in the redraw (about 0.53 of the radius versus about 0.3 in the original), so the sphere looks tilted more. The original's soft gray sphere shading is missing. The diameter endpoints differ slightly from the original."
+}

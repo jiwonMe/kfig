@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-미적분-p10-q26-f121",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-미적분-p10-q26-f121.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 36,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing: there is no curved top surface or shaded region over the x=1 to x=e base. Only isolated small squares are drawn. The cross-section squares are the wrong size and placement, and the x=e cross-section is not the correct size. The curve shape and position differ from the original. The equation label is garbled and overlapping, not rendered as the formula. The x=1 and x=e labels are misplaced (x=1 sits mid-figure, not at the line end). The y label collides with the shaded face. The labels are in a non-italic, non-LaTeX font. The shading and line style do not match KICE.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing: there is no shaded curved top surface, no shaded base region, and no rear/back edges. The cross-sections are drawn as isolated parallelograms instead of the shaded square cross-section. The curve shape is wrong (the y = f(x) curve over the base region is missing). The equation label is garbled and overlapping, so it is unreadable. The y label collides with the axis and the shape. The x=1 and x=e labels are placed in the wrong positions and are not in italic math font. Proportions and layout differ substantially from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is missing: there is no curved top surface or shaded region over the x=1 to x=e base. Only isolated small squares are drawn. The cross-section squares are the wrong size and placement, and the x=e cross-section is not the correct size. The curve shape and position differ from the original. The equation label is garbled and overlapping, not rendered as the formula. The x=1 and x=e labels are misplaced (x=1 sits mid-figure, not at the line end). The y label collides with the shaded face. The labels are in a non-italic, non-LaTeX font. The shading and line style do not match KICE. | j2: The solid is missing: there is no shaded curved top surface, no shaded base region, and no rear/back edges. The cross-sections are drawn as isolated parallelograms instead of the shaded square cross-section. The curve shape is wrong (the y = f(x) curve over the base region is missing). The equation label is garbled and overlapping, so it is unreadable. The y label collides with the axis and the shape. The x=1 and x=e labels are placed in the wrong positions and are not in italic math font. Proportions and layout differ substantially from the original."
+}

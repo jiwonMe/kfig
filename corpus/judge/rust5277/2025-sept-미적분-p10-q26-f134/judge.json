@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-미적분-p10-q26-f134.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 19,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The x = √(π/6) and x = √(π/2) labels are garbled and placed in the wrong spots: they are not under the lines but overlap the curve and the equation. The equation label y=2x√(x sin x^2) renders as raw text and collides with another label. The y-axis is too short and placed differently. The solid is missing its shaded top surface connecting the semicircular cross-sections. The darker middle cross-section and the dashed hidden edge are missing. The cross-sections are not drawn as a continuous solid, and the base segment between the lines is not emphasized. Proportions differ.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 1.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The labels x=√(π/6) and x=√(π/2) are garbled and placed in the wrong spots: one floats in the middle of the figure and the other collides with the curve equation label. The equation label is rendered as plain text 'y=2x√xsin x^2)' with a stray parenthesis. The solid region is not drawn as connected: the semicircular cross-sections are disconnected shaded blobs with no top envelope and no hidden dashed edge, and the darker inner cross-section shading is missing. The y-axis is much shorter, and its arrow sits in a different position. The proportions of the cross-sections differ, with the leftmost very small. The line structure along the y direction is incomplete, so the parallel lines from x=√(π/6) and x=√(π/2) do not match the original. The base segment on the x-axis is missing.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The x = √(π/6) and x = √(π/2) labels are garbled and placed in the wrong spots: they are not under the lines but overlap the curve and the equation. The equation label y=2x√(x sin x^2) renders as raw text and collides with another label. The y-axis is too short and placed differently. The solid is missing its shaded top surface connecting the semicircular cross-sections. The darker middle cross-section and the dashed hidden edge are missing. The cross-sections are not drawn as a continuous solid, and the base segment between the lines is not emphasized. Proportions differ. | j2: The labels x=√(π/6) and x=√(π/2) are garbled and placed in the wrong spots: one floats in the middle of the figure and the other collides with the curve equation label. The equation label is rendered as plain text 'y=2x√xsin x^2)' with a stray parenthesis. The solid region is not drawn as connected: the semicircular cross-sections are disconnected shaded blobs with no top envelope and no hidden dashed edge, and the darker inner cross-section shading is missing. The y-axis is much shorter, and its arrow sits in a different position. The proportions of the cross-sections differ, with the leftmost very small. The line structure along the y direction is incomplete, so the parallel lines from x=√(π/6) and x=√(π/2) do not match the original. The base segment on the x-axis is missing."
+}

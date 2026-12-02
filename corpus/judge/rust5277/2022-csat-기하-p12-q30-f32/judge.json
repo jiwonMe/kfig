@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p12-q30-f32.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "axis labels x, y, z set upright instead of italic math font; equator front arc is thinner than the original; sphere is slightly smaller relative to the axes; P sits a little farther above O than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Axis labels x, y, z are upright rather than italic as in the original; the front equator arc is thinner than the sphere outline, whereas the original draws it heavy; the sphere is slightly smaller relative to the axes.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: axis labels x, y, z set upright instead of italic math font; equator front arc is thinner than the original; sphere is slightly smaller relative to the axes; P sits a little farther above O than in the original | j2: Axis labels x, y, z are upright rather than italic as in the original; the front equator arc is thinner than the sphere outline, whereas the original draws it heavy; the sphere is slightly smaller relative to the axes."
+}

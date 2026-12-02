@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p11-q28-f108.png",
+ "residual": 0.000131379184762882,
+ "solve_ms": 199,
+ "render_ms": 7,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "In the original, the interior arcs of both spheres (S inside T and T inside S) are dashed, and only the outer union silhouette is solid. In the redraw, both full circles are drawn solid, so the hidden portions are not dashed. The intersection ellipse also differs: the original has a solid front arc from B through Q and a dashed back arc, while the redraw dashes the left back part but its overall shape and placement differ. The front arc of C from P to the right is not solid, and the solid lower-front edge of the ellipse is wrong. The arrow pointing to C is missing, and the C label floats near Q, which makes it ambiguous. S and T are upright rather than italic, and S floats away from the circle. Line weights are thin and uniform, so the original's bold outline is lost. Proportions differ: T is relatively larger and the overlap configuration is different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Sphere T's outline is drawn fully solid inside S instead of dashed, and S's hidden outline is solid where the original dashes it, so the two circles just overlap with no depth cue. Disk C's front edge is solid left of Q where the original dashes it. Label C has no leader arrow and sits next to Q, making it ambiguous. S and T are not italic. Labels S and T float far from their curves.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: In the original, the interior arcs of both spheres (S inside T and T inside S) are dashed, and only the outer union silhouette is solid. In the redraw, both full circles are drawn solid, so the hidden portions are not dashed. The intersection ellipse also differs: the original has a solid front arc from B through Q and a dashed back arc, while the redraw dashes the left back part but its overall shape and placement differ. The front arc of C from P to the right is not solid, and the solid lower-front edge of the ellipse is wrong. The arrow pointing to C is missing, and the C label floats near Q, which makes it ambiguous. S and T are upright rather than italic, and S floats away from the circle. Line weights are thin and uniform, so the original's bold outline is lost. Proportions differ: T is relatively larger and the overlap configuration is different. | j2: Sphere T's outline is drawn fully solid inside S instead of dashed, and S's hidden outline is solid where the original dashes it, so the two circles just overlap with no depth cue. Disk C's front edge is solid left of Q where the original dashes it. Label C has no leader arrow and sits next to Q, making it ambiguous. S and T are not italic. Labels S and T float far from their curves."
+}

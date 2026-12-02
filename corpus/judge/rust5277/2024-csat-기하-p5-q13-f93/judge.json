@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-기하-p5-q13-f93",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-기하-p5-q13-f93.png",
+ "residual": 6.6124327555540104e-12,
+ "solve_ms": 23,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "The π/3 angle label is rendered tiny and illegible, with the fraction bar and glyphs garbled; it is also placed lower and away from the angle arc. The angle arc is very small. The overall proportions are slightly different, with a wider circle and C further from the circle bottom, but the configuration is preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "The π/3 angle label is rendered tiny and illegible: a garbled 'π' over '3' with a broken fraction bar. It also sits too far below the angle arc at A. The angle arc at A is very small. The circle's proportions differ slightly but the configuration is otherwise correct.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The π/3 angle label is rendered tiny and illegible, with the fraction bar and glyphs garbled; it is also placed lower and away from the angle arc. The angle arc is very small. The overall proportions are slightly different, with a wider circle and C further from the circle bottom, but the configuration is preserved. | j2: The π/3 angle label is rendered tiny and illegible: a garbled 'π' over '3' with a broken fraction bar. It also sits too far below the angle arc at A. The angle arc at A is very small. The circle's proportions differ slightly but the configuration is otherwise correct."
+}

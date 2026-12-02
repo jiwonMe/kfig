@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p4-q12-f47",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p4-q12-f47.png",
+ "residual": 3.3112354456966535e-10,
+ "solve_ms": 178,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "π/3 label is rendered tiny and garbled (fraction bar strikes through the π, so it is barely readable) and sits away from the angle arc; line weights are thinner than in the original; overall proportions are slightly different (A sits a bit lower on the circle)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "π/3 angle label is rendered tiny and garbled: the fraction bar overlaps the π, making it nearly unreadable; label is also detached from the angle arc; line weights are thinner than the original's bold KICE strokes; overall geometry matches (circle, triangle ABC, chords BD and CD).",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: π/3 label is rendered tiny and garbled (fraction bar strikes through the π, so it is barely readable) and sits away from the angle arc; line weights are thinner than in the original; overall proportions are slightly different (A sits a bit lower on the circle) | j2: π/3 angle label is rendered tiny and garbled: the fraction bar overlaps the π, making it nearly unreadable; label is also detached from the angle arc; line weights are thinner than the original's bold KICE strokes; overall geometry matches (circle, triangle ABC, chords BD and CD)."
+}

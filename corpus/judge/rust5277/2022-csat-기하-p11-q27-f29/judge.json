@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p11-q27-f29.png",
+ "residual": -0.0,
+ "solve_ms": 12,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Image 2 does not show a cube. It has a different polyhedron with extra diagonal edges and a wrong vertex arrangement. Point M is placed in the interior rather than on edge AD. The A–H vertex positions are scrambled relative to the original layout. The dashed hidden edges do not match the original. The figure is unrecognisable as the original cube with triangle MEG.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Image 2 does not show a cube. It is a distorted, rotated polyhedron with many extra diagonal edges. The vertex arrangement is completely different from the original: A is at the bottom, H at the top, and M sits in the interior instead of on edge AD. The cube's edge structure is not reproduced, and the hidden edges (HD, HE, HG) are not the ones shown dashed. Several dashed lines are wrong and extra lines are present. The figure is unrecognizable as the original cube with triangle MEG.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Image 2 does not show a cube. It has a different polyhedron with extra diagonal edges and a wrong vertex arrangement. Point M is placed in the interior rather than on edge AD. The A–H vertex positions are scrambled relative to the original layout. The dashed hidden edges do not match the original. The figure is unrecognisable as the original cube with triangle MEG. | j2: Image 2 does not show a cube. It is a distorted, rotated polyhedron with many extra diagonal edges. The vertex arrangement is completely different from the original: A is at the bottom, H at the top, and M sits in the interior instead of on edge AD. The cube's edge structure is not reproduced, and the hidden edges (HD, HE, HG) are not the ones shown dashed. Several dashed lines are wrong and extra lines are present. The figure is unrecognizable as the original cube with triangle MEG."
+}

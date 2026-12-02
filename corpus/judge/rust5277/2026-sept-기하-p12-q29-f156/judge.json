@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p12-q29-f156.png",
+ "residual": 1.1380726846319007e-09,
+ "solve_ms": 5733,
+ "render_ms": 2648,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label placed at bottom-left instead of upper-left; C2 label placed below x-axis next to Q instead of upper-right of C2; F label on right side of y-axis instead of left; P label on left of point instead of right; labels upright non-italic (x, y, C) rather than KICE italic math; lines thinner than original; F' prime rendered as apostrophe",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "C1 label moved to the lower left, below the ellipse, instead of the upper left. C2 label sits below the x-axis near Q instead of the upper right of the small ellipse, so it reads as labelling the wrong object. F label is on the right of the point instead of the left, and P label is on the left instead of the right. Labels use upright non-italic font (x, y, C₁, C₂) rather than KICE italic math. F' uses a straight apostrophe. Proportions are close overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label placed at bottom-left instead of upper-left; C2 label placed below x-axis next to Q instead of upper-right of C2; F label on right side of y-axis instead of left; P label on left of point instead of right; labels upright non-italic (x, y, C) rather than KICE italic math; lines thinner than original; F' prime rendered as apostrophe | j2: C1 label moved to the lower left, below the ellipse, instead of the upper left. C2 label sits below the x-axis near Q instead of the upper right of the small ellipse, so it reads as labelling the wrong object. F label is on the right of the point instead of the left, and P label is on the left instead of the right. Labels use upright non-italic font (x, y, C₁, C₂) rather than KICE italic math. F' uses a straight apostrophe. Proportions are close overall."
+}

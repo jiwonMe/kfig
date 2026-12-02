@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p5-q14-f144",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q14-f144.png",
+ "residual": 1.0378995599579406e-09,
+ "solve_ms": 13,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Triangle is rotated/tilted: BC is a slanted line rather than horizontal as in the original. The overall shape is distorted, with A placed further right and C lower. Proportions of P and Q along BC differ slightly. Lines are thinner than the KICE original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "triangle is rotated/tilted so BC is no longer horizontal; proportions are distorted, with A shifted relative to the base and the triangle shape differing; P and Q positions along BC are only roughly similar; lines are thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Triangle is rotated/tilted: BC is a slanted line rather than horizontal as in the original. The overall shape is distorted, with A placed further right and C lower. Proportions of P and Q along BC differ slightly. Lines are thinner than the KICE original. | j2: triangle is rotated/tilted so BC is no longer horizontal; proportions are distorted, with A shifted relative to the base and the triangle shape differing; P and Q positions along BC are only roughly similar; lines are thinner than in the original"
+}

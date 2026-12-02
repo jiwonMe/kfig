@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p11-q28-f20.png",
+ "residual": 2.899943542788877e-09,
+ "solve_ms": 357,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The label g(θ) is missing from the shaded sector region. The labels R and 2θ overlap and collide. The f(θ) label is placed outside its shaded triangle, near P on the arc. H is placed on the wrong side of segment PQ, below the line instead of above it. The θ label sits away from the angle arc at O. The labels are not italic in KICE style, and the line weights are thinner than the original's.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "'2θ' overlaps 'R', making both unreadable; label g(θ) is missing from the shaded sector region; f(θ) sits outside the shaded triangle, near P; H label is on the wrong side of the foot; θ angle arc is missing or barely visible; text is upright rather than italic math; thinner line weights than KICE",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The label g(θ) is missing from the shaded sector region. The labels R and 2θ overlap and collide. The f(θ) label is placed outside its shaded triangle, near P on the arc. H is placed on the wrong side of segment PQ, below the line instead of above it. The θ label sits away from the angle arc at O. The labels are not italic in KICE style, and the line weights are thinner than the original's. | j2: '2θ' overlaps 'R', making both unreadable; label g(θ) is missing from the shaded sector region; f(θ) sits outside the shaded triangle, near P; H label is on the wrong side of the foot; θ angle arc is missing or barely visible; text is upright rather than italic math; thinner line weights than KICE"
+}
