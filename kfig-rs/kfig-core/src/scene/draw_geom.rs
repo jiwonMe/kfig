@@ -122,7 +122,7 @@ pub fn draw_polygon(
     if is3 {
         add_curve3(scene, &p.pts, mods, true, None, false, None)?;
     } else {
-        let mut pr = Prim::path(p.pts.clone());
+        let mut pr = Prim::path(p.pts.iter().map(|q| scene.p2(q)).collect());
         pr.closed = true;
         pr.width = w;
         pr.dash = dash;

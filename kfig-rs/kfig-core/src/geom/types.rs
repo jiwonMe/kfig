@@ -192,7 +192,7 @@ pub struct Region {
 pub struct Solid {
     pub verts: Vec<Point>,
     pub kind: String,
-    pub extra: HashMap<String, f64>,
+    pub extra: HashMap<String, Circle>,
 }
 
 #[derive(Clone, Debug)]

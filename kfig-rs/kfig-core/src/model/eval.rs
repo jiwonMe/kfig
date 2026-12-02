@@ -5,7 +5,7 @@ use strsim::jaro_winkler;
 use crate::ast::*;
 use crate::constants::{ANNOTS, BUILTIN_FACTS};
 use crate::error::KFigError;
-use crate::geom::norm;
+use crate::geom::{add as vadd, norm, sub as vsub};
 
 use super::builtins::{builtin_names, call_builtin, lazy_names, call_lazy, SIGS};
 use super::consts::{is_const_bool, CONSTS, SIGNS};
@@ -64,6 +64,18 @@ impl<'a> Evaluator<'a> {
                         0,
                         "cannot do arithmetic on point list; write |AB| for a length",
                     ));
+                }
+                if matches!(b.op.as_str(), "+" | "-") {
+                    if let (Some(pa), Some(pb)) = (as_vec(&a), as_vec(&bv)) {
+                        if pa.len() == pb.len() {
+                            let out = if b.op == "+" {
+                                vadd(&pa, &pb)
+                            } else {
+                                vsub(&pa, &pb)
+                            };
+                            return Ok(Value::Point(out));
+                        }
+                    }
                 }
                 let (af, bf) = (num_val(&a)?, num_val(&bv)?);
                 let out = match b.op.as_str() {
@@ -227,6 +239,14 @@ impl<'a> Evaluator<'a> {
 
     pub fn user_scalar(&self, f: &UserFn, x: f64) -> f64 {
         self.call_user_fn(f, x).ok().and_then(|v| v.as_f64()).unwrap_or(f64::NAN)
+    }
+}
+
+fn as_vec(v: &Value) -> Option<Vec<f64>> {
+    match v {
+        Value::Point(p) => Some(p.clone()),
+        Value::Array(a) => Some(a.clone()),
+        _ => None,
     }
 }
 

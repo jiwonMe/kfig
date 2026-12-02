@@ -49,7 +49,11 @@ pub fn to_px(scene: &Scene) -> (impl Fn(&Point) -> Point, f64) {
         s = us;
     }
     let c = v2((lo[0] + hi[0]) / 2.0, (lo[1] + hi[1]) / 2.0);
-    let mx = -1.0_f64; // mirror not wired yet
+    let mx = if scene.panel.args.get("mirror").is_some() {
+        -1.0
+    } else {
+        1.0
+    };
     let transform = move |p: &Point| v2(mx * (p[0] - c[0]) * s, (p[1] - c[1]) * s * ratio);
     (transform, s)
 }

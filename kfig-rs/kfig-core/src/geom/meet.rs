@@ -2,10 +2,10 @@ use nalgebra::{Matrix2, Vector2};
 
 use super::construct::{dedup_points, sorted_candidates};
 use super::error::{GeoFail, GeoResult};
-use super::implicit::{implicit_of, implicit_vec};
+use super::implicit::{implicit_of, implicit_vec, ImplicitScalar};
 use super::sample::{polyline_curve, View};
-use super::types::GeoObject;
-use super::vec::{add, norm, scale, sub, v2, Point};
+use super::types::{GeoObject, Line, LineKind};
+use super::vec::{add, linspace, norm, scale, sub, unit, v2, Point};
 
 #[derive(Clone, Copy, Debug, Default)]
 pub enum Which {
@@ -95,7 +95,112 @@ pub fn select_candidates(cands: Vec<Point>, sel: MeetSelect<'_>) -> GeoResult<Po
         .ok_or_else(|| GeoFail::msg("no candidates"))
 }
 
+fn meet_along_polyline(
+    pls: &[Vec<Point>],
+    fa: Option<ImplicitScalar>,
+    fb: &ImplicitScalar,
+    fv: Option<&dyn Fn(&[Point]) -> Vec<f64>>,
+) -> Vec<Point> {
+    let mut out = Vec::new();
+    for pl in pls {
+        let vals: Vec<f64> = if let Some(fvb) = fv {
+            fvb(pl)
+        } else {
+            pl.iter().map(|p| fb(p)).collect()
+        };
+        for i in 0..pl.len().saturating_sub(1) {
+            let v0 = vals[i];
+            let v1 = vals[i + 1];
+            if !(v0.is_finite() && v1.is_finite()) {
+                continue;
+            }
+            if v0 == 0.0 || v0 * v1 < 0.0 {
+                let mut p0 = pl[i].clone();
+                let mut p1 = pl[i + 1].clone();
+                let mut f0 = v0;
+                for _ in 0..60 {
+                    let pm = scale(&add(&p0, &p1), 0.5);
+                    let fm = fb(&pm);
+                    if f0 * fm <= 0.0 {
+                        p1 = pm;
+                    } else {
+                        p0 = pm;
+                        f0 = fm;
+                    }
+                }
+                let mut p = scale(&add(&p0, &p1), 0.5);
+                if let Some(ref fa) = fa {
+                    for _ in 0..8 {
+                        let e = 1e-6;
+                        let j11 = (fa(&add(&p, &v2(e, 0.0))) - fa(&sub(&p, &v2(e, 0.0)))) / (2.0 * e);
+                        let j12 = (fa(&add(&p, &v2(0.0, e))) - fa(&sub(&p, &v2(0.0, e)))) / (2.0 * e);
+                        let j21 = (fb(&add(&p, &v2(e, 0.0))) - fb(&sub(&p, &v2(e, 0.0)))) / (2.0 * e);
+                        let j22 = (fb(&add(&p, &v2(0.0, e))) - fb(&sub(&p, &v2(0.0, e)))) / (2.0 * e);
+                        let j = Matrix2::new(j11, j12, j21, j22);
+                        let r = Vector2::new(fa(&p), fb(&p));
+                        if j.singular_values()[0] / j.singular_values()[1] > 1e9 {
+                            break;
+                        }
+                        if let Some(delta) = j.lu().solve(&r) {
+                            p[0] -= delta[0];
+                            p[1] -= delta[1];
+                        } else {
+                            break;
+                        }
+                    }
+                }
+                if !dedup_points(&out, &p, 1e-7) {
+                    out.push(p);
+                }
+            }
+        }
+        let av: Vec<f64> = vals
+            .iter()
+            .map(|v| if v.is_finite() { v.abs() } else { f64::INFINITY })
+            .collect();
+        for i in 1..pl.len().saturating_sub(1) {
+            if av[i] <= av[i - 1] && av[i] <= av[i + 1] && av[i] < 1e-2 * (1.0 + norm(&pl[i])) {
+                let p = pl[i].clone();
+                let ok = av[i] < 1e-4;
+                if ok && !dedup_points(&out, &p, 1e-5 * (1.0 + norm(&p))) {
+                    out.push(p);
+                }
+            }
+        }
+    }
+    out
+}
+
+fn line_polylines(l: &Line, view: View, n: usize) -> GeoResult<Vec<Vec<Point>>> {
+    let ((x0, x1), (y0, y1)) = view;
+    let big = 4.0 * (x1 - x0).max(y1 - y0) + norm(&l.p);
+    let d = unit(&l.d())?;
+    let (a, b) = if matches!(l.kind, LineKind::Segment | LineKind::Vector) {
+        (l.p.clone(), l.q.clone())
+    } else if matches!(l.kind, LineKind::Ray) {
+        (l.p.clone(), add(&l.p, &scale(&d, big)))
+    } else {
+        (
+            sub(&l.p, &scale(&d, big)),
+            add(&l.p, &scale(&d, big)),
+        )
+    };
+    let ts = linspace(0.0, 1.0, n.max(2));
+    let pts: Vec<Point> = ts
+        .iter()
+        .map(|t| add(&a, &scale(&sub(&b, &a), *t)))
+        .collect();
+    Ok(vec![pts])
+}
+
 pub fn generic_meet(a: &GeoObject, b: &GeoObject, view: View) -> GeoResult<Vec<Point>> {
+    if let (GeoObject::Implicit(_), GeoObject::Line(l)) = (a, b) {
+        let fb = implicit_of(a)?;
+        let fa = implicit_of(b).ok();
+        let fv = implicit_vec(a);
+        let pls = line_polylines(l, view, 128)?;
+        return Ok(meet_along_polyline(&pls, fa, &fb, fv.as_ref().map(|x| x.as_ref())));
+    }
     let fb = implicit_of(b)?;
     let fv = implicit_vec(b);
     let mut out = Vec::new();
@@ -198,6 +303,25 @@ mod tests {
         assert!((left[0] + 1.0).abs() < 1e-9 && left[1].abs() < 1e-9);
         assert!((right[0] - 1.0).abs() < 1e-9 && right[1].abs() < 1e-9);
         assert!((other[0] - 1.0).abs() < 1e-9);
+    }
+
+    #[test]
+    fn generic_meet_line_ellipse() {
+        let a = std::f64::consts::SQRT_2;
+        let im = super::super::types::Implicit {
+            f: std::rc::Rc::new(move |x, y| x * x / (a * a) + y * y - 1.0),
+            name: "curve".into(),
+        };
+        let l = Line::line(v2(1.0, 0.0), v2(0.0, 1.87082867));
+        let view = ((-2.6, 2.6), (-2.9, 2.8));
+        let pts = generic_meet(
+            &GeoObject::Implicit(im),
+            &GeoObject::Line(l),
+            view,
+        )
+        .unwrap();
+        assert!(!pts.is_empty());
+        assert!(pts.iter().any(|p| (p[0] - 0.5).abs() < 0.08));
     }
 
     #[test]

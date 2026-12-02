@@ -12,9 +12,25 @@ use super::super::consts::CONSTS;
 use super::super::util::{is_point_name, names_in_expr, split_seq};
 use super::Panel;
 
+fn track_def(p: &mut Panel, nm: String, st: Stmt) {
+    if !p.defs.contains_key(&nm) {
+        p.def_names.push(nm.clone());
+    }
+    p.defs.insert(nm, st);
+}
+
+fn track_param(p: &mut Panel, nm: String, st: Stmt) {
+    if !p.params.contains_key(&nm) {
+        p.param_names.push(nm.clone());
+    }
+    p.params.insert(nm, st);
+}
+
 pub fn run(p: &mut Panel) -> Result<(), KFigError> {
     p.defs.clear();
+    p.def_names.clear();
     p.params.clear();
+    p.param_names.clear();
     p.facts.clear();
     p.draws.clear();
     p.annots.clear();
@@ -22,7 +38,7 @@ pub fn run(p: &mut Panel) -> Result<(), KFigError> {
         match st.kind.as_str() {
             "param" => {
                 if let Some(n) = &st.name {
-                    p.params.insert(n.clone(), st.clone());
+                    track_param(p, n.clone(), st.clone());
                 }
             }
             "assign" | "fundef" => {
@@ -37,7 +53,7 @@ pub fn run(p: &mut Panel) -> Result<(), KFigError> {
                 if CONSTS.contains_key(name.as_str()) || builtin_names().any(|b| b == name) {
                     return Err(KFigError::new(st.line, format!("{name:?} is a reserved name")));
                 }
-                p.defs.insert(name, st.clone());
+                track_def(p, name, st.clone());
                 if st.kind == "assign" {
                     if let Some(Expr::Call(c)) = &st.expr {
                         if c.fn_name == "axes" {
@@ -138,7 +154,8 @@ fn eliminate(p: &mut Panel) -> Result<(), KFigError> {
             continue;
         }
         let u = format!("_u_{}", pn.id);
-        p.params.insert(
+        track_param(
+            p,
             u.clone(),
             Stmt {
                 kind: "param".into(),
@@ -156,7 +173,8 @@ fn eliminate(p: &mut Panel) -> Result<(), KFigError> {
                 eliminated: false,
             },
         );
-        p.defs.insert(
+        track_def(
+            p,
             pn.id.clone(),
             Stmt {
                 kind: "assign".into(),
@@ -236,6 +254,11 @@ fn toposort(p: &Panel) -> Result<Vec<String>, KFigError> {
                     ns.insert(d);
                 }
             }
+            if let Expr::Call(c) = e {
+                if p.defs.contains_key(&c.fn_name) {
+                    ns.insert(c.fn_name.clone());
+                }
+            }
         }
         deps.insert(nm.clone(), ns);
     }
@@ -263,8 +286,10 @@ fn toposort(p: &Panel) -> Result<Vec<String>, KFigError> {
         state.insert(n.to_string(), 1);
         stack.push(n.to_string());
         if let Some(d) = deps.get(n) {
-            for x in d.iter() {
-                visit(x, deps, state, order, stack, defs)?;
+            let mut ds: Vec<_> = d.iter().cloned().collect();
+            ds.sort();
+            for x in ds {
+                visit(&x, deps, state, order, stack, defs)?;
             }
         }
         stack.pop();
@@ -273,7 +298,7 @@ fn toposort(p: &Panel) -> Result<Vec<String>, KFigError> {
         Ok(())
     }
     let mut stack = Vec::new();
-    for n in p.defs.keys() {
+    for n in &p.def_names {
         visit(n, &deps, &mut state, &mut order, &mut stack, &p.defs)?;
     }
     Ok(order)
@@ -329,7 +354,8 @@ fn shape_defs(p: &mut Panel, st: &Stmt) -> Result<(), KFigError> {
                 he.clone()
             } else {
                 let pn = format!("_h{}", st.line);
-                p.params.insert(
+                track_param(
+                    p,
                     pn.clone(),
                     Stmt {
                         kind: "param".into(),
@@ -393,7 +419,8 @@ fn add_def(p: &mut Panel, nm: &str, expr: Expr, st: &Stmt) -> Result<(), KFigErr
             format!("{nm:?} is already defined; a shape constructor defines it here"),
         ));
     }
-    p.defs.insert(
+    track_def(
+        p,
         nm.to_string(),
         Stmt {
             kind: "assign".into(),

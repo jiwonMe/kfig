@@ -122,7 +122,7 @@ pub fn draw_misc(
         "axes" => super::draw_misc::misc_axes(scene, mods),
         "grid" => super::draw_misc::misc_grid(scene, m),
         "bag" => super::assets::misc_bag(scene, m),
-        "roundtable" => super::draw_misc::misc_roundtable(scene, m),
+        "roundtable" => super::assets::misc_roundtable(scene, m),
         _ => Ok(()),
     }
 }

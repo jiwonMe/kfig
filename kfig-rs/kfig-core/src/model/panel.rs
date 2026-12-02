@@ -29,7 +29,9 @@ pub struct Panel {
     pub index: usize,
     pub dim: usize,
     pub defs: HashMap<String, Stmt>,
+    pub def_names: Vec<String>,
     pub params: HashMap<String, Stmt>,
+    pub param_names: Vec<String>,
     pub facts: Vec<Stmt>,
     pub draws: Vec<Stmt>,
     pub annots: Vec<Stmt>,
@@ -60,7 +62,9 @@ impl Panel {
             index,
             dim,
             defs: HashMap::new(),
+            def_names: Vec::new(),
             params: HashMap::new(),
+            param_names: Vec::new(),
             facts: Vec::new(),
             draws: Vec::new(),
             annots: Vec::new(),
@@ -85,7 +89,9 @@ impl Panel {
             p.dim,
             p.free_points.clone(),
             p.params.clone(),
+            p.param_names.clone(),
             p.defs.clone(),
+            p.def_names.clone(),
             p.order.clone(),
             p.stmts.clone(),
         ));
@@ -109,7 +115,7 @@ impl Panel {
     }
 
     pub fn nvars(&self) -> usize {
-        self.dim * self.free_points.len() + self.params.len()
+        self.dim * self.free_points.len() + self.param_names.len()
     }
 
     pub fn env_from(&self, x: &[f64], _final: bool) -> Result<Env, KFigError> {
@@ -117,10 +123,8 @@ impl Panel {
     }
 
     pub fn view_for(&self, env: &Env) -> View {
-        if let Some(st) = &self.axes {
-            if let Some(Value::Misc(m)) = env.get(st.name.as_deref().unwrap_or("")) {
-                let _ = m;
-            }
+        if let Some(v) = self.axes_view(env) {
+            return v;
         }
         let pts: Vec<_> = env
             .values()
@@ -141,6 +145,38 @@ impl Panel {
         }
         let s = ((hi[0] - lo[0]).max(hi[1] - lo[1]) * 1.5).max(10.0);
         ((lo[0] - s, hi[0] + s), (lo[1] - s, hi[1] + s))
+    }
+
+    fn axes_view(&self, env: &Env) -> Option<View> {
+        let st = self.axes.as_ref()?;
+        let misc = if let Some(name) = st.name.as_ref() {
+            env.get(name).and_then(|v| {
+                if let Value::Misc(m) = v {
+                    Some(m.clone())
+                } else {
+                    None
+                }
+            })
+        } else {
+            let expr = st.expr.as_ref()?;
+            let ev = Evaluator::new(self);
+            ev.ev(expr, env).ok().and_then(|v| {
+                if let Value::Misc(m) = v {
+                    Some(m)
+                } else {
+                    None
+                }
+            })
+        }?;
+        let xr = misc.data.get("x")?;
+        let yr = misc.data.get("y")?;
+        let x: Vec<f64> = xr.split(',').filter_map(|s| s.trim().parse().ok()).collect();
+        let y: Vec<f64> = yr.split(',').filter_map(|s| s.trim().parse().ok()).collect();
+        if x.len() >= 2 && y.len() >= 2 {
+            Some(((x[0], x[1]), (y[0], y[1])))
+        } else {
+            None
+        }
     }
 
     pub fn residuals(&self, x: &[f64]) -> Vec<f64> {
@@ -190,6 +226,8 @@ pub mod env;
 pub mod finish;
 #[path = "panel/priors.rs"]
 pub mod priors;
+#[path = "panel/solve_score.rs"]
+mod solve_score;
 #[path = "panel/solve.rs"]
 pub mod solve;
 
@@ -201,7 +239,9 @@ pub fn shim_from_engine(eng: &EvalEngine) -> Panel {
         index: 0,
         dim: eng.dim,
         defs: eng.defs.clone(),
+        def_names: eng.def_names.clone(),
         params: eng.params.clone(),
+        param_names: eng.param_names.clone(),
         facts: vec![],
         draws: vec![],
         annots: vec![],

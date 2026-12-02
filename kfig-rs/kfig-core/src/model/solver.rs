@@ -3,6 +3,7 @@ pub struct SolveOpts {
     pub max_iter: usize,
     pub ftol: f64,
     pub xtol: f64,
+    pub gtol: f64,
 }
 
 impl Default for SolveOpts {
@@ -11,6 +12,7 @@ impl Default for SolveOpts {
             max_iter: 200,
             ftol: 1e-9,
             xtol: 1e-9,
+            gtol: 1e-9,
         }
     }
 }
@@ -29,7 +31,9 @@ pub fn lm_solve(
     let eps = 1e-6;
     let mut r0 = resid(&x);
     let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
-    for _ in 0..opts.max_iter {
+    // `max_iter` is a residual evaluation budget (Python `max_nfev`), not outer steps.
+    let outer = opts.max_iter.saturating_div(n + 1).max(1);
+    for _ in 0..outer {
         let m = r0.len();
         let mut j = vec![vec![0.0; n]; m];
         for jcol in 0..n {
@@ -53,8 +57,16 @@ pub fn lm_solve(
             }
             jtj[i][i] += lambda;
         }
+        let grad = jtr.iter().map(|v| v * v).sum::<f64>().sqrt();
+        if grad < opts.gtol && cost.sqrt() < opts.ftol {
+            return Ok(x);
+        }
         let rhs: Vec<f64> = jtr.iter().map(|v| -*v).collect();
         let dx = solve_sym(jtj, rhs)?;
+        let dx_norm: f64 = dx.iter().map(|v| v * v).sum::<f64>().sqrt();
+        if dx_norm < opts.xtol && cost.sqrt() < opts.ftol {
+            return Ok(x);
+        }
         let mut xnew = x.iter().zip(&dx).map(|(a, d)| a + d).collect::<Vec<_>>();
         let rnew = resid(&xnew);
         let cnew = rnew.iter().map(|v| v * v).sum::<f64>();
@@ -63,7 +75,7 @@ pub fn lm_solve(
             r0 = rnew;
             cost = cnew;
             lambda *= 0.5;
-            if (cost).sqrt() < opts.ftol {
+            if cost.sqrt() < opts.ftol {
                 return Ok(x);
             }
         } else {

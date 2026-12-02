@@ -152,13 +152,14 @@ fn emit_prim(out: &mut String, p: &Prim, sh: &Point) {
         })
         .collect::<Vec<_>>()
         .join("");
+    let close = if p.closed && p.pts.len() >= 3 { " Z" } else { "" };
     let dash = p
         .dash
         .as_ref()
         .map(|d| format!(r#" stroke-dasharray="{d}""#))
         .unwrap_or_default();
     out.push_str(&format!(
-        r#"<path d="{d}" fill="none" stroke="{}" stroke-width="{:.3}" stroke-linecap="round"{dash}/>"#,
+        r#"<path d="{d}{close}" fill="none" stroke="{}" stroke-width="{:.3}" stroke-linecap="round"{dash}/>"#,
         p.stroke, p.width
     ));
     out.push('\n');

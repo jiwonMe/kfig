@@ -13,6 +13,7 @@ pub mod scene;
 pub use ast::*;
 pub use error::KFigError;
 pub use model::build;
+pub use model::{Evaluator, Env, Panel, UserFn, Value};
 pub use program::parse_program;
 pub use render::{render_panels, render_source};
 
@@ -20,6 +21,7 @@ pub use render::{render_panels, render_source};
 mod tests {
     use super::*;
 
+    #[test]
     #[test]
     fn test_parse_basic_kinds() {
         let text = concat!(
@@ -88,7 +90,9 @@ mod tests {
 
     #[test]
     fn test_spec_2022_sept_12_55_solves() {
-        let text = std::fs::read_to_string("/workspace/specs/2022-sept-12-55.kfig").unwrap();
+        let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("../../specs/2022-sept-12-55.kfig");
+        let text = std::fs::read_to_string(path).unwrap();
         let panels = build(&text).expect("compile");
         for p in panels {
             p.borrow_mut().solve(30, 0).expect("solve");

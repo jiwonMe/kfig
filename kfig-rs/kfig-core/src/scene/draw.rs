@@ -22,11 +22,22 @@ pub struct AxesState {
 }
 
 impl AxesState {
-    pub fn from_misc(_m: &Misc) -> Self {
+    pub fn from_misc(m: &Misc) -> Self {
+        let parse_range = |key: &str| {
+            m.data.get(key).and_then(|s| {
+                let p: Vec<f64> = s.split(',').filter_map(|x| x.trim().parse().ok()).collect();
+                (p.len() >= 2).then_some((p[0], p[1]))
+            })
+        };
+        let ratio = m
+            .data
+            .get("ratio")
+            .and_then(|s| s.parse().ok())
+            .unwrap_or(1.0);
         Self {
-            x_range: None,
-            y_range: None,
-            ratio: 1.0,
+            x_range: parse_range("x"),
+            y_range: parse_range("y"),
+            ratio,
         }
     }
 
@@ -271,6 +282,27 @@ impl Scene<'_> {
     pub fn add_angle_mark(&mut self, ps: &[Point], mods: &[String], tex: Option<String>) {
         if ps.len() < 3 {
             return;
+        }
+        let same = |q: &[Point; 3]| -> bool {
+            const EPS: f64 = 1e-9;
+            let near = |a: &Point, b: &Point| (a[0] - b[0]).abs() < EPS && (a[1] - b[1]).abs() < EPS;
+            near(&q[1], &ps[1])
+                && ((near(&q[0], &ps[0]) && near(&q[2], &ps[2])) || (near(&q[0], &ps[2]) && near(&q[2], &ps[0])))
+        };
+        for it in &mut self.math_items {
+            if let MathItem::AngleMark { pts: q, mods: m, tex: t } = it {
+                if same(q) && (t.is_none() || tex.is_none()) {
+                    for md in mods {
+                        if !m.contains(md) {
+                            m.push(md.clone());
+                        }
+                    }
+                    if t.is_none() {
+                        *t = tex;
+                    }
+                    return;
+                }
+            }
         }
         self.math_items.push(MathItem::AngleMark {
             pts: [ps[0].clone(), ps[1].clone(), ps[2].clone()],

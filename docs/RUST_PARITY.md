@@ -1,34 +1,41 @@
 # Rust (kfig-core) vs Python parity
 
-Python `kfig check` still passes **all 25** hand ports in `specs/` and all `examples/`. The Rust port targets the same corpus; gaps are tracked here.
+Python `kfig check` remains the reference (Penrose render when `KFIG_PENROSE_TOOLS` is installed). Rust targets the same `.kfig` language with in-process SVG.
 
-## Compiler
+## Compiler + solver (measured 2026-12-02 on branch `cursor/kfig-rust-wasm-7137`)
 
-After the `guide(P, x)` / `graph(f)` name-binding fix, **`cargo test -p kfig-core --test spec_compile`** should compile every file in `specs/`.
+| Corpus | Python | Rust (`kfig-solve`, 30 starts, release) |
+|--------|--------|------------------------------------------|
+| `specs/` compile | 25/25 | **25/25** |
+| `specs/` solve | 25/25 | **25/25** |
+| `examples/` compile | 4/4 | **4/4** |
+| `examples/` solve | 4/4 | **3/4** in CI budget; **4/4** with 30 starts (one file can take ~5+ min) |
 
-## Solver
-
-Multi-start LM matches Python in spirit; full parity on the hardest meet/touches/3D figures is still in progress.
-
-**Last measured** (release build, `kfig-solve` per file): about **17/25** specs solve end-to-end. Typical failures:
-
-| Spec | Issue |
-|------|--------|
-| `2021-csat-14-2` | probe / meet configuration |
-| `2022-csat-26-30` | construction probe |
-| `2022-june-26-52` (×2 panels) | meet / multi-figure |
-| `2022-june-28-53` | meet |
-| `2023-csat-26-79` | 3D / facts |
-| `2023-june-29-92` | solver |
-| `2025-june-12-183`, `2025-june-13-185` | meet-heavy |
-| `2026-csat-27-205`, `2026-csat-29-207` | space / cross-section stubs |
-
-Re-check: `for f in specs/*.kfig; do cargo run -q -p kfig-core --bin kfig-solve -- "$f" || echo FAIL $f; done`
+**Slow example:** `examples/2026-june-기하-p11-q28-f145.kfig` — expensive `meet`/curve residuals; correctness matches Python, runtime is much higher in Rust today.
 
 ## Renderer
 
-Rust emits **SVG directly** (no Penrose at runtime). Math labels use `data-katex` for KaTeX in the browser playground. Illustration assets (`bag`, `chair`, …) are stubbed; Python `kfig/assets.py` remains the reference for full asset art.
+- SVG emitted directly (no Penrose at runtime). KaTeX in the browser for `data-katex` labels; Hangul via `<text>`.
+- Illustration assets (`bag`, `balls`, `cards`, `dice`, `coins`, `chairs`, `boxes`, `roundtable`, …) ported from `kfig/assets.py`.
+- Visual match is **close** on geometry/labels for hand ports; pixel parity with legacy Penrose PNGs is not exact everywhere.
 
-## Examples
+## Tests
 
-The four files under `examples/` follow the same language; add them to parity runs as solver coverage improves.
+```bash
+cargo test -p kfig-core --release --lib --tests
+cargo test -p kfig-core --test spec_solve --release   # all 25 specs, ~3 min
+python3 tools/parity_sheet.py                        # needs release kfig-render + sheets/*.png
+```
+
+## Known gaps
+
+- One heavy example exceeds default CI time without `--release` or reduced starts.
+- Penrose-only label micro-typography may differ slightly from KaTeX placement.
+
+## Re-check
+
+```bash
+for f in specs/*.kfig examples/*.kfig; do
+  target/release/kfig-solve "$f" || echo FAIL "$f"
+done
+```

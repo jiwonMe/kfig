@@ -126,7 +126,7 @@ pub fn polyline_curve(obj: &GeoObject, view: View, n: usize) -> GeoResult<Vec<Ve
             }
             Ok(out)
         }
-        GeoObject::Implicit(im) => Ok(implicit_lines(&im.f, view, 120)),
+        GeoObject::Implicit(im) => Ok(implicit_lines(&im.f, view, 72)),
         GeoObject::PCurve(pc) => {
             let ts = linspace(pc.lo, pc.hi, n);
             Ok(vec![ts.iter().map(|t| (pc.pts_fn)(*t)).collect()])

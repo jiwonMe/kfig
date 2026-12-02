@@ -75,7 +75,8 @@ pub fn compute(p: &Panel, env: &Env) -> Result<Vec<f64>, KFigError> {
             r.push(0.3 * hinge(0.45 * refv - d) / refv);
         }
     }
-    for (nm, st) in &p.params {
+    for nm in &p.param_names {
+        let st = &p.params[nm];
         if let Some(ap) = st.args.get("approx") {
             if let Some(v) = env.get(nm).and_then(|x| x.as_f64()) {
                 let ev = Evaluator::new(p);

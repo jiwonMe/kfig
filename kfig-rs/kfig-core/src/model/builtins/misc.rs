@@ -14,11 +14,11 @@ pub fn dispatch(
     name: &str,
     _ev: &Evaluator,
     _env: &Env,
-    _args: &[Value],
-    _kw: &HashMap<String, KwArg>,
+    args: &[Value],
+    kw: &HashMap<String, KwArg>,
 ) -> Result<Value, KFigError> {
     Ok(Value::Misc(Misc {
         kind: "asset".into(),
-        data: HashMap::from([(String::from("fn"), name.to_string())]),
+        data: crate::scene::pack_asset(name, args, kw),
     }))
 }

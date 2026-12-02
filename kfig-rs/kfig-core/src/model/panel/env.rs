@@ -16,7 +16,8 @@ pub fn build(p: &Panel, x: &[f64]) -> Result<super::super::value::Env, KFigError
         }
         env.insert(fp.clone(), Value::Point(pt));
     }
-    for (nm, st) in &p.params {
+    for nm in &p.param_names {
+        let st = &p.params[nm];
         let u = x[i];
         i += 1;
         if st.args.contains_key("raw") {
@@ -71,6 +72,7 @@ pub fn build(p: &Panel, x: &[f64]) -> Result<super::super::value::Env, KFigError
             if e.line == 0 {
                 e.line = st.line;
             }
+            let _ = (nm, &e);
             e
         })?;
         env.insert(nm.clone(), v);

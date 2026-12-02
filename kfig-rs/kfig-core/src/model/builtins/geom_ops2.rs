@@ -79,8 +79,12 @@ pub fn meet(ev: &Evaluator, env: &Env, args: &[Value], kw: &HashMap<String, KwAr
             line_plane(l, &p.p, &p.n).map_err(|e| gerr(e.to_string()))?
         }
         _ => {
-            let ga = a.as_object().ok_or_else(|| gerr("meet needs objects"))?;
-            let gb = b.as_object().ok_or_else(|| gerr("meet needs objects"))?;
+            let (mut ca, mut cb) = (a, b);
+            if matches!(ca, Value::Line(_)) && !matches!(cb, Value::Line(_)) {
+                std::mem::swap(&mut ca, &mut cb);
+            }
+            let ga = ca.as_object().ok_or_else(|| gerr("meet needs objects"))?;
+            let gb = cb.as_object().ok_or_else(|| gerr("meet needs objects"))?;
             generic_meet(&ga, &gb, view).map_err(|e| gerr(e.to_string()))?
         }
     };

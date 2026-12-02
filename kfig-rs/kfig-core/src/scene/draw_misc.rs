@@ -1,6 +1,4 @@
-use std::f64::consts::TAU;
-
-use crate::geom::{add, linspace, scale, v2, Point};
+use crate::geom::{v2, Point};
 
 use super::draw::AxesState;
 use super::scene::Scene;
@@ -71,32 +69,5 @@ pub fn misc_grid(scene: &mut Scene, m: &Misc) -> Result<(), crate::error::KFigEr
 }
 
 pub fn misc_roundtable(scene: &mut Scene, m: &Misc) -> Result<(), crate::error::KFigError> {
-    let n: usize = m.data.get("n").and_then(|s| s.parse().ok()).unwrap_or(6);
-    let r: f64 = m.data.get("r").and_then(|s| s.parse().ok()).unwrap_or(2.0);
-    let pts: Vec<Point> = linspace(0.0, TAU, 241)
-        .into_iter()
-        .map(|t| v2(r * t.cos(), r * t.sin()))
-        .collect();
-    let mut pr = Prim::path(pts);
-    pr.closed = true;
-    scene.prims.push(pr);
-    let off = if n % 2 == 1 {
-        std::f64::consts::FRAC_PI_2
-    } else {
-        std::f64::consts::FRAC_PI_2 - std::f64::consts::PI / n as f64
-    };
-    for k in 0..n {
-        let t = off + TAU * k as f64 / n as f64;
-        let c = scale(&v2(t.cos(), t.sin()), 1.42 * r);
-        let rr = 0.26 * r;
-        let seat: Vec<Point> = linspace(0.0, TAU, 97)
-            .into_iter()
-            .map(|s| add(&c, &scale(&v2(s.cos(), s.sin()), rr)))
-            .collect();
-        let mut pr = Prim::path(seat);
-        pr.closed = true;
-        pr.fill = Some("#d4d4d4".into());
-        scene.prims.push(pr);
-    }
-    Ok(())
+    super::assets::misc_roundtable(scene, m)
 }

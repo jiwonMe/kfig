@@ -2,8 +2,8 @@ use std::collections::HashMap;
 
 use crate::error::KFigError;
 use crate::geom::{
-    add, cross3, generic_meet, implicit_of, norm, perp2, polyline_curve, scale, sub, unit, v2, Arc,
-    Circle, GeoObject, Line, LineKind, Plane, Region, Solid, Sphere, View,
+    add, cross3, generic_meet, implicit_of, linspace, norm, perp2, polyline_curve, scale, sub, unit,
+    v2, Arc, Circle, GeoObject, Graph, Line, LineKind, Plane, Region, Solid, Sphere, View,
 };
 
 use crate::model::eval::Evaluator;
@@ -48,11 +48,56 @@ pub fn parline(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg
     Ok(Value::Line(Line::new(p.clone(), add(p, &l.d()), LineKind::Line)))
 }
 
+#[cfg(test)]
+mod axes_tests {
+    use super::*;
+    use crate::model::value::KwArg;
+
+    #[test]
+    fn axis_pair_from_list() {
+        let mut kw = HashMap::new();
+        kw.insert(
+            "x".into(),
+            KwArg::Val(Value::List(vec![Value::Num(-2.6), Value::Num(2.6)])),
+        );
+        assert_eq!(axis_pair(&kw, "x").as_deref(), Some("-2.6,2.6"));
+    }
+}
+
+#[cfg(test)]
+mod bisector_tests {
+    use super::*;
+    use crate::geom::{line_line, LineKind};
+    use crate::model::value::value_point;
+
+    #[test]
+    fn june_bisector_meet() {
+        let o = vec![4.71963394, 0.99848202];
+        let q = vec![7.90254796, 1.00863479];
+        let b = vec![6.013851649079692, -0.5599024958177846];
+        // bisector(O,Q,B): vertex Q; d = unit(O-Q) + unit(B-Q)
+        let d = add(
+            &unit(&sub(&o, &q)).unwrap(),
+            &unit(&sub(&b, &q)).unwrap(),
+        );
+        let bis = Line::new(q.clone(), add(&q, &d), LineKind::Ray);
+        let a = vec![3.4254162251930618, 2.556866526746799];
+        let p = vec![6.74534863, 1.00494359];
+        let lap = Line::new(a, p, LineKind::Line);
+        let pts = line_line(&bis, &lap).unwrap();
+        assert!((pts[0][0] - 7.24664941).abs() < 1e-3);
+    }
+}
+
 pub fn bisector(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
     let p = collect_pts(args);
-    let d = unit(&add(&unit(&sub(&p[1], &p[0])).unwrap(), &unit(&sub(&p[2], &p[0])).unwrap()))
-        .unwrap_or(v2(1.0, 0.0));
-    Ok(Value::Line(Line::new(p[0].clone(), add(&p[0], &d), LineKind::Ray)))
+    // Python: B,A,C = pts; d = unit(B-A) + unit(C-A); ray from A (not re-normalized)
+    let a = &p[1];
+    let d = add(
+        &unit(&sub(&p[0], a)).unwrap_or(v2(1.0, 0.0)),
+        &unit(&sub(&p[2], a)).unwrap_or(v2(1.0, 0.0)),
+    );
+    Ok(Value::Line(Line::new(a.clone(), add(a, &d), LineKind::Ray)))
 }
 
 pub fn tangentline(_: &Evaluator, env: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
@@ -106,11 +151,33 @@ pub fn graph(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) ->
     Err(gerr("graph: use lazy parser path"))
 }
 
-pub fn axes(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+fn axis_pair(kw: &HashMap<String, KwArg>, key: &str) -> Option<String> {
+    let KwArg::Val(v) = kw.get(key)? else {
+        return None;
+    };
+    let nums: Vec<f64> = match v {
+        Value::Array(a) => a.clone(),
+        Value::List(items) => items.iter().filter_map(|x| x.as_f64()).collect(),
+        Value::Point(p) => p.clone(),
+        _ => return None,
+    };
+    (nums.len() >= 2).then(|| format!("{},{}", nums[0], nums[1]))
+}
+
+pub fn axes(_: &Evaluator, _: &Env, args: &[Value], kw: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
     let _ = args;
+    let mut data = HashMap::new();
+    for key in ["x", "y", "z"] {
+        if let Some(s) = axis_pair(kw, key) {
+            data.insert(key.into(), s);
+        }
+    }
+    if let Some(KwArg::Val(Value::Num(r))) = kw.get("ratio") {
+        data.insert("ratio".into(), r.to_string());
+    }
     Ok(Value::Misc(crate::geom::Misc {
         kind: "axes".into(),
-        data: HashMap::new(),
+        data,
     }))
 }
 
@@ -127,10 +194,34 @@ pub fn node(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) 
     Ok(value_point(v2(i, j)))
 }
 
-pub fn roundtable(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+pub fn roundtable(_: &Evaluator, _: &Env, args: &[Value], kw: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    let n = args
+        .first()
+        .and_then(|v| v.as_f64())
+        .unwrap_or(6.0) as i32;
+    let r = kw
+        .get("r")
+        .and_then(|k| match k {
+            KwArg::Val(v) => v.as_f64(),
+            _ => None,
+        })
+        .or_else(|| args.get(1).and_then(|v| v.as_f64()))
+        .unwrap_or(2.0);
+    let seats = kw
+        .get("seats")
+        .and_then(|k| match k {
+            KwArg::Sign(s) => Some(s.clone()),
+            KwArg::Val(Value::Str(s)) => Some(s.clone()),
+            _ => None,
+        })
+        .unwrap_or_else(|| "gray".into());
     Ok(Value::Misc(crate::geom::Misc {
         kind: "roundtable".into(),
-        data: HashMap::new(),
+        data: HashMap::from([
+            ("n".into(), n.to_string()),
+            ("r".into(), r.to_string()),
+            ("seats".into(), seats),
+        ]),
     }))
 }
 
@@ -187,18 +278,37 @@ pub fn cylinder(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwAr
     let o2 = args[1].as_point().ok_or_else(|| gerr("point"))?;
     let r = args[2].as_f64().unwrap_or(1.0);
     let axis = sub(o2, o1);
+    let c1 = Circle::new(o1.clone(), r, Some(axis.clone()));
+    let c2 = Circle::new(o2.clone(), r, Some(axis));
+    let mut extra = HashMap::new();
+    extra.insert("c1".into(), c1);
+    extra.insert("c2".into(), c2);
     Ok(Value::Solid(Solid {
         verts: vec![],
         kind: "cylinder".into(),
-        extra: HashMap::new(),
+        extra,
     }))
 }
 
-pub fn bottom(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
-    Err(gerr("bottom"))
+pub fn bottom(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    let Value::Solid(s) = &args[0] else {
+        return Err(gerr("bottom(cylinder)"));
+    };
+    s.extra
+        .get("c1")
+        .cloned()
+        .map(Value::Circle)
+        .ok_or_else(|| gerr("bottom"))
 }
-pub fn top(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
-    Err(gerr("top"))
+pub fn top(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    let Value::Solid(s) = &args[0] else {
+        return Err(gerr("top(cylinder)"));
+    };
+    s.extra
+        .get("c2")
+        .cloned()
+        .map(Value::Circle)
+        .ok_or_else(|| gerr("top"))
 }
 
 pub fn region(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
@@ -219,8 +329,35 @@ pub fn region(_: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>
     Ok(Value::Region(Region { pieces: out }))
 }
 
-pub fn between(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
-    Err(gerr("between"))
+fn between_val(ev: &Evaluator, h: &Value, x: f64) -> Result<f64, KFigError> {
+    match h {
+        Value::Graph(Graph { f, .. }) => Ok(f.eval(x)),
+        Value::UserFn(uf) => Ok(ev.user_scalar(uf, x)),
+        Value::Num(n) => Ok(*n),
+        _ => Err(gerr("between(f, g, a, b): f and g must be functions or numbers")),
+    }
+}
+
+pub fn between(ev: &Evaluator, _: &Env, args: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {
+    if args.len() < 4 {
+        return Err(gerr("between(f, g, a, b)"));
+    }
+    let a = args[2].as_f64().ok_or_else(|| gerr("between: expected number"))?;
+    let b = args[3].as_f64().ok_or_else(|| gerr("between: expected number"))?;
+    let xs = linspace(a, b, 160);
+    let mut top = Vec::with_capacity(xs.len());
+    let mut bot = Vec::with_capacity(xs.len());
+    for x in &xs {
+        let y = between_val(ev, &args[0], *x)?;
+        top.push(vec![*x, y]);
+    }
+    for x in xs.iter().rev() {
+        let y = between_val(ev, &args[1], *x)?;
+        bot.push(vec![*x, y]);
+    }
+    Ok(Value::Region(Region {
+        pieces: vec![top, bot],
+    }))
 }
 
 pub fn piece(_: &Evaluator, _: &Env, _: &[Value], _: &HashMap<String, KwArg>) -> Result<Value, KFigError> {

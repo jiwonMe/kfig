@@ -19,4 +19,5 @@ pub use style::*;
 pub use types::{Label, LabelData, LabelDir, MathItem, Prim};
 pub use tex::{is_plain, point_tex, tex_size};
 
+pub(crate) use assets::pack_asset;
 pub(crate) use draw::AxesState;
