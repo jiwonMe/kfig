@@ -1,52 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>KFig Playground</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
-      crossorigin="anonymous"
+    <meta
+      name="description"
+      content="KICE-style figures — compile, solve, preview in the browser."
     />
   </head>
   <body>
-    <header class="top">
-      <h1>KFig</h1>
-      <p class="tagline">KICE-style figures — compile, solve, preview in the browser.</p>
-      <nav class="links">
-        <a
-          href="https://github.com/jiwonMe/kfig/blob/main/docs/KFIG_REFERENCE.md"
-          target="_blank"
-          rel="noopener"
-          >Language reference</a
-        >
-      </nav>
-    </header>
-    <main class="layout">
-      <aside class="sidebar">
-        <div class="panel-head">
-          <h2>Examples</h2>
-          <button type="button" id="render-btn" class="primary">Render</button>
-        </div>
-        <input type="search" id="example-filter" placeholder="Filter specs…" autocomplete="off" />
-        <ul id="example-list" class="example-list"></ul>
-      </aside>
-      <section class="editor-pane">
-        <label for="source" class="sr-only">KFig source</label>
-        <textarea id="source" spellcheck="false" placeholder="Enter KFig source…"></textarea>
-        <div id="status" class="status" role="status" aria-live="polite"></div>
-      </section>
-      <section class="preview-pane">
-        <div class="preview-toolbar">
-          <button type="button" id="download-svg">Download SVG</button>
-          <button type="button" id="download-png">Download PNG</button>
-        </div>
-        <div id="preview" class="preview" aria-label="Rendered figure"></div>
-      </section>
-    </main>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
-    <script type="module" src="app.js"></script>
+    <script>
+      try {
+        const t = localStorage.getItem("kfig-playground-theme");
+        document.documentElement.classList.add(t === "light" ? "light" : "dark");
+      } catch {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

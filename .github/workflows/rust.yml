@@ -34,3 +34,22 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - run: cargo install wasm-pack --locked
       - run: bash tools/build-wasm.sh
+
+  playground:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install wasm-pack --locked
+      - run: bash tools/build-wasm.sh
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: playground/package-lock.json
+      - name: Typecheck and build playground
+        run: |
+          cd playground
+          npm ci
+          npm run typecheck
+          npm run build

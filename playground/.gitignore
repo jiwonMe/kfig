@@ -1,0 +1,7 @@
+node_modules
+dist
+public/specs
+public/examples
+public/sheets
+public/corpus
+public/examples.json
