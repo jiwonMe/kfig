@@ -1,0 +1,20 @@
+# 곡선 y=2^(ax+b)와 직선 y=x가 두 점 A, B에서 만남, C, D는 수선의 발, AB=6√2, 넓이 ACDB = 30
+param a in (0.05, 2) ~ 0.5
+param b in (-5, 3) ~ 0
+axes(x=[-2.5, 10.5], y=[-2.5, 10.5])
+f(x) = 2^(a x + b)
+g(x) = x
+graph(f, -1.6, 8.6)
+graph(g, -1.6, 10)
+A = meet(graph(f), graph(g), index=1)
+B = meet(graph(f), graph(g), index=2)
+x(A) > 0
+C = foot(A, line((0, 0), (1, 0)))
+D = foot(B, line((0, 0), (1, 0)))
+|AB| = 6sqrt(2)
+area(A, C, D, B) = 30
+polygon(A, C, D, B) fill thin
+rightangle(A, C, D)
+rightangle(B, D, C)
+label(graph(f, -1.6, 8.6), "y=2^{ax+b}")
+label(graph(g, -1.6, 10), "y=x")

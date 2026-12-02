@@ -1,0 +1,20 @@
+# 쌍곡선 x^2/a^2 - y^2/b^2 = 1 위의 점 P(4, k)에서의 접선이 x축과 Q, y축과 R에서 만남. S(4,0), A1:A2 = 9:4
+param a in (1, 3.9) ~ 3.5
+param b in (0.3, 6) ~ 2
+param k in (0.1, 10) ~ 1.5
+axes(x=[-7, 7], y=[-5, 3.6])
+H = curve(x^2/a^2 - y^2/b^2 = 1)
+P = (4, k)
+on(P, H)
+O = (0, 0)
+S = (4, 0)
+t = line(P, R)
+touches(t, H)
+on(Q, t)
+y(Q) = 0
+x(R) = 0
+area(Q, O, R) / area(P, R, S) = 9/4
+polygon(Q, O, R) fill
+polygon(P, R, S) dark
+segment(R, S)
+segment(P, S)

@@ -1,0 +1,24 @@
+figure space view=orth azim=-130 elev=21
+Z = (0, 0, 0)
+hide(Z)
+param a in (14.2, 40) ~ 22.8
+A = (a, 0, 0)
+B = (0, 10sqrt(2), 0)
+s = sphere(Z, 10) fill thin
+eq = circle(Z, 10, normal=(0, 0, 1)) thin
+axes(x=[-22, 28], y=[-24, 21], z=[-16, 26])
+on(P, s)
+on(Q, s)
+angle(A, P, Z) = pi/2
+angle(B, Q, Z) = pi/2
+prefer z(P) > 5
+prefer y(P) < 0
+prefer y(P) > -2
+prefer z(Q) > 4
+prefer x(Q) < -0.5
+prefer x(Q) > -3
+dot(A, B, P, Q)
+label(A, "\mathrm{A}", dir=top)
+label(B, "\mathrm{B}", dir=top)
+label(P, "\mathrm{P}", dir=top)
+label(Q, "\mathrm{Q}", dir=topleft)

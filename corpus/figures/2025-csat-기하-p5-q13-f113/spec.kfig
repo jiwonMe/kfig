@@ -1,0 +1,22 @@
+# 최고차항의 계수가 1인 삼차함수 f, f(1)=f(2)=0, f'(0)=-7; P(3, f(3)), 선분 OP와 곡선의 다른 교점 Q
+param c in (-10, 10) ~ -3
+axes(x=[-2.6, 5.8], y=[-1.8, 14.5])
+f(x) = (x - 1)(x - 2)(x - c)
+(f(0.0001) - f(-0.0001)) / 0.0002 = -7
+graph(f, -2, 3.25)
+O = (0, 0)
+P = (3, f(3))
+segment(O, P)
+l(x) = f(3)/3 x
+Q = meet(segment(O, P), graph(f), other=P)
+rA = between(f, l, 0, x(Q))
+rB = between(l, f, x(Q), 3)
+guide(P)
+xtick(3)
+label(P, "\mathrm{P}", dir=right)
+hide(Q)
+text((0.68, 4.8), "\mathrm{Q}")
+text((4.7, 13.2), "y=f(x)")
+pcurve(t, (-0.3 + 0.5 t, 1.0 + 0.9 t^2), 0, 1) arrow thin
+text((-0.6, 0.9), "A")
+text((1.55, 3.0), "B")

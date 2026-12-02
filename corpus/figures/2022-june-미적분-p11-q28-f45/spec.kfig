@@ -1,0 +1,34 @@
+# 길이 2인 선분 AB를 지름으로 하는 반원의 호 위의 점 P, O = AB의 중점,
+# B를 지나고 AB에 수직인 직선이 직선 OP와 만나는 점 Q, ∠OQB의 이등분선이 직선 AP와 만나는 점 R
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+semicircle(A, B)
+segment(A, B)
+on(P, semicircle(A, B))
+param t in (0.2, pi/4) ~ 0.44
+angle(O, A, P) = t
+m = perpline(line(A, B), B) hidden
+Q = meet(line(O, P), m)
+R = meet(bisector(O, Q, B), line(A, P))
+S = meet(line(A, P), m)
+hide(S)
+segment(A, S)
+segment(B, Q)
+segment(O, Q)
+segment(Q, R)
+polygon(O, A, P) fill
+polygon(P, Q, R) fill
+label(P, "\mathrm{P}", dir=bottom)
+label(Q, "\mathrm{Q}", dir=right)
+label(R, "\mathrm{R}", dir=bottom)
+text(mid(O, P) + (-0.2, 0.03), "f(\theta)")
+label(angle(O, A, P), "\theta")
+text(Q + (-0.45, -0.17), "g(\theta)")
+G1 = Q + (-0.3, -0.2)
+G2 = mid(mid(P, Q), R)
+hide(G1, G2)
+pcurve(s, (x(G1) + (x(G2) - x(G1)) s + 0.07 sin(pi s), y(G1) + (y(G2) - y(G1)) s + 0.05 sin(pi s)), 0, 1) arrow thin
+text(Q + (-0.055, -0.13), "\scriptstyle\bullet")
+text(Q + (-0.01, -0.15), "\scriptstyle\bullet")
+rightangle(A, B, Q)

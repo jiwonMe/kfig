@@ -1,0 +1,17 @@
+# 타원 x^2/a^2 + y^2/5 = 1, 초점 F, F', F를 지나고 x축에 수직인 직선 위의 점 A (AF'=5, AF=3), 선분 AF'과 타원의 교점 P
+param a in (2.3, 6) ~ 3
+axes(x=[-4.2, 4.6], y=[-3.4, 4.4])
+E = curve(x^2/a^2 + y^2/5 = 1)
+param c in (0.1, 6) ~ 2
+c^2 = a^2 - 5
+F = (c, 0)
+F' = (-c, 0)
+l = line(F, F + (0, 1))
+on(A, l)
+y(A) > 0
+|AF'| = 5
+|AF| = 3
+P = meet(segment(A, F'), E)
+segment(F', A)
+segment(P, F)
+rightangle(A, F, (a, 0))

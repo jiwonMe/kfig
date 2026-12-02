@@ -1,0 +1,23 @@
+# 곡선 y=2^x 위의 두 점 P(a,2^a), Q(b,2^b), 기울기 -m인 직선들, AB=4PB, CQ=3AB
+param a in (0.01, 1) ~ 0.2
+param b in (0.5, 4) ~ 2
+a < b
+axes(x=[-2.5, 6.4], y=[-1.6, 7.2])
+f(x) = 2^x
+graph(f)
+O = (0, 0)
+P = (a, 2^a)
+Q = (b, 2^b)
+m = (2^b - 2^a)/(b - a)
+l1(x) = -m (x - a) + 2^a
+l2(x) = -m (x - b) + 2^b
+lpq(x) = m (x - a) + 2^a
+A = (a + 2^a/m, 0)
+B = (0, 2^a + m a)
+C = (b + 2^b/m, 0)
+|AB| = 4|PB|
+|CQ| = 3|AB|
+graph(l1)
+graph(l2)
+graph(lpq)
+label(graph(f), "y=2^x")

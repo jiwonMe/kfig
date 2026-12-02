@@ -1,0 +1,25 @@
+# 직사각형 ABCD의 네 변의 중점 P, Q, R, S를 꼭짓점으로 하는 타원, 두 초점 F, F'
+# 점 F를 초점, 직선 AB를 준선으로 하는 포물선이 F', Q, S를 지난다. 넓이 32√2
+rectangle(B, C, D, A)
+horizontal(B, C)
+P = mid(A, B)
+Q = mid(B, C)
+R = mid(C, D)
+S = mid(D, A)
+area(A, B, C, D) = 32sqrt(2)
+O = mid(P, R)
+hide(O)
+param k in (0.05, 0.95) ~ 0.33
+F = along(O, R, k |OR|)
+F' = along(O, P, k |OR|)
+|SF| = |OR|
+dist(F', line(A, B)) = |F'F|
+pcurve(t, (x(O) + |OR| cos(t), y(O) + |OS| sin(t)), 0, 2pi)
+pcurve(s, (x(A) + (dist(F, line(A, B))^2 + s^2 * |AB|^2) / (2 dist(F, line(A, B))), y(F) + s |AB|), -1.02, 1.02)
+U = along(A, B, -0.45 |AB|)
+V = along(B, A, -0.45 |AB|)
+hide(U, V)
+segment(U, V)
+dot(F, F')
+label(F, "\mathrm{F}", dir=bottom)
+label(F', "\mathrm{F}'", dir=bottom)

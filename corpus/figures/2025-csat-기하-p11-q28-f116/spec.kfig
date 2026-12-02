@@ -1,0 +1,29 @@
+# 2022 수능 28번 — 직각삼각형 ABC (AB=8, BC=6, ∠ABC=π/2), AC를 지름으로 하는 구 S, AB를 포함하고 평면 ABC에 수직인 평면과 S의 교선 원 O
+figure space view=orth azim=-15 elev=18
+ground(A, B, C)
+|AB| = 8
+|BC| = 6
+angle(A, B, C) = pi/2
+prefer x(C) < x(A)
+prefer y(A) = y(C) - 0.6
+prefer y(B) > y(A)
+prefer y(B) > y(C)
+M = mid(A, C)
+hide(M)
+s = sphere(M, A)
+eq = section(plane(A, B, C), s)
+D = A + (0, 0, 1)
+p = plane(A, B, D) hidden
+o = section(p, s)
+segment(A, B) dashed
+segment(B, C) dashed
+segment(C, A) dashed
+rightangle(A, B, C)
+hide(D)
+T = M + 0.75(C - M) + (0, 0, 4.6)
+hide(T)
+text(T, "S")
+label(o, "O", dir=top)
+label(C, "C", dir=right)
+label(A, "A", dir=bottom)
+label(B, "B", dir=top)

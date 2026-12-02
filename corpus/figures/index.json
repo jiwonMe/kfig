@@ -1,0 +1,1406 @@
+[
+ {
+  "fid": "2021-csat-가형-p3-q9-f0",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 3,
+  "item": 9,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p3-q10-f1",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 3,
+  "item": 10,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p5-q14-f2",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 5,
+  "item": 14,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p6-q16-f3",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 6,
+  "item": 16,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p8-q19-f4",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 8,
+  "item": 19,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p10-q24-f5",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 10,
+  "item": 24,
+  "round": "v9",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-가형-p10-q26-f6",
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-csat-나형-p12-q29-f7",
+  "pdf": "2021_csat_math_na_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p3-q8-f8",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 3,
+  "item": 8,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p6-q16-f9",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 6,
+  "item": 16,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p7-q17-f10",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 7,
+  "item": 17,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p8-q20-f11",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 8,
+  "item": 20,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p11-q27-f12",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v8",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p11-q28-f13",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v4",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-가형-p12-q30-f14",
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-june-나형-p2-q7-f15",
+  "pdf": "2021_mock06_math_na_q.pdf",
+  "page": 2,
+  "item": 7,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-가형-p3-q9-f16",
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "page": 3,
+  "item": 9,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-가형-p4-q12-f17",
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "page": 4,
+  "item": 12,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-가형-p5-q13-f18",
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-가형-p6-q16-f19",
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "page": 6,
+  "item": 16,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-가형-p11-q28-f20",
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-나형-p2-q6-f21",
+  "pdf": "2021_mock09_math_na_q.pdf",
+  "page": 2,
+  "item": 6,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2021-sept-나형-p8-q19-f22",
+  "pdf": "2021_mock09_math_na_q.pdf",
+  "page": 8,
+  "item": 19,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p1-q4-f23",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p3-q9-f25",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 3,
+  "item": 9,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p4-q11-f26",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 4,
+  "item": 11,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p6-q15-f27",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 6,
+  "item": 15,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p10-q26-f28",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p11-q27-f29",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p11-q28-f30",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p12-q29-f31",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-기하-p12-q30-f32",
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-확률과통계-p10-q26-f33",
+  "pdf": "2022_csat_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-확률과통계-p12-q29-f34",
+  "pdf": "2022_csat_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-csat-미적분-p12-q29-f35",
+  "pdf": "2022_csat_math_mijeok_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v8",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p1-q4-f36",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p4-q12-f37",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 4,
+  "item": 12,
+  "round": "v4",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p10-q26-f38",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p11-q27-f39",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p11-q28-f40",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-기하-p12-q29-f41",
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-확률과통계-p12-q29-f42",
+  "pdf": "2022_mock06_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v14",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-확률과통계-p12-q30-f43",
+  "pdf": "2022_mock06_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v4",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-미적분-p10-q26-f44",
+  "pdf": "2022_mock06_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v4",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-june-미적분-p11-q28-f45",
+  "pdf": "2022_mock06_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p3-q10-f46",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 3,
+  "item": 10,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p4-q12-f47",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 4,
+  "item": 12,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p8-q21-f48",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 8,
+  "item": 21,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p10-q26-f49",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p11-q27-f50",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p11-q28-f51",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p12-q29-f52",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-기하-p12-q29-f53",
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-확률과통계-p10-q26-f54",
+  "pdf": "2022_mock09_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-미적분-p10-q26-f55",
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v4",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-미적분-p11-q27-f56",
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2022-sept-미적분-p11-q28-f57",
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p3-q10-f58",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 3,
+  "item": 10,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p4-q11-f59",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 4,
+  "item": 11,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p11-q27-f60",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p11-q28-f61",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p12-q29-f62",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-기하-p12-q30-f63",
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v20",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-확률과통계-p10-q26-f64",
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-확률과통계-p11-q28-f65",
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-확률과통계-p12-q29-f66",
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v11",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-미적분-p10-q26-f67",
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v11",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-미적분-p11-q27-f68",
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-csat-미적분-p11-q28-f69",
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p1-q4-f70",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p3-q10-f71",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 3,
+  "item": 10,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p5-q13-f72",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p10-q26-f73",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p11-q27-f74",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p12-q29-f75",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-기하-p12-q30-f76",
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-확률과통계-p9-q24-f77",
+  "pdf": "2023_mock06_math_hwakton_q.pdf",
+  "page": 9,
+  "item": 24,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-미적분-p10-q26-f78",
+  "pdf": "2023_mock06_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v10",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-june-미적분-p12-q29-f79",
+  "pdf": "2023_mock06_math_mijeok_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p4-q12-f80",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 4,
+  "item": 12,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p5-q13-f81",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p8-q21-f82",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 8,
+  "item": 21,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p10-q25-f83",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 10,
+  "item": 25,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p11-q27-f84",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p11-q28-f85",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-기하-p12-q29-f86",
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-확률과통계-p10-q26-f87",
+  "pdf": "2023_mock09_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-확률과통계-p12-q29-f88",
+  "pdf": "2023_mock09_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-미적분-p10-q26-f89",
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v17",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-미적분-p11-q27-f90",
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-미적분-p11-q28-f91",
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2023-sept-미적분-p12-q29-f92",
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v8",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-csat-기하-p5-q13-f93",
+  "pdf": "2024_csat_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-csat-기하-p11-q28-f94",
+  "pdf": "2024_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v20",
+  "score": 6.5,
+  "status": "fail"
+ },
+ {
+  "fid": "2024-csat-확률과통계-p10-q25-f95",
+  "pdf": "2024_csat_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 25,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-csat-확률과통계-p11-q28-f96",
+  "pdf": "2024_csat_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v18",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-csat-미적분-p10-q26-f97",
+  "pdf": "2024_csat_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v9",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p3-q10-f98",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 3,
+  "item": 10,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p4-q11-f99",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 4,
+  "item": 11,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p5-q13-f100",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p10-q25-f101",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 10,
+  "item": 25,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p12-q29-f102",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-기하-p12-q30-f103",
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-june-확률과통계-p12-q30-f104",
+  "pdf": "2024_mock06_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v3",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-기하-p1-q4-f105",
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-기하-p7-q20-f106",
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "page": 7,
+  "item": 20,
+  "round": "v20",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-기하-p10-q26-f107",
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-기하-p11-q28-f108",
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v13",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-확률과통계-p9-q24-f109",
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "page": 9,
+  "item": 24,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-확률과통계-p11-q28-f110",
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v3",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-확률과통계-p12-q29-f111",
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v6",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2024-sept-미적분-p12-q30-f112",
+  "pdf": "2024_mock09_math_mijeok_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p5-q13-f113",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v7",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p5-q14-f114",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 5,
+  "item": 14,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p11-q27-f115",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v3",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p11-q28-f116",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p12-q29-f117",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-기하-p12-q30-f118",
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-확률과통계-p11-q27-f119",
+  "pdf": "2025_csat_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-확률과통계-p12-q30-f120",
+  "pdf": "2025_csat_math_hwakton_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v6",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-csat-미적분-p10-q26-f121",
+  "pdf": "2025_csat_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v3",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-기하-p1-q4-f122",
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-기하-p4-q12-f123",
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "page": 4,
+  "item": 12,
+  "round": "v2",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-기하-p5-q13-f124",
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v7",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-기하-p11-q27-f125",
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-확률과통계-p11-q27-f126",
+  "pdf": "2025_mock06_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v11",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-확률과통계-p11-q28-f127",
+  "pdf": "2025_mock06_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v9",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-june-미적분-p10-q26-f128",
+  "pdf": "2025_mock06_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-기하-p1-q4-f129",
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-기하-p11-q27-f130",
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-기하-p11-q28-f131",
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v9",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-기하-p12-q29-f132",
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-기하-p12-q30-f133",
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2025-sept-미적분-p10-q26-f134",
+  "pdf": "2025_mock09_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v19",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-기하-p2-q7-f135",
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "page": 2,
+  "item": 7,
+  "round": "v8",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-기하-p5-q14-f136",
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "page": 5,
+  "item": 14,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-기하-p11-q27-f137",
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-기하-p11-q28-f138",
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v13",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-기하-p12-q29-f139",
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v7",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-확률과통계-p10-q25-f140",
+  "pdf": "2026_csat_math_hwakton_q.pdf",
+  "page": 10,
+  "item": 25,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-확률과통계-p11-q28-f141",
+  "pdf": "2026_csat_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v11",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-csat-미적분-p10-q26-f142",
+  "pdf": "2026_csat_math_mijeok_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v16",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-기하-p5-q13-f143",
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "page": 5,
+  "item": 13,
+  "round": "v7",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-기하-p5-q14-f144",
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "page": 5,
+  "item": 14,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-기하-p11-q28-f145",
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v7",
+  "score": 8.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-기하-p12-q29-f146",
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-기하-p12-q30-f147",
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "page": 12,
+  "item": 30,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-확률과통계-p11-q27-f148",
+  "pdf": "2026_mock06_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-확률과통계-p11-q28-f149",
+  "pdf": "2026_mock06_math_hwakton_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v8",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-june-미적분-p11-q27-f150",
+  "pdf": "2026_mock06_math_mijeok_q.pdf",
+  "page": 11,
+  "item": 27,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p1-q4-f151",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 1,
+  "item": 4,
+  "round": "v7",
+  "score": 7.5,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p5-q14-f152",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 5,
+  "item": 14,
+  "round": "v2",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p7-q20-f153",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 7,
+  "item": 20,
+  "round": "v2",
+  "score": 9.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p10-q26-f154",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 10,
+  "item": 26,
+  "round": "v8",
+  "score": 7.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p11-q28-f155",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 11,
+  "item": 28,
+  "round": "v15",
+  "score": 8.0,
+  "status": "pass"
+ },
+ {
+  "fid": "2026-sept-기하-p12-q29-f156",
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "page": 12,
+  "item": 29,
+  "round": "v2",
+  "score": 7.0,
+  "status": "pass"
+ }
+]

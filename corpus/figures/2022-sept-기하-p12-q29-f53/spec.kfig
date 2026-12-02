@@ -1,0 +1,35 @@
+# 정사각형 ABCD(한 변 8)에 붙은 두 반원을 AB, CD를 접는 선으로 하여 접어 올린 그림
+figure space view=orth azim=-45 elev=40
+A = (0, 8, 0)
+B = (0, 0, 0)
+C = (8, 0, 0)
+D = (8, 8, 0)
+segment(A, B)
+segment(B, C)
+segment(C, D)
+E_1 = divide(A, D, 3, 17)
+E_2 = divide(A, D, 21, 29)
+hide(E_1, E_2)
+segment(A, E_1) dashed
+segment(E_1, E_2) solid
+segment(E_2, D) dashed
+O_1 = mid(A, B)
+O_2 = mid(C, D)
+hide(O_1, O_2)
+param a in (0.1, pi/2) ~ 0.52
+param b in (0.1, pi/2) ~ 1.05
+P = O_1 + (4 cos(a) sin(pi/3), -4cos(pi/3), 4 sin(a) sin(pi/3))
+Q = O_2 + (-4 cos(b), 0, 4 sin(b))
+z(P) = sqrt(3)
+z(Q) = 2sqrt(3)
+pcurve(t, (4 cos(a) sin(t), 4 - 4cos(t), 4 sin(a) sin(t)), 0, pi) solid
+pcurve(t, (8 - 4 cos(b) sin(t), 4 - 4cos(t), 4 sin(b) sin(t)), 0, pi) solid
+G = foot(P, plane(A, B, C))
+H = foot(Q, plane(A, B, C))
+segment(P, G) dashed
+segment(Q, H) dashed
+rightangle(P, G, D)
+rightangle(Q, H, B)
+segment(P, C) solid
+segment(Q, C) solid
+segment(P, Q) solid

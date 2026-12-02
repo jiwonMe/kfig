@@ -1,0 +1,57 @@
+figure caption="\boldsymbol{R_1}" caption_at=left
+polygon(A, B_1, C_1)
+horizontal(B_1, C_1)
+|AB_1| = 3
+|AC_1| = 2
+angle(B_1, A, C_1) = pi/3
+D_1 = meet(bisector(B_1, A, C_1), segment(B_1, C_1))
+segment(A, D_1)
+w1 = circle(A, D_1, C_1)
+B_2 = meet(w1, segment(A, B_1), other=A)
+O_1 = center(w1)
+hide(O_1)
+region(segment(B_1, B_2), B_2, piece(w1, B_2, D_1), D_1, segment(D_1, B_1)) fill
+region(segment(C_1, D_1), D_1, piece(w1, D_1, C_1), C_1) fill
+T_1 = mid(along(A, B_1, 1), along(A, D_1, 1))
+T_2 = mid(along(A, D_1, 1), along(A, C_1, 1))
+M_1 = along(A, T_1, 0.3)
+M_2 = along(A, T_2, 0.3)
+hide(T_1, T_2, M_1, M_2)
+text(M_1, "\bullet")
+text(M_2, "\bullet")
+
+figure caption="\boldsymbol{R_2}" caption_at=left next=down
+polygon(A, B_1, C_1)
+horizontal(B_1, C_1)
+|AB_1| = 3
+|AC_1| = 2
+angle(B_1, A, C_1) = pi/3
+D_1 = meet(bisector(B_1, A, C_1), segment(B_1, C_1))
+segment(A, D_1)
+w1 = circle(A, D_1, C_1)
+B_2 = meet(w1, segment(A, B_1), other=A)
+O_1 = center(w1)
+hide(O_1)
+region(segment(B_1, B_2), B_2, piece(w1, B_2, D_1), D_1, segment(D_1, B_1)) fill
+region(segment(C_1, D_1), D_1, piece(w1, D_1, C_1), C_1) fill
+m = parline(line(B_1, C_1), B_2) hidden
+D_2 = meet(m, segment(A, D_1))
+C_2 = meet(m, segment(A, C_1))
+segment(B_2, C_2)
+w2 = circle(A, D_2, C_2)
+B_3 = meet(w2, segment(A, B_2), other=A)
+O_2 = center(w2)
+hide(O_2)
+region(segment(B_2, B_3), B_3, piece(w2, B_3, D_2), D_2, segment(D_2, B_2)) fill
+region(segment(C_2, D_2), D_2, piece(w2, D_2, C_2), C_2) fill
+T_1 = mid(along(A, B_1, 1), along(A, D_1, 1))
+T_2 = mid(along(A, D_1, 1), along(A, C_1, 1))
+M_1 = along(A, T_1, 0.3)
+M_2 = along(A, T_2, 0.3)
+V_1 = B_1 + (0, -0.8)
+V_2 = D_1 + (0, -0.8)
+hide(T_1, T_2, M_1, M_2, V_1, V_2)
+text(M_1, "\bullet")
+text(M_2, "\bullet")
+text(V_1, "\vdots")
+text(V_2, "\vdots")

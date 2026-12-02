@@ -1,0 +1,24 @@
+# 길이 2인 선분 AB를 지름으로 하는 반원, 호 위의 점 P, ∠BAP = θ (π/4<θ<π/2), PQ ∥ AB, 사각형 ABQP의 넓이 f(θ)
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+hide(O)
+s = semicircle(A, B)
+on(P, s)
+param t in (pi/4 + 0.05, pi/2 - 0.05) ~ 1.25
+angle(B, A, P) = t
+m = parline(line(A, B), P) hidden
+Q = meet(m, s, other=P)
+X = divide(A, P, 2.3, 1)
+n = parline(line(A, B), X) hidden
+Y = meet(n, segment(B, Q))
+hide(X, Y)
+polygon(X, Y, Q, P) fill
+polygon(A, B, Y, X) dark
+polygon(A, B, Q, P)
+label(polygon(A, B, Y, X), "f(\theta)")
+label(angle(B, A, P), "\theta")
+K = O + (0, 3.2)
+hide(K)
+d = arc(K, A, B) dashed
+label(d, "2", dir=bottom)

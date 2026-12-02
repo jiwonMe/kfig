@@ -1,0 +1,12 @@
+# ∠A = π/3, AB:AC = 3:1, 외접원의 반지름 7
+w = circle(O, 7)
+on(A, w)
+on(B, w)
+on(C, w)
+polygon(A, B, C)
+angle(B, A, C) = pi/3
+|AB| = 3|AC|
+horizontal(B, C)
+prefer x(A) > x(C)
+label(angle(B, A, C), "\frac{\pi}{3}")
+hide(O)

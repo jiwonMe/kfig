@@ -1,0 +1,9 @@
+# 한 변의 길이가 1인 정사각형 ABCD (A 왼쪽 위, B 왼쪽 아래, C 오른쪽 아래, D 오른쪽 위)
+polygon(A, B, C, D)
+|AB| = 1
+|BC| = 1
+|CD| = 1
+|DA| = 1
+angle(A, B, C) = pi/2
+horizontal(B, C)
+vertical(B, A)

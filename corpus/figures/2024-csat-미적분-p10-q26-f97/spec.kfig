@@ -1,0 +1,13 @@
+# 곡선 y = sqrt((1-2x)cos x) (3π/4 ≤ x ≤ 5π/4), 단면이 정사각형인 입체도형
+figure space angle=60 depth=0.5 xangle=-4
+axes(x=[-0.5, 7.4], y=[-1.0, 8.6])
+f(x) = sqrt((1 - 2x) cos(x))
+crosssection(f, 3pi/4, 5pi/4, shape="square", at=[pi], lines=false)
+base = pcurve(t, (t, f(t), 0), 3pi/4, 5pi/4) bold
+left = pcurve(t, (t, f(t), 0), pi/2 + 0.01, 3pi/4) dashed
+right = pcurve(t, (t, f(t), 0), 5pi/4, 3pi/2 - 0.01) dashed
+l1 = line((3pi/4, -1.2, 0), (3pi/4, 8.4, 0))
+l2 = line((5pi/4, -1.2, 0), (5pi/4, 8.4, 0))
+label(l1, "x=\frac{3}{4}\pi", dir=bottom)
+label(l2, "x=\frac{5}{4}\pi", dir=bottom)
+text((6.7, 1.0, 0), "y=\sqrt{(1-2x)\cos x}")

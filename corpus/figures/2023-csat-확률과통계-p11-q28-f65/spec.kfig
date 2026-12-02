@@ -1,0 +1,18 @@
+# 연속확률변수 X (0 ≤ X ≤ a)의 확률밀도함수: 삼각형 모양 그래프, 꼭짓점 (b, c)
+param a in (1, 10) ~ 4
+param b in (0.5, 8) ~ 2.5
+param c in (0.05, 3) ~ 0.5
+b < a
+axes(x=[-0.9, 4.9], y=[-0.9, 1.0])
+O = (0, 0)
+f(x) = piecewise(x <= b: c x / b, else: c (a - x) / (a - b))
+graph(f, 0, a) thick
+a c / 2 = 1
+(2b - a) c / 2 = 1/4
+5c / (2b) = 1/2
+P = (b, c)
+hide(P)
+guide(P)
+xtick(b, "b")
+xtick(a, "a")
+ytick(c, "c")

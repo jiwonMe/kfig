@@ -1,0 +1,30 @@
+# 밑면의 반지름 4, 높이 3인 원기둥. AB는 한 밑면의 지름, C, D는 다른 밑면의 둘레 위의 점
+# (가) 삼각형 ABC의 넓이 16  (나) AB // CD
+figure space angle=90 depth=0.28
+cyl = cylinder((0, 0, 0), (0, 0, 3), 4) thick
+c1 = bottom(cyl) hidden
+c2 = top(cyl) hidden
+O = center(c1)
+hide(O)
+on(A, c1)
+B = reflect(A, O)
+on(C, c2)
+on(D, c2)
+distinct(C, D)
+area(A, B, C) = 16
+parallel(line(A, B), line(C, D))
+segment(A, C) solid thick
+segment(C, B) solid thick
+segment(A, B) solid thick
+segment(C, D) solid thick
+prefer x(A) < -2
+prefer y(A) > 2
+prefer x(B) > 2
+prefer y(B) < -2
+prefer x(C) > 0
+prefer y(C) > 2.5
+prefer x(D) > 3.5
+label(A, "A", dir=left)
+label(B, "B", dir=bottom)
+label(C, "C", dir=top)
+label(D, "D", dir=right)

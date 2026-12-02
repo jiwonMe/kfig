@@ -1,0 +1,66 @@
+figure caption="\boldsymbol{R_1}" caption_at=left
+horizontal(A_1, A_2)
+|A_1 B_1| = 2
+|B_1 A_2| = 3
+angle(A_1, B_1, A_2) = pi/3
+above(B_1, line(A_1, A_2))
+c1 = circle(A_1, A_2, B_1) thick
+m1 = parline(line(A_1, B_1), A_2) hidden
+B_2 = meet(m1, c1, other=A_2)
+C_1 = meet(segment(A_1, B_2), segment(B_1, A_2))
+polygon(A_1, A_2, C_1) fill
+polygon(B_1, C_1, B_2) fill
+segment(A_1, B_1)
+segment(A_2, B_2)
+segment(A_1, A_2)
+segment(B_1, B_2)
+segment(A_1, B_2)
+segment(B_1, A_2)
+label(C_1, "\mathrm{C}_1", dir=topleft)
+label(A_1, "\mathrm{A}_1", dir=bottomleft)
+label(A_2, "\mathrm{A}_2", dir=bottomright)
+label(B_1, "\mathrm{B}_1", dir=topleft)
+label(B_2, "\mathrm{B}_2", dir=right)
+label(c1, "O_1", dir=topright)
+
+figure caption="\boldsymbol{R_2}" caption_at=left next=down etc=true
+horizontal(A_1, A_2)
+|A_1 B_1| = 2
+|B_1 A_2| = 3
+angle(A_1, B_1, A_2) = pi/3
+above(B_1, line(A_1, A_2))
+c1 = circle(A_1, A_2, B_1) thick
+m1 = parline(line(A_1, B_1), A_2) hidden
+B_2 = meet(m1, c1, other=A_2)
+C_1 = meet(segment(A_1, B_2), segment(B_1, A_2))
+n1 = parline(line(B_1, A_2), B_2) hidden
+A_3 = meet(n1, line(A_1, A_2))
+c2 = circle(A_2, A_3, B_2) thick
+m2 = parline(line(A_2, B_2), A_3) hidden
+B_3 = meet(m2, c2, other=A_3)
+C_2 = meet(segment(A_2, B_3), segment(B_2, A_3))
+polygon(A_1, A_2, C_1) fill
+polygon(B_1, C_1, B_2) fill
+polygon(A_2, A_3, C_2) fill
+polygon(B_2, C_2, B_3) fill
+segment(A_1, B_1)
+segment(A_2, B_2)
+segment(A_1, A_2)
+segment(B_1, B_2)
+segment(A_1, B_2)
+segment(B_1, A_2)
+segment(A_3, B_3)
+segment(A_2, A_3)
+segment(B_2, B_3)
+segment(A_2, B_3)
+segment(B_2, A_3)
+label(C_1, "\mathrm{C}_1", dir=topleft)
+label(C_2, "\mathrm{C}_2", dir=topleft)
+label(A_1, "\mathrm{A}_1", dir=bottomleft)
+label(A_2, "\mathrm{A}_2", dir=bottom)
+label(A_3, "\mathrm{A}_3", dir=bottomright)
+label(B_1, "\mathrm{B}_1", dir=topleft)
+label(B_2, "\mathrm{B}_2", dir=top)
+label(B_3, "\mathrm{B}_3", dir=right)
+label(c1, "O_1", dir=topright)
+label(c2, "O_2", dir=topright)

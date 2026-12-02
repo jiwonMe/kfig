@@ -1,0 +1,5 @@
+# 한 모서리의 길이가 4인 정육면체 ABCD-EFGH, 선분 AD의 중점 M, 삼각형 MEG
+figure space xangle=-8 angle=40 depth=0.6
+cube(A, B, C, D, E, F, G, H, side=4)
+M = mid(A, D)
+polygon(M, E, G) bold

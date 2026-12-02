@@ -1,0 +1,33 @@
+# 포물선 y^2 = 4px (초점 F(p,0), 준선 x=-p), 점 A(제1사분면), H = A에서 준선에 내린 수선의 발
+# 타원: 두 초점이 x축 위, F, A, H를 지나고, x좌표가 양수인 초점 B
+# 삼각형 AHB 둘레 p+27, 넓이 2p+12
+param p in (0.5, 20) ~ 9
+param c in (-20, 20) ~ -4
+param a in (0.5, 60) ~ 13
+param d in (0.1, 40) ~ 11
+axes(x=[-18, 11.5], y=[-10.5, 10.8])
+O = (0, 0)
+F = (p, 0)
+par = curve(y^2 = 4p x)
+on(A, par)
+x(A) > 0
+y(A) > 0
+dline = line((-p, 0), (-p, 1)) hidden
+H = foot(A, dline)
+B = (c + d, 0)
+B' = (c - d, 0)
+hide(B')
+|AB| + |AB'| = 2a
+|HB| + |HB'| = 2a
+|FB| + |FB'| = 2a
+x(F) > x(B)
+x(B) > 0
+E = curve((x - c)^2/a^2 + y^2/(a^2 - d^2) = 1)
+segment(H, A)
+segment(H, B)
+segment(A, B)
+segment((-p, -9.9), (-p, 10.1))
+|AH| + |HB| + |AB| = p + 27
+area(A, H, B) = 2p + 12
+rightangle(A, H, H + (0, 1))
+text((-p, -11.3), "x=-p")

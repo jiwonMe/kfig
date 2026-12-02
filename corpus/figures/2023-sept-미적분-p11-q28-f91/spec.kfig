@@ -1,0 +1,23 @@
+# 반지름 1, 중심각 π/2인 부채꼴 OAB, 호 AB 위의 점 P, PA = PC = PD, C는 호 PB 위, D는 선분 OA 위
+O = (0, 0)
+A = (1, 0)
+B = (0, 1)
+sector(O, A, B) bold
+param t in (0.2, pi/4) ~ 0.69
+P = polar(O, 1, t)
+on(C, arc(O, P, B))
+|PC| = |PA|
+on(D, segment(O, A))
+|PD| = |PA|
+distinct(D, A)
+l = parline(line(O, P), D) hidden
+E = meet(l, segment(P, A))
+segment(O, P)
+segment(P, A)
+segment(P, C)
+segment(D, E)
+polygon(C, D, P) fill
+polygon(E, D, A) fill
+text(centroid(C, D, P), "f(\theta)")
+label(polygon(E, D, A), "g(\theta)")
+label(angle(P, O, A), "\theta")

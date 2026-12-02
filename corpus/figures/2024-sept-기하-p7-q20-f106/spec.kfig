@@ -1,0 +1,29 @@
+# 사각형 ABCD: AB=2, AD=1, ∠DAB=2π/3, ∠BCD=3π/4; BCD의 외접원(R_1), ABD의 외접원(R_2)
+figure size=440
+vertical(B, D)
+|AB| = 2
+|AD| = 1
+angle(D, A, B) = 2pi/3
+angle(B, C, D) = 3pi/4
+opposite(A, C, line(B, D))
+prefer x(A) < x(C)
+prefer |BC| = 0.6|CD|
+polygon(A, B, C, D) thick
+segment(B, D) thick
+O_1 = circumcenter(B, C, D)
+O_2 = circumcenter(A, B, D)
+c1 = circle(O_1, B) thick
+c2 = circle(O_2, B) thick
+dot(O_1, O_2)
+hide(O_1, O_2)
+P = polar(O_1, radius(c1), pi)
+Q = polar(O_2, radius(c2), 0)
+hide(P, Q)
+segment(P, O_1) thick
+segment(O_2, Q) thick
+dimension(O_1, P, "R_1")
+dimension(Q, O_2, "R_2")
+label(A, "A", dir=left)
+label(C, "C", dir=right)
+label(angle(D, A, B), "\frac{2}{3}\pi")
+label(angle(B, C, D), "\frac{3}{4}\pi")

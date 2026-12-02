@@ -1,0 +1,18 @@
+# 사다리꼴 ABCD, AD = 2, AB = CD = √2, ∠ABC = ∠BCD = 45°
+polygon(A, B, C, D)
+|AD| = 2
+|AB| = sqrt(2)
+|CD| = sqrt(2)
+angle(A, B, C) = 45deg
+angle(B, C, D) = 45deg
+horizontal(B, C)
+parallel(line(A, D), line(B, C))
+E = meet(segment(A, C), segment(B, D))
+H = foot(A, line(B, C))
+F = meet(segment(A, H), segment(B, D))
+segment(A, C) thin
+segment(B, D) thin
+segment(F, H) thin
+vector(A, F) bold
+vector(C, E) bold
+rightangle(A, H, C)

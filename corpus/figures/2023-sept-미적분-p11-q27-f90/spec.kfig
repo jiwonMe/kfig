@@ -1,0 +1,53 @@
+figure caption="R_1"
+rectangle(A_1, B_1, C_1, D_1)
+horizontal(A_1, B_1)
+|A_1 B_1| = 4
+|A_1 D_1| = 1
+E_1 = meet(segment(A_1, C_1), segment(B_1, D_1))
+segment(A_1, C_1)
+segment(B_1, D_1)
+A_2 = rotate(E_1, D_1, 90deg)
+B_2 = rotate(E_1, C_1, -90deg)
+polygon(A_2, D_1, E_1) fill
+polygon(B_2, C_1, E_1) fill
+rightangle(A_2, D_1, E_1)
+rightangle(B_2, C_1, E_1)
+label(E_1, "\mathrm{E}_1", dir=bottom)
+rectangle(A_2, B_2, C_2, D_2) hidden
+|A_2 B_2| = 4|A_2 D_2|
+E_2 = meet(segment(A_2, C_2), segment(B_2, D_2))
+A_3 = rotate(E_2, D_2, 90deg)
+hide(C_2, D_2, E_2, A_3)
+text(A_3, " ")
+
+figure caption="R_2"
+rectangle(A_1, B_1, C_1, D_1)
+horizontal(A_1, B_1)
+|A_1 B_1| = 4
+|A_1 D_1| = 1
+E_1 = meet(segment(A_1, C_1), segment(B_1, D_1))
+segment(A_1, C_1)
+segment(B_1, D_1)
+A_2 = rotate(E_1, D_1, 90deg)
+B_2 = rotate(E_1, C_1, -90deg)
+polygon(A_2, D_1, E_1) fill
+polygon(B_2, C_1, E_1) fill
+rightangle(A_2, D_1, E_1)
+rightangle(B_2, C_1, E_1)
+label(E_1, "\mathrm{E}_1", dir=bottom)
+rectangle(A_2, B_2, C_2, D_2)
+|A_2 B_2| = 4|A_2 D_2|
+E_2 = meet(segment(A_2, C_2), segment(B_2, D_2))
+segment(A_2, C_2)
+segment(B_2, D_2)
+A_3 = rotate(E_2, D_2, 90deg)
+B_3 = rotate(E_2, C_2, -90deg)
+polygon(A_3, D_2, E_2) fill
+polygon(B_3, C_2, E_2) fill
+rightangle(A_3, D_2, E_2)
+rightangle(B_3, C_2, E_2)
+hide(E_2)
+pcurve(t, (x(E_2) + 0.15 - 0.2 sin(pi t), y(E_2) - 0.75 + 0.7 t), 0, 1) thin arrow
+text(E_2 + (0.45, -0.8), "\mathrm{E}_2")
+text(B_2 + (1.2, -0.6), "\cdots")
+text(B_1 + (1.2, -0.55), "\cdots")

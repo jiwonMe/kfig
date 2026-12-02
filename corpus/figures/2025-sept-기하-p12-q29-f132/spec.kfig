@@ -1,0 +1,21 @@
+# 2022 29번 — 초점 F(4,0), F'(-4,0)인 쌍곡선 C, F를 초점·y축을 준선으로 하는 포물선과의 교점 P (제1사분면), PH : HF = 3 : 2√2
+axes(x=[-9, 10], y=[-2.5, 8.5])
+param a in (1, 3.99) ~ 3
+param b in (0.1, 3.99)
+a^2 + b^2 = 16
+a > b
+F = (4, 0)
+F' = (-4, 0)
+hc = curve(x^2/a^2 - y^2/b^2 = 1)
+q = curve(y^2 = 8(x - 2))
+on(P, hc)
+on(P, q)
+x(P) > 0
+y(P) > 0
+H = foot(P, line((0, 0), (0, 1)))
+3 |HF| = 2sqrt(2) |PH|
+segment(H, P)
+segment(H, F)
+rightangle(P, H, (0, 0))
+dot(F, F')
+label(hc, "C")

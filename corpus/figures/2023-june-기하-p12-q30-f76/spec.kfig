@@ -1,0 +1,4 @@
+# 한 변의 길이가 4인 정육각형 ABCDEF (A 왼쪽 위, B 왼쪽, C 왼쪽 아래, D 오른쪽 아래, E 오른쪽, F 오른쪽 위)
+regular(A, B, C, D, E, F)
+|AB| = 4
+horizontal(C, D)

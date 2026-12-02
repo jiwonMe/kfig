@@ -1,0 +1,34 @@
+figure space view=orth elev=14 azim=-90 mirror
+O = (0, 0, 0)
+s = sphere(O, 6)
+eq = circle(O, 6, normal=(0, 0, 1))
+param th in (0, 0.6) ~ 0.26
+B = (6cos(th), 6sin(th), 0)
+C = (6cos(th + 2pi/3), 6sin(th + 2pi/3), 0)
+D = (6cos(th + 4pi/3), 6sin(th + 4pi/3), 0)
+on(B, eq)
+on(C, eq)
+on(D, eq)
+|AB| = |BC|
+|AC| = |BC|
+|AD| = |BC|
+z(A) > 0
+on(P, s)
+on(P, segment(A, B))
+distinct(P, B)
+on(Q, s)
+on(Q, segment(A, C))
+distinct(Q, C)
+on(R, s)
+on(R, segment(A, D))
+distinct(R, D)
+segment(A, B) solid
+segment(A, C) solid
+segment(A, D) solid
+segment(B, C) solid
+segment(C, D) solid
+segment(D, B) solid
+segment(P, Q) solid
+segment(Q, R) solid
+segment(R, P) solid
+hide(O, A, B, C, D, P, Q, R)

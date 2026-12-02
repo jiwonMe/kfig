@@ -1,0 +1,6 @@
+# 한 변의 길이가 1인 정육각형 ABCDEF, 벡터 AE, BC
+regular(A, B, C, D, E, F)
+|AB| = 1
+horizontal(C, D)
+vector(A, E) bold
+vector(B, C) bold

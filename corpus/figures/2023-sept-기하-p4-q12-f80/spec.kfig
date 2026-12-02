@@ -1,0 +1,18 @@
+# 직선 y=x+t와 곡선 y=x^2의 교점 A, B; A를 지나 x축에 평행한 직선과 곡선의 교점 C; B에서 AC에 내린 수선의 발 H
+axes(x=[-2.4, 2.2], y=[-0.5, 3.6])
+param t in (0.3, 3) ~ 1
+f(x) = x^2
+g(x) = x + t
+graph(f, -1.85, 1.85)
+graph(g, -1.55, 2.05)
+O = (0, 0)
+A = meet(graph(f), graph(g), which=right)
+B = meet(graph(f), graph(g), which=left)
+h(x) = y(A)
+graph(h, -2.4, 2.1)
+C = meet(graph(f), graph(h), which=left)
+H = foot(B, line(A, C))
+segment(B, H)
+rightangle(B, H, C)
+label(graph(f, -1.85, 1.85), "y=x^2")
+label(graph(g, -1.55, 2.05), "y=x+t", dir=right)

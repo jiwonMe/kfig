@@ -1,0 +1,28 @@
+# 29. 두 구 S_1: x^2+y^2+(z-2)^2=4, S_2: x^2+y^2+(z+7)^2=49 (원점에서 접함)
+figure space view=orth azim=-130 elev=20
+O = (0, 0, 0)
+O_1 = (0, 0, 2)
+O_2 = (0, 0, -7)
+s1 = sphere(O_1, 2) fill bold
+s2 = sphere(O_2, 7) fill bold
+# axes drawn as arrows, extending well beyond the large sphere
+segment((0, 0, 0), (19, 0, 0)) arrow solid
+segment((0, 0, 0), (0, 17, 0)) arrow solid
+segment((0, 0, 4), (0, 0, 12)) arrow solid
+segment((-7, 0, 0), (0, 0, 0)) solid
+segment((0, -7, 0), (0, 0, 0)) solid
+segment((0, 0, -14), (0, 0, -17)) solid
+text((20.5, 0, -0.8), "x")
+text((0, 18.5, -0.8), "y")
+text((0, 0, 12.8), "z")
+# dashed z-axis through both spheres (inside the small sphere too)
+segment((0, 0, -14), (0, 0, 0)) dashed
+segment((0, 0, 0), (0, 0, 4)) dashed
+# equators
+e1 = circle(O_1, 2, normal=(0, 0, 1))
+e2 = circle(O_2, 7, normal=(0, 0, 1))
+# small dashed circle near the tangent point
+e3 = circle((0, 0, 0.5), sqrt(1.75), normal=(0, 0, 1)) dashed
+dot(O_1, O_2)
+hide(O_1, O_2)
+label(O, "\mathrm{O}", dir=bottom)

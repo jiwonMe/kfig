@@ -1,0 +1,14 @@
+# 구 S: x^2+y^2+z^2=36, 적도(xy평면 단면)와 그 위의 지름, 중심 O
+figure space view=orth elev=32 azim=30
+O = (0, 0, 0)
+s = sphere(O, 6) fill
+p = plane((0, 0, 0), (1, 0, 0), (0, 1, 0)) hidden
+c = section(p, s)
+param t in (-3, 0) ~ -1.21
+P = (6cos(t), 6sin(t), 0)
+Q = 2O - P
+segment(P, Q)
+hide(P, Q)
+dot(O)
+label(O, "O", dir=bottomleft)
+text((7cos(t), 7sin(t), 6.5), "S")

@@ -1,0 +1,28 @@
+# 2022 14번 — 직각삼각형 ABC (AB=3, BC=4, ∠B=π/2), D: AB 2:1 내분, 원(A, AD), E, F, G (CG=2√6), H: ∠HCG=∠BAC
+horizontal(A, B)
+vertical(B, C)
+|AB| = 3
+|BC| = 4
+D = divide(A, B, 2, 1)
+w = circle(A, D)
+E = meet(w, segment(A, C))
+F = meet(w, line(A, B), other=D)
+on(G, w)
+y(G) > 0
+|CG| = 2sqrt(6)
+k = circle(C, E, G)
+on(H, k)
+angle(H, C, G) = angle(B, A, C)
+prefer x(H) < x(G)
+prefer y(H) > y(C)
+segment(F, B)
+segment(B, C)
+segment(A, C)
+segment(C, G)
+segment(G, H)
+segment(H, C)
+angle(B, A, C)
+angle(H, C, G)
+rightangle(A, B, C)
+label(E, "\mathrm{E}", dir=bottom)
+label(G, "\mathrm{G}", dir=bottom)
