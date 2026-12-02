@@ -30,7 +30,7 @@ tools/rebuild_all.sh                                 # re-render hand ports + co
 |-------|------|
 | `kfig-rs/kfig-core` | Library + `kfig-solve` CLI (`cargo run -p kfig-core --bin kfig-solve -- spec.kfig`) |
 | `kfig-rs/kfig-wasm` | `wasm-bindgen` export `render(source) -> JSON { ok, svg \| error }` |
-| `playground/` | Static editor + live preview (specs/examples picker, PNG/SVG download) |
+| `playground/` | React + Vite playground (CodeMirror, WASM worker, ⌘K 예제 검색, PNG/SVG) |
 
 **Parity:** see `docs/RUST_PARITY.md` for specs that do not yet match Python solve/render 1:1.
 
@@ -45,12 +45,15 @@ cargo test -p kfig-core
 # WASM + copy into playground/
 bash tools/build-wasm.sh
 
-# Serve playground (needs wasm/ built)
-python3 -m http.server 8080
-# open http://localhost:8080/playground/
+# Playground dev server (needs wasm/ from build-wasm.sh)
+cd playground && npm install && npm run dev
+# open http://localhost:5173/kfig/
+
+# Production-like preview under /kfig/
+cd playground && npm run build && npm run preview
 ```
 
-CI (`.github/workflows/pages.yml`): on push to `main`, builds WASM, bundles `playground/`, `specs/`, `examples/`, thumbnails, deploys GitHub Pages.
+CI (`.github/workflows/pages.yml`): on push to `main`, builds WASM, runs `npm run build` in `playground/`, deploys `dist/` plus `specs/`, `examples/`, thumbnails to GitHub Pages.
 
 ## Layout
 
