@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p5-q13-f124",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p5-q13-f124.png",
+ "residual": 7.771561172376097e-16,
+ "solve_ms": 2507,
+ "render_ms": 83,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve label 'y=1/4x³+1/2x' is garbled: the fractions are rendered as overlapping text and the label is unreadable. The curve label sits detached from the curve in the top-right corner. Labels use an upright serif font instead of math italics. The y=mx+2 label floats away from its line. 'O' is placed left of the origin instead of right. The figure is smaller, leaving large empty margins. Line weights are thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve label 'y=1/4x^3+1/2x' is garbled: the fractions overlap and are unreadable. Labels are set in an upright serif font rather than the italic math font. 'O' is placed left of the origin instead of to its right. The y-axis label sits to the left of the axis. The curve label floats far from the curve. Line weights are thinner than in the original. Proportions are slightly compressed horizontally. The x-axis extends less to the left.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label 'y=1/4x³+1/2x' is garbled: the fractions are rendered as overlapping text and the label is unreadable. The curve label sits detached from the curve in the top-right corner. Labels use an upright serif font instead of math italics. The y=mx+2 label floats away from its line. 'O' is placed left of the origin instead of right. The figure is smaller, leaving large empty margins. Line weights are thinner than KICE style. | j2: Curve label 'y=1/4x^3+1/2x' is garbled: the fractions overlap and are unreadable. Labels are set in an upright serif font rather than the italic math font. 'O' is placed left of the origin instead of to its right. The y-axis label sits to the left of the axis. The curve label floats far from the curve. Line weights are thinner than in the original. Proportions are slightly compressed horizontally. The x-axis extends less to the left."
+}

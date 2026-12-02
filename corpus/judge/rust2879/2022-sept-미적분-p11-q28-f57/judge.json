@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-미적분-p11-q28-f57",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p11-q28-f57.png",
+ "residual": 1.2140686026285152e-05,
+ "solve_ms": 23,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Circle label C is placed low on the right side, just above A, instead of on the upper-right arc, so C and A crowd each other. A is placed above the x-axis rather than below-right of the intersection. The x, y and C labels are upright rather than italic. The y-axis extends higher above the circle than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Label C sits near A at a low angle instead of upper-right of the circle around 45°, so C and A are crowded together. A is placed above the x-axis instead of below-right of the point. Axis labels x, y and the curve label C are upright rather than italic.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Circle label C is placed low on the right side, just above A, instead of on the upper-right arc, so C and A crowd each other. A is placed above the x-axis rather than below-right of the intersection. The x, y and C labels are upright rather than italic. The y-axis extends higher above the circle than in the original. | j2: Label C sits near A at a low angle instead of upper-right of the circle around 45°, so C and A are crowded together. A is placed above the x-axis instead of below-right of the point. Axis labels x, y and the curve label C are upright rather than italic."
+}

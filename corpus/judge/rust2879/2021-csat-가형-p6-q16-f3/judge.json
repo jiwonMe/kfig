@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p6-q16-f3",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p6-q16-f3.png",
+ "residual": 0.0,
+ "solve_ms": 3,
+ "render_ms": 80,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "All dashed guide lines are missing: no verticals from P_n and P_{n+1} down to a_n and a_{n+1}, no horizontals to the y-axis. Q_n is floating with no lines defining it and is misplaced (it sits above P_n's level instead of at P_n's height below P_{n+1}). The label a_{n+1} collides with the x-axis label x. Labels use an upright sans font instead of italic math. The y=2^x label sits above the curve's end rather than beside it. The line intersection extends oddly above P_{n+1}.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Missing dashed guide lines: the verticals from P_n and P_{n+1} to the x-axis, the horizontals to the y-axis, and the dashed segment P_n–Q_n. Without them Q_n floats unattached. The a_{n+1} label collides with the x axis label. Labels use upright sans-serif text instead of italic math, and the y=2^x label is placed oddly at the top. The x-axis is short and the overall proportions are elongated. Line weights are thin and the axes look grey, unlike the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All dashed guide lines are missing: no verticals from P_n and P_{n+1} down to a_n and a_{n+1}, no horizontals to the y-axis. Q_n is floating with no lines defining it and is misplaced (it sits above P_n's level instead of at P_n's height below P_{n+1}). The label a_{n+1} collides with the x-axis label x. Labels use an upright sans font instead of italic math. The y=2^x label sits above the curve's end rather than beside it. The line intersection extends oddly above P_{n+1}. | j2: Missing dashed guide lines: the verticals from P_n and P_{n+1} to the x-axis, the horizontals to the y-axis, and the dashed segment P_n–Q_n. Without them Q_n floats unattached. The a_{n+1} label collides with the x axis label. Labels use upright sans-serif text instead of italic math, and the y=2^x label is placed oddly at the top. The x-axis is short and the overall proportions are elongated. Line weights are thin and the axes look grey, unlike the KICE style."
+}

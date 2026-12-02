@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p11-q27-f130",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p11-q27-f130.png",
+ "residual": 1.4437712489119224e-12,
+ "solve_ms": 834,
+ "render_ms": 10,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The original is a frustum: top face ABCD, bottom face EFGH, 12 edges, with only the hidden edges DH, HE and HG drawn dashed. The redraw is a tangle of many extra diagonals connecting nearly every pair of vertices, so the frustum structure is lost. Vertex placement is wrong, for example A is at the top and the H/E positions are swapped, and the labels are assigned to the wrong positions. Many lines cross through the interior, and the dashed/solid pattern does not match the original. The result is unrecognizable as the original figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The redrawing does not show the frustum. It is a tangle of many diagonal lines connecting every vertex, both solid and dashed, instead of the 12 edges of a square frustum. The vertex placement is wrong: E is in the interior, the top and bottom faces are not discernible, and the labels sit on different positions than in the original. Hidden edges are not shown as just the three dashed edges from H. The figure is unrecognisable as the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The original is a frustum: top face ABCD, bottom face EFGH, 12 edges, with only the hidden edges DH, HE and HG drawn dashed. The redraw is a tangle of many extra diagonals connecting nearly every pair of vertices, so the frustum structure is lost. Vertex placement is wrong, for example A is at the top and the H/E positions are swapped, and the labels are assigned to the wrong positions. Many lines cross through the interior, and the dashed/solid pattern does not match the original. The result is unrecognizable as the original figure. | j2: The redrawing does not show the frustum. It is a tangle of many diagonal lines connecting every vertex, both solid and dashed, instead of the 12 edges of a square frustum. The vertex placement is wrong: E is in the interior, the top and bottom faces are not discernible, and the labels sit on different positions than in the original. Hidden edges are not shown as just the three dashed edges from H. The figure is unrecognisable as the original."
+}

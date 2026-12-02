@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p10-q26-f67.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 56,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing the x-axis, origin O and axis labels x and y. Missing the entire solid: walls, top curve, shaded faces, cross-section square, vertical edges and hidden dashed edge. The x=π/3 label is garbled (overlapping glyphs, no fraction). The function label renders raw LaTeX text ('√{\\sec² x+tan x}'). No shading. The figure is essentially broken.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The entire solid is missing: no top curve, no vertical faces, no square cross-section, no shading, and no x-axis. Labels are broken: the raw LaTeX '√{\\sec² x+tan x}' is shown unrendered, and 'x=π/3' is garbled into overlapping characters. The O, x and y axis labels are missing. Only the base curve and a few lines remain.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the x-axis, origin O and axis labels x and y. Missing the entire solid: walls, top curve, shaded faces, cross-section square, vertical edges and hidden dashed edge. The x=π/3 label is garbled (overlapping glyphs, no fraction). The function label renders raw LaTeX text ('√{\\sec² x+tan x}'). No shading. The figure is essentially broken. | j2: The entire solid is missing: no top curve, no vertical faces, no square cross-section, no shading, and no x-axis. Labels are broken: the raw LaTeX '√{\\sec² x+tan x}' is shown unrendered, and 'x=π/3' is garbled into overlapping characters. The O, x and y axis labels are missing. Only the base curve and a few lines remain."
+}

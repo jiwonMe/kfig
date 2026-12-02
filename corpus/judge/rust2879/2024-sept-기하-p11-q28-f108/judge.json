@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p11-q28-f108.png",
+ "residual": 0.0001313779057646827,
+ "solve_ms": 196,
+ "render_ms": 7,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Visible/hidden edges are wrong. In the original, the parts of each sphere outline hidden inside the other sphere are dashed. In image 2, both full sphere outlines are drawn solid, so the figure reads as two overlapping circles. The intersection ellipse is dashed on its left part, which does not match the original. The C ellipse is fully outlined, with the front lower arc drawn thin rather than as the bold solid front edge. There is no arrow pointing to C; the C label just floats next to Q, ambiguously. S, T and C are upright rather than italic. The sphere proportions and positions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Hidden parts of spheres S and T are drawn as full solid circles instead of solid visible arcs with dashed hidden arcs, so the solid outlines cross through the interior; the occlusion is wrong. The intersection ellipse's hidden half is dashed on the wrong side compared with the original. Label C has no pointer arrow and sits ambiguously next to Q. Labels S, T and C are upright instead of italic. Line weights are uniform thin, unlike the original's heavy outer outlines. The proportions and relative sizes of S and T differ noticeably.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Visible/hidden edges are wrong. In the original, the parts of each sphere outline hidden inside the other sphere are dashed. In image 2, both full sphere outlines are drawn solid, so the figure reads as two overlapping circles. The intersection ellipse is dashed on its left part, which does not match the original. The C ellipse is fully outlined, with the front lower arc drawn thin rather than as the bold solid front edge. There is no arrow pointing to C; the C label just floats next to Q, ambiguously. S, T and C are upright rather than italic. The sphere proportions and positions differ slightly. | j2: Hidden parts of spheres S and T are drawn as full solid circles instead of solid visible arcs with dashed hidden arcs, so the solid outlines cross through the interior; the occlusion is wrong. The intersection ellipse's hidden half is dashed on the wrong side compared with the original. Label C has no pointer arrow and sits ambiguously next to Q. Labels S, T and C are upright instead of italic. Line weights are uniform thin, unlike the original's heavy outer outlines. The proportions and relative sizes of S and T differ noticeably."
+}

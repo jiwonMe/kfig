@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p11-q28-f131.png",
+ "residual": 0.0,
+ "solve_ms": 11,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The x, y and z axes are missing entirely, both the solid outer parts and the dashed inner parts. As a result, A and B no longer lie on any axis. The origin O and its label are missing, as are the axis labels x, y and z. The sphere has no light shading. The label positions differ from the original: Q sits to the left of its point rather than above it, and P sits to the right of its point.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "Coordinate axes x, y, z are missing entirely, including the dashed interior axis segments and the arrowheads; the origin O and its label are missing; the x, y, z axis labels are missing; A and B float in space because the axes they lie on are absent; the sphere has no light shading; label positions differ (P and B are to the right of their points, Q to the left); a 3D coordinate figure with no coordinate system is a broken replacement",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The x, y and z axes are missing entirely, both the solid outer parts and the dashed inner parts. As a result, A and B no longer lie on any axis. The origin O and its label are missing, as are the axis labels x, y and z. The sphere has no light shading. The label positions differ from the original: Q sits to the left of its point rather than above it, and P sits to the right of its point. | j2: Coordinate axes x, y, z are missing entirely, including the dashed interior axis segments and the arrowheads; the origin O and its label are missing; the x, y, z axis labels are missing; A and B float in space because the axes they lie on are absent; the sphere has no light shading; label positions differ (P and B are to the right of their points, Q to the left); a 3D coordinate figure with no coordinate system is a broken replacement"
+}

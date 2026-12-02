@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-미적분-p10-q26-f44.png",
+ "residual": 0.0,
+ "solve_ms": 0,
+ "render_ms": 126,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the whole sectors O1A1O2 and O2A2O3 are shaded, whereas the original shades only the sectors O1A1B1 and O2A2B2. The second-stage sector's radius equals the first rather than being smaller; in the original, O2A2B2 is smaller. The '...' ellipses are rendered as '·s'. The π/6 and π/4 fraction labels are tiny and barely readable. In the second figure, the B1 label sits on the arc and collides with it. R1 and R2 are not italic. The arc from O2 in R2 is not drawn the same way: the original shows the arc O2-B1 continuing the boundary.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: whole sectors O1A1O2 and O2A2O3 are shaded, but only sectors O1A1B1 and O2A2B2 should be (the O_kB_kO_{k+1} parts should be white). The arc O2-B1 of the lower sector in R2 is drawn only partially. The ellipsis '…' renders as '·s'. The π/6 and π/4 fraction labels are tiny and hard to read. R1 and R2 are not italic. B1 in R2 sits on the line. Subscripts use a different font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the whole sectors O1A1O2 and O2A2O3 are shaded, whereas the original shades only the sectors O1A1B1 and O2A2B2. The second-stage sector's radius equals the first rather than being smaller; in the original, O2A2B2 is smaller. The '...' ellipses are rendered as '·s'. The π/6 and π/4 fraction labels are tiny and barely readable. In the second figure, the B1 label sits on the arc and collides with it. R1 and R2 are not italic. The arc from O2 in R2 is not drawn the same way: the original shows the arc O2-B1 continuing the boundary. | j2: Shading is wrong: whole sectors O1A1O2 and O2A2O3 are shaded, but only sectors O1A1B1 and O2A2B2 should be (the O_kB_kO_{k+1} parts should be white). The arc O2-B1 of the lower sector in R2 is drawn only partially. The ellipsis '…' renders as '·s'. The π/6 and π/4 fraction labels are tiny and hard to read. R1 and R2 are not italic. B1 in R2 sits on the line. Subscripts use a different font."
+}

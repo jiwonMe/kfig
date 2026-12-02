@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag outline is more bell-shaped, with a flatter bottom and a longer neck slope than the original's round sack shape. The drawstring is simplified and the ruffled top is less detailed. The balls are slightly smaller relative to the bag. The die is drawn slightly differently but has the same pip counts (1 top, 4 left, 5 right).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag silhouettes are more trapezoidal/flat-bottomed than the original rounded bags, with a narrower neck and a simplified ruffle and rope; the die is drawn smaller and sits higher; minor spacing differences in the ball layout",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag outline is more bell-shaped, with a flatter bottom and a longer neck slope than the original's round sack shape. The drawstring is simplified and the ruffled top is less detailed. The balls are slightly smaller relative to the bag. The die is drawn slightly differently but has the same pip counts (1 top, 4 left, 5 right). | j2: Bag silhouettes are more trapezoidal/flat-bottomed than the original rounded bags, with a narrower neck and a simplified ruffle and rope; the die is drawn smaller and sits higher; minor spacing differences in the ball layout"
+}

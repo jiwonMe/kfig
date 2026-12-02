@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p3-q10-f71",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p3-q10-f71.png",
+ "residual": 1.3378679006442887e-10,
+ "solve_ms": 17,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than in the original; the label font is a bit smaller; proportions differ slightly (in the original, C sits a bit higher relative to the circle).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly thinner line weight than the original; minor differences in point positions",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weights are slightly thinner than in the original; the label font is a bit smaller; proportions differ slightly (in the original, C sits a bit higher relative to the circle). | j2: slightly thinner line weight than the original; minor differences in point positions"
+}

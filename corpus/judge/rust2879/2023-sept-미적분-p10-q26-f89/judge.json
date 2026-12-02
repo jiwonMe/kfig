@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p10-q26-f89.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 26,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Missing the x and y axes, the lines x=1 and x=2, the 3D solid with its square cross-sections, the shading and the dashed line; only a flat curve is drawn. The equation label is broken (garbled overlapping text with a raw '√{}'). The x=1 and x=2 labels float without their lines, and the axis labels x and y are missing. No 3D perspective.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "The solid with its shaded square cross-sections is missing. The x and y axes, the arrows and the x=1 / x=2 lines are missing. Only a single 2D curve is drawn. The equation label is garbled and broken: it overlaps itself and shows a raw '√{}'. The x=1 and x=2 labels float in the wrong positions. The labels x and y are missing. There is no 3D perspective, no shading and no dashed line.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the x and y axes, the lines x=1 and x=2, the 3D solid with its square cross-sections, the shading and the dashed line; only a flat curve is drawn. The equation label is broken (garbled overlapping text with a raw '√{}'). The x=1 and x=2 labels float without their lines, and the axis labels x and y are missing. No 3D perspective. | j2: The solid with its shaded square cross-sections is missing. The x and y axes, the arrows and the x=1 / x=2 lines are missing. Only a single 2D curve is drawn. The equation label is garbled and broken: it overlaps itself and shows a raw '√{}'. The x=1 and x=2 labels float in the wrong positions. The labels x and y are missing. There is no 3D perspective, no shading and no dashed line."
+}

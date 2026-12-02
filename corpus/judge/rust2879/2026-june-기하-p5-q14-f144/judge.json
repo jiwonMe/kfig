@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-기하-p5-q14-f144",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q14-f144.png",
+ "residual": 1.052914644892455e-09,
+ "solve_ms": 13,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 4.0,
+   "problems": "BC is tilted rather than horizontal, so the whole triangle appears rotated and its shape is distorted. A is much closer to C horizontally, making the angle at C much steeper. P and Q sit at different relative positions (Q is nearer C, P is farther right relative to B). Line weights are thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 4.0,
+   "problems": "BC is tilted instead of horizontal, so the whole triangle is rotated and distorted. The triangle shape and proportions differ: A sits further right relative to B and C, giving different angles. The positions of P and Q along BC differ slightly. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: BC is tilted rather than horizontal, so the whole triangle appears rotated and its shape is distorted. A is much closer to C horizontally, making the angle at C much steeper. P and Q sit at different relative positions (Q is nearer C, P is farther right relative to B). Line weights are thinner than the original. | j2: BC is tilted instead of horizontal, so the whole triangle is rotated and distorted. The triangle shape and proportions differ: A sits further right relative to B and C, giving different angles. The positions of P and Q along BC differ slightly. Line weights are thinner than in the original."
+}

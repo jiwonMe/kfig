@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p12-q30-f32.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "Entire coordinate system is missing: no x, y, or z axes, no origin O, and no dashed hidden segments of the axes inside the sphere. Labels x, y, z and O are missing. Point P is no longer on the z-axis, so its position relative to the sphere and the axes is lost. The equator front arc is drawn thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "Missing all coordinate axes (x, y, z), including the dashed hidden parts of the z- and y-axes inside the sphere; missing origin O and labels x, y, z, O; P is no longer on the z-axis and sits inside the sphere at a different position, losing its relation to the axes; the equator ellipse is drawn thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Entire coordinate system is missing: no x, y, or z axes, no origin O, and no dashed hidden segments of the axes inside the sphere. Labels x, y, z and O are missing. Point P is no longer on the z-axis, so its position relative to the sphere and the axes is lost. The equator front arc is drawn thinner than in the original. | j2: Missing all coordinate axes (x, y, z), including the dashed hidden parts of the z- and y-axes inside the sphere; missing origin O and labels x, y, z, O; P is no longer on the z-axis and sits inside the sphere at a different position, losing its relation to the axes; the equator ellipse is drawn thinner than in the original"
+}

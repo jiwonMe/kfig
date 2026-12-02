@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p5-q13-f18.png",
+ "residual": 8.146685315774854e-09,
+ "solve_ms": 51921,
+ "render_ms": 164,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are upright rather than italic math (x, y, y=x, y=2^{ax+b}). O label sits lower-left of origin instead of lower-right. Line weights are thinner than the original's bold curves. The exponential curve stops near B and does not extend steeply above B as in the original. Shading is lighter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Variables x, y, a, b are upright rather than italic as in the original. Line weights are thinner than in the original. The O label is placed down-left of the origin instead of down-right. The exponential curve is less steep beyond B and ends lower than in the original. The shading is lighter.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are upright rather than italic math (x, y, y=x, y=2^{ax+b}). O label sits lower-left of origin instead of lower-right. Line weights are thinner than the original's bold curves. The exponential curve stops near B and does not extend steeply above B as in the original. Shading is lighter. | j2: Variables x, y, a, b are upright rather than italic as in the original. Line weights are thinner than in the original. The O label is placed down-left of the origin instead of down-right. The exponential curve is less steep beyond B and ends lower than in the original. The shading is lighter."
+}

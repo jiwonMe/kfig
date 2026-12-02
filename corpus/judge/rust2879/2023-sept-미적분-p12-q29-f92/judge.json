@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-미적분-p12-q29-f92",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p12-q29-f92.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 24,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are set in an upright sans/serif font instead of italic math font (x, y, f(x)=e^x+x are not italic), and the superscript x in e^x is tiny. The function label sits slightly farther from the curve than in the original. The geometry otherwise matches closely.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are set in an upright sans/serif font instead of italic math (x, y, f(x)=e^x+x). The exponent x in e^x is tiny and hard to read. The function label sits higher and slightly away from the curve compared with the original. The overall figure scale is somewhat smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are set in an upright sans/serif font instead of italic math font (x, y, f(x)=e^x+x are not italic), and the superscript x in e^x is tiny. The function label sits slightly farther from the curve than in the original. The geometry otherwise matches closely. | j2: Labels are set in an upright sans/serif font instead of italic math (x, y, f(x)=e^x+x). The exponent x in e^x is tiny and hard to read. The function label sits higher and slightly away from the curve compared with the original. The overall figure scale is somewhat smaller."
+}

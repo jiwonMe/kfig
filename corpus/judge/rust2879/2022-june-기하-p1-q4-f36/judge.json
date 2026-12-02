@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p1-q4-f36.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 170,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x-axis tick labels '1' and '2' sit directly on the vertical dashed lines and segments, so they collide; labels use upright font instead of italic; minus signs drawn as short hyphens; axis lines slightly thinner than the KICE look",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "x-axis labels '1' and '2' are crossed by the dashed verticals and the segment; labels are upright serif rather than italic math, and minus signs are short hyphens; the y-axis label sits below the arrow tip; line weights are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: x-axis tick labels '1' and '2' sit directly on the vertical dashed lines and segments, so they collide; labels use upright font instead of italic; minus signs drawn as short hyphens; axis lines slightly thinner than the KICE look | j2: x-axis labels '1' and '2' are crossed by the dashed verticals and the segment; labels are upright serif rather than italic math, and minus signs are short hyphens; the y-axis label sits below the arrow tip; line weights are thinner than the original"
+}

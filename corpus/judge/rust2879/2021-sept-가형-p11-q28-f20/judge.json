@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p11-q28-f20.png",
+ "residual": 2.5241237522919532e-08,
+ "solve_ms": 361,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The labels R and 2θ overlap each other. The g(θ) label is missing. The f(θ) label sits outside the shaded triangle near P instead of inside it. H is placed on the right side of the foot of the perpendicular. Labels are not italic. The angle mark for θ is placed differently. The semicircle and diagram lines are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "The label g(θ) is missing from the shaded sector region. The R and 2θ labels overlap and collide into an unreadable mark. f(θ) sits outside the shaded triangle, near P, rather than inside it. H is placed on the right of the foot instead of above it. The θ label sits awkwardly far from its angle. The labels are not italicized. The H–R segment appears to end at R, as in the original, but the R label is lost in the collision. Line weights are thinner than the original's bold arc.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The labels R and 2θ overlap each other. The g(θ) label is missing. The f(θ) label sits outside the shaded triangle near P instead of inside it. H is placed on the right side of the foot of the perpendicular. Labels are not italic. The angle mark for θ is placed differently. The semicircle and diagram lines are thinner than in the original. | j2: The label g(θ) is missing from the shaded sector region. The R and 2θ labels overlap and collide into an unreadable mark. f(θ) sits outside the shaded triangle, near P, rather than inside it. H is placed on the right of the foot instead of above it. The θ label sits awkwardly far from its angle. The labels are not italicized. The H–R segment appears to end at R, as in the original, but the R label is lost in the collision. Line weights are thinner than the original's bold arc."
+}

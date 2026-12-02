@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag bodies have a flatter, more angular, trapezoidal outline instead of the round pouch shape. Cards are plain rounded rectangles without the framed, gradient look of the original. Rope is rendered more simply. In bag A the cards sit slightly higher than in the original. Item counts, numbers, arrangement and the A/B labels are all correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is more trapezoidal/flat-bottomed than the original's round pouch; cards are plain rounded rectangles without the original's framed/riveted look; in bag A the cards sit slightly higher relative to the bag. Rope is simplified.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag bodies have a flatter, more angular, trapezoidal outline instead of the round pouch shape. Cards are plain rounded rectangles without the framed, gradient look of the original. Rope is rendered more simply. In bag A the cards sit slightly higher than in the original. Item counts, numbers, arrangement and the A/B labels are all correct. | j2: Bag shape is more trapezoidal/flat-bottomed than the original's round pouch; cards are plain rounded rectangles without the original's framed/riveted look; in bag A the cards sit slightly higher relative to the bag. Rope is simplified."
+}

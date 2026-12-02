@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p12-q30-f118",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p12-q30-f118.png",
+ "residual": 9.423573033018329e-13,
+ "solve_ms": 6,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly thinner line weight and smaller labels relative to the figure than the original; extra whitespace margin",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly thinner lines and smaller labels than the original; extra whitespace margin",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: slightly thinner line weight and smaller labels relative to the figure than the original; extra whitespace margin | j2: slightly thinner lines and smaller labels than the original; extra whitespace margin"
+}

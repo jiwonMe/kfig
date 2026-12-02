@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p3-q9-f25.png",
+ "residual": 1.592976417441605e-08,
+ "solve_ms": 15799,
+ "render_ms": 209,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve equation labels are garbled from broken LaTeX rendering ('y=≤ft()...'), so the fractions 2/3 and 8/3 are missing or overlapping. The curve labels sit far left of the plot, detached from their curves. The y-axis label is placed below the arrow tip. Q is placed above the intersection instead of below. Overall proportions are compressed into a smaller region. Fonts are upright rather than math italic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve equation labels are broken and garbled ('y=≤ft()...'): the fraction (2/3) does not render, the '+8/3' term is missing, and the glyphs overlap. These labels also sit far from their curves, out in empty space on the left. The figure is compressed into the right portion of the canvas, leaving large blank margins. Q is placed above the intersection rather than below it. Axis labels and the line label are in a non-italic font. Lines are thinner than in the original, so the KICE look is lost.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve equation labels are garbled from broken LaTeX rendering ('y=≤ft()...'), so the fractions 2/3 and 8/3 are missing or overlapping. The curve labels sit far left of the plot, detached from their curves. The y-axis label is placed below the arrow tip. Q is placed above the intersection instead of below. Overall proportions are compressed into a smaller region. Fonts are upright rather than math italic. | j2: Curve equation labels are broken and garbled ('y=≤ft()...'): the fraction (2/3) does not render, the '+8/3' term is missing, and the glyphs overlap. These labels also sit far from their curves, out in empty space on the left. The figure is compressed into the right portion of the canvas, leaving large blank margins. Q is placed above the intersection rather than below it. Axis labels and the line label are in a non-italic font. Lines are thinner than in the original, so the KICE look is lost."
+}

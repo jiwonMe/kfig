@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p5-q14-f114",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p5-q14-f114.png",
+ "residual": 1.0755363373540803e-11,
+ "solve_ms": 31,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "O label is upright rather than italic and sits at the circle's right side instead of the upper right; D label is placed below/right of the point instead of to the left; E label is below the point instead of to the right; lines are slightly thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Circle label O is upright rather than italic and sits at the circle's right middle instead of the upper right. Labels D and E are placed below their points instead of to the left and right. Lines are slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: O label is upright rather than italic and sits at the circle's right side instead of the upper right; D label is placed below/right of the point instead of to the left; E label is below the point instead of to the right; lines are slightly thinner than the original | j2: Circle label O is upright rather than italic and sits at the circle's right middle instead of the upper right. Labels D and E are placed below their points instead of to the left and right. Lines are slightly thinner than in the original."
+}

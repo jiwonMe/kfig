@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p11-q27-f12",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p11-q27-f12.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original (balls are in a different layout) but the same set is conveyed: white 1,2,3,4 and black 3,4,5,6. Bag shape differs: narrower top and flatter body. Drawstring rope is thinner and drawn differently.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls are rearranged into a neat grid rather than the original scattered positions (same numbers and colours: white 1,2,3,4; black 3,4,5,6). The bag is a squatter, trapezoidal shape. The rope/drawstring is drawn differently: a thin cord to the left instead of a twisted rope hanging down. All minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs from the original (balls are in a different layout) but the same set is conveyed: white 1,2,3,4 and black 3,4,5,6. Bag shape differs: narrower top and flatter body. Drawstring rope is thinner and drawn differently. | j2: Balls are rearranged into a neat grid rather than the original scattered positions (same numbers and colours: white 1,2,3,4; black 3,4,5,6). The bag is a squatter, trapezoidal shape. The rope/drawstring is drawn differently: a thin cord to the left instead of a twisted rope hanging down. All minor cosmetic differences."
+}

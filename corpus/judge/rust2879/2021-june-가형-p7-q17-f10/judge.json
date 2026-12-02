@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p7-q17-f10",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p7-q17-f10.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts 1, 3, 5, 7 high and 2, 4, 6 low. Cards are smaller and more tightly spaced, with the figure occupying less width. Numerals are smaller and lighter than the original's bold serif digits. Rotation angles differ somewhat.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Zigzag is inverted: odd cards are high and even cards low, the opposite of the original; cards are smaller and more tightly spaced, with excess whitespace around the figure; numerals are smaller relative to the cards than the original's large serif digits; tilt angles differ somewhat",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts 1, 3, 5, 7 high and 2, 4, 6 low. Cards are smaller and more tightly spaced, with the figure occupying less width. Numerals are smaller and lighter than the original's bold serif digits. Rotation angles differ somewhat. | j2: Zigzag is inverted: odd cards are high and even cards low, the opposite of the original; cards are smaller and more tightly spaced, with excess whitespace around the figure; numerals are smaller relative to the cards than the original's large serif digits; tilt angles differ somewhat"
+}

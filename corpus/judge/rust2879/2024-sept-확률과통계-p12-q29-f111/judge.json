@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the Korean labels '앞면' and '뒷면' under the cards. The flip arrow is drawn as a near-full circular loop instead of the original's flattened elliptical half-turn arrow. The card borders are a darker, thicker gray than the original's light gray frame. The cards are narrower and smaller relative to the canvas, leaving large empty margins.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the Korean labels '앞면' and '뒷면' under the cards; the flip arrow is drawn as a nearly closed circle loop instead of the original open curved arrow; the card border is a darker grey than the original's light grey; the cards are slightly narrower and spaced closer together; there is excess blank space at the bottom of the figure",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the Korean labels '앞면' and '뒷면' under the cards. The flip arrow is drawn as a near-full circular loop instead of the original's flattened elliptical half-turn arrow. The card borders are a darker, thicker gray than the original's light gray frame. The cards are narrower and smaller relative to the canvas, leaving large empty margins. | j2: Missing the Korean labels '앞면' and '뒷면' under the cards; the flip arrow is drawn as a nearly closed circle loop instead of the original open curved arrow; the card border is a darker grey than the original's light grey; the cards are slightly narrower and spaced closer together; there is excess blank space at the bottom of the figure"
+}

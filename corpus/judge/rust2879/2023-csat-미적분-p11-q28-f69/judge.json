@@ -1,0 +1,14 @@
+{
+ "fid": "2023-csat-미적분-p11-q28-f69",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p11-q28-f69.png",
+ "residual": 0.5051719256524662,
+ "solve_ms": 291,
+ "render_ms": 7,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=0.5051719256524662"
+}

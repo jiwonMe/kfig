@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-확률과통계-p11-q28-f141",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-확률과통계-p11-q28-f141.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 7,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Boxes lack the short inner floor edge visible in the original; boxes slightly smaller relative to the whole figure with wider spacing; number font differs from the original's Computer Modern; slightly thinner lines",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Boxes are slightly smaller relative to the balls, with wider gaps between them; the short inner bottom edge inside each box appears missing or reduced; line weights are thinner than the original; the number font is a DejaVu-style serif instead of the Computer Modern look",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Boxes lack the short inner floor edge visible in the original; boxes slightly smaller relative to the whole figure with wider spacing; number font differs from the original's Computer Modern; slightly thinner lines | j2: Boxes are slightly smaller relative to the balls, with wider gaps between them; the short inner bottom edge inside each box appears missing or reduced; line weights are thinner than the original; the number font is a DejaVu-style serif instead of the Computer Modern look"
+}

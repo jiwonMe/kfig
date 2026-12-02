@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p1-q4-f129.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 225,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels use upright, non-italic text instead of KICE math italics (x, y, y=f(x)). Hyphens are used instead of proper minus signs for -2. The -2 label on the x-axis sits slightly left of and below the open point, which is acceptable. The filled dots are slightly smaller than in the original. The 2 label on the x-axis is close to the open circle. The geometry matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels use an upright sans/serif font instead of italic math (x, y, y=f(x) not italic; hyphen '-' instead of a proper minus sign); the '2' tick label at x=2 sits close to the open circle; the filled dots are slightly smaller than in the original; otherwise the geometry matches",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels use upright, non-italic text instead of KICE math italics (x, y, y=f(x)). Hyphens are used instead of proper minus signs for -2. The -2 label on the x-axis sits slightly left of and below the open point, which is acceptable. The filled dots are slightly smaller than in the original. The 2 label on the x-axis is close to the open circle. The geometry matches. | j2: Labels use an upright sans/serif font instead of italic math (x, y, y=f(x) not italic; hyphen '-' instead of a proper minus sign); the '2' tick label at x=2 sits close to the open circle; the filled dots are slightly smaller than in the original; otherwise the geometry matches"
+}

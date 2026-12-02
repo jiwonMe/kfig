@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls are slightly smaller relative to the bag and sit closer together. The bag body is a bit narrower at the top. The rope is drawn as a simplified grey band rather than a twisted cord, and the top ruffle is simpler. These are minor cosmetic differences; the same three numbered balls are present in the same arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls are slightly smaller relative to the bag and the 1 ball sits closer to 2 and 3. The bag shape is somewhat narrower with a flatter bottom. The rope is a simple flat band rather than a twisted cord. The neck tie is drawn differently, with no separate visible rope loops. Overall the bag still shows balls 3, 2 and 1 in the same arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Balls are slightly smaller relative to the bag and sit closer together. The bag body is a bit narrower at the top. The rope is drawn as a simplified grey band rather than a twisted cord, and the top ruffle is simpler. These are minor cosmetic differences; the same three numbered balls are present in the same arrangement. | j2: Balls are slightly smaller relative to the bag and the 1 ball sits closer to 2 and 3. The bag shape is somewhat narrower with a flatter bottom. The rope is a simple flat band rather than a twisted cord. The neck tie is drawn differently, with no separate visible rope loops. Overall the bag still shows balls 3, 2 and 1 in the same arrangement."
+}

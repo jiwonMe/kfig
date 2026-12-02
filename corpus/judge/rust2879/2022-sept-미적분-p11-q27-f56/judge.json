@@ -1,0 +1,14 @@
+{
+ "fid": "2022-sept-미적분-p11-q27-f56",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p11-q27-f56.png",
+ "residual": 0.4086090544444154,
+ "solve_ms": 666,
+ "render_ms": 12,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=0.4086090544444154"
+}

@@ -1,0 +1,14 @@
+{
+ "fid": "2022-csat-미적분-p12-q29-f35",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-미적분-p12-q29-f35.png",
+ "residual": 0.48524530645153185,
+ "solve_ms": 694,
+ "render_ms": 6,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=0.48524530645153185"
+}

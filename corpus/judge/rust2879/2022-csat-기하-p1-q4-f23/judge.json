@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p1-q4-f23.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 115,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The 'y' axis label collides with the '3' tick label. The '1' tick label overlaps the dashed line at y=1. Tick labels sit too close to the axis. Labels use an upright serif font rather than KICE-style math italic, and '-1' uses a hyphen instead of a minus sign. The right horizontal ray is shorter than in the original, and the figure has a lot of extra whitespace.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' overlaps the tick label '3' near the top of the y-axis; tick labels 1, 2 and 3 sit on or against the y-axis instead of being offset to the left; labels use an upright non-italic font instead of KICE italic math (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the right horizontal ray is shorter than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y' axis label collides with the '3' tick label. The '1' tick label overlaps the dashed line at y=1. Tick labels sit too close to the axis. Labels use an upright serif font rather than KICE-style math italic, and '-1' uses a hyphen instead of a minus sign. The right horizontal ray is shorter than in the original, and the figure has a lot of extra whitespace. | j2: y-axis label 'y' overlaps the tick label '3' near the top of the y-axis; tick labels 1, 2 and 3 sit on or against the y-axis instead of being offset to the left; labels use an upright non-italic font instead of KICE italic math (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the right horizontal ray is shorter than in the original"
+}

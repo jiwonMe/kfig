@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p4-q12-f17",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p4-q12-f17.png",
+ "residual": 1.0408487226635216e-12,
+ "solve_ms": 22,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "slightly thinner line weight than original; label fonts smaller; proportions very close",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "slightly thinner lines than original; label fonts smaller; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: slightly thinner line weight than original; label fonts smaller; proportions very close | j2: slightly thinner lines than original; label fonts smaller; minor proportion differences"
+}

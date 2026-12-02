@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p1-q4-f122",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p1-q4-f122.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 124,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "'y' axis label collides with the '3' label; labels are upright rather than italic (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the left curve is shorter and starts higher, so the proportions differ slightly; the left dashed line from y=1 to the axis is fine but the overall spacing is tighter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "'y' axis label collides with the '3' label near the top of the y-axis; labels are upright rather than italic math (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the '2' label sits slightly over the open circle; dashed lines are heavier than in the original; extra whitespace",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: 'y' axis label collides with the '3' label; labels are upright rather than italic (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the left curve is shorter and starts higher, so the proportions differ slightly; the left dashed line from y=1 to the axis is fine but the overall spacing is tighter | j2: 'y' axis label collides with the '3' label near the top of the y-axis; labels are upright rather than italic math (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the '2' label sits slightly over the open circle; dashed lines are heavier than in the original; extra whitespace"
+}

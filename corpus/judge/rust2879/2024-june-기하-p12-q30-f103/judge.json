@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p12-q30-f103",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p12-q30-f103.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 254,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "x and y axis labels are upright roman instead of italic math font; the line is slightly less steep than in the original; curve and line strokes are somewhat thinner than KICE weight; the y label sits left of the arrow tip rather than beside it",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "x and y axis labels are set upright rather than in italic math font; curve and line strokes are slightly thinner than in the original; the line's slope and the ellipse proportions differ slightly",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: x and y axis labels are upright roman instead of italic math font; the line is slightly less steep than in the original; curve and line strokes are somewhat thinner than KICE weight; the y label sits left of the arrow tip rather than beside it | j2: x and y axis labels are set upright rather than in italic math font; curve and line strokes are slightly thinner than in the original; the line's slope and the ellipse proportions differ slightly"
+}

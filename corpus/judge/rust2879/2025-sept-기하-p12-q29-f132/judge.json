@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p12-q29-f132",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p12-q29-f132.png",
+ "residual": 1.0340912835418922e-15,
+ "solve_ms": 3389,
+ "render_ms": 1331,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "H sits almost at the top of the y-axis, leaving very little axis above it, so the vertical proportions are compressed. The H label is placed above-right of the point and the y label crowds next to it, close to a collision. Label C is moved to the bottom of the left branch instead of the top-left end. The right-angle mark is drawn on the wrong side, to the right below H. Labels use upright x/y instead of italic. The figure is squashed vertically overall, and the curves do not extend below the x-axis as far as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "H sits almost at the top of the y-axis, so the y-axis barely extends above H; the vertical proportions are compressed. The label C is placed at the bottom of the left hyperbola branch instead of the upper-left end. H is placed above and right of the axis rather than to the left of the point. The y label sits beside H, crowding them together. The right-angle mark is drawn on the wrong side, below the HP segment. Upright x/y labels are used instead of italic, and F' uses a straight apostrophe instead of a prime. The figure has a lot of extra whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: H sits almost at the top of the y-axis, leaving very little axis above it, so the vertical proportions are compressed. The H label is placed above-right of the point and the y label crowds next to it, close to a collision. Label C is moved to the bottom of the left branch instead of the top-left end. The right-angle mark is drawn on the wrong side, to the right below H. Labels use upright x/y instead of italic. The figure is squashed vertically overall, and the curves do not extend below the x-axis as far as in the original. | j2: H sits almost at the top of the y-axis, so the y-axis barely extends above H; the vertical proportions are compressed. The label C is placed at the bottom of the left hyperbola branch instead of the upper-left end. H is placed above and right of the axis rather than to the left of the point. The y label sits beside H, crowding them together. The right-angle mark is drawn on the wrong side, below the HP segment. Upright x/y labels are used instead of italic, and F' uses a straight apostrophe instead of a prime. The figure has a lot of extra whitespace."
+}

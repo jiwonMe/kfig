@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-확률과통계-p12-q30-f120",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p12-q30-f120.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 1.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All Korean text is missing: no 앞면/뒷면 labels under the coins and no 1번째~5번째 자리 labels under the arrows. The coins are much smaller relative to the canvas and spaced too far apart, leaving large empty areas. The crane illustration is crude, and the coin rims lack the 오백원 and 한국은행 inscriptions. The arrows are tiny and detached from any labels.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 1.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All Korean text missing (앞면/뒷면 labels, 1번째~5번째 자리 position labels, 오백원 and 한국은행 on the coins); coins are much smaller relative to the layout, with excessive whitespace and very wide spacing; crane drawing is a crude stub; arrows sit between the coins and missing labels, so they point to nothing",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All Korean text is missing: no 앞면/뒷면 labels under the coins and no 1번째~5번째 자리 labels under the arrows. The coins are much smaller relative to the canvas and spaced too far apart, leaving large empty areas. The crane illustration is crude, and the coin rims lack the 오백원 and 한국은행 inscriptions. The arrows are tiny and detached from any labels. | j2: All Korean text missing (앞면/뒷면 labels, 1번째~5번째 자리 position labels, 오백원 and 한국은행 on the coins); coins are much smaller relative to the layout, with excessive whitespace and very wide spacing; crane drawing is a crude stub; arrows sit between the coins and missing labels, so they point to nothing"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are crude and distorted, with odd leg and seat geometry; the front chairs look broken and do not read clearly as folding chairs. Arrangement is roughly the same (6 chairs in a circle facing inward) but the proportions are off. Labels 2 and 1 are upright rather than rotated with the chair backs. The labels in the original use a bold serif style, while here they are plain. The shaded floor ellipse is larger and more prominent than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Six chairs with labels 3, 6, 2, 1 and two unlabeled front chairs are conveyed, but the chair drawings are crude and distorted: legs are disjointed and the frames do not read as folding chairs. The 2 and 1 chairs face outward or sideways inconsistently with the original. Number orientation differs from the original, where 2 and 1 are rotated on tilted backs; here they are upright. The floor shading ellipse is wider and more prominent than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Chairs are crude and distorted, with odd leg and seat geometry; the front chairs look broken and do not read clearly as folding chairs. Arrangement is roughly the same (6 chairs in a circle facing inward) but the proportions are off. Labels 2 and 1 are upright rather than rotated with the chair backs. The labels in the original use a bold serif style, while here they are plain. The shaded floor ellipse is larger and more prominent than in the original. | j2: Six chairs with labels 3, 6, 2, 1 and two unlabeled front chairs are conveyed, but the chair drawings are crude and distorted: legs are disjointed and the frames do not read as folding chairs. The 2 and 1 chairs face outward or sideways inconsistently with the original. Number orientation differs from the original, where 2 and 1 are rotated on tilted backs; here they are upright. The floor shading ellipse is wider and more prominent than in the original."
+}

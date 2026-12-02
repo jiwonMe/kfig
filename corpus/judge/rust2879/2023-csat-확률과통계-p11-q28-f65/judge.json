@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": 1.594436429147036e-16,
+ "solve_ms": 1,
+ "render_ms": 41,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Missing dashed guide lines from the peak to the y-axis (at c) and down to the x-axis (at b). Label c sits close to y and is misplaced: it is not level with the peak height and nearly collides with y. Labels are upright serif rather than italic math. The y-axis is short above c, so the figure looks vertically compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines from (b,c) to the y-axis and to the x-axis are missing. Label c sits at the wrong height, nearly touching y; it should align with the peak level. Labels use upright serif text rather than italic math (x, y, a, b, c). The y-axis is too short relative to the original, and the vertical proportions are compressed. Small figure with a lot of whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines from the peak to the y-axis (at c) and down to the x-axis (at b). Label c sits close to y and is misplaced: it is not level with the peak height and nearly collides with y. Labels are upright serif rather than italic math. The y-axis is short above c, so the figure looks vertically compressed. | j2: Dashed guide lines from (b,c) to the y-axis and to the x-axis are missing. Label c sits at the wrong height, nearly touching y; it should align with the peak level. Labels use upright serif text rather than italic math (x, y, a, b, c). The y-axis is too short relative to the original, and the vertical proportions are compressed. Small figure with a lot of whitespace."
+}

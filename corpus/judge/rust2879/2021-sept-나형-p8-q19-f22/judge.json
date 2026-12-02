@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p8-q19-f22.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag shape differs: the neck is narrower and pinched, and the top ruffle is flatter. The rope is drawn as a thin flat band instead of a twisted cord, and the tassels are less clear. The cards have single borders rather than double-framed borders with grey shading. Otherwise it conveys the same bag with six cards numbered 1-6 in a 2x3 grid.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag neck is narrower and pinched, with a rope that looks like a compressed band rather than the separate knots around the neck. The ruffled top is flatter than in the original. The cards lack the original's double-border inner frame and use a simpler shadow. The bag body is wider and flatter at the bottom. Rope tassels are thinner. Cards 1–6 are all present and correctly arranged in a 2×3 grid.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag shape differs: the neck is narrower and pinched, and the top ruffle is flatter. The rope is drawn as a thin flat band instead of a twisted cord, and the tassels are less clear. The cards have single borders rather than double-framed borders with grey shading. Otherwise it conveys the same bag with six cards numbered 1-6 in a 2x3 grid. | j2: Bag neck is narrower and pinched, with a rope that looks like a compressed band rather than the separate knots around the neck. The ruffled top is flatter than in the original. The cards lack the original's double-border inner frame and use a simpler shadow. The bag body is wider and flatter at the bottom. Rope tassels are thinner. Cards 1–6 are all present and correctly arranged in a 2×3 grid."
+}

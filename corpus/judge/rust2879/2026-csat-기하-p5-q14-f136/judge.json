@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p5-q14-f136",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p5-q14-f136.png",
+ "residual": 1.5746717976320551e-09,
+ "solve_ms": 147,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "The angle mark at C is drawn as a nearly full small circle around C instead of a small arc inside angle HCG. The E label sits above-left of the intersection instead of below it. The C label sits below and right of the point rather than beside it.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Angle mark at C is drawn as a nearly full circle around the point, not a small arc inside angle HCG. Label E sits to the upper-left of the intersection rather than below it. Label C is placed below-right instead of directly to the right. Lines are slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The angle mark at C is drawn as a nearly full small circle around C instead of a small arc inside angle HCG. The E label sits above-left of the intersection instead of below it. The C label sits below and right of the point rather than beside it. | j2: Angle mark at C is drawn as a nearly full circle around the point, not a small arc inside angle HCG. Label E sits to the upper-left of the intersection rather than below it. Label C is placed below-right instead of directly to the right. Lines are slightly thinner than in the original."
+}

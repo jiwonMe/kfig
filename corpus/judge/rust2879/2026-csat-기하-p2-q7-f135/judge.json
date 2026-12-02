@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p2-q7-f135.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 55,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The label y=-1/5x^2+3 is broken: the fraction 1/5 is collapsed into a tiny overlapping glyph and is unreadable. The labels use plain upright serif text instead of math italics. The superscripts render as small characters. The figure is somewhat more compressed horizontally, and the upper parabola looks narrower relative to the original. Curve line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label y=-1/5x^2+3 is garbled: the fraction 1/5 is collapsed and overlaps the minus sign and x, making it unreadable. Labels use plain upright serif text with tiny superscripts instead of math italic. Axis labels are non-italic. Upper parabola is slightly narrower relative to the original. Lines are thinner overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The label y=-1/5x^2+3 is broken: the fraction 1/5 is collapsed into a tiny overlapping glyph and is unreadable. The labels use plain upright serif text instead of math italics. The superscripts render as small characters. The figure is somewhat more compressed horizontally, and the upper parabola looks narrower relative to the original. Curve line weights are thinner than in the original. | j2: Label y=-1/5x^2+3 is garbled: the fraction 1/5 is collapsed and overlaps the minus sign and x, making it unreadable. Labels use plain upright serif text with tiny superscripts instead of math italic. Axis labels are non-italic. Upper parabola is slightly narrower relative to the original. Lines are thinner overall."
+}

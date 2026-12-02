@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p4-q11-f26",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p4-q11-f26.png",
+ "residual": 1.0953696290050042e-09,
+ "solve_ms": 8800,
+ "render_ms": 125,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "B label is on the right of point B instead of the left; the y=f(x) label sits above the y-axis arrow rather than beside the curve; axis labels are upright sans text rather than italic math; line weights are thinner than the original; the curve near B and O looks slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "B label placed right of the point instead of left; y=f(x) label sits above the y-axis arrow rather than to the right of the axis near the curve; labels use upright sans/serif font instead of italic math font; lines thinner than the KICE originals; curve-line crossing at B less visible",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: B label is on the right of point B instead of the left; the y=f(x) label sits above the y-axis arrow rather than beside the curve; axis labels are upright sans text rather than italic math; line weights are thinner than the original; the curve near B and O looks slightly different | j2: B label placed right of the point instead of left; y=f(x) label sits above the y-axis arrow rather than to the right of the axis near the curve; labels use upright sans/serif font instead of italic math font; lines thinner than the KICE originals; curve-line crossing at B less visible"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p11-q28-f138",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p11-q28-f138.png",
+ "residual": 2.534633222579217e-12,
+ "solve_ms": 126,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "The tetrahedron's configuration differs noticeably from the original. D sits below B rather than above it, C is directly below A, and the overall shape and proportions are changed. The sphere is not shaded, whereas the original shows a grey gradient. G lies on edge AC, so its label collides with the AC line and sits on the left side of the point instead of the right. Edge AC passes through the sphere differently than in the original. In the original, BD runs from B up toward D, but here BD slopes downward.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Vertex configuration differs substantially from the original: D sits low (below B) instead of at mid-right above B, and C is placed differently, so the tetrahedron's shape is distorted. Edge AC passes almost through G and the sphere center, whereas in the original AC runs to the right of G. The sphere is not shaded with the original's gray gradient. The G label is placed to the left of the dot instead of the right. The sphere's position relative to the edges differs from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The tetrahedron's configuration differs noticeably from the original. D sits below B rather than above it, C is directly below A, and the overall shape and proportions are changed. The sphere is not shaded, whereas the original shows a grey gradient. G lies on edge AC, so its label collides with the AC line and sits on the left side of the point instead of the right. Edge AC passes through the sphere differently than in the original. In the original, BD runs from B up toward D, but here BD slopes downward. | j2: Vertex configuration differs substantially from the original: D sits low (below B) instead of at mid-right above B, and C is placed differently, so the tetrahedron's shape is distorted. Edge AC passes almost through G and the sphere center, whereas in the original AC runs to the right of G. The sphere is not shaded with the original's gray gradient. The G label is placed to the left of the dot instead of the right. The sphere's position relative to the edges differs from the original."
+}

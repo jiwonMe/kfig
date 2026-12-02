@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p9-q24-f109",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p9-q24-f109.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cells are drawn as squares, while the original cells are wider than tall (about 1.22:1), so the grid is less elongated. Label P sits below-left of its point instead of below-right. Labels A and B are offset diagonally rather than placed beside their points. Lines are thinner and the dots are smaller than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cells are square instead of slightly wider than tall; P label sits below-left of the point instead of below-right; A and B labels are offset diagonally rather than placed directly beside their points; lines and dots are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Cells are drawn as squares, while the original cells are wider than tall (about 1.22:1), so the grid is less elongated. Label P sits below-left of its point instead of below-right. Labels A and B are offset diagonally rather than placed beside their points. Lines are thinner and the dots are smaller than in the original. | j2: Cells are square instead of slightly wider than tall; P label sits below-left of the point instead of below-right; A and B labels are offset diagonally rather than placed directly beside their points; lines and dots are thinner than the original"
+}

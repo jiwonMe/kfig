@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Ball count appears wrong: the original shows about 8 black and 8 white balls in box A, while the redraw shows 9 and 9 in a regular 3×3 grid. The front-row white balls in the redraw are clipped by the box edge. Box proportions differ: the redraw boxes are narrower and deeper with a steep perspective, and box B's inner back edge is drawn oddly. The bag's shape and drawstring are simplified and the cards are smaller, though acceptable.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball counts appear to differ: the original seems to show 8 dark and 8 white balls, while the redraw has 9 of each in a strict 3×3 grid. The boxes are narrower and taller with a steeper perspective than the original. Box B's inner back edge is drawn as an odd vertical line instead of the original's inner corner. The balls are cropped flat at the box's front edge. The bag's neck and drawstring are drawn differently; the cord hangs left with a crude ruffle. The labels A and B are larger than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ball count appears wrong: the original shows about 8 black and 8 white balls in box A, while the redraw shows 9 and 9 in a regular 3×3 grid. The front-row white balls in the redraw are clipped by the box edge. Box proportions differ: the redraw boxes are narrower and deeper with a steep perspective, and box B's inner back edge is drawn oddly. The bag's shape and drawstring are simplified and the cards are smaller, though acceptable. | j2: Ball counts appear to differ: the original seems to show 8 dark and 8 white balls, while the redraw has 9 of each in a strict 3×3 grid. The boxes are narrower and taller with a steeper perspective than the original. Box B's inner back edge is drawn as an odd vertical line instead of the original's inner corner. The balls are cropped flat at the box's front edge. The bag's neck and drawstring are drawn differently; the cord hangs left with a crude ruffle. The labels A and B are larger than in the original."
+}

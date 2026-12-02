@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q9-f0.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Vertical arrangement differs: the original pattern is A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low, while the redraw alternates the other way (A high, B low, …), making A, C, E, 2, 4 high instead of low. Cards are much smaller relative to the canvas, leaving large empty margins. The cards are more uniformly tilted, without the varied rotations of the original. The letter font is smaller and lighter than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Up/down zigzag pattern differs from original: A is up instead of low, B low instead of high, and similar inversions for C, D, E, 1, 2, 3, 4, so the alternation is reversed. Cards are small and cramped in the centre with large empty margins, and the vertical offset between rows is smaller than in the original. Rotation angles differ from the original. Labels use a different (smaller) font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Vertical arrangement differs: the original pattern is A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low, while the redraw alternates the other way (A high, B low, …), making A, C, E, 2, 4 high instead of low. Cards are much smaller relative to the canvas, leaving large empty margins. The cards are more uniformly tilted, without the varied rotations of the original. The letter font is smaller and lighter than the original. | j2: Up/down zigzag pattern differs from original: A is up instead of low, B low instead of high, and similar inversions for C, D, E, 1, 2, 3, 4, so the alternation is reversed. Cards are small and cramped in the centre with large empty margins, and the vertical offset between rows is smaller than in the original. Rotation angles differ from the original. Labels use a different (smaller) font."
+}

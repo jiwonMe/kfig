@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-미적분-p10-q26-f134.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 17,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x and y axes, origin O, arrows; missing all semicircular cross-sections and shaded solid; the x=sqrt(pi/6) and x=sqrt(pi/2) lines are wrong (only two lines drawn, the others are missing); the curve is distorted; labels are broken raw LaTeX ('x=√{}' with garbled fractions, 'y=2x√{xsin x²}'), misplaced and overlapping the lines; no shading",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Missing x and y axes, origin O, the shaded semicircular cross-sections (solid), the third and fourth parallel lines, the arrows and the dashed arc; curve proportions differ; labels are broken raw LaTeX (√{} with garbled π/6, π/2) and placed in the wrong positions; no shading",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing x and y axes, origin O, arrows; missing all semicircular cross-sections and shaded solid; the x=sqrt(pi/6) and x=sqrt(pi/2) lines are wrong (only two lines drawn, the others are missing); the curve is distorted; labels are broken raw LaTeX ('x=√{}' with garbled fractions, 'y=2x√{xsin x²}'), misplaced and overlapping the lines; no shading | j2: Missing x and y axes, origin O, the shaded semicircular cross-sections (solid), the third and fourth parallel lines, the arrows and the dashed arc; curve proportions differ; labels are broken raw LaTeX (√{} with garbled π/6, π/2) and placed in the wrong positions; no shading"
+}

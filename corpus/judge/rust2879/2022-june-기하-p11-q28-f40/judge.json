@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p11-q28-f40",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p11-q28-f40.png",
+ "residual": 1.3718848366471027e-09,
+ "solve_ms": 10,
+ "render_ms": 335,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The ellipse is drawn as a jagged polygon rather than a smooth curve, and its shape is irregular. The ellipse's left vertex does not sit cleanly on the dot and appears offset from it. The F′ label is placed above-right of its point, whereas the original puts it below. Line weights are thinner than in the original. The overall look is broken.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "ellipse drawn as a jagged, asymmetric polygon instead of a smooth curve; ellipse appears off-center and does not pass cleanly through the left marked point; F' label placed above-right of the point instead of below; F label slightly misplaced; thinner line weight than original",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The ellipse is drawn as a jagged polygon rather than a smooth curve, and its shape is irregular. The ellipse's left vertex does not sit cleanly on the dot and appears offset from it. The F′ label is placed above-right of its point, whereas the original puts it below. Line weights are thinner than in the original. The overall look is broken. | j2: ellipse drawn as a jagged, asymmetric polygon instead of a smooth curve; ellipse appears off-center and does not pass cleanly through the left marked point; F' label placed above-right of the point instead of below; F label slightly misplaced; thinner line weight than original"
+}

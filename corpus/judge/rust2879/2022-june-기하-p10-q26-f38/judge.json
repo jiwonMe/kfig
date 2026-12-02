@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p10-q26-f38",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p10-q26-f38.png",
+ "residual": 7.030753757183857e-11,
+ "solve_ms": 10,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "labels slightly smaller than the original; arrowheads smaller and thinner than the original; hexagon outline line weight is a bit thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "labels are slightly smaller than in the original and sit a bit far from their vertices; arrowheads are smaller and less prominent; hexagon outline is thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels slightly smaller than the original; arrowheads smaller and thinner than the original; hexagon outline line weight is a bit thinner | j2: labels are slightly smaller than in the original and sit a bit far from their vertices; arrowheads are smaller and less prominent; hexagon outline is thinner than the original"
+}

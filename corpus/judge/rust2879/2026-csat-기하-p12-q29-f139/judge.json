@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p12-q29-f139",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p12-q29-f139.png",
+ "residual": 2.131331009746045e-06,
+ "solve_ms": 3714,
+ "render_ms": 1353,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "F label is placed above the x-axis instead of below it next to B; labels use upright sans-serif text instead of italic math (x=-p, x, y); line weights are thinner than the original; ellipse proportions are slightly different (relatively taller); minor differences in the A/B layout",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "F label is placed above the x-axis rather than below it, and it sits away from the ellipse's right vertex on the axis. Labels use an upright sans/serif font instead of italic math, e.g. 'x=-p', 'x' and 'y'. Line weights are thinner than in the original. The ellipse proportions are roughly similar, slightly wider than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: F label is placed above the x-axis instead of below it next to B; labels use upright sans-serif text instead of italic math (x=-p, x, y); line weights are thinner than the original; ellipse proportions are slightly different (relatively taller); minor differences in the A/B layout | j2: F label is placed above the x-axis rather than below it, and it sits away from the ellipse's right vertex on the axis. Labels use an upright sans/serif font instead of italic math, e.g. 'x=-p', 'x' and 'y'. Line weights are thinner than in the original. The ellipse proportions are roughly similar, slightly wider than the original."
+}
