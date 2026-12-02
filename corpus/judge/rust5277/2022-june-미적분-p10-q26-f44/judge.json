@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-미적분-p10-q26-f44.png",
+ "residual": 0.0,
+ "solve_ms": 0,
+ "render_ms": 123,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the whole sector is shaded, including the O2-O1-B1 and O3-O2-B2 parts that the original leaves white; only the B-O-A sectors should be shaded. The ellipsis '…' renders as '·s'. The π/6 and π/4 fractions are tiny and hard to read. R1 and R2 are not italic. The B1 label in R2 sits inside the figure (left of the point) rather than outside. The double arc marking the angle at O2 is unclear.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the whole sector is shaded in R1 and R2 (including the unshaded O1B1O2 and O2B2O3 regions), so the shaded region no longer matches the original. The ellipsis '…' is rendered as '·s' in both places. The π/6 and π/4 fraction labels are tiny and barely legible. R1 and R2 are not italic. The B1 label in R2 sits inside the figure, near the lines. The angle marks are very small.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the whole sector is shaded, including the O2-O1-B1 and O3-O2-B2 parts that the original leaves white; only the B-O-A sectors should be shaded. The ellipsis '…' renders as '·s'. The π/6 and π/4 fractions are tiny and hard to read. R1 and R2 are not italic. The B1 label in R2 sits inside the figure (left of the point) rather than outside. The double arc marking the angle at O2 is unclear. | j2: Shading is wrong: the whole sector is shaded in R1 and R2 (including the unshaded O1B1O2 and O2B2O3 regions), so the shaded region no longer matches the original. The ellipsis '…' is rendered as '·s' in both places. The π/6 and π/4 fraction labels are tiny and barely legible. R1 and R2 are not italic. The B1 label in R2 sits inside the figure, near the lines. The angle marks are very small."
+}

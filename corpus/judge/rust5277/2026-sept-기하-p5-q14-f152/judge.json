@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p5-q14-f152",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p5-q14-f152.png",
+ "residual": 2.776533742467077e-09,
+ "solve_ms": 46949,
+ "render_ms": 150,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Labels P, A and B sit below the line y=k, whereas the original places them above it. Labels are upright rather than italic math (y=f(x), x, y), and y=f(x) is rendered as plain text. Proportions are slightly compressed: the C level and the crossing point are positioned somewhat differently. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "P and A labels are placed below the line y=k instead of above it; the axis labels and y=f(x) are upright rather than italic; the y-axis label sits slightly left of and below the arrow; proportions are slightly compressed horizontally (B is relatively closer to the right edge); line weights are thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels P, A and B sit below the line y=k, whereas the original places them above it. Labels are upright rather than italic math (y=f(x), x, y), and y=f(x) is rendered as plain text. Proportions are slightly compressed: the C level and the crossing point are positioned somewhat differently. Line weights are thinner than in the original. | j2: P and A labels are placed below the line y=k instead of above it; the axis labels and y=f(x) are upright rather than italic; the y-axis label sits slightly left of and below the arrow; proportions are slightly compressed horizontally (B is relatively closer to the right edge); line weights are thinner than in the original"
+}

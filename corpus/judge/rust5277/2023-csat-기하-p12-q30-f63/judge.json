@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q30-f63.png",
+ "residual": 0.0003695198012574588,
+ "solve_ms": 391,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Front half of the equator ellipse is drawn at the same weight as the main edges; in the original it is thinner. Overall line weights are lighter than the original. Slight proportion differences: the redraw's sphere is a bit smaller relative to the canvas and the ellipse is slightly flatter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Lines are uniformly thinner than the original; the front equator arc is the same weight as the pyramid edges instead of thinner; slight proportion differences (e.g., the base triangle sits a bit differently relative to the equator).",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Front half of the equator ellipse is drawn at the same weight as the main edges; in the original it is thinner. Overall line weights are lighter than the original. Slight proportion differences: the redraw's sphere is a bit smaller relative to the canvas and the ellipse is slightly flatter. | j2: Lines are uniformly thinner than the original; the front equator arc is the same weight as the pyramid edges instead of thinner; slight proportion differences (e.g., the base triangle sits a bit differently relative to the equator)."
+}

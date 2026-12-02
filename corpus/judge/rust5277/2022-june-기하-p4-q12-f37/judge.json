@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p4-q12-f37",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p4-q12-f37.png",
+ "residual": 2.147598515372825e-09,
+ "solve_ms": 128,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Figure is rotated/reflected: BC is no longer the horizontal base and B is at the top instead of bottom-left. Proportions are distorted; the triangle is much narrower. Dashed arcs indicating lengths AB=4 and AC=5 are missing, and the length labels 4 and 5 are absent. The angle mark at D appears to be on a different angle than in the original. Lines are thinner and the figure is small and off-centre.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The whole figure is rotated, with BC drawn near-vertical instead of as a horizontal base, so the orientation does not match the original. The proportions also look wrong: AB appears longer than or comparable to AC, which contradicts AB=4 and AC=5. The dashed arcs marking the side lengths are missing, and so are the length labels 4 and 5. The angle mark at D is placed at the BDA angle rather than matching the original's angle at D. Lines are thinner than in the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Figure is rotated/reflected: BC is no longer the horizontal base and B is at the top instead of bottom-left. Proportions are distorted; the triangle is much narrower. Dashed arcs indicating lengths AB=4 and AC=5 are missing, and the length labels 4 and 5 are absent. The angle mark at D appears to be on a different angle than in the original. Lines are thinner and the figure is small and off-centre. | j2: The whole figure is rotated, with BC drawn near-vertical instead of as a horizontal base, so the orientation does not match the original. The proportions also look wrong: AB appears longer than or comparable to AC, which contradicts AB=4 and AC=5. The dashed arcs marking the side lengths are missing, and so are the length labels 4 and 5. The angle mark at D is placed at the BDA angle rather than matching the original's angle at D. Lines are thinner than in the KICE style."
+}

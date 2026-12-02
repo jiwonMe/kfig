@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in a different arrangement. The black balls are dark gradient-shaded spheres instead of solid flat black. The bag shape is wider and flatter, and its rope and neck are drawn differently. The die is smaller than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are laid out in two rows rather than the original scattered arrangement. Black balls are drawn as gradient-shaded spheres instead of flat solid black. Bags are wider and flatter, and the drawstring and neck are rendered differently. The die is smaller relative to the bags.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in a different arrangement. The black balls are dark gradient-shaded spheres instead of solid flat black. The bag shape is wider and flatter, and its rope and neck are drawn differently. The die is smaller than in the original. | j2: Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are laid out in two rows rather than the original scattered arrangement. Black balls are drawn as gradient-shaded spheres instead of flat solid black. Bags are wider and flatter, and the drawstring and neck are rendered differently. The die is smaller relative to the bags."
+}

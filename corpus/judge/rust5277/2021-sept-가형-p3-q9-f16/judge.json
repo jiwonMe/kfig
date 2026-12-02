@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p3-q9-f16",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p3-q9-f16.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles sit slightly farther from the central circle than in the original; otherwise equivalent.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: none | j2: Small circles sit slightly farther from the central circle than in the original; otherwise equivalent."
+}

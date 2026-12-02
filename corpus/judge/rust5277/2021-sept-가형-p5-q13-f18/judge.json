@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p5-q13-f18.png",
+ "residual": 8.146674324431189e-09,
+ "solve_ms": 52785,
+ "render_ms": 159,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels use upright serif text rather than italic math (x, y, y=x, y=2^{ax+b}). The O label sits lower-left of the origin instead of below-right. The curve label is placed farther from its curve. Lines are thinner than the KICE originals and the shading is lighter. The exponential curve appears slightly flatter, with a minor proportion difference.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are upright rather than italic math (x, y, y=x, y=2^{ax+b}), which departs from the KICE look. O sits lower-left of the origin instead of below-right. Lines are thinner and the shading is lighter than the original. The exponential curve is less steep beyond B, and its label sits farther from the curve.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels use upright serif text rather than italic math (x, y, y=x, y=2^{ax+b}). The O label sits lower-left of the origin instead of below-right. The curve label is placed farther from its curve. Lines are thinner than the KICE originals and the shading is lighter. The exponential curve appears slightly flatter, with a minor proportion difference. | j2: Labels are upright rather than italic math (x, y, y=x, y=2^{ax+b}), which departs from the KICE look. O sits lower-left of the origin instead of below-right. Lines are thinner and the shading is lighter than the original. The exponential curve is less steep beyond B, and its label sits farther from the curve."
+}

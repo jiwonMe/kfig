@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-미적분-p10-q26-f142.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 21,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing. Only three separate triangles are drawn, with no shaded lateral faces, no top curved edge connecting the apexes, and no dashed hidden edge. The middle cross-section is not highlighted with darker shading. The triangles are placed and proportioned wrongly. The curve label is broken LaTeX ('y=√x+x\\ln x)'). The labels x=1 and x=2 sit on the lines instead of at their lower ends. Fonts are not KICE style (non-italic). Overall proportions are compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing. The original shows a continuous shaded solid with a curved top edge, front and back faces, and a dashed hidden edge. The redraw shows only three separate triangles. The darker cross-section triangle is missing. The x=1 and x=2 labels sit on the figure and collide with lines instead of appearing at the line ends below. The curve label shows raw LaTeX 'y=√x+x\\ln x)' with a stray parenthesis and wrong radical rendering. The labels are not set in math italic. The figure has extra whitespace and different proportions. The y-axis label overlaps the axis line.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is missing. Only three separate triangles are drawn, with no shaded lateral faces, no top curved edge connecting the apexes, and no dashed hidden edge. The middle cross-section is not highlighted with darker shading. The triangles are placed and proportioned wrongly. The curve label is broken LaTeX ('y=√x+x\\ln x)'). The labels x=1 and x=2 sit on the lines instead of at their lower ends. Fonts are not KICE style (non-italic). Overall proportions are compressed. | j2: The solid is missing. The original shows a continuous shaded solid with a curved top edge, front and back faces, and a dashed hidden edge. The redraw shows only three separate triangles. The darker cross-section triangle is missing. The x=1 and x=2 labels sit on the figure and collide with lines instead of appearing at the line ends below. The curve label shows raw LaTeX 'y=√x+x\\ln x)' with a stray parenthesis and wrong radical rendering. The labels are not set in math italic. The figure has extra whitespace and different proportions. The y-axis label overlaps the axis line."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p3-q9-f25.png",
+ "residual": 1.5929770835754198e-08,
+ "solve_ms": 16364,
+ "render_ms": 212,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Both curve equation labels are garbled: the fractions 2/3 and 8/3 render as overlapping glyphs, and the labels are detached from the curves, floating far to the left outside the plot. Q is placed above the intersection instead of below it as in the original. The y label sits beside the arrow instead of at its tip. Variables are upright rather than italic. The figure has a large empty margin and is laid out in a square rather than the original tall aspect ratio. The upper curve's left part is cut off, so it starts lower than in the original. Line weights are thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Both curve equation labels are garbled: the fractions overlap into unreadable glyphs ('y=(2/3)' collides with itself) and the 8/3 term is broken. Both equation labels sit far left, outside the plot and detached from their curves. The figure occupies only the right portion of the canvas, leaving large empty margins. Labels use non-italic plain fonts rather than math italics. Lines are thinner than KICE style. Q label is placed above-left of the intersection instead of below. The line's slope looks a bit steeper than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Both curve equation labels are garbled: the fractions 2/3 and 8/3 render as overlapping glyphs, and the labels are detached from the curves, floating far to the left outside the plot. Q is placed above the intersection instead of below it as in the original. The y label sits beside the arrow instead of at its tip. Variables are upright rather than italic. The figure has a large empty margin and is laid out in a square rather than the original tall aspect ratio. The upper curve's left part is cut off, so it starts lower than in the original. Line weights are thinner than KICE style. | j2: Both curve equation labels are garbled: the fractions overlap into unreadable glyphs ('y=(2/3)' collides with itself) and the 8/3 term is broken. Both equation labels sit far left, outside the plot and detached from their curves. The figure occupies only the right portion of the canvas, leaving large empty margins. Labels use non-italic plain fonts rather than math italics. Lines are thinner than KICE style. Q label is placed above-left of the intersection instead of below. The line's slope looks a bit steeper than in the original."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p1-q4-f36.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 166,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "tick labels '1' and '2' on the x-axis are struck through by the dashed vertical lines (in the original they sit offset to the left); axis labels and y=f(x) are upright, not italic; minus signs are rendered as short hyphens; the y-axis label is placed left of the axis instead of at the arrow tip",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Tick labels '1' and '2' on the x-axis sit directly on the dashed vertical lines and the graph segment, so they collide. Labels use upright x, y and f(x) instead of italic math font. Negative signs are hyphens instead of proper minus signs. The axis and line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: tick labels '1' and '2' on the x-axis are struck through by the dashed vertical lines (in the original they sit offset to the left); axis labels and y=f(x) are upright, not italic; minus signs are rendered as short hyphens; the y-axis label is placed left of the axis instead of at the arrow tip | j2: Tick labels '1' and '2' on the x-axis sit directly on the dashed vertical lines and the graph segment, so they collide. Labels use upright x, y and f(x) instead of italic math font. Negative signs are hyphens instead of proper minus signs. The axis and line weights are thinner than in the original."
+}

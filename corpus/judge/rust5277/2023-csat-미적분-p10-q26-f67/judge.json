@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p10-q26-f67.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 60,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is not drawn as a continuous shaded body; only three isolated cross-section panels appear instead of the solid bounded by the curved top. The top curved edge and the vertical edges are missing, and so is the dashed hidden edge. The cross-sections are not square-like slabs matching the original, and the proportions are off. The label x=π/3 is garbled into overlapping 'x=' text with collided characters. The curve label shows raw LaTeX 'y=√\\sec^2 x+tan x)'. Labels use upright serif text instead of italic math. There is an extra thick line segment on the x=π/3 line.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is not drawn: there is no top curved surface and no shaded body. Only three separate thin panels appear in place of the solid with its cross-section. The cross-section square is missing, along with its darker shading. The hidden dashed edge at the left is missing. The curve does not start at the left face as in the original. An extra thick line is drawn along x=π/3. The x=π/3 label is garbled: the π and 3 overlap and the fraction is not rendered. The curve label shows raw LaTeX (\\sec^2) with a stray parenthesis. The y label overlaps the axis and the panel. Proportions and the viewing angle differ.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is not drawn as a continuous shaded body; only three isolated cross-section panels appear instead of the solid bounded by the curved top. The top curved edge and the vertical edges are missing, and so is the dashed hidden edge. The cross-sections are not square-like slabs matching the original, and the proportions are off. The label x=π/3 is garbled into overlapping 'x=' text with collided characters. The curve label shows raw LaTeX 'y=√\\sec^2 x+tan x)'. Labels use upright serif text instead of italic math. There is an extra thick line segment on the x=π/3 line. | j2: The solid is not drawn: there is no top curved surface and no shaded body. Only three separate thin panels appear in place of the solid with its cross-section. The cross-section square is missing, along with its darker shading. The hidden dashed edge at the left is missing. The curve does not start at the left face as in the original. An extra thick line is drawn along x=π/3. The x=π/3 label is garbled: the π and 3 overlap and the fraction is not rendered. The curve label shows raw LaTeX (\\sec^2) with a stray parenthesis. The y label overlaps the axis and the panel. Proportions and the viewing angle differ."
+}

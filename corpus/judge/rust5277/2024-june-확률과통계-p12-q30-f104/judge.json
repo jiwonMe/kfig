@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs: the original scatters the balls loosely, while the redraw places them in a grid. Ball counts and colours match: white balls 1, 2, 3, 4 and dark balls 4, 5, 6, 7. The bag shape differs, with a narrower neck, a more bell-like body and a thinner rope. The original rope hangs along the bag's left side, but the redraw's rope sticks out diagonally. The neck detail is simplified.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball contents match: white 1, 2, 3, 4 and dark 4, 5, 6, 7. The balls are placed in a regular grid instead of the original's scattered arrangement. The bag has a narrower neck and a different, flatter shape. The cord is drawn as thin lines rather than a twisted rope. The rope tie wraps differently at the neck. The neck ruffle is a different style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs: the original scatters the balls loosely, while the redraw places them in a grid. Ball counts and colours match: white balls 1, 2, 3, 4 and dark balls 4, 5, 6, 7. The bag shape differs, with a narrower neck, a more bell-like body and a thinner rope. The original rope hangs along the bag's left side, but the redraw's rope sticks out diagonally. The neck detail is simplified. | j2: Ball contents match: white 1, 2, 3, 4 and dark 4, 5, 6, 7. The balls are placed in a regular grid instead of the original's scattered arrangement. The bag has a narrower neck and a different, flatter shape. The cord is drawn as thin lines rather than a twisted rope. The rope tie wraps differently at the neck. The neck ruffle is a different style."
+}

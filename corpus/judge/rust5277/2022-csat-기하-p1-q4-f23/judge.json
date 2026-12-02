@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p1-q4-f23.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 112,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' collides with tick label '3'; tick labels 1, 2, 3 sit on or over the y-axis line instead of to its left; labels use upright non-italic font instead of italic math (x, y, f); '-1' uses a hyphen instead of a minus sign; the dashed line at y=1 runs from the y-axis instead of from x=1 (it matches the original but looks slightly off); the right ray is shorter than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The y-axis label 'y' collides with the tick label '3'. The tick labels 1, 2 and 3 sit on or overlap the y-axis line instead of being placed clearly to its left. The labels are upright serif text rather than math italic: x, y, and y=f(x) should be italic. '-1' uses a hyphen instead of a minus sign. The 'x' label is placed slightly differently. The y-axis does not extend as far above 3 as in the original. The right horizontal ray is shorter than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: y-axis label 'y' collides with tick label '3'; tick labels 1, 2, 3 sit on or over the y-axis line instead of to its left; labels use upright non-italic font instead of italic math (x, y, f); '-1' uses a hyphen instead of a minus sign; the dashed line at y=1 runs from the y-axis instead of from x=1 (it matches the original but looks slightly off); the right ray is shorter than in the original | j2: The y-axis label 'y' collides with the tick label '3'. The tick labels 1, 2 and 3 sit on or overlap the y-axis line instead of being placed clearly to its left. The labels are upright serif text rather than math italic: x, y, and y=f(x) should be italic. '-1' uses a hyphen instead of a minus sign. The 'x' label is placed slightly differently. The y-axis does not extend as far above 3 as in the original. The right horizontal ray is shorter than in the original."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-미적분-p10-q26-f128",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-미적분-p10-q26-f128.png",
+ "residual": -0.0,
+ "solve_ms": 8304,
+ "render_ms": 215,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label rendered as raw text 'y=e^x^2-1' with a caret instead of a proper superscript; curve and B are positioned differently: B is the left label and the curve label sits above the plot rather than beside the curve; the 'y=5t' and 'y=t' labels sit above the lines instead of below them as in the original; labels use upright sans/serif rather than KICE italic math (x, y, t); horizontal lines are shorter and do not extend past the y-axis as far; axis line weights are thinner; overall proportions are slightly narrower",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label is rendered as raw text 'y=e^x^2-1' instead of a proper superscript exponent e^{x^2}; labels use upright sans-style text rather than italic math (x, y, t); B label placed left of point rather than right; y=5t and y=t labels sit above the lines rather than below as in the original; horizontal lines and axes are shorter and lack the original's extent; line weights thinner than KICE",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label rendered as raw text 'y=e^x^2-1' with a caret instead of a proper superscript; curve and B are positioned differently: B is the left label and the curve label sits above the plot rather than beside the curve; the 'y=5t' and 'y=t' labels sit above the lines instead of below them as in the original; labels use upright sans/serif rather than KICE italic math (x, y, t); horizontal lines are shorter and do not extend past the y-axis as far; axis line weights are thinner; overall proportions are slightly narrower | j2: Curve label is rendered as raw text 'y=e^x^2-1' instead of a proper superscript exponent e^{x^2}; labels use upright sans-style text rather than italic math (x, y, t); B label placed left of point rather than right; y=5t and y=t labels sit above the lines rather than below as in the original; horizontal lines and axes are shorter and lack the original's extent; line weights thinner than KICE"
+}

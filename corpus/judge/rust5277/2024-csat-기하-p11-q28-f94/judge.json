@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-기하-p11-q28-f94.png",
+ "residual": 1.8167078229187396e-07,
+ "solve_ms": 154,
+ "render_ms": 201,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "The central figure is much smaller relative to the planes, so the ellipses and points are cramped. The hidden part of C1 below β is drawn as an angular dashed polyline with a corner rather than a smooth ellipse arc. The plane α lower edge and dashed hidden edges differ in shape. Labels are crowded: B sits on the dashed PH line near P, F' is placed left of its point, and C2 sits inside the β/α region away from the dashed ellipse. Labels use an upright non-KICE font (C₁ and C₂ are not italic). The planes are not clipped like the original, with an extra dashed segment running to the bottom corner.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Plane α's hidden lower portion is drawn as a dashed polygon edge rather than matching the original's partially dashed plane edges. The C2 label sits far from its ellipse, inside the upper region. Labels are crowded: B overlaps the dashed PH segment and the C1 curve, F' crowds B, and C1 and P sit near each other. The ellipses are much smaller relative to the planes, so the central configuration is compressed. The fonts are upright rather than the KICE italic style for C1, C2, α, β and θ. The dashed lower C1 half crosses differently, and the intersection line of the planes is not clearly drawn in the same position.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The central figure is much smaller relative to the planes, so the ellipses and points are cramped. The hidden part of C1 below β is drawn as an angular dashed polyline with a corner rather than a smooth ellipse arc. The plane α lower edge and dashed hidden edges differ in shape. Labels are crowded: B sits on the dashed PH line near P, F' is placed left of its point, and C2 sits inside the β/α region away from the dashed ellipse. Labels use an upright non-KICE font (C₁ and C₂ are not italic). The planes are not clipped like the original, with an extra dashed segment running to the bottom corner. | j2: Plane α's hidden lower portion is drawn as a dashed polygon edge rather than matching the original's partially dashed plane edges. The C2 label sits far from its ellipse, inside the upper region. Labels are crowded: B overlaps the dashed PH segment and the C1 curve, F' crowds B, and C1 and P sit near each other. The ellipses are much smaller relative to the planes, so the central configuration is compressed. The fonts are upright rather than the KICE italic style for C1, C2, α, β and θ. The dashed lower C1 half crosses differently, and the intersection line of the planes is not clearly drawn in the same position."
+}

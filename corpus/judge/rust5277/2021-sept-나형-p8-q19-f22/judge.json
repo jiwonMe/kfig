@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p8-q19-f22.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag shape differs: the neck is narrow and pinched, and the ruffled top is flatter. The rope tie sits at the neck as a small cluster rather than loops around a wider neck. The cards are slightly larger, with a single border instead of the original's double-bordered style. The overall sack still conveys the same content: six numbered cards (1–6) in a 2×3 grid inside a drawstring bag.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag shape differs: narrow neck pinched to a point, and the body is wider and flatter at the bottom. The rope is drawn as a thin flat band rather than a twisted cord. The cards lack the double-border inner frame of the original. The same 6 numbered cards appear in the same 2x3 arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag shape differs: the neck is narrow and pinched, and the ruffled top is flatter. The rope tie sits at the neck as a small cluster rather than loops around a wider neck. The cards are slightly larger, with a single border instead of the original's double-bordered style. The overall sack still conveys the same content: six numbered cards (1–6) in a 2×3 grid inside a drawstring bag. | j2: Bag shape differs: narrow neck pinched to a point, and the body is wider and flatter at the bottom. The rope is drawn as a thin flat band rather than a twisted cord. The cards lack the double-border inner frame of the original. The same 6 numbered cards appear in the same 2x3 arrangement."
+}

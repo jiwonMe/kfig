@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Same six chairs in a circle with 3, 6, 2, 1 labelled and two front chairs unlabelled, but the chairs are crudely drawn: legs and frames look disjointed and do not read as coherent folding chairs, and the front chairs have odd leg geometry. Labels 2 and 1 are upright rather than rotated with the chair backs. The floor shading is a large ellipse that is more prominent than in the original. The chair proportions and orientations differ somewhat, and the overall illustration quality is noticeably lower than the KICE original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are crude and distorted: legs splay oddly, and the front two chairs look broken, with the backrests floating and misaligned. The front chairs' leg geometry is inconsistent. Number orientation differs: the original's '2' and '1' are rotated along the tilted backs, while the redraw shows them upright. The shaded floor ellipse is larger and more prominent than in the original. Overall drawing quality is noticeably below KICE illustration style, though six chairs in a circle with numbers 3, 6, 2, 1 in the correct positions are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Same six chairs in a circle with 3, 6, 2, 1 labelled and two front chairs unlabelled, but the chairs are crudely drawn: legs and frames look disjointed and do not read as coherent folding chairs, and the front chairs have odd leg geometry. Labels 2 and 1 are upright rather than rotated with the chair backs. The floor shading is a large ellipse that is more prominent than in the original. The chair proportions and orientations differ somewhat, and the overall illustration quality is noticeably lower than the KICE original. | j2: Chairs are crude and distorted: legs splay oddly, and the front two chairs look broken, with the backrests floating and misaligned. The front chairs' leg geometry is inconsistent. Number orientation differs: the original's '2' and '1' are rotated along the tilted backs, while the redraw shows them upright. The shaded floor ellipse is larger and more prominent than in the original. Overall drawing quality is noticeably below KICE illustration style, though six chairs in a circle with numbers 3, 6, 2, 1 in the correct positions are conveyed."
+}

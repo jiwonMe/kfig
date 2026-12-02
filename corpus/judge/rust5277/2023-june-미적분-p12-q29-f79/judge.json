@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-미적분-p12-q29-f79.png",
+ "residual": 0.0009725893084756576,
+ "solve_ms": 62,
+ "render_ms": 10,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The figure is degenerate. P is placed at B, so H falls onto O and Q, R and S collapse onto the same point on OB. Segments HP, OP, PS and AR are missing, and the shaded triangle g(θ) is missing. The shaded region is a large wrong triangle instead of the small triangle AHQ. The angle marks render as literal '\\bullet' text and overlap. Labels overlap each other (H/O, Q/S). The f(θ) and g(θ) labels are placed outside the regions they name. The original layout and proportions are completely lost.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "P is placed at B, so the configuration has collapsed. H coincides with O, and Q, R and S coincide on OB. Segments HP, OP, PS and RS are missing, and the g(θ) shaded triangle is absent. The f(θ) shading covers the wrong region. Labels overlap (H/O, Q/S, P/B). The raw '\\bullet' text is rendered instead of dots. The f(θ) and g(θ) labels are misplaced. The θ angle is at the wrong location.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The figure is degenerate. P is placed at B, so H falls onto O and Q, R and S collapse onto the same point on OB. Segments HP, OP, PS and AR are missing, and the shaded triangle g(θ) is missing. The shaded region is a large wrong triangle instead of the small triangle AHQ. The angle marks render as literal '\\bullet' text and overlap. Labels overlap each other (H/O, Q/S). The f(θ) and g(θ) labels are placed outside the regions they name. The original layout and proportions are completely lost. | j2: P is placed at B, so the configuration has collapsed. H coincides with O, and Q, R and S coincide on OB. Segments HP, OP, PS and RS are missing, and the g(θ) shaded triangle is absent. The f(θ) shading covers the wrong region. Labels overlap (H/O, Q/S, P/B). The raw '\\bullet' text is rendered instead of dots. The f(θ) and g(θ) labels are misplaced. The θ angle is at the wrong location."
+}

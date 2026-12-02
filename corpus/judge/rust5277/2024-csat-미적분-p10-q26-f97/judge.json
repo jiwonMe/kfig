@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-미적분-p10-q26-f97.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 91,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "The solid is missing. The original shows a continuous shaded solid with curved top edges, a dashed hidden edge, and a darker cross-section. The redraw has only three separate shaded parallelogram slices. Those slices do not form the curved-top solid, and their heights and placement are wrong. Fraction labels x=3/4π and x=5/4π are garbled into overlapping text and placed in the wrong spots: mid-figure instead of below the lines. The curve label reads 'y=√1-2xcos x)', which has malformed parentheses and no radical bar. Proportions differ from the original. The y-axis and the lines are shorter or shifted.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "The solid is missing. Only three separate thin parallelogram slices are drawn, with no curved top surfaces, no connected shaded body and no dashed vertical edge. The slices are not shaped like the original cross-sections. The labels are garbled: fractions render as overlapping 'x4=π' text instead of x=3/4π and x=5/4π. These labels are placed mid-figure rather than at the line ends. The equation label is wrong: it reads 'y=√1-2xcos x)', which has a missing parenthesis and no radical overbar. The line ends are not thickened as in the original. Proportions are off.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is missing. The original shows a continuous shaded solid with curved top edges, a dashed hidden edge, and a darker cross-section. The redraw has only three separate shaded parallelogram slices. Those slices do not form the curved-top solid, and their heights and placement are wrong. Fraction labels x=3/4π and x=5/4π are garbled into overlapping text and placed in the wrong spots: mid-figure instead of below the lines. The curve label reads 'y=√1-2xcos x)', which has malformed parentheses and no radical bar. Proportions differ from the original. The y-axis and the lines are shorter or shifted. | j2: The solid is missing. Only three separate thin parallelogram slices are drawn, with no curved top surfaces, no connected shaded body and no dashed vertical edge. The slices are not shaped like the original cross-sections. The labels are garbled: fractions render as overlapping 'x4=π' text instead of x=3/4π and x=5/4π. These labels are placed mid-figure rather than at the line ends. The equation label is wrong: it reads 'y=√1-2xcos x)', which has a missing parenthesis and no radical overbar. The line ends are not thickened as in the original. Proportions are off."
+}

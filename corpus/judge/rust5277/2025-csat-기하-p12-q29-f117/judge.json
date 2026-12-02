@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p12-q29-f117",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p12-q29-f117.png",
+ "residual": 4.611102534754828e-16,
+ "solve_ms": 324,
+ "render_ms": 632,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "The equation label x²−y²/35=1 is garbled: the fraction overlaps itself and is unreadable. It is also placed at the top center instead of the upper left. Axis labels and point labels are upright serif rather than italic math. The O label sits close to the curve. The fonts and line weights are thinner and differ from KICE style. The overall layout is slightly more compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Equation label x²−y²/35=1 is garbled: the fraction collapses into overlapping text, and it sits above the y-axis instead of at the upper left. Labels use upright serif/non-italic font (x, y not italic). F' prime is a plain apostrophe. The hyperbola branches are slightly narrower and the vertical extent differs a bit. Q sits relatively lower than in the original. The y label is placed beside the axis rather than at its top.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The equation label x²−y²/35=1 is garbled: the fraction overlaps itself and is unreadable. It is also placed at the top center instead of the upper left. Axis labels and point labels are upright serif rather than italic math. The O label sits close to the curve. The fonts and line weights are thinner and differ from KICE style. The overall layout is slightly more compressed. | j2: Equation label x²−y²/35=1 is garbled: the fraction collapses into overlapping text, and it sits above the y-axis instead of at the upper left. Labels use upright serif/non-italic font (x, y not italic). F' prime is a plain apostrophe. The hyperbola branches are slightly narrower and the vertical extent differs a bit. Q sits relatively lower than in the original. The y label is placed beside the axis rather than at its top."
+}

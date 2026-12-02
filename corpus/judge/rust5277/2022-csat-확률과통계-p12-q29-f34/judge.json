@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-확률과통계-p12-q29-f34",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-확률과통계-p12-q29-f34.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 26,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and to the y-axis; the 1/4 fraction is tiny and collides with the y-axis label; non-italic sans-serif labels (y, x, y=f(x)) instead of KICE math italic; vertical scale compressed, so the plateau sits low relative to the original proportions",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines are missing: the horizontal one at y=1/4 and the vertical ones at x=3 and x=5. The 1/4 fraction label is tiny and collides with the y-axis label. The 'y' label overlaps the fraction. Labels use an upright sans/serif font instead of math italic. The vertical proportion is compressed (the plateau sits close to the top of the axis).",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and to the y-axis; the 1/4 fraction is tiny and collides with the y-axis label; non-italic sans-serif labels (y, x, y=f(x)) instead of KICE math italic; vertical scale compressed, so the plateau sits low relative to the original proportions | j2: Dashed guide lines are missing: the horizontal one at y=1/4 and the vertical ones at x=3 and x=5. The 1/4 fraction label is tiny and collides with the y-axis label. The 'y' label overlaps the fraction. Labels use an upright sans/serif font instead of math italic. The vertical proportion is compressed (the plateau sits close to the top of the axis)."
+}

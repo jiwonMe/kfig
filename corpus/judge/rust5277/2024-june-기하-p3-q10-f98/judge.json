@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p3-q10-f98.png",
+ "residual": 1.3322676295501878e-15,
+ "solve_ms": 24,
+ "render_ms": 52,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Region labels A and B are missing. The right branch of the curve is truncated well below the height of the local maximum, whereas in the original it rises above it. The Q label sits above the x-axis instead of below. Axis labels x, y and the curve label y=f(x) are set in upright font rather than italic. Proportions differ: the figure is narrower and the local minimum is relatively deeper.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Region labels A and B are missing. The labels x, y and y=f(x) are upright roman instead of italic. Q is placed above the axis rather than below it as in the original. The right branch is much shorter (it ends well below the local maximum height), while the original rises above the peak. The proportions are compressed horizontally.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Region labels A and B are missing. The right branch of the curve is truncated well below the height of the local maximum, whereas in the original it rises above it. The Q label sits above the x-axis instead of below. Axis labels x, y and the curve label y=f(x) are set in upright font rather than italic. Proportions differ: the figure is narrower and the local minimum is relatively deeper. | j2: Region labels A and B are missing. The labels x, y and y=f(x) are upright roman instead of italic. Q is placed above the axis rather than below it as in the original. The right branch is much shorter (it ends well below the local maximum height), while the original rises above the peak. The proportions are compressed horizontally."
+}

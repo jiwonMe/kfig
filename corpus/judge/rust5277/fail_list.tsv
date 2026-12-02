@@ -1,0 +1,109 @@
+fid	score	cause	problem
+2023-june-미적분-p12-q29-f79	1.0	judged_below_7	The figure is degenerate.
+2022-csat-기하-p11-q27-f29	1.0	judged_below_7	Image 2 does not show a cube.
+2024-sept-기하-p10-q26-f107	1.0	judged_below_7	Image 2 does not depict the rectangular prism (cuboid) ABCD-EFGH at all; the vertices are scrambled into an unrecognisable polyhedron.
+2026-sept-기하-p10-q26-f154	1.0	judged_below_7	Completely wrong shape: the original is a flat rectangular box (cuboid) with a bold space diagonal FH, but the re-drawing is a distorted polyhedron with many extra diagonal edge...
+2021-june-가형-p11-q28-f13	2.0	judged_below_7	The figure is flipped vertically: A and D sit below BC instead of above it.
+2025-csat-기하-p11-q27-f115	2.0	judged_below_7	The tetrahedron is drawn completely wrong.
+2023-csat-미적분-p10-q26-f67	2.0	judged_below_7	The solid is not drawn as a continuous shaded body; only three isolated cross-section panels appear instead of the solid bounded by the curved top.
+2023-sept-미적분-p10-q26-f89	2.0	judged_below_7	Solid is not drawn: the original shows a closed solid with square cross-sections, top edges, a curved top and a dashed hidden edge, but the redraw has only three separate flat p...
+2024-csat-미적분-p10-q26-f97	2.0	judged_below_7	The solid is missing.
+2025-csat-미적분-p10-q26-f121	2.0	judged_below_7	The solid is missing: there is no curved top surface or shaded region over the x=1 to x=e base.
+2025-csat-확률과통계-p12-q30-f120	2.0	judged_below_7	All Korean text is missing: the 앞면/뒷면 labels under the coins and the 1번째~5번째 자리 position labels are absent.
+2026-csat-미적분-p10-q26-f142	2.0	judged_below_7	The solid is missing.
+2025-sept-미적분-p10-q26-f134	2.5	judged_below_7	The x = √(π/6) and x = √(π/2) labels are garbled and placed in the wrong spots: they are not under the lines but overlap the curve and the equation.
+2026-june-미적분-p11-q27-f150	3.0	judged_below_7	The semicircle is drawn as a narrow arch rather than a wide flat semicircle.
+2022-csat-기하-p3-q9-f25	3.0	judged_below_7	Both curve equation labels are garbled: the fractions 2/3 and 8/3 render as overlapping glyphs, and the labels are detached from the curves, floating far to the left outside the...
+2021-sept-가형-p11-q28-f20	3.0	judged_below_7	The label g(θ) is missing from the shaded sector region.
+2022-june-기하-p4-q12-f37	3.0	judged_below_7	Figure is rotated/reflected: BC is no longer the horizontal base and B is at the top instead of bottom-left.
+2022-june-기하-p11-q28-f40	3.0	judged_below_7	Ellipse is drawn as a jagged, irregular polygon instead of a smooth ellipse; the ellipse is asymmetric and wobbly; the left vertex point does not lie exactly on the polygon; the...
+2025-sept-기하-p11-q27-f130	3.0	judged_below_7	Vertex labels are cyclically shifted.
+2021-csat-가형-p6-q16-f3	3.0	judged_below_7	All dashed guide lines are missing: the horizontals from P_n and P_{n+1} to the y-axis, the verticals from P_n and P_{n+1} down to the x-axis, and the segment P_nQ_n.
+2022-sept-미적분-p10-q26-f55	3.0	judged_below_7	The equation label y=√((3x+1)/x²) is garbled into overlapping fragments ('³x+1', '√)'), so it cannot be read.
+2025-june-확률과통계-p11-q28-f127	3.0	judged_below_7	Missing the '앞면' and '뒷면' captions under the coins, which is essential information.
+2023-sept-기하-p5-q13-f81	3.5	judged_below_7	The 3/4π angle label is misplaced: it sits below segment OB, far from the angle, and renders as a garbled tiny fraction with a wrong π glyph.
+2022-csat-기하-p10-q26-f28	4.0	judged_below_7	Equation label x²/64+y²/16=1 is collapsed into an illegible overlapping glyph mess.
+2023-csat-미적분-p11-q27-f68	4.0	judged_below_7	Shading is wrong: the entire quarter-disk is filled gray instead of only triangles P1Q1A1 and P2Q2A2, so the shaded region the problem relies on is no longer conveyed.
+2023-sept-미적분-p11-q28-f91	4.0	judged_below_7	Shading is wrong: the entire quarter disk is shaded instead of only triangles CDP and DAE, so f(θ) and g(θ) regions are not distinguished.
+2026-june-기하-p5-q13-f143	4.0	judged_below_7	Labels B and C are missing.
+2026-june-기하-p5-q14-f144	4.0	judged_below_7	Triangle is rotated/tilted: BC is a slanted line rather than horizontal as in the original.
+2021-june-가형-p6-q16-f9	4.0	judged_below_7	Curve labels are garbled: the fraction exponents in y=e^{x/2+3t} and y=e^{x/2} render as overlapping, unreadable text.
+2025-june-기하-p5-q13-f124	4.0	judged_below_7	Curve label 'y=1/4x^3+1/2x' is garbled: the fractions overlap into an unreadable glyph cluster.
+2025-csat-기하-p12-q29-f117	4.0	judged_below_7	The equation label x²−y²/35=1 is garbled: the fraction overlaps itself and is unreadable.
+2022-csat-확률과통계-p12-q29-f34	4.0	judged_below_7	missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and to the y-axis; the 1/4 fraction is tiny and collides with the y-axis label; non-italic sans-serif labels (y...
+2022-june-미적분-p10-q26-f44	4.0	judged_below_7	Shading is wrong: the whole sector is shaded, including the O2-O1-B1 and O3-O2-B2 parts that the original leaves white; only the B-O-A sectors should be shaded.
+2023-csat-확률과통계-p12-q29-f66	4.0	judged_below_7	All six position labels ('1번째 자리' through '6번째 자리') are missing below the arrows.
+2024-sept-확률과통계-p12-q29-f111	4.0	judged_below_7	Missing the '앞면' and '뒷면' labels under the cards.
+2026-csat-기하-p2-q7-f135	4.0	judged_below_7	Label y=-1/5x^2+3 is garbled: the fraction collapses into overlapping '-1' and '5' characters and is unreadable.
+2024-sept-기하-p11-q28-f108	4.5	judged_below_7	In the original, the interior arcs of both spheres (S inside T and T inside S) are dashed, and only the outer union silhouette is solid.
+2026-csat-기하-p11-q28-f138	4.5	judged_below_7	Tetrahedron proportions and orientation differ noticeably: D sits low on the right and C sits lower-left instead of bottom-centre-right, so the overall shape is distorted.
+2024-june-기하-p4-q11-f99	4.5	judged_below_7	Line through O is much too shallow, so its second intersection P with the parabola sits almost on top of O instead of being clearly separated; Q is too close to the x-axis, dist...
+2025-csat-기하-p11-q28-f116	5.0	judged_below_7	Label O is placed near the bottom of the dashed ellipse instead of at the top right near the circle's tangent point.
+2024-csat-기하-p11-q28-f94	5.0	judged_below_7	The central figure is much smaller relative to the planes, so the ellipses and points are cramped.
+2026-sept-기하-p12-q29-f156	5.0	judged_below_7	C1 label placed at bottom-left instead of upper-left; C2 label placed below x-axis next to Q instead of upper-right of C2; F label on right side of y-axis instead of left; P lab...
+2022-sept-기하-p4-q12-f47	5.0	judged_below_7	π/3 label is rendered tiny and garbled (fraction bar strikes through the π, so it is barely readable) and sits away from the angle arc; line weights are thinner than in the orig...
+2022-sept-기하-p3-q10-f46	5.0	judged_below_7	Curve label 'y=asin bπ x' is placed below the x-axis next to the 'x' label, nearly colliding with it and detached from the curve; in the original it sits to the right of the des...
+2021-csat-가형-p3-q10-f1	5.0	judged_below_7	The π/3 angle label is tiny and garbled.
+2024-csat-기하-p5-q13-f93	5.0	judged_below_7	The π/3 angle label is rendered tiny and illegible, with the fraction bar and glyphs garbled; it is also placed lower and away from the angle arc.
+2025-csat-기하-p5-q13-f113	5.0	judged_below_7	Dashed guide lines from P to the y-axis and from P down to x=3 are missing.
+2024-june-기하-p3-q10-f98	5.0	judged_below_7	Region labels A and B are missing.
+2023-csat-확률과통계-p11-q28-f65	5.0	judged_below_7	The dashed guide lines from the peak (b, c) to the axes are missing: no horizontal dashed line to c and no vertical dashed line to b.
+2023-csat-기하-p3-q10-f58	5.0	judged_below_7	Horizontally compressed proportions: x=2 sits too close to the y-axis and the parabola is narrow.
+2021-sept-나형-p2-q6-f21	5.0	judged_below_7	Missing dashed guide lines from (-2,1) to the x-axis, from (1,1) to both axes, and from (1,-1) to the y-axis; labels are upright rather than italic math (x, y, f(x)) and use hyp...
+2024-csat-확률과통계-p10-q25-f95	5.0	judged_below_7	Cards are much smaller and tightly packed in a regular zigzag instead of being spread across the width in the original's scattered arrangement.
+2026-sept-기하-p1-q4-f151	5.0	judged_below_7	All dashed guide lines are missing (horizontal from (-2,3) to (2,3), horizontal at y=2 from axis to x=1, verticals at x=-2, 1, 2).
+2025-sept-기하-p12-q29-f132	5.5	judged_below_7	The y-axis barely extends above H, so H sits almost at the top of the axis, and the vertical proportion is compressed.
+2021-sept-가형-p6-q16-f19	5.5	judged_below_7	Curve label is malformed: it reads 'y=√3x)' with a stray closing parenthesis and no vinculum over 3x.
+2022-sept-기하-p11-q27-f50	6.0	judged_below_7	BC slopes noticeably upward to the right (C sits well above B), whereas in the original BC is nearly horizontal; overall tetrahedron proportions are distorted (wider base, D pla...
+2026-csat-기하-p12-q29-f139	6.0	judged_below_7	F label sits above the x-axis instead of below it beside B; the ellipse is slightly less elongated; labels use an upright non-italic font ('x=-p', 'x', 'y') instead of math ital...
+2023-sept-기하-p8-q21-f82	6.0	judged_below_7	Q label sits on the left of the intersection instead of the right, and Q is placed lower and farther left relative to C.
+2023-june-미적분-p10-q26-f78	6.0	judged_below_7	R1 and R2 row labels missing; vertical ellipsis (⋮) continuation marks missing; C1/C2 labels placed below the intersection instead of above-left as in the original; C1 label sit...
+2022-sept-기하-p10-q26-f49	6.0	judged_below_7	The curve label y²=4px is placed inside the figure next to the middle of the curve instead of at the upper right end of the curve.
+2025-june-기하-p4-q12-f123	6.0	judged_below_7	O label is placed below-right of the origin instead of above-left; A label sits above the line instead of below-right; the y=2^x label floats above the plot, away from the curve...
+2022-csat-기하-p6-q15-f27	6.0	judged_below_7	C1 and C2 labels sit at the side/upper right of the circles instead of below them, and C1 sits inside C2, which is ambiguous; θ3 label is to the right of O2 rather than below-le...
+2021-csat-가형-p3-q9-f0	6.0	judged_below_7	The up/down arrangement of the cards differs from the original.
+2021-june-가형-p11-q27-f12	6.0	judged_below_7	Ball set matches (white 1,2,3,4; black 3,4,5,6), but the arrangement is a different, more regular grid.
+2021-june-가형-p12-q30-f14	6.0	judged_below_7	y-axis label 'y' collides with tick label '3' near the top of the axis; labels are in upright non-italic font and use a hyphen instead of a minus sign in '-1'; the figure is sma...
+2021-june-가형-p7-q17-f10	6.0	judged_below_7	Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts odd cards high and even cards low.
+2022-csat-기하-p1-q4-f23	6.0	judged_below_7	y-axis label 'y' collides with tick label '3'; tick labels 1, 2, 3 sit on or over the y-axis line instead of to its left; labels use upright non-italic font instead of italic ma...
+2022-june-확률과통계-p12-q29-f42	6.0	judged_below_7	Same six chairs in a circle with 3, 6, 2, 1 labelled and two front chairs unlabelled, but the chairs are crudely drawn: legs and frames look disjointed and do not read as cohere...
+2023-june-기하-p5-q13-f72	6.0	judged_below_7	The curves extend above the top of the y-axis arrow.
+2025-june-기하-p1-q4-f122	6.0	judged_below_7	'y' axis label collides with the '3' label near the top of the y-axis; labels use upright non-italic font (x, y, y=f(x)) instead of italic math; '-1' rendered with a hyphen rath...
+2025-june-미적분-p10-q26-f128	6.0	judged_below_7	Curve label rendered as raw text 'y=e^x^2-1' with a caret instead of a proper superscript; curve and B are positioned differently: B is the left label and the curve label sits a...
+2025-sept-기하-p11-q28-f131	6.0	judged_below_7	No grey shading on the sphere, where the original shades it.
+2022-csat-기하-p4-q11-f26	6.5	judged_below_7	O label placed lower-right of origin instead of upper-left; B label on right side of point instead of left; axis labels and y=f(x) set in upright serif font rather than italic m...
+2021-csat-가형-p8-q19-f4	6.5	judged_below_7	Bag shape is wider and flatter with a wide flat bottom, unlike the original's rounded pear shape.
+2021-csat-나형-p12-q29-f7	6.5	judged_below_7	Bag is wider and flatter than the original, with a less rounded body.
+2023-june-기하-p1-q4-f70	6.5	judged_below_7	The vertical dashed line at x=1 runs straight through the tick label '1' (collision).
+2023-sept-기하-p12-q29-f86	6.5	judged_below_7	no gray shading on spheres (original shades both); axis labels x,y,z set upright rather than italic math font; O label placed right of the z-axis instead of left; large sphere r...
+2024-csat-확률과통계-p11-q28-f96	6.5	judged_below_7	Box A shows 9 black and 9 white balls; the original appears to show about 8 of each, and the white balls in the redraw are clipped by the front edge.
+2025-june-확률과통계-p11-q27-f126	6.5	judged_below_7	Chairs are simple folding chairs, not the armchair-style folding lawn chairs of the original (no armrests).
+2021-csat-가형-p5-q14-f2		solve_fail	solve_ok=false residual=1.8281140571058072
+2024-sept-기하-p7-q20-f106		solve_fail	solve_ok=false residual=1.6671965981039911
+2022-june-미적분-p11-q28-f45		solve_fail	solve_ok=false residual=1.4161664950306367
+2023-csat-기하-p4-q11-f59		solve_fail	solve_ok=false residual=1.291051435361862
+2021-june-가형-p8-q20-f11		solve_fail	solve_ok=false residual=1.0845880899809734
+2026-june-기하-p12-q29-f146		solve_fail	solve_ok=false residual=0.922611135295642
+2024-june-기하-p5-q13-f100		solve_fail	solve_ok=false residual=0.8002933674743448
+2026-sept-기하-p7-q20-f153		solve_fail	solve_ok=false residual=0.7838748794947727
+2023-sept-기하-p11-q27-f84		solve_fail	solve_ok=false residual=0.6202690125940171
+2022-sept-기하-p12-q29-f53		solve_fail	solve_ok=false residual=0.5190579692472922
+2022-csat-미적분-p12-q29-f35		solve_fail	solve_ok=false residual=0.48548426610157536
+2025-june-기하-p11-q27-f125		solve_fail	solve_ok=false residual=0.4107570540848594
+2022-sept-미적분-p11-q27-f56		solve_fail	solve_ok=false residual=0.4011119366155221
+2023-sept-미적분-p11-q27-f90		solve_fail	solve_ok=false residual=0.2993557672897164
+2023-csat-기하-p11-q27-f60		solve_fail	solve_ok=false residual=0.22648442620173612
+2023-csat-미적분-p11-q28-f69		solve_fail	solve_ok=false residual=0.20766965282463132
+2026-csat-기하-p11-q27-f137		solve_fail	solve_ok=false residual=0.20586007768896705
+2021-csat-가형-p10-q24-f5		solve_fail	solve_ok=false residual=0.1850006942308711
+2022-sept-기하-p8-q21-f48		solve_fail	solve_ok=false residual=0.050425791926903774
+2022-csat-기하-p11-q28-f30		solve_fail	solve_ok=false residual=0.023609603493399575
+2023-june-기하-p11-q27-f74		solve_fail	solve_ok=false residual=0.02222989084766349
+2022-june-기하-p11-q27-f39		render_fail	status render_ok=false error=TIMEOUT
+2022-june-기하-p12-q29-f41		render_fail	status render_ok=false error=TIMEOUT
+2022-sept-기하-p11-q28-f51		render_fail	status render_ok=false error=TIMEOUT
+2023-csat-기하-p11-q28-f61		render_fail	status render_ok=false error=TIMEOUT
+2023-june-기하-p10-q26-f73		render_fail	status render_ok=false error=TIMEOUT
+2023-june-기하-p12-q29-f75		render_fail	status render_ok=false error=TIMEOUT
+2023-sept-기하-p11-q28-f85		render_fail	status render_ok=false error=TIMEOUT
+2026-june-기하-p11-q28-f145		render_fail	status render_ok=false error=TIMEOUT

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p12-q30-f133.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "axis labels x, y are upright instead of italic; label font differs from KICE (DejaVu-style serif); slightly thinner line weights",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "axis labels x and y are upright rather than italic; lines are thinner than the original's KICE stroke weight; overall the figure is slightly smaller in scale",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: axis labels x, y are upright instead of italic; label font differs from KICE (DejaVu-style serif); slightly thinner line weights | j2: axis labels x and y are upright rather than italic; lines are thinner than the original's KICE stroke weight; overall the figure is slightly smaller in scale"
+}

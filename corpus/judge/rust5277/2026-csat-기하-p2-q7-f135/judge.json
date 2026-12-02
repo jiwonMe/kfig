@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p2-q7-f135.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 53,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label y=-1/5x^2+3 is garbled: the fraction collapses into overlapping '-1' and '5' characters and is unreadable. Labels use upright serif text instead of KICE italic math typesetting, and the superscripts are small. Overall the figure is smaller and more spread out than the original, but the curves, the x=2 line and the shading are correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label for the lower parabola, y=-(1/5)x^2+3, is broken: the fraction 1/5 collapses into overlapping glyphs and is unreadable. Labels are set in an upright serif font instead of math italic, giving a non-KICE look. The upper parabola is slightly wider relative to the original and stops short of the top. Proportions are slightly different overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label y=-1/5x^2+3 is garbled: the fraction collapses into overlapping '-1' and '5' characters and is unreadable. Labels use upright serif text instead of KICE italic math typesetting, and the superscripts are small. Overall the figure is smaller and more spread out than the original, but the curves, the x=2 line and the shading are correct. | j2: Label for the lower parabola, y=-(1/5)x^2+3, is broken: the fraction 1/5 collapses into overlapping glyphs and is unreadable. Labels are set in an upright serif font instead of math italic, giving a non-KICE look. The upper parabola is slightly wider relative to the original and stops short of the top. Proportions are slightly different overall."
+}

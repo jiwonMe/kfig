@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-미적분-p12-q30-f112.png",
+ "residual": 5.1189194013841595e-08,
+ "solve_ms": 117,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "theta label sits a bit far from its angle arc and is upright rather than italic; line weights are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "C sits closer to the circle's centre than in the original (about 0.2r vs 0.34r from the centre), so P and Q sit lower on the circle and the triangle proportions differ slightly; θ is upright rather than italic and placed somewhat far from its angle arc; lines are thinner than the original's",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: theta label sits a bit far from its angle arc and is upright rather than italic; line weights are thinner than in the original | j2: C sits closer to the circle's centre than in the original (about 0.2r vs 0.34r from the centre), so P and Q sit lower on the circle and the triangle proportions differ slightly; θ is upright rather than italic and placed somewhat far from its angle arc; lines are thinner than the original's"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p6-q16-f19.png",
+ "residual": 0.0,
+ "solve_ms": 4,
+ "render_ms": 95,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label is malformed: it reads 'y=√3x)' with a stray closing parenthesis and no vinculum over 3x. Labels are in an upright sans font rather than KICE italic math (x, y, subscripts n, n+1). The label P_{n+2} sits very close to the x-axis label x. The curve is drawn thin instead of bold. The figure is slightly smaller with more whitespace.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Curve label reads 'y=√3x)': the radical has no vinculum over 3x and there is a stray closing parenthesis, which makes it mathematically wrong/ambiguous. P_{n+2} label crowds the x-axis label. Labels are in a sans-serif upright font rather than KICE italic serif, and the subscripts are not proper subscripts. The curve stroke is thin rather than bold as in the original. Overall proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label is malformed: it reads 'y=√3x)' with a stray closing parenthesis and no vinculum over 3x. Labels are in an upright sans font rather than KICE italic math (x, y, subscripts n, n+1). The label P_{n+2} sits very close to the x-axis label x. The curve is drawn thin instead of bold. The figure is slightly smaller with more whitespace. | j2: Curve label reads 'y=√3x)': the radical has no vinculum over 3x and there is a stray closing parenthesis, which makes it mathematically wrong/ambiguous. P_{n+2} label crowds the x-axis label. Labels are in a sans-serif upright font rather than KICE italic serif, and the subscripts are not proper subscripts. The curve stroke is thin rather than bold as in the original. Overall proportions are slightly compressed."
+}

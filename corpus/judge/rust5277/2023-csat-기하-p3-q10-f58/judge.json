@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p3-q10-f58.png",
+ "residual": 7.533733544709305e-17,
+ "solve_ms": 1282,
+ "render_ms": 74,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Horizontally compressed proportions: x=2 sits too close to the y-axis and the parabola is narrow. The cubic meets the line x=2 near the top of the frame rather than with clear extension above it. Labels use an upright sans-serif font with no italics, so they lack the KICE math look. 'y=-x²+k' sits slightly off from its curve. Region B is a thin sliver and its label is near the boundary.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Figure is horizontally compressed, so the parabola and cubic are much narrower than the original. The cubic meets x=2 only at the very top of the line, so the line does not extend above the intersection as in the original, and region B runs to the top edge. The label y=-x²+k floats high and away from its curve. Label B sits left of the cubic near the parabola rather than inside the region next to the intersection. Labels use upright non-italic text instead of KICE italic math. The thin, slightly cramped look does not match the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Horizontally compressed proportions: x=2 sits too close to the y-axis and the parabola is narrow. The cubic meets the line x=2 near the top of the frame rather than with clear extension above it. Labels use an upright sans-serif font with no italics, so they lack the KICE math look. 'y=-x²+k' sits slightly off from its curve. Region B is a thin sliver and its label is near the boundary. | j2: Figure is horizontally compressed, so the parabola and cubic are much narrower than the original. The cubic meets x=2 only at the very top of the line, so the line does not extend above the intersection as in the original, and region B runs to the top edge. The label y=-x²+k floats high and away from its curve. Label B sits left of the cubic near the parabola rather than inside the region next to the intersection. Labels use upright non-italic text instead of KICE italic math. The thin, slightly cramped look does not match the KICE style."
+}

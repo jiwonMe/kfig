@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p12-q29-f132",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p12-q29-f132.png",
+ "residual": 1.0340912835418922e-15,
+ "solve_ms": 534,
+ "render_ms": 1341,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The y-axis barely extends above H, so H sits almost at the top of the axis, and the vertical proportion is compressed. Label C is placed at the bottom of the left branch instead of the top-left end. H is placed above and to the right of the point instead of to its left, and it crowds the y label and the axis arrow. The right-angle mark is drawn on the wrong side, below and right of H. The x and y labels are upright rather than italic, and F' uses a plain apostrophe. The axes are thin while the curves are thicker. The figure is flatter overall, with the angle of line HF changed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "y-axis barely extends above H, so the y label and arrow crowd against H; label C sits near the lower end of the left branch instead of its upper-left end; the right-angle mark at H is drawn below the horizontal segment instead of above; labels x, y and C are upright rather than italic and F' uses a plain apostrophe; the overall figure is slightly compressed",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The y-axis barely extends above H, so H sits almost at the top of the axis, and the vertical proportion is compressed. Label C is placed at the bottom of the left branch instead of the top-left end. H is placed above and to the right of the point instead of to its left, and it crowds the y label and the axis arrow. The right-angle mark is drawn on the wrong side, below and right of H. The x and y labels are upright rather than italic, and F' uses a plain apostrophe. The axes are thin while the curves are thicker. The figure is flatter overall, with the angle of line HF changed. | j2: y-axis barely extends above H, so the y label and arrow crowd against H; label C sits near the lower end of the left branch instead of its upper-left end; the right-angle mark at H is drawn below the horizontal segment instead of above; labels x, y and C are upright rather than italic and F' uses a plain apostrophe; the overall figure is slightly compressed"
+}

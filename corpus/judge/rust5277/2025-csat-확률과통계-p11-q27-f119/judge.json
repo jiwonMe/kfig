@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag neck is narrower and the ruffled top is flatter than in the original. The cards are plain rounded rectangles, lacking the original's corner dots and grey bottom band. The cards are placed closer together. The rope is a thin stylized band instead of a twisted rope. Otherwise the same bag, five cards (1, 3, 5, 7, 9) and 2-over-3 arrangement are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is simplified, with a narrower neck and a different ruffle/tie, and the rope is drawn as a thin band. The cards lack the metallic frame with corner rivets and the dark bottom band, and they sit closer together. The same items are still conveyed: a bag holding five cards numbered 1, 3, 5, 7, 9 in the same 2-over-3 arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag neck is narrower and the ruffled top is flatter than in the original. The cards are plain rounded rectangles, lacking the original's corner dots and grey bottom band. The cards are placed closer together. The rope is a thin stylized band instead of a twisted rope. Otherwise the same bag, five cards (1, 3, 5, 7, 9) and 2-over-3 arrangement are conveyed. | j2: Bag shape is simplified, with a narrower neck and a different ruffle/tie, and the rope is drawn as a thin band. The cards lack the metallic frame with corner rivets and the dark bottom band, and they sit closer together. The same items are still conveyed: a bag holding five cards numbered 1, 3, 5, 7, 9 in the same 2-over-3 arrangement."
+}

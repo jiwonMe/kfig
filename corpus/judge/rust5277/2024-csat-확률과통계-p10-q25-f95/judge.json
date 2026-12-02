@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Cards are much smaller and tightly packed in a regular zigzag instead of being spread across the width in the original's scattered arrangement. The vertical positions differ: in the original 1 is low, 2 high, 3 low, 4 high, 5 low, 6 mid, while the redraw has 1 high, 2 low, and so on (inverted pattern). Rotation angles differ from the original. The numerals are a smaller serif font rather than the large Computer Modern style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Arrangement differs: the original scatters the cards with 1 low, 2 high, 3 low, 4 high, 5 low, 6 high; the redraw uses a tight zigzag with the opposite pattern (1, 3, 5 high; 2, 4, 6 low). The cards are much smaller and closer together, and the tilt angles do not match the original. The numerals are smaller and in a different font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Cards are much smaller and tightly packed in a regular zigzag instead of being spread across the width in the original's scattered arrangement. The vertical positions differ: in the original 1 is low, 2 high, 3 low, 4 high, 5 low, 6 mid, while the redraw has 1 high, 2 low, and so on (inverted pattern). Rotation angles differ from the original. The numerals are a smaller serif font rather than the large Computer Modern style. | j2: Arrangement differs: the original scatters the cards with 1 low, 2 high, 3 low, 4 high, 5 low, 6 high; the redraw uses a tight zigzag with the opposite pattern (1, 3, 5 high; 2, 4, 6 low). The cards are much smaller and closer together, and the tilt angles do not match the original. The numerals are smaller and in a different font."
+}
