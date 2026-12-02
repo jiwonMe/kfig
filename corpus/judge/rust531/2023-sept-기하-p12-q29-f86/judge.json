@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p12-q29-f86.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "no gray/gradient shading on the spheres (original shades them); labels use an upright sans-serif font instead of italic math; the large sphere is smaller relative to the axes, and the small sphere sits slightly higher in its proportion; the small sphere's equator and the dashed bottom ellipse are slightly differently drawn; the O label sits further right of the origin; overall line weights are heavier than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "no gradient shading on the spheres (the original is shaded grey); the large sphere is noticeably smaller relative to the small sphere and the axes; the small sphere's equator ellipse looks slightly off; labels are upright sans-serif rather than italic math font; the O label sits right of the z-axis instead of below-left",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: no gray/gradient shading on the spheres (original shades them); labels use an upright sans-serif font instead of italic math; the large sphere is smaller relative to the axes, and the small sphere sits slightly higher in its proportion; the small sphere's equator and the dashed bottom ellipse are slightly differently drawn; the O label sits further right of the origin; overall line weights are heavier than in the original | j2: no gradient shading on the spheres (the original is shaded grey); the large sphere is noticeably smaller relative to the small sphere and the axes; the small sphere's equator ellipse looks slightly off; labels are upright sans-serif rather than italic math font; the O label sits right of the z-axis instead of below-left"
+}

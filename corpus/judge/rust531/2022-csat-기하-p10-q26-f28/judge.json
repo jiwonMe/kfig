@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p10-q26-f28",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p10-q26-f28.png",
+ "residual": 6.644708817445937e-06,
+ "solve_ms": 226,
+ "render_ms": 764,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Ellipse equation label x²/64+y²/16=1 is misplaced at the origin, where it overlaps the O label and renders as tiny garbled text; circle label C sits inside the ellipse near the center instead of at the lower-left outside the circle; F' is not attached to the focus point; labels use a non-italic sans-serif font instead of KICE serif/italic; circle proportions and B position differ slightly (circle relatively smaller); lines are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The ellipse equation label x²/64+y²/16=1 is rendered as a tiny garbled fraction sitting at the origin, where it overlaps the O label. The C label is placed inside the ellipse near the center instead of at the lower-left of the circle. Labels use a sans-serif font with non-italic x, y and C, not the KICE serif/italic style. The tangent line is less steep than in the original. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ellipse equation label x²/64+y²/16=1 is misplaced at the origin, where it overlaps the O label and renders as tiny garbled text; circle label C sits inside the ellipse near the center instead of at the lower-left outside the circle; F' is not attached to the focus point; labels use a non-italic sans-serif font instead of KICE serif/italic; circle proportions and B position differ slightly (circle relatively smaller); lines are thinner than in the original | j2: The ellipse equation label x²/64+y²/16=1 is rendered as a tiny garbled fraction sitting at the origin, where it overlaps the O label. The C label is placed inside the ellipse near the center instead of at the lower-left of the circle. Labels use a sans-serif font with non-italic x, y and C, not the KICE serif/italic style. The tangent line is less steep than in the original. Line weights are thinner than in the original."
+}

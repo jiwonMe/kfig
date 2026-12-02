@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p10-q26-f38",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p10-q26-f38.png",
+ "residual": 6.92732538013298e-11,
+ "solve_ms": 2,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sans-serif labels instead of the serif labels in the original; arrowheads are smaller and less prominent; hexagon edges are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "arrowheads are smaller and less prominent than the original's; labels use a sans-serif font instead of KICE's serif; hexagon edges are slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: sans-serif labels instead of the serif labels in the original; arrowheads are smaller and less prominent; hexagon edges are thinner than in the original | j2: arrowheads are smaller and less prominent than the original's; labels use a sans-serif font instead of KICE's serif; hexagon edges are slightly thinner"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f52",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p12-q29-f52.png",
+ "residual": 5.260641406047431e-06,
+ "solve_ms": 3,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of the KICE serif font; lines are slightly thinner than the original; the rectangle proportions are close (original width/height ≈ 1.0, redraw ≈ 1.0); P sits slightly lower on the arc but is acceptable",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of the KICE serif font; lines are slightly thinner than the original; extra whitespace margin around the figure",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels use a sans-serif font instead of the KICE serif font; lines are slightly thinner than the original; the rectangle proportions are close (original width/height ≈ 1.0, redraw ≈ 1.0); P sits slightly lower on the arc but is acceptable | j2: labels use a sans-serif font instead of the KICE serif font; lines are slightly thinner than the original; extra whitespace margin around the figure"
+}

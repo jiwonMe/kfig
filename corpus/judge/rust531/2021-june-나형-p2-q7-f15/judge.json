@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-나형-p2-q7-f15",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-나형-p2-q7-f15.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 54,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The 'y=f(x)' label is misplaced. It sits in the middle of the graph, overlapping the dashed y=1 line, instead of above-right near the point (4,2). Labels use an upright sans-serif font rather than italic serif math style. The dashed lines are heavier with longer dashes than in the original. The filled endpoint dots are smaller. The overall layout has extra whitespace and the plot is slightly compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The label 'y=f(x)' is misplaced: it sits in the middle of the plot, colliding with the dashed line y=1, instead of near the upper right of the graph by the point (4,2). Fonts are upright sans-serif rather than KICE italic serif (x, y, f). The dashes are longer and heavier than the original's fine dashed lines. The filled endpoint dots are smaller than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y=f(x)' label is misplaced. It sits in the middle of the graph, overlapping the dashed y=1 line, instead of above-right near the point (4,2). Labels use an upright sans-serif font rather than italic serif math style. The dashed lines are heavier with longer dashes than in the original. The filled endpoint dots are smaller. The overall layout has extra whitespace and the plot is slightly compressed. | j2: The label 'y=f(x)' is misplaced: it sits in the middle of the plot, colliding with the dashed line y=1, instead of near the upper right of the graph by the point (4,2). Fonts are upright sans-serif rather than KICE italic serif (x, y, f). The dashes are longer and heavier than the original's fine dashed lines. The filled endpoint dots are smaller than in the original."
+}

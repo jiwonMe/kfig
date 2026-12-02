@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p9-q24-f109",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p9-q24-f109.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The redrawing uses a 10x10 square grid where the original is a 4x2 grid of rectangles. B is placed at (4,2) inside the grid rather than at the top-right corner. P is placed at (3,1), which happens to match the original coordinates, but the overall configuration is wrong. Line weights are thinner than in the original. Labels use a sans-serif font instead of the KICE serif font. A large amount of whitespace and extra grid area is present.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Image 2 draws a 10x10 grid instead of the original 4x2 rectangular grid. B sits at (4,2) inside the grid rather than at the top-right corner. P sits at (3,1) inside the grid rather than at the internal grid point it marks in the original. Proportions are completely wrong (square instead of 2:1 rectangle). Line weights are too thin and labels use a sans-serif font rather than the KICE serif style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The redrawing uses a 10x10 square grid where the original is a 4x2 grid of rectangles. B is placed at (4,2) inside the grid rather than at the top-right corner. P is placed at (3,1), which happens to match the original coordinates, but the overall configuration is wrong. Line weights are thinner than in the original. Labels use a sans-serif font instead of the KICE serif font. A large amount of whitespace and extra grid area is present. | j2: Image 2 draws a 10x10 grid instead of the original 4x2 rectangular grid. B sits at (4,2) inside the grid rather than at the top-right corner. P sits at (3,1) inside the grid rather than at the internal grid point it marks in the original. Proportions are completely wrong (square instead of 2:1 rectangle). Line weights are too thin and labels use a sans-serif font rather than the KICE serif style."
+}

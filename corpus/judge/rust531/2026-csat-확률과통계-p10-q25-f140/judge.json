@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball positions are rearranged into a grid rather than the original scattered layout, though both show the same sets: white 1–5 and black 2–6. The bag is much wider and squatter than the original, with a smaller neck and a thinner, simplified rope. Numbers are in a sans-serif font instead of the original serif style, and the balls lack the original's glossy shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original, though both have white 1–5 and black 2–6. The bag is much wider and squatter than the original rounded sack. The neck and rope are thinner, with a single thin string instead of the twisted rope. Numbers use a sans-serif font instead of serif. The bag sits low in the canvas, leaving large empty space at the top.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball positions are rearranged into a grid rather than the original scattered layout, though both show the same sets: white 1–5 and black 2–6. The bag is much wider and squatter than the original, with a smaller neck and a thinner, simplified rope. Numbers are in a sans-serif font instead of the original serif style, and the balls lack the original's glossy shading. | j2: Ball arrangement differs from the original, though both have white 1–5 and black 2–6. The bag is much wider and squatter than the original rounded sack. The neck and rope are thinner, with a single thin string instead of the twisted rope. Numbers use a sans-serif font instead of serif. The bag sits low in the canvas, leaving large empty space at the top."
+}

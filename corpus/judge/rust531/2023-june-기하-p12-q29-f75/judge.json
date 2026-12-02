@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p12-q29-f75",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p12-q29-f75.png",
+ "residual": 0.0006701994575078276,
+ "solve_ms": 28294,
+ "render_ms": 78,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The equation label y²=8x is placed inside the shaded triangle instead of beside the parabola in the upper right, so it no longer marks the curve. The O and Q labels are crowded together near the origin, and Q sits closer to the x-axis than in the original. The font is upright sans-serif rather than KICE italic serif, and the prime in F' is rendered as an apostrophe. The overall proportions are slightly compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "y²=8x label sits inside the shaded triangle instead of beside the parabola's upper-right branch; Q is too close to the origin, which crowds the O and Q labels; proportions are compressed (F is closer to the y-axis, the figure is shorter); fonts are sans-serif and upright instead of KICE serif/italic",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The equation label y²=8x is placed inside the shaded triangle instead of beside the parabola in the upper right, so it no longer marks the curve. The O and Q labels are crowded together near the origin, and Q sits closer to the x-axis than in the original. The font is upright sans-serif rather than KICE italic serif, and the prime in F' is rendered as an apostrophe. The overall proportions are slightly compressed. | j2: y²=8x label sits inside the shaded triangle instead of beside the parabola's upper-right branch; Q is too close to the origin, which crowds the O and Q labels; proportions are compressed (F is closer to the y-axis, the figure is shorter); fonts are sans-serif and upright instead of KICE serif/italic"
+}

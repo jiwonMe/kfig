@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p1-q4-f23.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 111,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' collides with tick label '3' near the arrow top; tick labels 1,2,3 sit on/against the y-axis instead of offset to the left; sans-serif upright font instead of italic serif math font (x, y, f(x)); '-1' uses a hyphen rather than a minus sign; dashed lines are longer-dashed and the curves are slightly thinner than in the original; the horizontal ray to the right is shorter and the overall figure is smaller with extra whitespace",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "The 'y' axis label collides with the tick label '3'. Labels use a sans-serif upright font ('x', 'y', 'y=f(x)', '-1') instead of KICE italic serif math, and '-1' uses a hyphen rather than a minus sign. The axis arrowheads are filled triangles rather than the KICE style. The horizontal segment on the right is shorter than in the original. The figure has extra whitespace and a slightly different aspect ratio.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: y-axis label 'y' collides with tick label '3' near the arrow top; tick labels 1,2,3 sit on/against the y-axis instead of offset to the left; sans-serif upright font instead of italic serif math font (x, y, f(x)); '-1' uses a hyphen rather than a minus sign; dashed lines are longer-dashed and the curves are slightly thinner than in the original; the horizontal ray to the right is shorter and the overall figure is smaller with extra whitespace | j2: The 'y' axis label collides with the tick label '3'. Labels use a sans-serif upright font ('x', 'y', 'y=f(x)', '-1') instead of KICE italic serif math, and '-1' uses a hyphen rather than a minus sign. The axis arrowheads are filled triangles rather than the KICE style. The horizontal segment on the right is shorter than in the original. The figure has extra whitespace and a slightly different aspect ratio."
+}

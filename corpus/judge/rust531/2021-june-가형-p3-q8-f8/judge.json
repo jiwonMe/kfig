@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p3-q8-f8",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p3-q8-f8.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: seat circles slightly smaller relative to the table than in the original, and somewhat more whitespace around the figure",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none (line weight slightly thinner than original)",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: minor: seat circles slightly smaller relative to the table than in the original, and somewhat more whitespace around the figure | j2: none (line weight slightly thinner than original)"
+}

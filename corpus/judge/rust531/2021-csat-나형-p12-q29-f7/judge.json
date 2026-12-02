@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-나형-p12-q29-f7.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Balls are clustered in the lower middle of the bag rather than spread across it. The ball arrangement differs slightly: the original has two balls on top and three in a staggered row below, while the re-draw has two on top and three nearly in a line. The dice is smaller and its faces are proportioned differently. The rope is drawn as thin lines instead of a braided cord. The labels use a sans-serif font instead of the KICE serif style. The bag is wider and flatter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Balls are clustered more tightly, in a compact 2+3 grid rather than the original's spread-out arrangement. The bag shape is flatter and wider, with a long narrow neck. The rope is drawn as thin lines rather than a twisted cord. The ball numbers use a sans-serif font instead of the serif math font. The die faces are 1/4/5, consistent with the original (top 1, left 4, right 5). Overall the figure is smaller with more whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Balls are clustered in the lower middle of the bag rather than spread across it. The ball arrangement differs slightly: the original has two balls on top and three in a staggered row below, while the re-draw has two on top and three nearly in a line. The dice is smaller and its faces are proportioned differently. The rope is drawn as thin lines instead of a braided cord. The labels use a sans-serif font instead of the KICE serif style. The bag is wider and flatter. | j2: Balls are clustered more tightly, in a compact 2+3 grid rather than the original's spread-out arrangement. The bag shape is flatter and wider, with a long narrow neck. The rope is drawn as thin lines rather than a twisted cord. The ball numbers use a sans-serif font instead of the serif math font. The die faces are 1/4/5, consistent with the original (top 1, left 4, right 5). Overall the figure is smaller with more whitespace."
+}

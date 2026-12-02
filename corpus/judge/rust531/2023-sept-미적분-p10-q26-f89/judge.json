@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p10-q26-f89.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 26,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Missing the 3D axes (x, y), the solid with its square cross-sections, the shading, the dashed line, and the lines x=1 and x=2. Only a single curve is drawn. The formula label is broken: it renders as raw 'sqrt{}' text with overlapping garbled glyphs. The x=1 and x=2 labels are misplaced and attached to nothing. The x and y axis labels are missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Missing axes, x=1/x=2 lines, solid with shaded square cross-sections, dashed line; only the curve is drawn. The formula label is broken raw LaTeX ('y=\\sqrt{}' with overlapping garbled text). The x=1 and x=2 labels are misplaced and attached to nothing. The x and y axis labels are missing. Wrong font style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the 3D axes (x, y), the solid with its square cross-sections, the shading, the dashed line, and the lines x=1 and x=2. Only a single curve is drawn. The formula label is broken: it renders as raw 'sqrt{}' text with overlapping garbled glyphs. The x=1 and x=2 labels are misplaced and attached to nothing. The x and y axis labels are missing. | j2: Missing axes, x=1/x=2 lines, solid with shaded square cross-sections, dashed line; only the curve is drawn. The formula label is broken raw LaTeX ('y=\\sqrt{}' with overlapping garbled text). The x=1 and x=2 labels are misplaced and attached to nothing. The x and y axis labels are missing. Wrong font style."
+}

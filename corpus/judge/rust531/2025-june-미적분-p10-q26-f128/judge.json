@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-미적분-p10-q26-f128",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-미적분-p10-q26-f128.png",
+ "residual": -0.0,
+ "solve_ms": 1208,
+ "render_ms": 205,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Curve label 'y=e^{x^2}-1' and the line label 'y=5t' are placed mid-figure and overlap each other into an unreadable jumble. 'y=t' floats inside the figure instead of sitting at the right end of its line. Exponent is rendered as 'x^2' text instead of a superscript. Labels use a non-italic sans-serif font instead of KICE serif math. The curve's upper portion extends less far and the horizontal lines are shorter than in the original. The y-axis does not extend above the B line as it does in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Curve label y=e^{x^2}-1 sits in the interior near A instead of beside the curve above B, renders as 'y=e^x^2-1' rather than a superscript, and overlaps the y=5t label. Labels y=5t and y=t are misplaced in the middle of the figure instead of at the right ends of their lines. Labels use a sans-serif font, not the KICE serif/italic style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label 'y=e^{x^2}-1' and the line label 'y=5t' are placed mid-figure and overlap each other into an unreadable jumble. 'y=t' floats inside the figure instead of sitting at the right end of its line. Exponent is rendered as 'x^2' text instead of a superscript. Labels use a non-italic sans-serif font instead of KICE serif math. The curve's upper portion extends less far and the horizontal lines are shorter than in the original. The y-axis does not extend above the B line as it does in the original. | j2: Curve label y=e^{x^2}-1 sits in the interior near A instead of beside the curve above B, renders as 'y=e^x^2-1' rather than a superscript, and overlaps the y=5t label. Labels y=5t and y=t are misplaced in the middle of the figure instead of at the right ends of their lines. Labels use a sans-serif font, not the KICE serif/italic style."
+}

@@ -1,0 +1,14 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p11-q27-f39.png",
+ "residual": 8.970310302616323,
+ "solve_ms": 24558,
+ "render_ms": 384,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=8.970310302616323"
+}

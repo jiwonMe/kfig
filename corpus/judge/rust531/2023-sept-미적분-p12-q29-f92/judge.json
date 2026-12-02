@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-미적분-p12-q29-f92",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p12-q29-f92.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 22,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Curve label f(x)=e^x+x is placed at the height of the y-intercept (near '1') instead of along the upper part of the curve, so it reads as a label for the point rather than the curve; labels use an upright sans-serif font instead of italic serif math; the superscript x in e^x is tiny and hard to read; axis labels x and y are not italic; the curve is somewhat steeper and the axes extents differ slightly from the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Function label f(x)=e^x+x is placed low, beside the y-intercept 1, instead of upper right next to the steep part of the curve. Labels use an upright sans-serif font instead of italic serif math, and the exponent x is not properly superscripted. The y-intercept sits slightly lower relative to the axes than in the original. Overall the redrawing is a recognisable re-plot, but the label placement and typography differ noticeably from the KICE look.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label f(x)=e^x+x is placed at the height of the y-intercept (near '1') instead of along the upper part of the curve, so it reads as a label for the point rather than the curve; labels use an upright sans-serif font instead of italic serif math; the superscript x in e^x is tiny and hard to read; axis labels x and y are not italic; the curve is somewhat steeper and the axes extents differ slightly from the original | j2: Function label f(x)=e^x+x is placed low, beside the y-intercept 1, instead of upper right next to the steep part of the curve. Labels use an upright sans-serif font instead of italic serif math, and the exponent x is not properly superscripted. The y-intercept sits slightly lower relative to the axes than in the original. Overall the redrawing is a recognisable re-plot, but the label placement and typography differ noticeably from the KICE look."
+}

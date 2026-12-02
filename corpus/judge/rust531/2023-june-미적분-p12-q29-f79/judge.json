@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-미적분-p12-q29-f79.png",
+ "residual": 0.0009462261278093687,
+ "solve_ms": 28,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "P is placed almost at B rather than high on the arc, so the configuration is badly distorted. H sits next to O, triangle AHQ is huge, and triangle RPS has collapsed into a sliver. f(θ) and g(θ) are drawn on top of each other in the middle of the figure instead of inside their shaded regions. The angle-mark dots are rendered as the literal text 'bullet', overlapping each other. R and S labels collide. The figure frame has an extra vertical line at B.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "P is placed almost at B instead of high on the arc, so the configuration is badly distorted: H sits next to O, the f(θ) triangle is huge, and the g(θ) triangle is a near-degenerate sliver. The f(θ) and g(θ) labels overlap each other in the middle of the figure. Literal 'bullet' text is rendered instead of the angle dot marks, and the two copies collide. R and S are crowded together. The angle θ mark is barely visible. There are extra vertical segments at B/P.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: P is placed almost at B rather than high on the arc, so the configuration is badly distorted. H sits next to O, triangle AHQ is huge, and triangle RPS has collapsed into a sliver. f(θ) and g(θ) are drawn on top of each other in the middle of the figure instead of inside their shaded regions. The angle-mark dots are rendered as the literal text 'bullet', overlapping each other. R and S labels collide. The figure frame has an extra vertical line at B. | j2: P is placed almost at B instead of high on the arc, so the configuration is badly distorted: H sits next to O, the f(θ) triangle is huge, and the g(θ) triangle is a near-degenerate sliver. The f(θ) and g(θ) labels overlap each other in the middle of the figure. Literal 'bullet' text is rendered instead of the angle dot marks, and the two copies collide. R and S are crowded together. The angle θ mark is barely visible. There are extra vertical segments at B/P."
+}

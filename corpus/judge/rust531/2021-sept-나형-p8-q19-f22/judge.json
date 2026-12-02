@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p8-q19-f22.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag neck is narrower and taller than the original's wide ruffled opening. The rope is drawn as a thin cord rather than a thick braided rope with tassels. Cards lack the original's double-border inner frame. The numerals use a sans-serif font instead of the original's serif font. The bag body is slightly squatter. Same six cards with numbers 1–6 in the same 2x3 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag neck is narrower and the ruffled top is smaller than in the original; the rope is drawn as a thin flat band rather than a twisted cord; cards are a single rectangle without the inner frame, so they lack the original's double-border look; numerals are in a sans-serif font instead of serif; overall cosmetic differences only, with the same 6 cards numbered 1–6 in the same 2×3 arrangement",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag neck is narrower and taller than the original's wide ruffled opening. The rope is drawn as a thin cord rather than a thick braided rope with tassels. Cards lack the original's double-border inner frame. The numerals use a sans-serif font instead of the original's serif font. The bag body is slightly squatter. Same six cards with numbers 1–6 in the same 2x3 arrangement. | j2: Bag neck is narrower and the ruffled top is smaller than in the original; the rope is drawn as a thin flat band rather than a twisted cord; cards are a single rectangle without the inner frame, so they lack the original's double-border look; numerals are in a sans-serif font instead of serif; overall cosmetic differences only, with the same 6 cards numbered 1–6 in the same 2×3 arrangement"
+}

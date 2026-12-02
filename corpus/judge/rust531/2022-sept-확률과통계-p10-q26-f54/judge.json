@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are arranged differently from the original; the black balls use a gray gradient instead of solid black; the die is drawn smaller and the bag shape is flatter and wider; the rope is thinner and less visible; the labels use a sans-serif font instead of the original serif",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat rows rather than the original scattered layout. Bags are wider and flatter, with a thin string instead of a rope. The die is noticeably smaller. Black balls are shaded gray with a gradient instead of solid black. Labels A/B use a sans-serif font instead of the serif font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are arranged differently from the original; the black balls use a gray gradient instead of solid black; the die is drawn smaller and the bag shape is flatter and wider; the rope is thinner and less visible; the labels use a sans-serif font instead of the original serif | j2: Ball counts are correct (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat rows rather than the original scattered layout. Bags are wider and flatter, with a thin string instead of a rope. The die is noticeably smaller. Black balls are shaded gray with a gradient instead of solid black. Labels A/B use a sans-serif font instead of the serif font."
+}

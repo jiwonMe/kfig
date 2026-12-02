@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Balls are arranged in a regular 3x3-style grid rather than the original scattered layout, though the counts, numbers and colours match (white 1,2,3,4; black 4,5,6,7). The bag shape differs: the neck is narrow and pinched, and the drawstring rope is a thin flat strip instead of a twisted cord. Numbers use a sans-serif font instead of the original serif font.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball contents match (white 1,2,3,4; black 4,5,6,7), but the balls sit in a rigid 3x3-style grid instead of the original scattered arrangement. The bag shape differs: the neck is narrower and taller with a squat body, and the drawstring rope is thin and grey rather than a twisted rope. Numbers use a sans-serif font instead of the serif KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Balls are arranged in a regular 3x3-style grid rather than the original scattered layout, though the counts, numbers and colours match (white 1,2,3,4; black 4,5,6,7). The bag shape differs: the neck is narrow and pinched, and the drawstring rope is a thin flat strip instead of a twisted cord. Numbers use a sans-serif font instead of the original serif font. | j2: Ball contents match (white 1,2,3,4; black 4,5,6,7), but the balls sit in a rigid 3x3-style grid instead of the original scattered arrangement. The bag shape differs: the neck is narrower and taller with a squat body, and the drawstring rope is thin and grey rather than a twisted rope. Numbers use a sans-serif font instead of the serif KICE style."
+}

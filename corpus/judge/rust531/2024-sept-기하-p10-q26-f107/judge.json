@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p10-q26-f107",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p10-q26-f107.png",
+ "residual": -0.0,
+ "solve_ms": 1,
+ "render_ms": 11,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The redrawing is not a rectangular prism. The vertices are scrambled into a chaotic polyhedron with many spurious dashed lines. Triangle BEG and segment DP are not recognisable. Vertex positions do not match the original. Labels sit at the wrong locations. The hidden-edge dashing does not correspond to the original. Large empty margins.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Not a rectangular prism (cuboid); the vertices are scrambled into a tangled star-like polyhedron with many spurious dashed lines. Triangle BEG and segment DP are not reproduced correctly. Hidden edges at H do not match the original. Labels are present but placed at the wrong positions, and the overall configuration is unrecognisable.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The redrawing is not a rectangular prism. The vertices are scrambled into a chaotic polyhedron with many spurious dashed lines. Triangle BEG and segment DP are not recognisable. Vertex positions do not match the original. Labels sit at the wrong locations. The hidden-edge dashing does not correspond to the original. Large empty margins. | j2: Not a rectangular prism (cuboid); the vertices are scrambled into a tangled star-like polyhedron with many spurious dashed lines. Triangle BEG and segment DP are not reproduced correctly. Hidden edges at H do not match the original. Labels are present but placed at the wrong positions, and the overall configuration is unrecognisable."
+}

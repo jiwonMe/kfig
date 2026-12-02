@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Card arrangement differs: the original has cards 1, 3, 5 low and 2, 4, 6 high, while the redraw has 1, 3, 5 high and 2, 4, 6 low (inverted zigzag). The rotation angles differ from the original. The cards are smaller relative to the canvas and spaced more tightly. Numbers use a sans-serif font instead of the original serif (Computer Modern) font and appear smaller within the cards. Large empty margins.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Card arrangement differs: the original has a scattered wavy layout (1 low-left, 2 high, 3 low, 4 high, 5 low, 6 high), while the redraw alternates 1 high, 2 low, 3 high, and so on, with tighter spacing. Cards are smaller relative to the canvas and occupy only the central portion. Numbers are in a sans-serif font instead of the serif (Computer Modern) font, and they are smaller relative to the cards. Rotation angles differ from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card arrangement differs: the original has cards 1, 3, 5 low and 2, 4, 6 high, while the redraw has 1, 3, 5 high and 2, 4, 6 low (inverted zigzag). The rotation angles differ from the original. The cards are smaller relative to the canvas and spaced more tightly. Numbers use a sans-serif font instead of the original serif (Computer Modern) font and appear smaller within the cards. Large empty margins. | j2: Card arrangement differs: the original has a scattered wavy layout (1 low-left, 2 high, 3 low, 4 high, 5 low, 6 high), while the redraw alternates 1 high, 2 low, 3 high, and so on, with tighter spacing. Cards are smaller relative to the canvas and occupy only the central portion. Numbers are in a sans-serif font instead of the serif (Computer Modern) font, and they are smaller relative to the cards. Rotation angles differ from the original."
+}

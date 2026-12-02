@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are crudely drawn: legs and seats are disjointed, and the front two chairs especially look broken. Number labels 1 and 2 are upright rather than rotated with the chair backs as in the original. The labels use a sans-serif font instead of the original serif numerals. The shading ellipse is larger and more prominent than in the original. Chair proportions and orientation differ (seats look detached). The arrangement of six chairs and the label positions 3, 6, 2, 1 are preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are crude and structurally odd: legs splay at wrong angles, front chairs have extra crossing legs, and backrests float or are misattached. Numbers 2 and 1 are upright, whereas the original shows them rotated on the side-facing chair backs. Labels use a sans-serif font instead of the original serif numerals. The ellipse shading is larger and more prominent, and the chairs do not sit within it the way they do in the original. Rendering is flatter and less polished than the original illustration. The six chairs, their circular arrangement and the label positions are preserved.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Chairs are crudely drawn: legs and seats are disjointed, and the front two chairs especially look broken. Number labels 1 and 2 are upright rather than rotated with the chair backs as in the original. The labels use a sans-serif font instead of the original serif numerals. The shading ellipse is larger and more prominent than in the original. Chair proportions and orientation differ (seats look detached). The arrangement of six chairs and the label positions 3, 6, 2, 1 are preserved. | j2: Chairs are crude and structurally odd: legs splay at wrong angles, front chairs have extra crossing legs, and backrests float or are misattached. Numbers 2 and 1 are upright, whereas the original shows them rotated on the side-facing chair backs. Labels use a sans-serif font instead of the original serif numerals. The ellipse shading is larger and more prominent, and the chairs do not sit within it the way they do in the original. Rendering is flatter and less polished than the original illustration. The six chairs, their circular arrangement and the label positions are preserved."
+}

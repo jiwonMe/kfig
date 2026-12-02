@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p4-q11-f99.png",
+ "residual": 0.0,
+ "solve_ms": 11414,
+ "render_ms": 125,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve labels 'y=x^2' and 'y=2tx-1' are placed in the middle of the plot near the y-axis, overlapping each other and the label P, which makes them unreadable. Neither label is attached to its curve. P is garbled by the overlap. The secant line through O is too steep: it reaches the top edge instead of exiting on the right side as in the original. Q sits too high relative to the parabola, and the proportions differ. Labels use a sans-serif font instead of the KICE serif/italic style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Labels y=x^2 and y=2tx-1 are misplaced near the y-axis and overlap each other and the P label, making them unreadable. P is not positioned at its intersection point. The line through O is too steep relative to the original, and the original's relative proportions are not kept (Q is placed higher and the line ends differ). Labels use a sans-serif font instead of the KICE serif/italic style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels 'y=x^2' and 'y=2tx-1' are placed in the middle of the plot near the y-axis, overlapping each other and the label P, which makes them unreadable. Neither label is attached to its curve. P is garbled by the overlap. The secant line through O is too steep: it reaches the top edge instead of exiting on the right side as in the original. Q sits too high relative to the parabola, and the proportions differ. Labels use a sans-serif font instead of the KICE serif/italic style. | j2: Labels y=x^2 and y=2tx-1 are misplaced near the y-axis and overlap each other and the P label, making them unreadable. P is not positioned at its intersection point. The line through O is too steep relative to the original, and the original's relative proportions are not kept (Q is placed higher and the line ends differ). Labels use a sans-serif font instead of the KICE serif/italic style."
+}

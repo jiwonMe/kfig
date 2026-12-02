@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p11-q28-f20.png",
+ "residual": 1.6019325730413382e-08,
+ "solve_ms": 54,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "f(θ) and g(θ) labels are overlapped on top of each other in the white region near H instead of sitting inside their respective shaded regions; the θ angle arc is drawn as a near-full circle around O rather than the small arc of angle POA; θ label is placed below O; 2θ label collides with R; H label is on the wrong side of the right-angle mark; non-italic sans-serif font; the semicircle is thinner and the shading is lighter than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "f(θ) and g(θ) labels are placed at the same spot and overlap into an unreadable blob near H-R, not inside their shaded regions; θ angle mark is drawn as a near-full circle at O with the θ label below O instead of an arc between OA and OP; the 2θ label collides with R; H is placed on the wrong side of segment HR; P sits lower on the arc and proportions differ slightly; sans-serif font and thin semicircle stroke instead of KICE serif style and bold arc",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: f(θ) and g(θ) labels are overlapped on top of each other in the white region near H instead of sitting inside their respective shaded regions; the θ angle arc is drawn as a near-full circle around O rather than the small arc of angle POA; θ label is placed below O; 2θ label collides with R; H label is on the wrong side of the right-angle mark; non-italic sans-serif font; the semicircle is thinner and the shading is lighter than in the original | j2: f(θ) and g(θ) labels are placed at the same spot and overlap into an unreadable blob near H-R, not inside their shaded regions; θ angle mark is drawn as a near-full circle at O with the θ label below O instead of an arc between OA and OP; the 2θ label collides with R; H is placed on the wrong side of segment HR; P sits lower on the arc and proportions differ slightly; sans-serif font and thin semicircle stroke instead of KICE serif style and bold arc"
+}

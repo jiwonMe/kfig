@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p11-q27-f29.png",
+ "residual": -0.0,
+ "solve_ms": 1,
+ "render_ms": 9,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Not a cube: the vertices are collapsed into a distorted, elongated polyhedron with many extra diagonal edges (dense dashed web). Vertex arrangement is completely wrong (A at the bottom, D at the top right). The triangle EMG is drawn in the wrong place and shape. Hidden-edge dashing does not match the original (only DH, HE, HG should be dashed). Labels are attached to the wrong positions relative to the original configuration. The figure is unusable.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The redrawing does not show a cube. It is a distorted, elongated polyhedron with many extra dashed and solid diagonal edges. Vertex positions are scrambled: A is at the bottom, D at the top right, and M sits near E instead of on edge AD. The original cube edges (A-B-C-D top face, E-F-G-H bottom face) and their hidden-edge dashing are lost. Triangle MEG is replaced by a different triangle G-M-E. Labels F and M are cluttered among crossing lines. Overall the figure is broken and unusable.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Not a cube: the vertices are collapsed into a distorted, elongated polyhedron with many extra diagonal edges (dense dashed web). Vertex arrangement is completely wrong (A at the bottom, D at the top right). The triangle EMG is drawn in the wrong place and shape. Hidden-edge dashing does not match the original (only DH, HE, HG should be dashed). Labels are attached to the wrong positions relative to the original configuration. The figure is unusable. | j2: The redrawing does not show a cube. It is a distorted, elongated polyhedron with many extra dashed and solid diagonal edges. Vertex positions are scrambled: A is at the bottom, D at the top right, and M sits near E instead of on edge AD. The original cube edges (A-B-C-D top face, E-F-G-H bottom face) and their hidden-edge dashing are lost. Triangle MEG is replaced by a different triangle G-M-E. Labels F and M are cluttered among crossing lines. Overall the figure is broken and unusable."
+}

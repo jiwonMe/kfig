@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p4-q11-f26",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p4-q11-f26.png",
+ "residual": 1.0953707982981327e-09,
+ "solve_ms": 7053,
+ "render_ms": 124,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The y=f(x) label is placed inside the triangle instead of near the top of the curve beside the y-axis, so it is misattached and misleading. B is labeled on the right of the point instead of the left. Labels use an upright sans-serif font instead of the italic serif math font. Lines are thinner than KICE style. Proportions are slightly different, with the triangle somewhat smaller relative to the frame.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The y=f(x) label sits inside triangle ABC instead of near the top of the curve beside the y-axis, so it is attached to the wrong place. Label B is on the right of its point instead of the left. Labels use a sans-serif upright font instead of KICE serif/italic math (x, y, f(x)). Line weights are thinner than the original. The triangle and curve proportions differ slightly: B is lower, the region is somewhat smaller, and there is more whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The y=f(x) label is placed inside the triangle instead of near the top of the curve beside the y-axis, so it is misattached and misleading. B is labeled on the right of the point instead of the left. Labels use an upright sans-serif font instead of the italic serif math font. Lines are thinner than KICE style. Proportions are slightly different, with the triangle somewhat smaller relative to the frame. | j2: The y=f(x) label sits inside triangle ABC instead of near the top of the curve beside the y-axis, so it is attached to the wrong place. Label B is on the right of its point instead of the left. Labels use a sans-serif upright font instead of KICE serif/italic math (x, y, f(x)). Line weights are thinner than the original. The triangle and curve proportions differ slightly: B is lower, the region is somewhat smaller, and there is more whitespace."
+}

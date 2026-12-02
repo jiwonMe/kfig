@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Die is smaller than in the original. The bags are narrower-necked and their shapes differ slightly. The ball arrangement in bag B is shifted: 3 now sits more central rather than at the far left. Labels use a sans-serif font instead of the serif font in the original. The cord and tie detail is simplified. The die's left face shows 4 pips, and its right face appears to show 5 pips instead of 6.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Die is drawn smaller and the right face's pips look like 5 instead of 6 (original shows 1, 4, 6 visible faces; redraw shows 1, 4, ~5). Bag shapes are somewhat squatter, with a different drawstring rendering. Ball arrangement in B is shifted (3 and 4 more central/offset). Labels use a sans-serif font instead of KICE serif. A/B labels are smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Die is smaller than in the original. The bags are narrower-necked and their shapes differ slightly. The ball arrangement in bag B is shifted: 3 now sits more central rather than at the far left. Labels use a sans-serif font instead of the serif font in the original. The cord and tie detail is simplified. The die's left face shows 4 pips, and its right face appears to show 5 pips instead of 6. | j2: Die is drawn smaller and the right face's pips look like 5 instead of 6 (original shows 1, 4, 6 visible faces; redraw shows 1, 4, ~5). Bag shapes are somewhat squatter, with a different drawstring rendering. Ball arrangement in B is shifted (3 and 4 more central/offset). Labels use a sans-serif font instead of KICE serif. A/B labels are smaller."
+}

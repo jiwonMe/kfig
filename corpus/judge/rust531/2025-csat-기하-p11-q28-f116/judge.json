@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p11-q28-f116.png",
+ "residual": 5.621118284478527e-08,
+ "solve_ms": 41,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Configuration differs: the original's second great circle (circle O) is a near-vertical ellipse on the right through A, partly solid on the right edge; the redrawing has a large dashed tilted circle instead. Points are misplaced: in the original C is on the left rim, B is at the back top of the equator and A is at the right front; in the redrawing B is on the left, C is on the front equator and A is at the back right. The right-angle mark sits at a different vertex in a different configuration. Label O is placed at the center as a point instead of labeling the circle, and S is placed inside the sphere rather than outside at the upper left. Labels use a sans-serif font instead of italic serif. Shading is missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Configuration is wrong. In the original, C is at the left edge of the equator, B is at the back of the equator, and A is at the front right. The original's second circle O is a near-vertical great circle through A on the right side. The redraw places B at the left, C on the front equator and A on the back right, and its second circle is a large tilted dashed circle that does not match. The right-angle mark at B is in a different configuration. The label O sits at the center as if it were the sphere's center, but in the original O names the circle and is placed outside the sphere at the top right. The label S is inside the sphere instead of outside at the top left. The labels use an upright sans font instead of the original italic S and O. The original's sphere shading is missing, and the solid front half of circle O is absent.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Configuration differs: the original's second great circle (circle O) is a near-vertical ellipse on the right through A, partly solid on the right edge; the redrawing has a large dashed tilted circle instead. Points are misplaced: in the original C is on the left rim, B is at the back top of the equator and A is at the right front; in the redrawing B is on the left, C is on the front equator and A is at the back right. The right-angle mark sits at a different vertex in a different configuration. Label O is placed at the center as a point instead of labeling the circle, and S is placed inside the sphere rather than outside at the upper left. Labels use a sans-serif font instead of italic serif. Shading is missing. | j2: Configuration is wrong. In the original, C is at the left edge of the equator, B is at the back of the equator, and A is at the front right. The original's second circle O is a near-vertical great circle through A on the right side. The redraw places B at the left, C on the front equator and A on the back right, and its second circle is a large tilted dashed circle that does not match. The right-angle mark at B is in a different configuration. The label O sits at the center as if it were the sphere's center, but in the original O names the circle and is placed outside the sphere at the top right. The label S is inside the sphere instead of outside at the top left. The labels use an upright sans font instead of the original italic S and O. The original's sphere shading is missing, and the solid front half of circle O is absent."
+}

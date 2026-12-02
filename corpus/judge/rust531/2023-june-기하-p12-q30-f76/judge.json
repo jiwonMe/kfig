@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p12-q30-f76",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p12-q30-f76.png",
+ "residual": 4.602696904062168e-06,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of KICE serif; lines slightly thinner than the original; label offsets slightly larger",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of KICE serif; line weight slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels use a sans-serif font instead of KICE serif; lines slightly thinner than the original; label offsets slightly larger | j2: labels use a sans-serif font instead of KICE serif; line weight slightly thinner than the original"
+}

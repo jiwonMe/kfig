@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p11-q28-f155",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p11-q28-f155.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "label S is upright sans-serif instead of italic, and it sits touching the sphere outline rather than standing off it; O is sans-serif instead of serif; no light grey sphere shading as in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "No light gray sphere shading; label S is upright sans-serif instead of italic and sits on the circle outline (nearly touching) instead of outside at the upper right; O is set in a sans-serif font",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: label S is upright sans-serif instead of italic, and it sits touching the sphere outline rather than standing off it; O is sans-serif instead of serif; no light grey sphere shading as in the original | j2: No light gray sphere shading; label S is upright sans-serif instead of italic and sits on the circle outline (nearly touching) instead of outside at the upper right; O is set in a sans-serif font"
+}

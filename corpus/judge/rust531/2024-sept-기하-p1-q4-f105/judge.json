@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p1-q4-f105.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 40,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Dashed vertical line at x=-2 passes through the '-2' tick label; the '-1' label sits very close to the triangle peak; labels use a sans-serif upright font with hyphens instead of italic math and proper minus signs (y=f(x), x, y), unlike the KICE style",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The '-2' x-axis label sits directly on the vertical dashed line at x=-2, so the two collide (the original places the label to the left of the line). The '-1' label nearly touches the triangle's apex. Labels use a sans-serif font and hyphens instead of KICE's italic serif math font with proper minus signs. The y=f(x) label is upright sans-serif rather than math italic.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Dashed vertical line at x=-2 passes through the '-2' tick label; the '-1' label sits very close to the triangle peak; labels use a sans-serif upright font with hyphens instead of italic math and proper minus signs (y=f(x), x, y), unlike the KICE style | j2: The '-2' x-axis label sits directly on the vertical dashed line at x=-2, so the two collide (the original places the label to the left of the line). The '-1' label nearly touches the triangle's apex. Labels use a sans-serif font and hyphens instead of KICE's italic serif math font with proper minus signs. The y=f(x) label is upright sans-serif rather than math italic."
+}

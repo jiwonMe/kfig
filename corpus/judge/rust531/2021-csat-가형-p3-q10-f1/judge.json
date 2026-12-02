@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p3-q10-f1",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q10-f1.png",
+ "residual": 1.38533839650649e-11,
+ "solve_ms": 12,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "π/3 angle label is tiny and barely readable, and it sits far from the angle arc at A, partly inside the triangle; the angle arc at A is very small; labels use a sans-serif font instead of KICE serif; line weights are slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "π/3 angle label is tiny and nearly unreadable, with its fraction bar looking struck through, and it sits away from the angle arc; labels use a sans-serif font instead of KICE serif; angle arc is very small; circle and lines are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: π/3 angle label is tiny and barely readable, and it sits far from the angle arc at A, partly inside the triangle; the angle arc at A is very small; labels use a sans-serif font instead of KICE serif; line weights are slightly thinner | j2: π/3 angle label is tiny and nearly unreadable, with its fraction bar looking struck through, and it sits away from the angle arc; labels use a sans-serif font instead of KICE serif; angle arc is very small; circle and lines are thinner than the original"
+}

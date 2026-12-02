@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p11-q27-f74",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p11-q27-f74.png",
+ "residual": 1.7570390639724402e-06,
+ "solve_ms": 12,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The whole figure is flipped vertically: AD sits at the bottom and BC at the top, so the trapezoid is upside down compared with the original. The trapezoid is also flatter than the original (aspect ratio differs). Side lines are lighter or thinner than the original's bold outline. Labels use a sans-serif font instead of the KICE serif style. Vector arrowheads are present but the overall orientation mismatch makes the figure unusable as a replacement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Figure is flipped vertically: AD is now at the bottom and BC at the top, so the trapezoid is upside down. The trapezoid is also much flatter than the original. The quadrilateral outline is drawn in thin lines while the original uses thick lines. Labels use a sans-serif font instead of the KICE serif font. The F label sits left of the vector shaft rather than at the original position.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The whole figure is flipped vertically: AD sits at the bottom and BC at the top, so the trapezoid is upside down compared with the original. The trapezoid is also flatter than the original (aspect ratio differs). Side lines are lighter or thinner than the original's bold outline. Labels use a sans-serif font instead of the KICE serif style. Vector arrowheads are present but the overall orientation mismatch makes the figure unusable as a replacement. | j2: Figure is flipped vertically: AD is now at the bottom and BC at the top, so the trapezoid is upside down. The trapezoid is also much flatter than the original. The quadrilateral outline is drawn in thin lines while the original uses thick lines. Labels use a sans-serif font instead of the KICE serif font. The F label sits left of the vector shaft rather than at the original position."
+}

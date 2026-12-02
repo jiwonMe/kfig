@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p12-q29-f102",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p12-q29-f102.png",
+ "residual": 6.66035084124895e-12,
+ "solve_ms": 2660,
+ "render_ms": 185,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "C1 label missing; C2 label misplaced inside the triangle near the inner curve instead of at the top of the outer curve; labels use a sans-serif font instead of serif/italic math (x, y not italic); curves are shorter and the hyperbola proportions differ slightly; the drawing is smaller with a large empty margin",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "C1 label missing; C2 label misplaced inside the triangle near the inner curve instead of at the top of the outer curve; font is sans-serif rather than the KICE serif/italic math font (x, y not italic); curves are somewhat compressed and asymmetric compared with the original; lines are thinner",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label missing; C2 label misplaced inside the triangle near the inner curve instead of at the top of the outer curve; labels use a sans-serif font instead of serif/italic math (x, y not italic); curves are shorter and the hyperbola proportions differ slightly; the drawing is smaller with a large empty margin | j2: C1 label missing; C2 label misplaced inside the triangle near the inner curve instead of at the top of the outer curve; font is sans-serif rather than the KICE serif/italic math font (x, y not italic); curves are somewhat compressed and asymmetric compared with the original; lines are thinner"
+}

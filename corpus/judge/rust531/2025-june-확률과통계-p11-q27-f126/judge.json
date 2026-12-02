@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs drawn as plain armless folding chairs instead of the original's armrest camp chairs with tubular frames; some leg geometry looks awkward and disconnected (e.g., the bottom chairs and the side chairs 6 and 5); labels use a sans-serif font instead of the original serif and are upright rather than rotated on the side chairs; the circle arrangement, the six chairs, the label positions and the floor shading are preserved",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are simple folding chairs without the armrests and tubular lawn-chair frames of the original; leg geometry is somewhat awkward, and chair 6's legs overlap the front-left chair; numbers use a sans-serif font instead of the original serif style; the shaded floor ellipse is larger and more prominent. Chair count, the numbers 4, 2, 6, 5, their positions, and the two front chairs showing their backs all match.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Chairs drawn as plain armless folding chairs instead of the original's armrest camp chairs with tubular frames; some leg geometry looks awkward and disconnected (e.g., the bottom chairs and the side chairs 6 and 5); labels use a sans-serif font instead of the original serif and are upright rather than rotated on the side chairs; the circle arrangement, the six chairs, the label positions and the floor shading are preserved | j2: Chairs are simple folding chairs without the armrests and tubular lawn-chair frames of the original; leg geometry is somewhat awkward, and chair 6's legs overlap the front-left chair; numbers use a sans-serif font instead of the original serif style; the shaded floor ellipse is larger and more prominent. Chair count, the numbers 4, 2, 6, 5, their positions, and the two front chairs showing their backs all match."
+}

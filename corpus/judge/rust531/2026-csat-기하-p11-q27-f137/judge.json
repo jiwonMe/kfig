@@ -1,0 +1,14 @@
+{
+ "fid": "2026-csat-기하-p11-q27-f137",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p11-q27-f137.png",
+ "residual": 0.2058600856159813,
+ "solve_ms": 126,
+ "render_ms": 2,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=0.2058600856159813"
+}

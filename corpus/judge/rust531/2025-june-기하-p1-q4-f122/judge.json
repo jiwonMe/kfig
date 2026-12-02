@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p1-q4-f122",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p1-q4-f122.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 124,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The 'y=f(x)' label sits under the open circle at (1,2), away from the upper-right curve it should label, and collides with the circle and dashed line. The 'y' axis label overlaps the axis line/arrow. The '3' label touches the dot at (0,3). The '2' label crowds the open circle at (0,2). Labels use an upright sans-serif font instead of italic serif math (x, y, f(x)) and a hyphen instead of a minus sign in '-1'. The left curve starts further in and is relatively shorter than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "y=f(x) label sits beneath the open circle at (1,2) instead of beside the right curve near its upper end, which is misleading and crowds the point; '3' label collides with the y-axis arrow and the 'y' label; labels use an upright sans-serif font instead of KICE italic serif (x, y, f(x)); '-1' uses a hyphen rather than a minus sign; dashes are heavier and longer than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y=f(x)' label sits under the open circle at (1,2), away from the upper-right curve it should label, and collides with the circle and dashed line. The 'y' axis label overlaps the axis line/arrow. The '3' label touches the dot at (0,3). The '2' label crowds the open circle at (0,2). Labels use an upright sans-serif font instead of italic serif math (x, y, f(x)) and a hyphen instead of a minus sign in '-1'. The left curve starts further in and is relatively shorter than in the original. | j2: y=f(x) label sits beneath the open circle at (1,2) instead of beside the right curve near its upper end, which is misleading and crowds the point; '3' label collides with the y-axis arrow and the 'y' label; labels use an upright sans-serif font instead of KICE italic serif (x, y, f(x)); '-1' uses a hyphen rather than a minus sign; dashes are heavier and longer than in the original"
+}

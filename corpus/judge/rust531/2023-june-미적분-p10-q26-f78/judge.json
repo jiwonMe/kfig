@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-미적분-p10-q26-f78",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-미적분-p10-q26-f78.png",
+ "residual": 1.0073991507317418e-07,
+ "solve_ms": 69,
+ "render_ms": 9,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "R1 and R2 row labels missing; vertical ellipses (⋮) missing; O1 label placed inside the circle near the center instead of outside at the top-right of the circle; in R2, O1 and O2 labels overlap each other ('O2' garbled) and sit inside the region near B2 rather than outside their circles; C1 label in R2 is placed below the intersection instead of above-left; B2 label in R2 touches the line; labels use sans-serif fonts instead of the KICE serif style",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "R1 and R2 row labels missing; vertical ellipsis marks missing; circle labels O1/O2 placed inside the circles like center points rather than outside on the arcs as in the original; in R2 the O1 label is missing and an 'O2'/'O1' overprinted label appears inside the big circle near C1; B2 label in R2 collides with the circle and lines; C1 label in R2 is placed below the intersection rather than above it; circle O1 is the same size but the shapes are slightly shifted; labels use a sans-serif font instead of the KICE serif style",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: R1 and R2 row labels missing; vertical ellipses (⋮) missing; O1 label placed inside the circle near the center instead of outside at the top-right of the circle; in R2, O1 and O2 labels overlap each other ('O2' garbled) and sit inside the region near B2 rather than outside their circles; C1 label in R2 is placed below the intersection instead of above-left; B2 label in R2 touches the line; labels use sans-serif fonts instead of the KICE serif style | j2: R1 and R2 row labels missing; vertical ellipsis marks missing; circle labels O1/O2 placed inside the circles like center points rather than outside on the arcs as in the original; in R2 the O1 label is missing and an 'O2'/'O1' overprinted label appears inside the big circle near C1; B2 label in R2 collides with the circle and lines; C1 label in R2 is placed below the intersection rather than above it; circle O1 is the same size but the shapes are slightly shifted; labels use a sans-serif font instead of the KICE serif style"
+}

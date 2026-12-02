@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-미적분-p10-q26-f134.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 17,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x and y axes, origin O, and arrows; missing the shaded semicircular cross-sections (solid) and the dashed arc; missing the parallel guide lines and the base segment; the curve shape and position differ from the original. Labels are broken LaTeX (literal 'sqrt{}' with overlapping garbled π/6 and π/2), x=... labels are placed in the wrong positions, and the 'x' and 'y' axis labels are missing. No shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x-axis, y-axis, origin O and the arrowheads; missing the semicircular/semi-elliptical cross-section solid and all its shading; missing the dashed arc; missing the base segment between x=√(π/6) and x=√(π/2); the parallel lines are misplaced and too few; the labels are unrendered LaTeX ('x=sqrt{}' with overlapping glyphs, 'y=2xsqrt{xsin x²}'); the x/y axis labels are missing; the labels sit in the wrong positions and overlap the curves",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing x and y axes, origin O, and arrows; missing the shaded semicircular cross-sections (solid) and the dashed arc; missing the parallel guide lines and the base segment; the curve shape and position differ from the original. Labels are broken LaTeX (literal 'sqrt{}' with overlapping garbled π/6 and π/2), x=... labels are placed in the wrong positions, and the 'x' and 'y' axis labels are missing. No shading. | j2: Missing x-axis, y-axis, origin O and the arrowheads; missing the semicircular/semi-elliptical cross-section solid and all its shading; missing the dashed arc; missing the base segment between x=√(π/6) and x=√(π/2); the parallel lines are misplaced and too few; the labels are unrendered LaTeX ('x=sqrt{}' with overlapping glyphs, 'y=2xsqrt{xsin x²}'); the x/y axis labels are missing; the labels sit in the wrong positions and overlap the curves"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p5-q13-f113.png",
+ "residual": 2.9913849175500218e-12,
+ "solve_ms": 516,
+ "render_ms": 97,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Both dashed guide lines from P are missing: the horizontal one to the y-axis and the vertical one down to x=3. Labels use an upright sans-serif font instead of KICE serif/italic math (y=f(x), x, y, A, B). The pointer from A is a plain short line with no arrowhead and does not clearly reach region A. Line weights are thinner than the original. The figure is small within a large blank canvas.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Both dashed guide lines from P are missing: the horizontal one to the y-axis and the vertical one down to x=3. Labels are upright sans-serif instead of KICE italic math font (x, y, y=f(x), A, B). The pointer from A to region A appears as a plain short line with no clear arrowhead. Line weights are thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Both dashed guide lines from P are missing: the horizontal one to the y-axis and the vertical one down to x=3. Labels use an upright sans-serif font instead of KICE serif/italic math (y=f(x), x, y, A, B). The pointer from A is a plain short line with no arrowhead and does not clearly reach region A. Line weights are thinner than the original. The figure is small within a large blank canvas. | j2: Both dashed guide lines from P are missing: the horizontal one to the y-axis and the vertical one down to x=3. Labels are upright sans-serif instead of KICE italic math font (x, y, y=f(x), A, B). The pointer from A to region A appears as a plain short line with no clear arrowhead. Line weights are thinner than the original."
+}

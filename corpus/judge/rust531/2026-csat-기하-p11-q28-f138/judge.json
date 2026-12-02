@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p11-q28-f138",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p11-q28-f138.png",
+ "residual": 4.739619644321913e-06,
+ "solve_ms": 15,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Projection is badly wrong: D sits almost on edge AC, so the tetrahedron collapses into a near-triangle and the faces ACD and ABD are no longer distinguishable. AH nearly coincides with AC and AD. The sphere is not shaded (the original uses gray gradient shading). The right-angle mark at H is missing. D and H labels are crowded against the edges, and G's label is placed above the dot instead of to its right. The overall configuration is not recognisable as the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Tetrahedron projected very differently: D lies almost on edge AC, so the face ACD is collapsed into a thin sliver and the 3D look is lost; AC and AD nearly overlap, and AH is nearly indistinguishable from them; right-angle mark at H missing; sphere not shaded (original has gray radial shading); sphere proportion/placement differs; label D crowded against the edges; sans-serif font instead of KICE serif",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Projection is badly wrong: D sits almost on edge AC, so the tetrahedron collapses into a near-triangle and the faces ACD and ABD are no longer distinguishable. AH nearly coincides with AC and AD. The sphere is not shaded (the original uses gray gradient shading). The right-angle mark at H is missing. D and H labels are crowded against the edges, and G's label is placed above the dot instead of to its right. The overall configuration is not recognisable as the original. | j2: Tetrahedron projected very differently: D lies almost on edge AC, so the face ACD is collapsed into a thin sliver and the 3D look is lost; AC and AD nearly overlap, and AH is nearly indistinguishable from them; right-angle mark at H missing; sphere not shaded (original has gray radial shading); sphere proportion/placement differs; label D crowded against the edges; sans-serif font instead of KICE serif"
+}

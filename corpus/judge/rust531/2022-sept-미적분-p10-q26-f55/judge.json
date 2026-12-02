@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p10-q26-f55.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 82,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 2.0,
+   "problems": "Missing the inner cross-section rectangle (darker shaded slice); missing the x-axis, the y-axis arrow and the origin O; solid shape is incomplete and its proportions are off; no shading; the y=sqrt((3x+1)/x^2) label is garbled ('y=\\sqrt{}' raw LaTeX with overlapping glyphs) and placed over the figure; x=1 and x=2 labels are misplaced (inside/beside the solid rather than at the line ends); axis labels x, y, O are missing",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 2.0,
+   "problems": "No shading on the solid. The inner cross-section rectangle (darker slice) is missing. The x and y axes with their arrows are missing, as are the O label and the axis labels x and y. The equation label is broken raw LaTeX ('y=\\sqrt{}' garbled) and is placed overlapping the solid. Labels x=1 and x=2 are mispositioned: x=1 sits inside the solid and x=2 is not on the correct line. The curve on the base plane is incomplete. Overall proportions differ from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the inner cross-section rectangle (darker shaded slice); missing the x-axis, the y-axis arrow and the origin O; solid shape is incomplete and its proportions are off; no shading; the y=sqrt((3x+1)/x^2) label is garbled ('y=\\sqrt{}' raw LaTeX with overlapping glyphs) and placed over the figure; x=1 and x=2 labels are misplaced (inside/beside the solid rather than at the line ends); axis labels x, y, O are missing | j2: No shading on the solid. The inner cross-section rectangle (darker slice) is missing. The x and y axes with their arrows are missing, as are the O label and the axis labels x and y. The equation label is broken raw LaTeX ('y=\\sqrt{}' garbled) and is placed overlapping the solid. Labels x=1 and x=2 are mispositioned: x=1 sits inside the solid and x=2 is not on the correct line. The curve on the base plane is incomplete. Overall proportions differ from the original."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-확률과통계-p10-q26-f64",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p10-q26-f64.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball contents match (white 1, white 2, black 1, three black 2s), but the arrangement differs: the original scatters the balls, while the redraw places them in two neat rows. The bag shape is much wider and flatter, with a squat body unlike the original's rounded pear shape. The rope is thinner and hangs differently. The number font is sans-serif rather than the original serif.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball contents match (white 1, white 2, black 1, three black 2s), but the arrangement differs: the original scatters the balls, while the redraw places them in two neat rows. Bag shape is wider and flatter with a smaller, narrower neck, so proportions differ noticeably. The rope is rendered differently: a thin grey strand instead of a twisted rope with knots. Ball numerals use a sans-serif font instead of the original serif font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ball contents match (white 1, white 2, black 1, three black 2s), but the arrangement differs: the original scatters the balls, while the redraw places them in two neat rows. The bag shape is much wider and flatter, with a squat body unlike the original's rounded pear shape. The rope is thinner and hangs differently. The number font is sans-serif rather than the original serif. | j2: Ball contents match (white 1, white 2, black 1, three black 2s), but the arrangement differs: the original scatters the balls, while the redraw places them in two neat rows. Bag shape is wider and flatter with a smaller, narrower neck, so proportions differ noticeably. The rope is rendered differently: a thin grey strand instead of a twisted rope with knots. Ball numerals use a sans-serif font instead of the original serif font."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-미적분-p10-q26-f142.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 19,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Almost the entire figure is missing: no axes, no origin O, no x/y axis labels, no x=1 and x=2 lines, no solid, no triangular cross-sections, no shading, no dashed edge. Only a single curve is drawn. The label is rendered as raw text 'y=sqrt{x+xln x}' instead of math typesetting, and it is placed in the wrong position. The x=1 and x=2 labels float without any associated lines. Wrong font throughout.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Almost the whole figure is missing: no x/y axes, no origin O, no lines x=1 and x=2, no solid with shaded triangular cross-sections, and no dashed edge. Only the curve is drawn, and it is not in the original's oblique 3D view. The curve label is raw unrendered text ('sqrt{...}') and is misplaced. The x=1 and x=2 labels float without their lines. Axis labels x, y and O are missing. No shading and no KICE styling.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Almost the entire figure is missing: no axes, no origin O, no x/y axis labels, no x=1 and x=2 lines, no solid, no triangular cross-sections, no shading, no dashed edge. Only a single curve is drawn. The label is rendered as raw text 'y=sqrt{x+xln x}' instead of math typesetting, and it is placed in the wrong position. The x=1 and x=2 labels float without any associated lines. Wrong font throughout. | j2: Almost the whole figure is missing: no x/y axes, no origin O, no lines x=1 and x=2, no solid with shaded triangular cross-sections, and no dashed edge. Only the curve is drawn, and it is not in the original's oblique 3D view. The curve label is raw unrendered text ('sqrt{...}') and is misplaced. The x=1 and x=2 labels float without their lines. Axis labels x, y and O are missing. No shading and no KICE styling."
+}

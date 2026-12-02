@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p4-q12-f37",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p4-q12-f37.png",
+ "residual": 1.032134627465008e-08,
+ "solve_ms": 32,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 3.0,
+   "problems": "Triangle is rotated: BC should be horizontal at the bottom with A on top, but here the whole figure is tilted. The proportions also differ (the side lengths AB=4 and AC=5 do not match the original shape). The dashed arcs marking AB and AC are missing. The length labels 4 and 5 are missing. The font is sans-serif rather than the KICE serif. Lines are thin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 3.0,
+   "problems": "Triangle is rotated and oriented differently (BC is no longer horizontal at the bottom); proportions are distorted, with D placed far down AC; dashed arcs with side lengths 4 and 5 are missing; sans-serif font instead of KICE serif; lines are thin; the angle arc at D sits on the wrong side compared to the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Triangle is rotated: BC should be horizontal at the bottom with A on top, but here the whole figure is tilted. The proportions also differ (the side lengths AB=4 and AC=5 do not match the original shape). The dashed arcs marking AB and AC are missing. The length labels 4 and 5 are missing. The font is sans-serif rather than the KICE serif. Lines are thin. | j2: Triangle is rotated and oriented differently (BC is no longer horizontal at the bottom); proportions are distorted, with D placed far down AC; dashed arcs with side lengths 4 and 5 are missing; sans-serif font instead of KICE serif; lines are thin; the angle arc at D sits on the wrong side compared to the original"
+}

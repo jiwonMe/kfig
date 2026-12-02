@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag neck is narrower and set higher, and the bag body is more squat than in the original. The rope appears as a thin wrapped band rather than a thick twisted cord. The cards are plain rounded rectangles with sans-serif numbers, missing the original's dark framed tiles with corner dots and serif digits. The cards are slightly larger and more tightly spaced.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag neck is narrower and the rope is drawn more simply than the original. Cards are plain rounded rectangles without the original's metallic framed/riveted style. Label font is sans-serif rather than the serif digits in the original. Same 6 cards numbered 1-6 in a 2x3 arrangement inside a drawstring bag, so the content is conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag neck is narrower and set higher, and the bag body is more squat than in the original. The rope appears as a thin wrapped band rather than a thick twisted cord. The cards are plain rounded rectangles with sans-serif numbers, missing the original's dark framed tiles with corner dots and serif digits. The cards are slightly larger and more tightly spaced. | j2: Bag neck is narrower and the rope is drawn more simply than the original. Cards are plain rounded rectangles without the original's metallic framed/riveted style. Label font is sans-serif rather than the serif digits in the original. Same 6 cards numbered 1-6 in a 2x3 arrangement inside a drawstring bag, so the content is conveyed."
+}

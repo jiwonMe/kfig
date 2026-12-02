@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p4-q12-f80",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p4-q12-f80.png",
+ "residual": -0.0,
+ "solve_ms": 942,
+ "render_ms": 185,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels y=x² and y=x+t are misplaced in the middle of the figure near the y-axis, not attached to the curves at their upper-right ends; the y=x² label overlaps the y-axis. All labels use an upright sans-serif font instead of KICE's serif/italic math style. The horizontal line is shorter on the left. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels y=x^2 and y=x+t are placed in the interior near the y-axis instead of at the ends of their curves; y=x^2 overlaps the y-axis and the labels are not clearly attached to their curves. Labels use an upright sans-serif font instead of KICE italic serif math. The horizontal line through A and C does not extend as far left as in the original. Overall proportions are slightly narrower.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels y=x² and y=x+t are misplaced in the middle of the figure near the y-axis, not attached to the curves at their upper-right ends; the y=x² label overlaps the y-axis. All labels use an upright sans-serif font instead of KICE's serif/italic math style. The horizontal line is shorter on the left. Line weights are thinner than in the original. | j2: Curve labels y=x^2 and y=x+t are placed in the interior near the y-axis instead of at the ends of their curves; y=x^2 overlaps the y-axis and the labels are not clearly attached to their curves. Labels use an upright sans-serif font instead of KICE italic serif math. The horizontal line through A and C does not extend as far left as in the original. Overall proportions are slightly narrower."
+}

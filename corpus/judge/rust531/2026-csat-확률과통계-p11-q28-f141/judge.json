@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-확률과통계-p11-q28-f141",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-확률과통계-p11-q28-f141.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "boxes smaller and more widely spaced than original; box inner bottom edge missing (original shows small horizontal line at back bottom); numbers in sans-serif font instead of serif; slightly thinner lines",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels use a sans-serif font instead of the serif math font. The boxes lack the inner back-bottom edge lines visible in the original's open interior. The boxes are spaced slightly wider apart and drawn a bit smaller. Line weights are slightly thinner.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: boxes smaller and more widely spaced than original; box inner bottom edge missing (original shows small horizontal line at back bottom); numbers in sans-serif font instead of serif; slightly thinner lines | j2: Labels use a sans-serif font instead of the serif math font. The boxes lack the inner back-bottom edge lines visible in the original's open interior. The boxes are spaced slightly wider apart and drawn a bit smaller. Line weights are slightly thinner."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p6-q16-f3",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p6-q16-f3.png",
+ "residual": 0.0,
+ "solve_ms": 0,
+ "render_ms": 69,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "The dashed guide lines are missing: there are no verticals from a_n and a_{n+1} and no horizontals from P_n and P_{n+1} to the y-axis. Q_n floats in empty space and is not at the corner where the dashed lines meet. The y=2^x label is placed mid-left near P_n instead of near the top of the curve. The a_{n+1} label collides with the x label. Labels use a non-italic sans-serif font instead of KICE serif math italics. The figure is vertically stretched, with a large empty margin at top and bottom.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "All dashed guide lines are missing: no horizontal lines from P_n and P_{n+1} to the y-axis and no vertical lines from them down to a_n and a_{n+1}. Q_n is floating with no lines meeting at it and is placed too high. Label y=2^x is placed left of the curve near the middle instead of at the top. The a_{n+1} label collides with the x axis label. Labels use an upright sans font instead of italic math, and subscripts are poorly formatted. The y-intercept proportion differs slightly.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The dashed guide lines are missing: there are no verticals from a_n and a_{n+1} and no horizontals from P_n and P_{n+1} to the y-axis. Q_n floats in empty space and is not at the corner where the dashed lines meet. The y=2^x label is placed mid-left near P_n instead of near the top of the curve. The a_{n+1} label collides with the x label. Labels use a non-italic sans-serif font instead of KICE serif math italics. The figure is vertically stretched, with a large empty margin at top and bottom. | j2: All dashed guide lines are missing: no horizontal lines from P_n and P_{n+1} to the y-axis and no vertical lines from them down to a_n and a_{n+1}. Q_n is floating with no lines meeting at it and is placed too high. Label y=2^x is placed left of the curve near the middle instead of at the top. The a_{n+1} label collides with the x axis label. Labels use an upright sans font instead of italic math, and subscripts are poorly formatted. The y-intercept proportion differs slightly."
+}
