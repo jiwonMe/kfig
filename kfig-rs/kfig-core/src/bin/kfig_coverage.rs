@@ -103,7 +103,7 @@ fn main() {
         flush_status(&order, &map, &status_path);
     });
 
-    if !no_gate {
+    if !no_gate && !fast {
         let gate =
             PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus/regression_gate.json");
         let retry = kfig_core::regression_gate::protected_regressions(&status_path, &gate);
@@ -127,7 +127,7 @@ fn main() {
     let solve_ok = g.values().filter(|r| r.solve_ok).count();
     let render_ok = g.values().filter(|r| r.render_ok).count();
     println!("solve {solve_ok}/{render_ok} rendered → {}", out_dir.display());
-    if !no_gate {
+    if !no_gate && !fast {
         let gate =
             PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus/regression_gate.json");
         let (ok, regs) = kfig_core::regression_gate::check_at(&status_path, &gate);
