@@ -8,8 +8,8 @@
 <path d="M 35.131 49.872 L 33.970 50.376" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round" stroke-dasharray="5,3.5"/>
 <circle cx="150.000" cy="0.000" r="2.60" fill="#000000" stroke="none"/>
 </g>
-<text x="325.368" y="110.964" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">S</tspan></text>
+<text x="325.368" y="110.964" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">S</tspan></text>
 
-<text x="184.607" y="203.019" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">O</tspan></text>
+<text x="184.607" y="203.019" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">O</tspan></text>
 
 </svg>

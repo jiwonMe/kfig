@@ -7,10 +7,10 @@
 <path d="M 82.975 11.814 L 84.582 10.079 L 86.554 8.598 L 88.829 7.419 L 91.335 6.579 L 93.990 6.105 L 96.709 6.013 L 99.406 6.305 L 101.993 6.972 L 104.388 7.993 L 106.514 9.334 L 108.304 10.954 L 109.698 12.799 L 110.654 14.811 L 111.139 16.926 L 111.139 19.074 L 110.654 21.189 L 109.698 23.201 L 108.304 25.046 L 106.514 26.666 L 104.388 28.007 L 101.993 29.028 L 99.406 29.695 L 96.709 29.987 L 93.990 29.895 L 91.335 29.421 L 88.829 28.581 L 86.554 27.402 L 84.582 25.921 L 82.975 24.186" fill="none" stroke="#000000" stroke-width="2.420" stroke-linecap="round"/>
 <path d="M 80.975 20.614 L 82.975 11.814 L 91.775 12.614" fill="none" stroke="#000000" stroke-width="2.420" stroke-linecap="round"/>
 </g>
-<text x="76.000" y="88.000" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="25.6" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">A</tspan></text>
+<text x="76.000" y="88.000" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="25.6" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
 <text x="76.000" y="154.000" font-family="'Noto Serif KR','Noto Sans KR',serif" font-size="19.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">앞면</text>
-<text x="196.000" y="88.000" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="25.6" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">B</tspan></text>
+<text x="196.000" y="88.000" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="25.6" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
 
 <text x="196.000" y="154.000" font-family="'Noto Serif KR','Noto Sans KR',serif" font-size="19.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">뒷면</text>
 </svg>

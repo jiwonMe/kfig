@@ -60,10 +60,10 @@
 <path d="M 21.882 21.004 L 20.282 12.204" fill="none" stroke="#444444" stroke-width="0.660" stroke-linecap="round"/>
 <path d="M 21.882 21.004 L 23.482 12.204" fill="none" stroke="#444444" stroke-width="0.660" stroke-linecap="round"/>
 </g>
-<text x="104.600" y="137.610" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="104.600" y="137.610" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">3</text>
 
-<text x="153.400" y="143.176" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="153.400" y="143.176" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">2</text>
 
-<text x="145.000" y="181.600" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="145.000" y="181.600" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">1</text>
 
 </svg>

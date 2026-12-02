@@ -98,8 +98,8 @@ fn main() {
         {
             let mut g = map.lock().unwrap();
             g.insert(fid.clone(), row);
-            flush_status(&order, &map, &status_path);
         }
+        flush_status(&order, &map, &status_path);
     });
 
     let g = map.lock().unwrap();

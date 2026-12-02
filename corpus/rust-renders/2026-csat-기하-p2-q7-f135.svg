@@ -10,20 +10,20 @@
 <path d="M 300.000 -109.550 L 291.900 -106.190 L 294.168 -109.550 L 291.900 -112.910 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
 <path d="M 150.000 152.950 L 146.640 144.850 L 150.000 147.118 L 153.360 144.850 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
 </g>
-<text x="330.040" y="314.950" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">x</tspan></text>
+<text x="330.040" y="314.950" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">x</tspan></text>
 
-<text x="180.040" y="52.450" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">y</tspan></text>
+<text x="180.040" y="52.450" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">y</tspan></text>
 
-<text x="180.040" y="314.950" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">O</tspan></text>
+<text x="180.040" y="314.950" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">O</tspan></text>
 
-<text x="78.750" y="57.550" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">y</tspan>=<tspan font-style="italic">x</tspan><tspan font-size="9.9" baseline-shift="25%">2</tspan>+3</text>
+<text x="78.750" y="57.550" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">y</tspan>=<tspan font-family="'DejaVu Serif',serif" font-style="italic">x</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="25%">2</tspan>+3</text>
 
 <g>
-<text x="87.500" y="237.170" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="8.8" fill="#000000" text-anchor="middle" dominant-baseline="middle">1</text>
-<line x1="81.900" y1="240.050" x2="93.100" y2="240.050" stroke="#000000" stroke-width="1"/><text x="87.500" y="243.570" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="8.8" fill="#000000" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="87.500" y="237.170" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="8.8" fill="#000000" text-anchor="middle" dominant-baseline="middle">1</text>
+<line x1="83.980" y1="240.050" x2="91.020" y2="240.050" stroke="#000000" stroke-width="1"/><text x="87.500" y="243.570" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="8.8" fill="#000000" text-anchor="middle" dominant-baseline="middle">5</text>
 </g>
-<text x="93.660" y="240.050" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">y</tspan>=-<tspan font-style="italic">x</tspan><tspan font-size="9.9" baseline-shift="25%">2</tspan>+3</text>
+<text x="92.076" y="240.050" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">y</tspan>=-<tspan font-family="'DejaVu Serif',serif" font-style="italic">x</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="25%">2</tspan>+3</text>
 
-<text x="240.000" y="337.550" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">x</tspan>=2</text>
+<text x="240.000" y="337.550" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">x</tspan>=2</text>
 
 </svg>

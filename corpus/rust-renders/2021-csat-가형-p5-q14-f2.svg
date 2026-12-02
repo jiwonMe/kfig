@@ -1,57 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="422" height="463" viewBox="0 0 422 463">
-<g transform="translate(40.380,130.873) scale(1,-1)">
-<path d="M 229.445 68.710 L 194.724 -35.453 L 298.887 -70.174 L 298.887 68.710 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
-<path d="M 21.120 68.710 L 21.120 -70.174 L 298.887 -70.174 L 298.887 68.710 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 229.445 68.710 L 194.724 -35.453 L 298.887 -70.174 L 298.887 68.710 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 229.445 68.710 L 298.887 -70.174" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 197.254 -27.864 L 204.843 -30.394 L 202.314 -37.983" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
-<path d="M 100.379 -267.139 L 107.318 -180.941 L 21.120 -174.001 L 26.799 -271.428 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
-<path d="M 181.815 -262.392 L 196.741 -196.142 L 130.490 -181.216 L 135.380 -265.099 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
-<path d="M 321.120 -254.272 L 315.440 -156.845 L 21.120 -174.001 L 26.799 -271.428 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 100.379 -267.139 L 107.318 -180.941 L 21.120 -174.001 L 26.799 -271.428 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 100.379 -267.139 L 21.120 -174.001" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 181.815 -262.392 L 196.741 -196.142 L 130.490 -181.216 L 135.380 -265.099 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 181.815 -262.392 L 130.490 -181.216" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 321.120 -254.272 L 316.230 -170.389 L 130.490 -181.216 L 135.380 -265.099 Z" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
-<path d="M 106.676 -188.915 L 98.702 -188.273 L 99.344 -180.299" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
-<path d="M 194.982 -203.946 L 187.178 -202.188 L 188.936 -194.383" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="586" viewBox="0 0 423 586">
+<g transform="translate(40.380,136.164) scale(1,-1)">
+<path d="M 246.120 74.268 L 208.620 -38.232 L 321.120 -75.732 L 321.120 74.268 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
+<path d="M 21.120 74.268 L 21.120 -75.732 L 321.120 -75.732 L 321.120 74.268 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 246.120 74.268 L 208.620 -38.232 L 321.120 -75.732 L 321.120 74.268 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 246.120 74.268 L 321.120 -75.732" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 211.149 -30.643 L 218.739 -33.173 L 216.209 -40.762" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 229.727 -163.868 L 165.579 -296.036 L 297.747 -360.184 L 297.714 -163.856 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
+<path d="M 75.054 -163.894 L 82.284 -173.095 L 91.484 -165.865 L 91.484 -163.892 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
+<path d="M 25.766 -163.903 L 25.800 -360.231 L 297.747 -360.184 L 297.714 -163.856 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 229.727 -163.868 L 165.579 -296.036 L 297.747 -360.184 L 297.714 -163.856 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 229.727 -163.868 L 297.747 -360.184" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 75.054 -163.894 L 82.284 -173.095 L 91.484 -165.865 L 91.484 -163.892 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 75.054 -163.894 L 91.484 -165.865" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 25.766 -163.903 L 25.767 -165.876 L 91.484 -165.865 L 91.484 -163.892 Z" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
+<path d="M 169.072 -288.839 L 176.269 -292.332 L 172.776 -299.529" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 77.341 -166.804 L 83.631 -161.861 L 88.574 -168.152" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
 </g>
-<text x="351.202" y="212.982" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">C</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="373.436" y="223.832" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="49.564" y="212.982" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">B</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="286.500" y="48.496" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">E</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="351.202" y="50.228" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">D</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="373.436" y="49.961" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="52.004" y="52.668" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">A</tspan></text>
+<text x="52.004" y="52.401" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
-<text x="269.825" y="48.763" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">E</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="235.659" y="165.482" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="221.763" y="157.412" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">F</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="49.564" y="223.832" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="355.820" y="323.801" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">v</tspan><tspan font-style="italic">d</tspan><tspan font-style="italic">o</tspan><tspan font-style="italic">t</tspan><tspan font-style="italic">s</tspan></text>
+<text x="66.180" y="537.504" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle">\<tspan font-family="'DejaVu Serif',serif" font-style="italic">v</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">d</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">o</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">t</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">s</tspan></text>
 
-<text x="208.660" y="332.379" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">v</tspan><tspan font-style="italic">d</tspan><tspan font-style="italic">o</tspan><tspan font-style="italic">t</tspan><tspan font-style="italic">s</tspan></text>
+<text x="202.154" y="537.480" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle">\<tspan font-family="'DejaVu Serif',serif" font-style="italic">v</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">d</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">o</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">t</tspan><tspan font-family="'DejaVu Serif',serif" font-style="italic">s</tspan></text>
 
-<text x="250.462" y="335.929" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">F</tspan><tspan font-size="9.9" baseline-shift="-20%">2</tspan></text>
+<text x="350.030" y="288.085" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="55.243" y="414.237" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">D</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="51.963" y="302.040" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">2</tspan></text>
 
-<text x="140.759" y="411.412" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">E</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="137.257" y="315.048" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">2</tspan></text>
 
-<text x="222.194" y="406.665" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">E</tspan><tspan font-size="9.9" baseline-shift="-20%">2</tspan></text>
+<text x="134.510" y="286.752" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">2</tspan></text>
 
-<text x="370.995" y="394.641" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">A</tspan></text>
+<text x="270.107" y="286.632" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">E</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="367.756" y="275.782" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">B</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="71.539" y="287.048" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
-<text x="159.633" y="323.749" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">F</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="114.274" y="321.816" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">2</tspan></text>
 
-<text x="370.794" y="301.262" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">B</tspan><tspan font-size="9.9" baseline-shift="-20%">2</tspan></text>
+<text x="54.245" y="508.330" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="158.934" y="324.024" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">C</tspan><tspan font-size="9.9" baseline-shift="-20%">2</tspan></text>
+<text x="112.788" y="286.755" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">E</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">2</tspan></text>
 
-<text x="175.759" y="409.372" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">D</tspan><tspan font-size="9.9" baseline-shift="-20%">2</tspan></text>
+<text x="192.156" y="437.918" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
-<text x="49.564" y="292.939" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">C</tspan><tspan font-size="9.9" baseline-shift="-20%">1</tspan></text>
+<text x="350.063" y="508.283" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan><tspan font-family="'DejaVu Serif',serif" font-size="9.9" baseline-shift="-20%">1</tspan></text>
 
 </svg>

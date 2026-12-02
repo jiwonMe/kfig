@@ -87,12 +87,12 @@
 <path d="M 249.656 -75.638 L 248.234 -74.390 L 248.009 -72.869 L 249.041 -71.482 L 272.527 -53.981 L 274.540 -53.100 L 276.993 -52.960 L 279.231 -53.600 L 304.321 -66.543 L 305.743 -67.791 L 305.968 -69.312 L 304.936 -70.700 L 281.450 -88.200 L 279.437 -89.082 L 276.984 -89.221 L 274.746 -88.581 Z" fill="#d2d2d2" stroke="#000000" stroke-width="1.100"/>
 <path d="M 282.383 -50.646 L 283.159 -47.423 L 284.612 -44.098 L 286.520 -41.179 L 288.592 -39.108 L 310.339 -22.904 L 312.261 -21.998 L 313.739 -22.394 L 314.549 -24.033 L 314.567 -26.664 L 311.266 -52.161 L 310.490 -55.384 L 309.037 -58.708 L 307.129 -61.628 L 305.056 -63.699 L 283.310 -79.903 L 281.388 -80.809 L 279.910 -80.413 L 279.099 -78.774 L 279.081 -76.143 Z" fill="#c4c4c4" stroke="#000000" stroke-width="1.100"/>
 </g>
-<text x="326.209" y="67.715" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="326.209" y="67.715" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">2</text>
 
-<text x="161.680" y="67.715" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="161.680" y="67.715" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">4</text>
 
-<text x="74.213" y="154.605" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="74.213" y="154.605" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">6</text>
 
-<text x="413.676" y="154.605" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="413.676" y="154.605" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="15.2" fill="#000000" text-anchor="middle" dominant-baseline="middle">5</text>
 
 </svg>
