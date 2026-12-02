@@ -28,7 +28,7 @@ pub fn lm_solve(
         return Ok(x);
     }
     let mut lambda = 1e-3;
-    let eps = 1e-6;
+    let eps = if n > 8 { 2e-4 } else { 1e-5 };
     let budget = opts.max_iter.max(n + 2);
     let mut nfev = 0usize;
     let mut r0 = resid(&x);
@@ -88,11 +88,14 @@ pub fn lm_solve(
             r0 = rnew;
             cost = cnew;
             lambda *= 0.5;
-            if cost.sqrt() < opts.ftol {
+            if cost.sqrt() < opts.ftol || cost < 1e-24 {
                 return Ok(x);
             }
         } else {
             lambda *= 2.0;
+            if lambda > 1e12 {
+                return Ok(x);
+            }
         }
     }
     Ok(x)

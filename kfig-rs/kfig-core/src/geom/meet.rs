@@ -193,6 +193,19 @@ fn line_polylines(l: &Line, view: View, n: usize) -> GeoResult<Vec<Vec<Point>>> 
     Ok(vec![pts])
 }
 
+pub fn graph_graph_min_gap(g1: &Graph, g2: &Graph, view: View) -> f64 {
+    let ((x0, x1), _) = view;
+    let lo = g1.lo.unwrap_or(x0).max(g2.lo.unwrap_or(x0));
+    let hi = g1.hi.unwrap_or(x1).min(g2.hi.unwrap_or(x1));
+    if hi <= lo + 1e-12 {
+        return f64::INFINITY;
+    }
+    let xs = linspace(lo, hi, 48);
+    xs.iter()
+        .map(|x| (g1.f.eval(*x) - g2.f.eval(*x)).abs())
+        .fold(f64::INFINITY, f64::min)
+}
+
 /// Fast intersection of two `graph(f)` objects: sample `f1(x)-f2(x)` without dual polylines.
 pub fn meet_graph_graph(g1: &Graph, g2: &Graph, view: View) -> GeoResult<Vec<Point>> {
     let ((x0, x1), _) = view;
@@ -201,12 +214,14 @@ pub fn meet_graph_graph(g1: &Graph, g2: &Graph, view: View) -> GeoResult<Vec<Poi
     if hi <= lo + 1e-12 {
         return Err(GeoFail::msg("graphs do not overlap in x"));
     }
-    let n = 128usize;
+    let n = 192usize;
     let xs = linspace(lo, hi, n);
-    let mut hs: Vec<f64> = xs
+    let hs: Vec<f64> = xs
         .iter()
         .map(|x| g1.f.eval(*x) - g2.f.eval(*x))
         .collect();
+    let mid = g1.f.eval(0.5 * (lo + hi));
+    let scale = (mid.abs() + 1.0).max(1.0);
     let mut out = Vec::new();
     for i in 0..hs.len().saturating_sub(1) {
         let v0 = hs[i];
@@ -242,6 +257,34 @@ pub fn meet_graph_graph(g1: &Graph, g2: &Graph, view: View) -> GeoResult<Vec<Poi
             }
         }
     }
+    for i in 1..hs.len().saturating_sub(1) {
+        let v = hs[i];
+        if !v.is_finite() {
+            continue;
+        }
+        if v.abs() > 1e-7 * scale {
+            continue;
+        }
+        if v <= hs[i - 1] && v <= hs[i + 1] {
+            let mut a = xs[i - 1];
+            let mut b = xs[i + 1];
+            for _ in 0..40 {
+                let m = 0.5 * (a + b);
+                let fm = g1.f.eval(m) - g2.f.eval(m);
+                let fa = g1.f.eval(a) - g2.f.eval(a);
+                if fa * fm <= 0.0 {
+                    b = m;
+                } else {
+                    a = m;
+                }
+            }
+            let x = 0.5 * (a + b);
+            let p = v2(x, g1.f.eval(x));
+            if !dedup_points(&out, &p, 1e-6 * (1.0 + norm(&p))) {
+                out.push(p);
+            }
+        }
+    }
     Ok(out)
 }
 
@@ -256,7 +299,7 @@ pub fn generic_meet(a: &GeoObject, b: &GeoObject, view: View) -> GeoResult<Vec<P
     let fb = implicit_of(b)?;
     let fv = implicit_vec(b);
     let mut out = Vec::new();
-    for pl in polyline_curve(a, view, 600)? {
+    for pl in polyline_curve(a, view, 280)? {
         let vals: Vec<f64> = if let Some(ref fvb) = fv {
             fvb(&pl)
         } else {

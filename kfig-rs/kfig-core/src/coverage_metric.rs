@@ -5,7 +5,8 @@ pub const VISUAL_CHAMFER_THRESH: f64 = 4.2;
 
 pub fn rasterize_png(svg: &str, w: u32, h: u32) -> Result<Vec<u8>, String> {
     let mut opt = usvg::Options::default();
-    opt.font_family = "serif".to_string();
+    opt.fontdb_mut().load_system_fonts();
+    opt.font_family = "Noto Serif CJK KR".to_string();
     let tree = usvg::Tree::from_str(svg, &opt).map_err(|e| e.to_string())?;
     let mut pixmap = tiny_skia::Pixmap::new(w, h).ok_or("pixmap")?;
     let vb = tree.size();
@@ -106,6 +107,32 @@ fn align_centroid(mut a: GrayImage, b: &GrayImage) -> GrayImage {
     a
 }
 
+fn dilate(mask: &[bool], w: u32, h: u32, r: u32) -> Vec<bool> {
+    let mut out = mask.to_vec();
+    for y in 0..h {
+        for x in 0..w {
+            let i = (y * w + x) as usize;
+            if !mask[i] {
+                continue;
+            }
+            for dy in 0..=r {
+                for dx in 0..=r {
+                    let dist = ((dx * dx + dy * dy) as f64).sqrt();
+                    if dist > r as f64 {
+                        continue;
+                    }
+                    for (nx, ny) in [(x as i32 + dx as i32, y as i32 + dy as i32), (x as i32 - dx as i32, y as i32 + dy as i32), (x as i32 + dx as i32, y as i32 - dy as i32), (x as i32 - dx as i32, y as i32 - dy as i32)] {
+                        if nx >= 0 && ny >= 0 && (nx as u32) < w && (ny as u32) < h {
+                            out[(ny as u32 * w + nx as u32) as usize] = true;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    out
+}
+
 pub fn stroke_iou(a: &GrayImage, b: &GrayImage) -> f64 {
     let cb = content_crop(b);
     let ca = align_centroid(content_crop(a), &cb);
@@ -113,8 +140,8 @@ pub fn stroke_iou(a: &GrayImage, b: &GrayImage) -> f64 {
     let th = ca.height().max(cb.height()).max(64);
     let ra = resize_to(&ca, tw, th);
     let rb = resize_to(&cb, tw, th);
-    let ma = stroke_mask(&ra);
-    let mb = stroke_mask(&rb);
+    let ma = dilate(&stroke_mask(&ra), tw, th, 2);
+    let mb = dilate(&stroke_mask(&rb), tw, th, 2);
     let mut inter = 0u64;
     let mut uni = 0u64;
     for i in 0..ma.len() {

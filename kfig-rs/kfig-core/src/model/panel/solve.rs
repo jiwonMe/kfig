@@ -107,25 +107,32 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
         xtol: t,
         gtol: t,
     };
-    for k in 0..starts {
+    let start_cap = starts.min(if nv > 14 { 14 } else { starts }).max(6);
+    for k in 0..start_cap {
         let x0k = if k == 0 { probe.clone() } else if k % 3 == 2 { sample_x(&mut rng, nv, 6.0) } else { sample_x(&mut rng, nv, 2.5) };
         if k > 0 && p.residuals(&x0k).iter().any(|r| r.abs() >= BIG) { continue; }
         p.hard_w = 1.0;
-        let Ok(s0) = lm_solve(|x| p.residuals(x), &x0k, lim(15, 1e-6)) else { p.hard_w = 10.0; continue };
+        let Ok(s0) = lm_solve(|x| p.residuals(x), &x0k, lim(12, 1e-5)) else { p.hard_w = 10.0; continue };
         p.hard_w = 10.0;
-        let Ok(sol) = lm_solve(|x| p.residuals(x), &s0, lim(30, 1e-9)) else { continue };
+        let Ok(sol) = lm_solve(|x| p.residuals(x), &s0, lim(22, 1e-8)) else { continue };
         let hard = hard_cost(p, &sol);
         let (pref, soft) = soft_scores(p, &sol);
         let key = rank_key(hard, degenerate(p, &sol), pref, soft);
         if key.0 == 0.0 && key.1 == 0 && pref < 1e-6 { good += 1; }
-        if best.as_ref().map(|(bk, _)| rank_lt(key, *bk)).unwrap_or(true) { best = Some((key, sol)); }
-        if good >= 3 && k >= 5 { break; }
+        if best.as_ref().map(|(bk, _)| rank_lt(key, *bk)).unwrap_or(true) { best = Some((key, sol.clone())); }
+        if hard <= 1e-12 && k >= 2 { break; }
+        if good >= 2 && k >= 4 { break; }
     }
     let (_, best_x) = best.ok_or_else(|| KFigError::new(0, "solver failed: every start hit an impossible construction"))?;
     p.hard_w = 1e4;
-    p.x = match lm_solve(|x| p.residuals(x), &best_x, lim(40, 1e-13)) {
-        Ok(pol) if hard_cost(p, &pol) <= hard_cost(p, &best_x) + 1e-12 => pol,
-        _ => best_x,
+    let need_polish = hard_cost(p, &best_x) > 1e-10;
+    p.x = if need_polish {
+        match lm_solve(|x| p.residuals(x), &best_x, lim(28, 1e-11)) {
+            Ok(pol) if hard_cost(p, &pol) <= hard_cost(p, &best_x) + 1e-12 => pol,
+            _ => best_x,
+        }
+    } else {
+        best_x
     };
     p.hard_w = 10.0;
     p.finish().map(|_| ())

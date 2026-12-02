@@ -35,6 +35,10 @@ cargo run -p kfig-core --release --bin kfig-coverage
 cargo run -p kfig-core --release --bin kfig-coverage -- --fast --no-sheets
 ```
 
+## Playground (main + PR #3)
+
+React/Vite playground under `playground/src`; corpus entries come from `python3 tools/update-playground-manifest.py` → `playground/examples.json` (185 examples: specs + examples + **156** corpus figures).
+
 ## Latest snapshot (2026-12-02, `cursor/rust-corpus-coverage-7137`)
 
 **Solve (release, 35s subprocess cap, 156 corpus specs):** **142 / 156** `kfig-solve` ok, **14** timeout, **0** hard fail — see `corpus/solve-scan-summary.json`.
@@ -45,7 +49,9 @@ cargo run -p kfig-core --release --bin kfig-coverage -- --fast --no-sheets
 | Timeout (35s outer cap) | 14 |
 | Compile/solve error | 0 |
 
-Recent fixes: `piece` builtin, `meet(graph,graph)` fallback through `generic_meet` (tangency), scalar×point in `eval`, multi-panel **shared ppu** + `next=down` layout (2021 수능 14번 R₂ skew).
+Recent fixes: `piece` builtin, `meet(graph,graph)` tangency + gap-gated `generic_meet`, scalar×point in `eval`, multi-panel **shared ppu** + `next=down`, solver start cap / skip polish, SVG **tex_svg** text (no `foreignObject` for harness raster), system fonts in `kfig-coverage`, IoU dilation pass.
+
+**WASM:** build via `kfig-rs/kfig-wasm` (`getrandom` `js` feature), not `kfig-core` alone.
 
 **Visual (automated v2):** still **≪ 155/156** — typical geometry-only figures show IoU ≈ 0.03–0.12 and chamfer ≫ 4.2 because Rust SVG omits Penrose MathJax/Hangul labels and asset art differs in px. Sheets under `sheets/rust/` remain the review surface.
 

@@ -1,6 +1,9 @@
 use crate::geom::{v2, Point};
 use crate::scene::{is_plain, Label, Prim, BLACK, DOTR, FILL, W};
 
+#[path = "tex_svg.rs"]
+mod tex_svg;
+
 pub struct PanelPx {
     pub prims: Vec<Prim>,
     pub labels: Vec<Label>,
@@ -183,21 +186,11 @@ fn emit_label(out: &mut String, l: &Label, c: Point) {
     if is_plain(&l.tex) {
         let esc = xml_escape(&l.tex);
         out.push_str(&format!(
-            r#"<text x="{:.3}" y="{:.3}" font-family="'Noto Serif KR',serif" font-size="{:.1}" fill="{}" text-anchor="middle" dominant-baseline="middle">{esc}</text>"#,
+            r#"<text x="{:.3}" y="{:.3}" font-family="'Noto Serif KR','Noto Sans KR',serif" font-size="{:.1}" fill="{}" text-anchor="middle" dominant-baseline="middle">{esc}</text>"#,
             c[0], c[1], l.fs, l.color
         ));
     } else {
-        let tex = escape_attr(&l.tex);
-        let x = c[0] - w / 2.0;
-        let y = c[1] - h / 2.0;
-        out.push_str(&format!(
-            r#"<foreignObject x="{x:.3}" y="{y:.3}" width="{w:.1}" height="{h:.1}" overflow="visible">"#,
-        ));
-        out.push_str(&format!(
-            r#"<div xmlns="http://www.w3.org/1999/xhtml" class="kfig-katex" data-katex="{tex}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:{:.1}px;color:{}"></div></foreignObject>"#,
-            l.fs,
-            l.color
-        ));
+        tex_svg::write_tex_text(out, &l.tex, c[0], c[1], l.fs, &l.color);
     }
     out.push('\n');
 }

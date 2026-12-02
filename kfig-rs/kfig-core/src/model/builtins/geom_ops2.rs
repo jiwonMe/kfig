@@ -2,7 +2,8 @@ use std::collections::HashMap;
 
 use crate::error::KFigError;
 use crate::geom::{
-    self, add, circle_circle, generic_meet, line_circle, line_line, line_plane, meet_graph_graph,
+    self, add, circle_circle, generic_meet, graph_graph_min_gap, line_circle, line_line, line_plane,
+    meet_graph_graph,
     mid, norm, on_object_residual, perp2, rotate2, scale, select_candidates, sub, unit, v2, Arc,
     Circle, GeoObject, Graph, Line, LineKind, Plane, Point, MeetSelect, Which,
 };
@@ -78,14 +79,17 @@ pub fn meet(ev: &Evaluator, env: &Env, args: &[Value], kw: &HashMap<String, KwAr
         (Value::Line(l), Value::Plane(p)) => {
             line_plane(l, &p.p, &p.n).map_err(|e| gerr(e.to_string()))?
         }
-        (Value::Graph(g1), Value::Graph(g2)) => match meet_graph_graph(g1, g2, view) {
-            Ok(v) if !v.is_empty() => v,
-            _ => {
+        (Value::Graph(g1), Value::Graph(g2)) => {
+            let mut v = meet_graph_graph(g1, g2, view).unwrap_or_default();
+            let gap = graph_graph_min_gap(g1, g2, view);
+            let near = gap < 0.05 * (1.0 + g1.f.eval(0.0).abs() + g2.f.eval(0.0).abs()).max(1.0);
+            if v.is_empty() && near {
                 let ga = GeoObject::Graph(g1.clone());
                 let gb = GeoObject::Graph(g2.clone());
-                generic_meet(&ga, &gb, view).map_err(|e| gerr(e.to_string()))?
+                v = generic_meet(&ga, &gb, view).map_err(|e| gerr(e.to_string()))?;
             }
-        },
+            v
+        }
         _ => {
             let (mut ca, mut cb) = (a, b);
             if matches!(ca, Value::Line(_)) && !matches!(cb, Value::Line(_)) {
