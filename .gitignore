@@ -1,3 +1,6 @@
+/target/
+/parity/
+/playground/wasm/
 renders/
 corpus/crops/
 corpus/items/

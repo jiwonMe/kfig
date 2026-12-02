@@ -1,0 +1,36 @@
+name: Rust
+
+on:
+  push:
+    branches: [main, master, cursor/**]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: cargo test
+        run: |
+          cargo test -p kfig-core --release --lib
+          cargo test -p kfig-core --release --test spec_compile --test spec_parity --test spec_examples
+      - name: Build render tools
+        run: cargo build -p kfig-core --release --bins
+      - name: Parity sheet deps
+        run: pip install cairosvg pillow
+      - name: Parity contact sheet
+        run: python3 tools/parity_sheet.py
+        timeout-minutes: 25
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parity-sheets
+          path: parity/
+
+  wasm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install wasm-pack --locked
+      - run: bash tools/build-wasm.sh

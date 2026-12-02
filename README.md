@@ -1,38 +1,71 @@
-# KFig — declarative KICE math figures (Penrose backend)
+# KFig — declarative KICE math figures
+
+KFig is a small language (`.kfig`) for drawing Korean CSAT / KICE (수능·평가원) math figures. The **Python** package in `kfig/` remains the reference implementation (Penrose backend). The **Rust** crate in `kfig-rs/` parses and solves the same language, renders **SVG in-process**, and compiles to **WebAssembly** for the browser playground.
+
+**Live playground:** [https://jiwonme.github.io/kfig/](https://jiwonme.github.io/kfig/) (GitHub Pages; enable *Source: GitHub Actions* in repo Settings → Pages if deploy has not run yet).
+
+## Quick start (Python — reference)
 
 ```
 bin/kfig check  specs/2022-sept-12-55.kfig          # validate + solve, LLM-readable errors/notes (exit 1 on error)
 bin/kfig render specs/2022-sept-12-55.kfig -o renders/2022-sept-12-55 [--seed N] [--json]
-python3 -m pytest -q tests                           # 107 tests (parser, constructions, solver, scene conventions, assets, diagnostics)
-tools/rebuild_all.sh                                 # re-render all hand ports + comparison sheets
-python3 llm/run.py ID ...                            # Opus writes specs for items (problem image + reference doc)
-python3 llm/judge_all.py ID ...                      # Opus judge (order-swapped, averaged) LLM vs hand port
+python3 -m pytest -q tests                           # parser, constructions, solver, scene, assets
+tools/rebuild_all.sh                                 # re-render hand ports + comparison sheets
 ```
 
-* `docs/KFIG_REFERENCE.md` — full language reference, prompt-ready (give it to an LLM as-is).
-* `kfig/` — lang (parser) · model (constructions, facts, solver, DOF report) · scene (KICE conventions, 3D hidden lines,
-  assets) · render (label layout, Penrose emission, roger → SVG → PNG).
-* `specs/` — 25 hand ports · `renders/` — outputs (Penrose trio + SVG + PNG) · `sheets/` — comparison sheets
-  (`all_*.png`: original | old declarative Penrose | KFig; `llm_*.png`: original | hand port | Opus-written).
-* Pipeline: parse → exact construction of everything determined → least-squares solve of free points/params
-  (incidence elimination, homotopy, multi-start, conventions as weak priors) → scene in px → label placement →
-  generated Penrose Style (generic `type Fig`) → roger/MathJax SVG → PNG.
+* `docs/KFIG_REFERENCE.md` — full language reference (prompt-ready for LLMs).
+* `kfig/` — parser · model (solver) · scene · render (Penrose → roger → SVG/PNG).
+* `specs/` — 25 hand ports · `examples/` — additional samples with expected PNGs.
+
+## Rust / WebAssembly architecture
+
+```
+.kfig text
+  → kfig-core: parse_program → Panel::compile → Panel::solve (multi-start LM)
+  → scene: KICE conventions, 3D hidden lines, labels
+  → render: SVG + data-katex attributes (KaTeX in the browser)
+```
+
+| Crate | Role |
+|-------|------|
+| `kfig-rs/kfig-core` | Library + `kfig-solve` CLI (`cargo run -p kfig-core --bin kfig-solve -- spec.kfig`) |
+| `kfig-rs/kfig-wasm` | `wasm-bindgen` export `render(source) -> JSON { ok, svg \| error }` |
+| `playground/` | Static editor + live preview (specs/examples picker, PNG/SVG download) |
+
+**Parity:** see `docs/RUST_PARITY.md` for specs that do not yet match Python solve/render 1:1.
+
+### Build locally
+
+Requirements: Rust stable, `wasm-pack` for the playground.
+
+```bash
+# Rust tests (solver subset + compile-all; full 25-spec solve is `#[ignore]`)
+cargo test -p kfig-core
+
+# WASM + copy into playground/
+bash tools/build-wasm.sh
+
+# Serve playground (needs wasm/ built)
+python3 -m http.server 8080
+# open http://localhost:8080/playground/
+```
+
+CI (`.github/workflows/pages.yml`): on push to `main`, builds WASM, bundles `playground/`, `specs/`, `examples/`, thumbnails, deploys GitHub Pages.
+
+## Layout
+
+* `docs/KFIG_REFERENCE.md` — language spec.
+* `kfig/` — Python reference.
+* `kfig-rs/` — Rust parser, geometry, solver, scene, SVG render, WASM.
+* `playground/` — browser UI.
+* `specs/`, `examples/` — corpus specs; `sheets/` — comparison PNGs; `corpus/crops/` — exam crops.
+
+## Python render pipeline (unchanged)
+
+Parse → exact construction → least-squares solve (incidence elimination, homotopy, multi-start) → scene → Penrose trio → roger/MathJax SVG → PNG.
 
 ## Coverage of the KICE corpus (2021–2026 수능 + 6/9월 모의평가, 수학)
 
-* Corpus: 241 unique figure images → 157 figures (touching pieces of one picture merged) → **156 in scope**
-  (the page header 수학 영역 excluded). See `corpus/figures.json`, `corpus/excluded.json`.
-* Pipeline per figure (`gen/refine.py`): Opus reads the item image + figure crop + `docs/KFIG_REFERENCE.md`, writes a
-  spec; compiler errors are fed back (≤ 2 repairs); the render is judged against the crop; up to 3 revisions with the
-  judge's problem list; the best candidate is kept.
-* **Pass rule**: compiles AND the mean of two fresh Opus judge calls (`confirm`, `confirm2`) is ≥ 7/10, the same for
-  every figure. Later rounds (`gen/v3` … `gen/v20`) re-ran only failing figures after framework fixes; the latest
-  round that touched a figure decides.
-* Results: `docs/COVERAGE.md` (numbers, per-figure table), `docs/coverage.json`, `docs/FAILURES.md` (failing figures
-  by root cause, with history), contact sheets `sheets/coverage_XX.png` (original | KFig).
-* Recompute: `python3 gen/coverage.py --sheets && python3 gen/coverage_md.py`; second judge for all figures:
-  `python3 gen/rejudge.py -j 6`.
-* Current: **155/156 figures pass (99.4%)**, 239/240 in-scope images; first-try compile 113/156 (72.4%).
-  Sample sheet: `sheets/summary_24.png` (`python3 gen/summary_sheet.py -n 24`).
-* Cost: $0 — every LLM call (`gen/calls.jsonl`) is `cc/claude-opus-5-5` via the 9router subscription route; calls
-  have a 120 s read timeout and a 240 s deadline with retries (`gen/llm_timeout.py`).
+* Corpus: 241 unique figure images → **156 in scope**. See `corpus/figures.json`, `docs/COVERAGE.md`.
+* Python pipeline current: **155/156 figures pass (99.4%)**.
+* Sample sheet: `sheets/summary_24.png`.
