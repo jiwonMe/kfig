@@ -3,9 +3,11 @@ use std::path::Path;
 use std::rc::Rc;
 use std::time::{Duration, Instant};
 
+use md5::{Digest, Md5};
+
 use crate::build;
 use crate::model::panel::solve_score::hard_cost;
-use crate::model::{set_solve_deadline, Panel};
+use crate::model::{past_solve_deadline, set_solve_deadline, Panel};
 use crate::render::render_from_panels;
 use serde::{Deserialize, Serialize};
 
@@ -49,16 +51,37 @@ pub fn solve_render_export(
         }
     };
     let t0 = Instant::now();
-    set_solve_deadline(Some(t0 + Duration::from_secs(58)));
+    let solve_seed = {
+        let h = Md5::digest(fid.as_bytes());
+        u64::from_str_radix(&format!("{:x}", h)[..8], 16).unwrap_or(0)
+    };
     for p in &panels {
+        set_solve_deadline(Some(Instant::now() + Duration::from_secs(80)));
         let mut panel = p.borrow_mut();
-        let mut solved = false;
+        let mut best_x = None;
+        let mut best_h = f64::INFINITY;
         let mut last_err = String::new();
-        match panel.solve(30, 0) {
-            Ok(()) => solved = true,
-            Err(e) => last_err = e.format(),
+        for &seed in &[0u64, solve_seed] {
+            if past_solve_deadline() {
+                break;
+            }
+            if seed == solve_seed && best_h.sqrt() <= 1e-3 {
+                break;
+            }
+            match panel.solve(30, seed) {
+                Ok(()) => {
+                    let h = hard_cost(&panel, &panel.x);
+                    if h < best_h {
+                        best_h = h;
+                        best_x = Some(panel.x.clone());
+                    }
+                }
+                Err(e) => last_err = e.format(),
+            }
         }
-        if !solved {
+        if let Some(x) = best_x {
+            panel.x = x;
+        } else {
             st.solve_ms = t0.elapsed().as_millis() as u64;
             st.error = Some(last_err);
             return st;

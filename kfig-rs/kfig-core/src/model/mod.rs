@@ -10,7 +10,7 @@ mod util;
 mod value;
 
 pub use build::build;
-pub use solver::set_solve_deadline;
+pub use solver::{past_solve_deadline, set_solve_deadline};
 pub use eval::Evaluator;
 pub use panel::Panel;
 pub use util::{is_point_name, split_seq};

@@ -40,13 +40,14 @@ struct StatusFile {
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     let fast = args.iter().any(|a| a == "--fast");
+    let no_gate = args.iter().any(|a| a == "--no-gate");
     let only = args.iter().position(|a| a == "--only").and_then(|i| args.get(i + 1).cloned());
     let timeout_secs = args
         .iter()
         .position(|a| a == "--timeout")
         .and_then(|i| args.get(i + 1))
         .and_then(|s| s.parse().ok())
-        .unwrap_or(60u64);
+        .unwrap_or(180u64);
     let timeout = Duration::from_secs(timeout_secs);
     let jobs = args
         .iter()
@@ -106,6 +107,19 @@ fn main() {
     let solve_ok = g.values().filter(|r| r.solve_ok).count();
     let render_ok = g.values().filter(|r| r.render_ok).count();
     println!("solve {solve_ok}/{render_ok} rendered → {}", out_dir.display());
+    if !no_gate {
+        let gate =
+            PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus/regression_gate.json");
+        let (ok, regs) = kfig_core::regression_gate::check_at(&status_path, &gate);
+        if !ok {
+            eprintln!("regression gate FAILED:");
+            for r in &regs {
+                eprintln!("  {r}");
+            }
+            std::process::exit(2);
+        }
+        println!("regression gate OK");
+    }
 }
 
 fn run_worker(bin: &Path, fid: &str, timeout: Duration) -> FigureStatus {

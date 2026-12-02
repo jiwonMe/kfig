@@ -28,7 +28,7 @@ pub fn set_solve_deadline(deadline: Option<Instant>) {
     }
 }
 
-pub(crate) fn past_solve_deadline() -> bool {
+pub fn past_solve_deadline() -> bool {
     SOLVE_DEADLINE
         .lock()
         .ok()

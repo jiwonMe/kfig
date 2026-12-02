@@ -9,6 +9,7 @@ pub mod parse;
 pub mod parse_line;
 pub mod program;
 pub mod render;
+pub mod regression_gate;
 pub mod rust_export;
 pub mod scene;
 

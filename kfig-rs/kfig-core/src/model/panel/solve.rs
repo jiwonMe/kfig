@@ -5,7 +5,7 @@ use rand_pcg::Pcg64;
 use crate::ast::{Call, Expr};
 use crate::error::KFigError;
 
-use super::super::solver::{gn_polish, lm_solve, past_solve_deadline, SolveOpts};
+use super::super::solver::{lm_solve, past_solve_deadline, SolveOpts};
 use super::solve_score::{degenerate, hard_cost, rank_key, rank_lt, soft_scores};
 use super::super::util::{split_seq, BIG, K};
 use super::Panel;
@@ -106,6 +106,7 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
         }
     }
     if nv == 0 { p.x = vec![]; return p.finish().map(|_| ()); }
+    let starts = if nv > 28 { starts.min(10) } else { starts };
     let mut best: Option<((f64, usize, f64, f64), Vec<f64>)> = None;
     let mut good = 0usize;
     let lim = |n: usize, t: f64| SolveOpts {
@@ -137,29 +138,14 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
     }
     let (_, best_x) = best.ok_or_else(|| KFigError::new(0, "solver failed: every start hit an impossible construction"))?;
     p.hard_w = 1e4;
-    let mut x_pol = if past_solve_deadline() {
+    p.x = if past_solve_deadline() {
         best_x
     } else {
         match lm_solve(|x| p.residuals(x), &best_x, lim(40, 1e-13)) {
-            Ok(pol) if hard_cost(p, &pol) <= hard_cost(p, &best_x) + 1e-12 => pol,
-            _ => best_x,
-        }
-    };
-    let hc0 = hard_cost(p, &x_pol);
-    if hc0 < 0.05 && !past_solve_deadline() {
-        let gn_opts = SolveOpts {
-            max_iter: 15 * (nv + 1),
-            ftol: 1e-14,
-            xtol: 1e-14,
-            gtol: 1e-14,
-        };
-        if let Ok(gn) = gn_polish(|x| p.residuals(x), &x_pol, gn_opts) {
-            if hard_cost(p, &gn) <= hc0 + 1e-12 {
-                x_pol = gn;
-            }
-        }
+        Ok(pol) if hard_cost(p, &pol) <= hard_cost(p, &best_x) + 1e-12 => pol,
+        _ => best_x,
     }
-    p.x = x_pol;
+    };
     p.hard_w = 10.0;
     p.finish().map(|_| ())
 }
