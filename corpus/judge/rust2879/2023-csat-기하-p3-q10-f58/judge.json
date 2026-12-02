@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p3-q10-f58.png",
+ "residual": 7.533733544709309e-17,
+ "solve_ms": 993,
+ "render_ms": 74,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Horizontal scale is badly compressed: x=2 sits far too close to the y-axis, so the shaded regions are thin slivers. The cubic meets x=2 at the very top of the frame instead of at mid-height. Labels use an upright sans/serif font with non-italic variables and hyphen minus signs rather than KICE math italics. The 'y=-x²+k' label sits above-left, away from the parabola. The B label is placed outside its shaded region rather than near the intersection. The cubic's local max looks flattened. The overall aspect ratio differs from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Horizontal proportions are badly compressed: the figure is much narrower than the original, so the parabola and cubic look squeezed and the vertical line x=2 sits close to the y-axis. The cubic meets the line x=2 at nearly the top of the frame rather than partway up, and that intersection merges with the end of the line. Label B is placed left of the line near the parabola's apex height instead of inside region B, making it ambiguous. Labels are in upright sans-serif rather than italic math font, and the minus sign is a hyphen. The y=x³+x² label is crowded at the top.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Horizontal scale is badly compressed: x=2 sits far too close to the y-axis, so the shaded regions are thin slivers. The cubic meets x=2 at the very top of the frame instead of at mid-height. Labels use an upright sans/serif font with non-italic variables and hyphen minus signs rather than KICE math italics. The 'y=-x²+k' label sits above-left, away from the parabola. The B label is placed outside its shaded region rather than near the intersection. The cubic's local max looks flattened. The overall aspect ratio differs from the original. | j2: Horizontal proportions are badly compressed: the figure is much narrower than the original, so the parabola and cubic look squeezed and the vertical line x=2 sits close to the y-axis. The cubic meets the line x=2 at nearly the top of the frame rather than partway up, and that intersection merges with the end of the line. Label B is placed left of the line near the parabola's apex height instead of inside region B, making it ambiguous. Labels are in upright sans-serif rather than italic math font, and the minus sign is a hyphen. The y=x³+x² label is crowded at the top."
+}

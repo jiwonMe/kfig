@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p10-q26-f6",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p10-q26-f6.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Small circles sit slightly farther from the central table than in the original (gap about 0.25R vs 0.17R), so the arrangement looks a bit more spread out. Counts, hexagonal placement and size ratios otherwise match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles sit slightly farther from the central circle than in the original, a minor proportion difference; otherwise same six-seat hexagonal arrangement with no labels",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Small circles sit slightly farther from the central table than in the original (gap about 0.25R vs 0.17R), so the arrangement looks a bit more spread out. Counts, hexagonal placement and size ratios otherwise match. | j2: Small circles sit slightly farther from the central circle than in the original, a minor proportion difference; otherwise same six-seat hexagonal arrangement with no labels"
+}

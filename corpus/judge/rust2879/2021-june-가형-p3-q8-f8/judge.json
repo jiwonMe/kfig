@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p3-q8-f8",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p3-q8-f8.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight slightly thinner than the original; small circles spaced marginally farther from the table. Otherwise the same 7 seats around a round table in the same arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight slightly thinner than the original; proportions otherwise match (7 small circles evenly placed around a large central circle).",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weight slightly thinner than the original; small circles spaced marginally farther from the table. Otherwise the same 7 seats around a round table in the same arrangement. | j2: Line weight slightly thinner than the original; proportions otherwise match (7 small circles evenly placed around a large central circle)."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p6-q15-f27",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p6-q15-f27.png",
+ "residual": 6.212538618432903e-16,
+ "solve_ms": 112,
+ "render_ms": 10,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Angle arcs are drawn as near-full circles around O1 and O2 instead of small arcs marking θ1, θ2 and θ3. θ1 is placed below line AO1, away from its angle between O1B and O1A. θ3 is on the wrong side of O2 (right of O2 instead of below-left). Labels C1 and C2 are placed beside the circles (C1 inside near O2's circle, C2 to the right) instead of beneath each circle, which makes C1 ambiguous. Labels are not italic. C appears to lie on circle C1 slightly differently than in the original. Line weights are thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Angle arcs at O1 and O2 are drawn as full circles instead of the specific angle arcs. θ1 is placed below line AO1, inside the wrong region, far from its angle. θ3 is on the wrong side of O2; it should be below-left. C1 and C2 labels are placed inside or beside the circles rather than below them, and C1 sits near O2, which is misleading. Labels are upright serif text rather than KICE italic. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Angle arcs are drawn as near-full circles around O1 and O2 instead of small arcs marking θ1, θ2 and θ3. θ1 is placed below line AO1, away from its angle between O1B and O1A. θ3 is on the wrong side of O2 (right of O2 instead of below-left). Labels C1 and C2 are placed beside the circles (C1 inside near O2's circle, C2 to the right) instead of beneath each circle, which makes C1 ambiguous. Labels are not italic. C appears to lie on circle C1 slightly differently than in the original. Line weights are thinner than KICE style. | j2: Angle arcs at O1 and O2 are drawn as full circles instead of the specific angle arcs. θ1 is placed below line AO1, inside the wrong region, far from its angle. θ3 is on the wrong side of O2; it should be below-left. C1 and C2 labels are placed inside or beside the circles rather than below them, and C1 sits near O2, which is misleading. Labels are upright serif text rather than KICE italic. Line weights are thinner than in the original."
+}

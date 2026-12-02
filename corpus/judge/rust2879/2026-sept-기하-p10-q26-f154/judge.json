@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p10-q26-f154.png",
+ "residual": -0.0,
+ "solve_ms": 9,
+ "render_ms": 9,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The redrawing is not a rectangular box: the vertices are placed wrongly, producing a distorted polyhedron with many spurious dashed diagonals. The flat thin box shape is lost. The edges do not match the original (AB, CD, EF and so on are missing as box edges). The bold FH diagonal is not reproduced correctly. The visible/hidden edge convention is wrong. Labels are present but attached to the wrong positions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "The redrawing does not depict the original rectangular box (thin cuboid ABCD-EFGH). Its vertices are placed wrongly, which turns the figure into a tangled polyhedron with many spurious dashed diagonals. The flat box shape, with top face ABCD and bottom face EFGH, is lost. Hidden edges from E are not reproduced correctly. Only the bold FH segment loosely survives, but in a different configuration. Label positions do not correspond to the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The redrawing is not a rectangular box: the vertices are placed wrongly, producing a distorted polyhedron with many spurious dashed diagonals. The flat thin box shape is lost. The edges do not match the original (AB, CD, EF and so on are missing as box edges). The bold FH diagonal is not reproduced correctly. The visible/hidden edge convention is wrong. Labels are present but attached to the wrong positions. | j2: The redrawing does not depict the original rectangular box (thin cuboid ABCD-EFGH). Its vertices are placed wrongly, which turns the figure into a tangled polyhedron with many spurious dashed diagonals. The flat box shape, with top face ABCD and bottom face EFGH, is lost. Hidden edges from E are not reproduced correctly. Only the bold FH segment loosely survives, but in a different configuration. Label positions do not correspond to the original."
+}

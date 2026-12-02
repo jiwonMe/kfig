@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p3-q10-f46",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p3-q10-f46.png",
+ "residual": 0.0001388879279021204,
+ "solve_ms": 52345,
+ "render_ms": 168,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Curve label 'y=asin bπ x' sits below the x-axis next to the 'x' label instead of to the right of the curve near B, so it is crowded and its attachment to the curve is unclear. Labels use upright text with odd spacing ('asin bπ x', 'y=a') rather than italic math. Proportions differ somewhat from the original: the trough reaches less deep relative to the amplitude, and the horizontal line y=a does not extend left past the y-axis in the same way. Lines are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The curve label 'y=asin bπ x' sits below the x-axis and nearly collides with the 'x' axis label; in the original it is to the right of the curve between y=a and the x-axis. Labels are in an upright non-italic font instead of math italic, and the spacing in the curve label is odd. The vertical scale differs a little: the curve looks flatter and the trough is relatively shallower.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label 'y=asin bπ x' sits below the x-axis next to the 'x' label instead of to the right of the curve near B, so it is crowded and its attachment to the curve is unclear. Labels use upright text with odd spacing ('asin bπ x', 'y=a') rather than italic math. Proportions differ somewhat from the original: the trough reaches less deep relative to the amplitude, and the horizontal line y=a does not extend left past the y-axis in the same way. Lines are thinner than in the original. | j2: The curve label 'y=asin bπ x' sits below the x-axis and nearly collides with the 'x' axis label; in the original it is to the right of the curve between y=a and the x-axis. Labels are in an upright non-italic font instead of math italic, and the spacing in the curve label is odd. The vertical scale differs a little: the curve looks flatter and the trough is relatively shallower."
+}

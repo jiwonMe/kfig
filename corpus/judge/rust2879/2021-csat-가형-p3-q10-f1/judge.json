@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p3-q10-f1",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q10-f1.png",
+ "residual": 1.3853186623996639e-11,
+ "solve_ms": 16,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "π/3 label rendered tiny and nearly illegible, with the fraction bar overlapping the numerator; it sits away from the angle arc. The angle at A looks wider than in the original, and the triangle proportions differ slightly (AC is less steep). The circle line weight is thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "π/3 angle label is rendered far too small to read, looks garbled, and sits detached from the angle mark at A; angle arc at A is smaller than in the original; triangle proportions differ slightly (BC sits relatively higher in the circle, and A is placed lower relative to the original); circle line weight is thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: π/3 label rendered tiny and nearly illegible, with the fraction bar overlapping the numerator; it sits away from the angle arc. The angle at A looks wider than in the original, and the triangle proportions differ slightly (AC is less steep). The circle line weight is thinner than KICE style. | j2: π/3 angle label is rendered far too small to read, looks garbled, and sits detached from the angle mark at A; angle arc at A is smaller than in the original; triangle proportions differ slightly (BC sits relatively higher in the circle, and A is placed lower relative to the original); circle line weight is thinner than the original"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-미적분-p11-q28-f91",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p11-q28-f91.png",
+ "residual": 9.809139728013934e-07,
+ "solve_ms": 56,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "The entire quarter-circle sector is shaded instead of only triangles CDP and DAE, so the regions f(θ) and g(θ) can no longer be identified. The g(θ) label sits below segment OA, outside its triangle. The f(θ) and g(θ) labels are upright rather than italic. The θ angle arc is tiny and nearly invisible. The geometry is otherwise close.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the entire quarter-disc sector is shaded gray, when only triangles CDP and DAE should be shaded, so the f(θ) and g(θ) regions are not distinguished. The label g(θ) sits below segment OA, outside its triangle, and is ambiguous. The θ label is placed far from its tiny angle arc. Labels are upright rather than italic for f and g.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The entire quarter-circle sector is shaded instead of only triangles CDP and DAE, so the regions f(θ) and g(θ) can no longer be identified. The g(θ) label sits below segment OA, outside its triangle. The f(θ) and g(θ) labels are upright rather than italic. The θ angle arc is tiny and nearly invisible. The geometry is otherwise close. | j2: Shading is wrong: the entire quarter-disc sector is shaded gray, when only triangles CDP and DAE should be shaded, so the f(θ) and g(θ) regions are not distinguished. The label g(θ) sits below segment OA, outside its triangle, and is ambiguous. The θ label is placed far from its tiny angle arc. Labels are upright rather than italic for f and g."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p5-q13-f72.png",
+ "residual": -0.0,
+ "solve_ms": 893,
+ "render_ms": 272,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Curves extend above the top of the y-axis, while in the original the y-axis is taller than the curves. The curve labels sit above the curve ends rather than beside them, and the y=16^x and y=2^x labels are crowded together. Labels use upright sans-serif type instead of italic serif math (x, y, 16^x), and the superscripts are poorly formed. Curve and axis lines are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Curve labels y=16^x and y=2^x are placed above the curve ends, while the original puts them beside the curves. The curves extend above the y-axis arrow, and the y-axis is short. Labels use an upright sans-serif font instead of italic math, so the variables x and y are not italic. Lines are thinner than in the original. The overall layout is more compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Curves extend above the top of the y-axis, while in the original the y-axis is taller than the curves. The curve labels sit above the curve ends rather than beside them, and the y=16^x and y=2^x labels are crowded together. Labels use upright sans-serif type instead of italic serif math (x, y, 16^x), and the superscripts are poorly formed. Curve and axis lines are thinner than in the original. | j2: Curve labels y=16^x and y=2^x are placed above the curve ends, while the original puts them beside the curves. The curves extend above the y-axis arrow, and the y-axis is short. Labels use an upright sans-serif font instead of italic math, so the variables x and y are not italic. Lines are thinner than in the original. The overall layout is more compressed."
+}

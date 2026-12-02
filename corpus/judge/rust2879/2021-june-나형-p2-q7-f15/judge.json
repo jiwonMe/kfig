@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-나형-p2-q7-f15",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-나형-p2-q7-f15.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 63,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels y=f(x), x, y are set in an upright font instead of italic math. The y=f(x) label sits closer to the filled point (3,2) than to the curve end near (4,2). Lines are thinner than the original's bold strokes and the dashes are heavier. The filled dots are small.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "y=f(x) label sits over the filled point at (3,2) instead of near the end at (4,2); labels use an upright font instead of italic math, which is non-KICE; dashed lines are heavier and longer-dashed than the original; the filled dots are small; the axis-to-text proportions differ slightly",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels y=f(x), x, y are set in an upright font instead of italic math. The y=f(x) label sits closer to the filled point (3,2) than to the curve end near (4,2). Lines are thinner than the original's bold strokes and the dashes are heavier. The filled dots are small. | j2: y=f(x) label sits over the filled point at (3,2) instead of near the end at (4,2); labels use an upright font instead of italic math, which is non-KICE; dashed lines are heavier and longer-dashed than the original; the filled dots are small; the axis-to-text proportions differ slightly"
+}

@@ -1,0 +1,14 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-미적분-p11-q27-f150.png",
+ "residual": 0.0022047201412402836,
+ "solve_ms": 149,
+ "render_ms": 4,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=0.0022047201412402836"
+}

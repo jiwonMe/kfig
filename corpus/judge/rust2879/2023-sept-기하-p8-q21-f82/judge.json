@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p8-q21-f82.png",
+ "residual": 1.3105660867175248e-06,
+ "solve_ms": 83,
+ "render_ms": 304,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "A label sits above the x-axis instead of below it; O is to the right of the y-axis instead of the left; C is to the left of the line instead of the right; labels and the y=2^x label are upright serif rather than italic math, and the superscript is small; the left line starts lower than in the original; lines are thinner than KICE style",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "O label sits right of the y-axis instead of left; A label is above the x-axis instead of below; C label is left of the line instead of right; y-axis is shorter than the lines, which extend above its arrow; x and y are upright rather than italic; the y=2^x superscript is tiny; overall proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: A label sits above the x-axis instead of below it; O is to the right of the y-axis instead of the left; C is to the left of the line instead of the right; labels and the y=2^x label are upright serif rather than italic math, and the superscript is small; the left line starts lower than in the original; lines are thinner than KICE style | j2: O label sits right of the y-axis instead of left; A label is above the x-axis instead of below; C label is left of the line instead of right; y-axis is shorter than the lines, which extend above its arrow; x and y are upright rather than italic; the y=2^x superscript is tiny; overall proportions are slightly compressed."
+}

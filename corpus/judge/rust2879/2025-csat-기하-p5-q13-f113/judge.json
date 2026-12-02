@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p5-q13-f113.png",
+ "residual": 2.9913849175500218e-12,
+ "solve_ms": 4867,
+ "render_ms": 99,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Dashed guide lines from P to the y-axis and from P down to x=3 are missing. The A pointer is a plain curve with no arrowhead. Labels use upright serif type rather than the KICE italic math font (x, y, A, B, y=f(x)). The figure is narrower and smaller than the original, so the proportions differ slightly. The local max on the left is lower relative to P than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Dashed guide lines from P to the y-axis and from P down to x=3 are missing. The A pointer is a plain curve with no arrowhead. Labels are upright rather than italic (y=f(x), x, y, A, B). The figure is narrower and more compressed, and the curve's local maximum sits lower relative to P than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Dashed guide lines from P to the y-axis and from P down to x=3 are missing. The A pointer is a plain curve with no arrowhead. Labels use upright serif type rather than the KICE italic math font (x, y, A, B, y=f(x)). The figure is narrower and smaller than the original, so the proportions differ slightly. The local max on the left is lower relative to P than in the original. | j2: Dashed guide lines from P to the y-axis and from P down to x=3 are missing. The A pointer is a plain curve with no arrowhead. Labels are upright rather than italic (y=f(x), x, y, A, B). The figure is narrower and more compressed, and the curve's local maximum sits lower relative to P than in the original."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p4-q11-f99.png",
+ "residual": 0.0,
+ "solve_ms": 20704,
+ "render_ms": 126,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Line OQ is far too shallow, so P (its intersection with the parabola) sits almost at the origin instead of clearly up the curve. Q lies near the x-axis instead of well above it, which distorts the configuration. The P label is not placed at a visible intersection point. Labels use upright plain text (y=x², y=2tx-1, x, y) instead of italic math. The curve labels float above the curve ends rather than being attached beside them. Overall proportions differ from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The line through O is far too shallow. As a result, P sits almost at the origin instead of clearly up on the parabola, and Q lies nearly on the x-axis instead of well above it. P and Q are cramped near O, so the configuration looks quite different from the original. The labels use upright sans-serif text instead of italic math: 'y=x2' with a tiny superscript, and '2tx-1' with a hyphen instead of a minus sign. The P label is not clearly attached to its intersection point. The Q label sits on the x-axis area, which is ambiguous.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Line OQ is far too shallow, so P (its intersection with the parabola) sits almost at the origin instead of clearly up the curve. Q lies near the x-axis instead of well above it, which distorts the configuration. The P label is not placed at a visible intersection point. Labels use upright plain text (y=x², y=2tx-1, x, y) instead of italic math. The curve labels float above the curve ends rather than being attached beside them. Overall proportions differ from the original. | j2: The line through O is far too shallow. As a result, P sits almost at the origin instead of clearly up on the parabola, and Q lies nearly on the x-axis instead of well above it. P and Q are cramped near O, so the configuration looks quite different from the original. The labels use upright sans-serif text instead of italic math: 'y=x2' with a tiny superscript, and '2tx-1' with a hyphen instead of a minus sign. The P label is not clearly attached to its intersection point. The Q label sits on the x-axis area, which is ambiguous."
+}

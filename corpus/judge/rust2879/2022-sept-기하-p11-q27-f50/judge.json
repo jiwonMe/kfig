@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p11-q27-f50.png",
+ "residual": 5.760032831888936e-06,
+ "solve_ms": 66,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "BC is strongly tilted with C much higher than B, while in the original B and C sit at nearly the same height, which changes the base proportions; D's label is placed below D instead of upper-left; the right-angle marker at D is smaller and distorted; AB, AC and BC are drawn thin while the original draws all solid edges uniformly thick, so only AP and DP stand out",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "BC slopes noticeably upward toward C, while in the original it is nearly horizontal with C slightly lower than B; C sits too high relative to P and B, which distorts the proportions. Label D is placed below the vertex instead of to its upper-left. The right-angle marker at D is tiny and distorted. Line weights do not match the original: AB and AC are thin while AP and DP are thick, whereas the original draws all visible edges uniformly bold.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: BC is strongly tilted with C much higher than B, while in the original B and C sit at nearly the same height, which changes the base proportions; D's label is placed below D instead of upper-left; the right-angle marker at D is smaller and distorted; AB, AC and BC are drawn thin while the original draws all solid edges uniformly thick, so only AP and DP stand out | j2: BC slopes noticeably upward toward C, while in the original it is nearly horizontal with C slightly lower than B; C sits too high relative to P and B, which distorts the proportions. Label D is placed below the vertex instead of to its upper-left. The right-angle marker at D is tiny and distorted. Line weights do not match the original: AB and AC are thin while AP and DP are thick, whereas the original draws all visible edges uniformly bold."
+}

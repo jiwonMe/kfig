@@ -1,0 +1,1052 @@
+{
+ "commit": "2879761",
+ "criterion": "rust png exists AND solve_ok AND mean of two independent Opus overall scores >= 7/10",
+ "model": "cc/claude-opus-5-5",
+ "figures_in_scope": 156,
+ "figures_pass": 52,
+ "figure_coverage": 0.3333,
+ "failures_by_cause": {
+  "judged_below_7": 77,
+  "solve_fail": 27
+ },
+ "solve_ok": 129,
+ "render_ok": 156,
+ "judged": 129,
+ "score_mean_all_judged": 5.585,
+ "failing": [
+  {
+   "fid": "2022-csat-기하-p11-q27-f29",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The redrawing does not depict a cube: the vertices are scrambled into a distorted shape with wrong positions. It adds many extra dashed diagonals that are not in the original. Hidden-edge dashing does not match the original (only DH, HE and HG are dashed there). Triangle MEG is not rendered correctly. Labels sit at wrong relative positions, and C overlaps lines. The figure is unusable. | j2: T"
+  },
+  {
+   "fid": "2023-csat-미적분-p10-q26-f67",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing the x-axis, origin O and axis labels x and y. Missing the entire solid: walls, top curve, shaded faces, cross-section square, vertical edges and hidden dashed edge. The x=π/3 label is garbled (overlapping glyphs, no fraction). The function label renders raw LaTeX text ('√{\\sec² x+tan x}'). No shading. The figure is essentially broken. | j2: The entire solid is missing: no top curve, no"
+  },
+  {
+   "fid": "2023-june-미적분-p12-q29-f79",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": 0.0009726006692799548,
+   "problems": "j1: Geometry has collapsed. P is placed at B on the x-axis, so H coincides with O and R coincides with S. Line HP lies on OB. Segments OP, PS and RS are missing. The g(θ) shaded triangle is missing, and the f(θ) shaded region is wrong (it covers the large triangle AOS instead). Raw '\\bullet' text is rendered as literal labels. Labels overlap: H/O, R/S and B/P. The f(θ) and g(θ) labels are misplace"
+  },
+  {
+   "fid": "2023-sept-미적분-p10-q26-f89",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing the x and y axes, the lines x=1 and x=2, the 3D solid with its square cross-sections, the shading and the dashed line; only a flat curve is drawn. The equation label is broken (garbled overlapping text with a raw '√{}'). The x=1 and x=2 labels float without their lines, and the axis labels x and y are missing. No 3D perspective. | j2: The solid with its shaded square cross-sections is "
+  },
+  {
+   "fid": "2024-sept-기하-p10-q26-f107",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The redrawn figure is not a rectangular prism. The vertices are scrambled into a distorted polyhedron (E, H, C at the top; B at the bottom). The parallel box edges are lost. Many spurious dashed lines are added. The triangle BEG and the segment DP do not appear correctly. The hidden-edge dashing does not match the original, which dashes only DH, HE and HG. Labels such as F and P sit on clutter"
+  },
+  {
+   "fid": "2025-csat-미적분-p10-q26-f121",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The 3D solid is missing entirely: no shaded surfaces, no square cross-section, no vertical edges. The x and y axes and the origin O are missing. The curve shape and placement are wrong. Labels are broken: the formula is garbled and overlapping (raw LaTeX remnants like '\\ln' and '{}'). The x=1 and x=e labels are misplaced. There is no shading. | j2: Missing the x and y axes, the origin O, the s"
+  },
+  {
+   "fid": "2025-sept-기하-p11-q27-f130",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": 1.4437712489119224e-12,
+   "problems": "j1: The original is a frustum: top face ABCD, bottom face EFGH, 12 edges, with only the hidden edges DH, HE and HG drawn dashed. The redraw is a tangle of many extra diagonals connecting nearly every pair of vertices, so the frustum structure is lost. Vertex placement is wrong, for example A is at the top and the H/E positions are swapped, and the labels are assigned to the wrong positions. Many l"
+  },
+  {
+   "fid": "2025-sept-미적분-p10-q26-f134",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing x and y axes, origin O, arrows; missing all semicircular cross-sections and shaded solid; the x=sqrt(pi/6) and x=sqrt(pi/2) lines are wrong (only two lines drawn, the others are missing); the curve is distorted; labels are broken raw LaTeX ('x=√{}' with garbled fractions, 'y=2x√{xsin x²}'), misplaced and overlapping the lines; no shading | j2: Missing x and y axes, origin O, the shaded"
+  },
+  {
+   "fid": "2026-csat-미적분-p10-q26-f142",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Only the curve is drawn. The x and y axes, the origin O, the lines x=1 and x=2, the solid with its triangular cross-sections, the shading and the dashed edge are all missing. The curve label shows raw LaTeX (\\ln, braces) instead of rendered math. The x=1 and x=2 labels float without the lines they name. The x, y and O labels are missing. | j2: Almost everything is missing: no axes, no origin O"
+  },
+  {
+   "fid": "2026-sept-기하-p10-q26-f154",
+   "score": 1.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The redrawing is not a rectangular box: the vertices are placed wrongly, producing a distorted polyhedron with many spurious dashed diagonals. The flat thin box shape is lost. The edges do not match the original (AB, CD, EF and so on are missing as box edges). The bold FH diagonal is not reproduced correctly. The visible/hidden edge convention is wrong. Labels are present but attached to the w"
+  },
+  {
+   "fid": "2024-csat-미적분-p10-q26-f97",
+   "score": 1.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing x and y axes and origin O; the entire solid (shaded cross-sections, top curves, vertical edges, dashed edge) is absent; the parallel lines are oriented at a different angle; the curve shape and position differ, and the dashed portion does not meet the x-axis. Labels are broken: the fractions render as garbled overlapping text 'x¾=π', the label shows raw LaTeX-like text 'y=√{(1-2x)cos x"
+  },
+  {
+   "fid": "2021-csat-가형-p10-q24-f5",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": 5.23867543770592e-05,
+   "problems": "j1: Triangle proportions are completely wrong: angle CAB is about 72° instead of about 30°, so the triangle is tall and narrow rather than wide. Angle θ is much larger than in the original. The labels g(θ) and f(θ) are missing from the shaded regions. The θ label is placed inside the figure next to D, and the original's arrow pointing to the angle is missing. The figure is very small with a lot of"
+  },
+  {
+   "fid": "2022-csat-기하-p12-q30-f32",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Entire coordinate system is missing: no x, y, or z axes, no origin O, and no dashed hidden segments of the axes inside the sphere. Labels x, y, z and O are missing. Point P is no longer on the z-axis, so its position relative to the sphere and the axes is lost. The equator front arc is drawn thinner than in the original. | j2: Missing all coordinate axes (x, y, z), including the dashed hidden "
+  },
+  {
+   "fid": "2022-sept-미적분-p10-q26-f55",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing x-axis, y-axis arrows and origin O; missing the inner shaded square cross-section; no shading anywhere; solid proportions differ; the formula label is garbled (broken sqrt/fraction rendering with overlapping text); x=1 and x=2 labels are placed inside the figure on the wrong objects; y and x axis labels are missing. | j2: The x-axis and its arrow are missing, and the y-axis has no arro"
+  },
+  {
+   "fid": "2025-csat-기하-p11-q27-f115",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": 2.4167877060102783e-11,
+   "problems": "j1: Completely different projection: the tetrahedron is collapsed almost flat, with D lying on segment BC and A placed far right. The 3D tetrahedron shape is lost. The dashed hidden edges BD and MD are missing. The ellipse is small, nearly horizontal and in the wrong position; it is not inscribed in face ACD as in the original. Edges AD and CD are not distinguishable. Labels are present, but they "
+  },
+  {
+   "fid": "2025-csat-확률과통계-p12-q30-f120",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: All Korean text is missing: no 앞면/뒷면 labels under the coins and no 1번째~5번째 자리 labels under the arrows. The coins are much smaller relative to the canvas and spaced too far apart, leaving large empty areas. The crane illustration is crude, and the coin rims lack the 오백원 and 한국은행 inscriptions. The arrows are tiny and detached from any labels. | j2: All Korean text missing (앞면/뒷면 labels, 1번째~5번째 "
+  },
+  {
+   "fid": "2025-sept-기하-p11-q28-f131",
+   "score": 2.0,
+   "cause": "judged_below_7",
+   "residual": 0.0,
+   "problems": "j1: The x, y and z axes are missing entirely, both the solid outer parts and the dashed inner parts. As a result, A and B no longer lie on any axis. The origin O and its label are missing, as are the axis labels x, y and z. The sphere has no light shading. The label positions differ from the original: Q sits to the left of its point rather than above it, and P sits to the right of its point. | j2:"
+  },
+  {
+   "fid": "2022-csat-기하-p3-q9-f25",
+   "score": 3.0,
+   "cause": "judged_below_7",
+   "residual": 1.592976417441605e-08,
+   "problems": "j1: Curve equation labels are garbled from broken LaTeX rendering ('y=≤ft()...'), so the fractions 2/3 and 8/3 are missing or overlapping. The curve labels sit far left of the plot, detached from their curves. The y-axis label is placed below the arrow tip. Q is placed above the intersection instead of below. Overall proportions are compressed into a smaller region. Fonts are upright rather than m"
+  },
+  {
+   "fid": "2022-june-기하-p11-q28-f40",
+   "score": 3.0,
+   "cause": "judged_below_7",
+   "residual": 1.3718848366471027e-09,
+   "problems": "j1: The ellipse is drawn as a jagged polygon rather than a smooth curve, and its shape is irregular. The ellipse's left vertex does not sit cleanly on the dot and appears offset from it. The F′ label is placed above-right of its point, whereas the original puts it below. Line weights are thinner than in the original. The overall look is broken. | j2: ellipse drawn as a jagged, asymmetric polygon i"
+  },
+  {
+   "fid": "2023-sept-기하-p5-q13-f81",
+   "score": 3.0,
+   "cause": "judged_below_7",
+   "residual": 8.605079983781643e-05,
+   "problems": "j1: The angle label 3/4π is misplaced below the baseline near O instead of beside the angle mark at E. It is also tiny and garbled, rendered as a cramped inline fraction. Label E sits on the wrong side: above-left of the intersection instead of below-right. The angle mark is drawn as a near-full circle around E rather than a small arc marking the angle between EA and EC. Line weights are thinner t"
+  },
+  {
+   "fid": "2025-june-확률과통계-p11-q28-f127",
+   "score": 3.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing the 앞면/뒷면 labels under the coins. The crane illustration is crude and unrecognisable. The '오백원' text is missing from the front faces, and '한국은행' is missing from the back face. The 500 uses a serif font instead of the bold sans-serif in the original. The coins are smaller and the figure has a large empty margin. | j2: Missing the 앞면/뒷면 labels under the coins. The front faces lack the '오"
+  },
+  {
+   "fid": "2023-csat-확률과통계-p12-q29-f66",
+   "score": 3.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: All position labels ('1번째 자리' … '6번째 자리') are missing beneath the arrows; the cards are smaller and more tightly spaced, leaving a large empty area at the bottom; the arrows are shorter. | j2: All position labels ('1번째 자리' … '6번째 자리') are missing below the arrows; the cards are smaller and more tightly spaced than in the original, leaving a large empty area at the bottom; the numbers on the ca"
+  },
+  {
+   "fid": "2021-csat-가형-p6-q16-f3",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 0.0,
+   "problems": "j1: All dashed guide lines are missing: no verticals from P_n and P_{n+1} down to a_n and a_{n+1}, no horizontals to the y-axis. Q_n is floating with no lines defining it and is misplaced (it sits above P_n's level instead of at P_n's height below P_{n+1}). The label a_{n+1} collides with the x-axis label x. Labels use an upright sans font instead of italic math. The y=2^x label sits above the cur"
+  },
+  {
+   "fid": "2021-june-가형-p6-q16-f9",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 7.182316963394442e-10,
+   "problems": "j1: Curve labels are garbled: the fraction x/2 collides with the '=' and 'e', so 'y=e^{x/2+3t}' and 'y=e^{x/2}' are unreadable. These labels also sit at the top-right ends of the curves instead of the left ends. P and R are placed on the opposite side of the lines compared with the original. Labels use upright text rather than italic math (x, y, x=k). The figure is narrower and taller than the ori"
+  },
+  {
+   "fid": "2021-sept-가형-p11-q28-f20",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 2.5241237522919532e-08,
+   "problems": "j1: The labels R and 2θ overlap each other. The g(θ) label is missing. The f(θ) label sits outside the shaded triangle near P instead of inside it. H is placed on the right side of the foot of the perpendicular. Labels are not italic. The angle mark for θ is placed differently. The semicircle and diagram lines are thinner than in the original. | j2: The label g(θ) is missing from the shaded sector"
+  },
+  {
+   "fid": "2021-sept-가형-p6-q16-f19",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 6.867429879830274e-12,
+   "problems": "j1: Label y=√{3x} shows raw LaTeX braces instead of a rendered square root; subscripts are rendered as plain text (Qn, Pn+1) rather than proper subscripts; italic math font is missing for x and y; P_n and Q_n sit much closer to the origin than in the original, which changes the proportions (the P spacing is very uneven); the right-angle marks are cramped near P_n/Q_n; the curve is drawn with a thi"
+  },
+  {
+   "fid": "2022-csat-기하-p10-q26-f28",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 1.2984002995024748e-05,
+   "problems": "j1: Equation label x²/64+y²/16=1 is garbled and overlapping, so it is unreadable. Circle label C is placed at the tangent point on the right instead of at the lower left of the circle, which makes it look like a point label. The ellipse is too tall relative to its width (original ratio 2:1), so its proportions are off. The circle center B and the circle size differ somewhat. Labels use a non-KICE "
+  },
+  {
+   "fid": "2022-csat-기하-p6-q15-f27",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 6.212538618432903e-16,
+   "problems": "j1: Angle arcs are drawn as near-full circles around O1 and O2 instead of small arcs marking θ1, θ2 and θ3. θ1 is placed below line AO1, away from its angle between O1B and O1A. θ3 is on the wrong side of O2 (right of O2 instead of below-left). Labels C1 and C2 are placed beside the circles (C1 inside near O2's circle, C2 to the right) instead of beneath each circle, which makes C1 ambiguous. Labe"
+  },
+  {
+   "fid": "2022-june-미적분-p10-q26-f44",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 0.0,
+   "problems": "j1: Shading is wrong: the whole sectors O1A1O2 and O2A2O3 are shaded, whereas the original shades only the sectors O1A1B1 and O2A2B2. The second-stage sector's radius equals the first rather than being smaller; in the original, O2A2B2 is smaller. The '...' ellipses are rendered as '·s'. The π/6 and π/4 fraction labels are tiny and barely readable. In the second figure, the B1 label sits on the arc"
+  },
+  {
+   "fid": "2023-csat-미적분-p11-q27-f68",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 1.7656972821630506e-06,
+   "problems": "j1: Shading is wrong: the redraw fills the entire quarter-circle sectors gray, whereas the original shades only the triangles P1Q1A1 and P2Q2A2. As a result the shaded region that defines the figure series is lost. The R1 and R2 labels are missing. The vertical-dots continuation marks are missing. | j2: Shading is wrong: the entire quarter-disc is filled gray, when only triangle P1Q1A1 (and P2Q2A2"
+  },
+  {
+   "fid": "2023-sept-미적분-p11-q28-f91",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 9.809139728013934e-07,
+   "problems": "j1: The entire quarter-circle sector is shaded instead of only triangles CDP and DAE, so the regions f(θ) and g(θ) can no longer be identified. The g(θ) label sits below segment OA, outside its triangle. The f(θ) and g(θ) labels are upright rather than italic. The θ angle arc is tiny and nearly invisible. The geometry is otherwise close. | j2: Shading is wrong: the entire quarter-disc sector is sh"
+  },
+  {
+   "fid": "2024-june-기하-p4-q11-f99",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 0.0,
+   "problems": "j1: Line OQ is far too shallow, so P (its intersection with the parabola) sits almost at the origin instead of clearly up the curve. Q lies near the x-axis instead of well above it, which distorts the configuration. The P label is not placed at a visible intersection point. Labels use upright plain text (y=x², y=2tx-1, x, y) instead of italic math. The curve labels float above the curve ends rathe"
+  },
+  {
+   "fid": "2024-sept-기하-p11-q28-f108",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 0.0001313779057646827,
+   "problems": "j1: Visible/hidden edges are wrong. In the original, the parts of each sphere outline hidden inside the other sphere are dashed. In image 2, both full sphere outlines are drawn solid, so the figure reads as two overlapping circles. The intersection ellipse is dashed on its left part, which does not match the original. The C ellipse is fully outlined, with the front lower arc drawn thin rather than"
+  },
+  {
+   "fid": "2024-sept-확률과통계-p12-q29-f111",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing the Korean labels '앞면' and '뒷면' under the cards. The flip arrow is drawn as a near-full circular loop instead of the original's flattened elliptical half-turn arrow. The card borders are a darker, thicker gray than the original's light gray frame. The cards are narrower and smaller relative to the canvas, leaving large empty margins. | j2: Missing the Korean labels '앞면' and '뒷면' under "
+  },
+  {
+   "fid": "2025-csat-기하-p12-q29-f117",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 4.611102534754828e-16,
+   "problems": "j1: Equation label x²−y²/35=1 is garbled: the fraction is collapsed and overlapping, illegible, and placed above the y-axis instead of at the upper left. Axis labels and point labels use upright serif text rather than math italic. The y label collides with the axis top area. The hyperbola branches are slightly closer together than in the original. | j2: The equation label x^2 - y^2/35 = 1 is garbl"
+  },
+  {
+   "fid": "2025-june-기하-p5-q13-f124",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 7.771561172376097e-16,
+   "problems": "j1: Curve label 'y=1/4x³+1/2x' is garbled: the fractions are rendered as overlapping text and the label is unreadable. The curve label sits detached from the curve in the top-right corner. Labels use an upright serif font instead of math italics. The y=mx+2 label floats away from its line. 'O' is placed left of the origin instead of right. The figure is smaller, leaving large empty margins. Line w"
+  },
+  {
+   "fid": "2026-csat-기하-p11-q28-f138",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 2.534633222579217e-12,
+   "problems": "j1: The tetrahedron's configuration differs noticeably from the original. D sits below B rather than above it, C is directly below A, and the overall shape and proportions are changed. The sphere is not shaded, whereas the original shows a grey gradient. G lies on edge AC, so its label collides with the AC line and sits on the left side of the point instead of the right. Edge AC passes through the"
+  },
+  {
+   "fid": "2026-csat-기하-p2-q7-f135",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The label y=-1/5x^2+3 is broken: the fraction 1/5 is collapsed into a tiny overlapping glyph and is unreadable. The labels use plain upright serif text instead of math italics. The superscripts render as small characters. The figure is somewhat more compressed horizontally, and the upper parabola looks narrower relative to the original. Curve line weights are thinner than in the original. | j2"
+  },
+  {
+   "fid": "2026-june-기하-p5-q13-f143",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 2.8042266999105612e-09,
+   "problems": "j1: Line label y=(1/3)x-(2/3) is garbled into overlapping tiny fractions and is unreadable. Region labels B and C are missing. Labels use upright plain font instead of italic math. A thick dark segment on the y-axis along the boundary of region A is not in the original. The 'y' axis label overlaps the curve. Proportions are slightly different: the x-axis does not extend as far left and the figure "
+  },
+  {
+   "fid": "2026-june-기하-p5-q14-f144",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": 1.052914644892455e-09,
+   "problems": "j1: BC is tilted rather than horizontal, so the whole triangle appears rotated and its shape is distorted. A is much closer to C horizontally, making the angle at C much steeper. P and Q sit at different relative positions (Q is nearer C, P is farther right relative to B). Line weights are thinner than the original. | j2: BC is tilted instead of horizontal, so the whole triangle is rotated and dis"
+  },
+  {
+   "fid": "2022-csat-확률과통계-p12-q29-f34",
+   "score": 4.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and the horizontal dashed line to the y-axis; the 1/4 label is tiny, crowds the y label and does not line up with the plateau height; the y=f(x) label sits close to the graph line; labels use upright sans-serif instead of italic math font; vertical proportions are compressed; the y-axis extends only slightly above the curve. | j"
+  },
+  {
+   "fid": "2022-june-기하-p4-q12-f37",
+   "score": 4.5,
+   "cause": "judged_below_7",
+   "residual": 6.008258850219635e-11,
+   "problems": "j1: missing dashed arcs marking lengths AB and AC; missing side-length labels 4 and 5; BC is slightly tilted rather than horizontal; line weight thinner than the original | j2: Missing the dashed arcs marking lengths AB=4 and AC=5; the length labels 4 and 5 are missing, so the given data is lost; line weight is thinner than in the original; BC is slightly tilted rather than horizontal"
+  },
+  {
+   "fid": "2023-csat-확률과통계-p11-q28-f65",
+   "score": 4.5,
+   "cause": "judged_below_7",
+   "residual": 1.594436429147036e-16,
+   "problems": "j1: Missing dashed guide lines from the peak to the y-axis (at c) and down to the x-axis (at b). Label c sits close to y and is misplaced: it is not level with the peak height and nearly collides with y. Labels are upright serif rather than italic math. The y-axis is short above c, so the figure looks vertically compressed. | j2: Dashed guide lines from (b,c) to the y-axis and to the x-axis are mi"
+  },
+  {
+   "fid": "2025-sept-기하-p12-q29-f132",
+   "score": 4.5,
+   "cause": "judged_below_7",
+   "residual": 1.0340912835418922e-15,
+   "problems": "j1: H sits almost at the top of the y-axis, leaving very little axis above it, so the vertical proportions are compressed. The H label is placed above-right of the point and the y label crowds next to it, close to a collision. Label C is moved to the bottom of the left branch instead of the top-left end. The right-angle mark is drawn on the wrong side, to the right below H. Labels use upright x/y "
+  },
+  {
+   "fid": "2021-csat-가형-p3-q10-f1",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 1.3853186623996639e-11,
+   "problems": "j1: π/3 label rendered tiny and nearly illegible, with the fraction bar overlapping the numerator; it sits away from the angle arc. The angle at A looks wider than in the original, and the triangle proportions differ slightly (AC is less steep). The circle line weight is thinner than KICE style. | j2: π/3 angle label is rendered far too small to read, looks garbled, and sits detached from the angl"
+  },
+  {
+   "fid": "2022-sept-기하-p4-q12-f47",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 3.3112362537368237e-10,
+   "problems": "j1: π/3 angle label rendered tiny and illegible (looks like a glyph fragment), placed away from the arc; angle arc small; lines slightly thinner than the original | j2: The π/3 angle label at A is rendered far too small to read; it looks like a garbled 'π/3' glyph. Line weights are thinner than the original."
+  },
+  {
+   "fid": "2023-csat-기하-p3-q10-f58",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 7.533733544709309e-17,
+   "problems": "j1: Horizontal scale is badly compressed: x=2 sits far too close to the y-axis, so the shaded regions are thin slivers. The cubic meets x=2 at the very top of the frame instead of at mid-height. Labels use an upright sans/serif font with non-italic variables and hyphen minus signs rather than KICE math italics. The 'y=-x²+k' label sits above-left, away from the parabola. The B label is placed outs"
+  },
+  {
+   "fid": "2024-csat-기하-p5-q13-f93",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 6.6167305760436436e-12,
+   "problems": "j1: π/3 label is tiny and nearly unreadable (π renders as a glyph like 'Π' with a collapsed fraction bar) and sits too far from the angle arc; angle arc at A is small; the overall figure is slightly wider and the circle proportions differ a bit from the original | j2: π/3 angle label rendered tiny and nearly unreadable (π looks like a garbled glyph), placed away from the angle arc; angle arc is ve"
+  },
+  {
+   "fid": "2024-csat-확률과통계-p10-q25-f95",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Card arrangement differs: the original has cards 2, 4 and 6 positioned higher and cards 1, 3 and 5 lower, while the redraw puts the odd cards high and the even cards low. The redrawn cards are much smaller and more tightly spaced, so the figure occupies a narrower area. Rotation angles differ from the original. The numerals are in a different, smaller font that is not the Computer Modern style"
+  },
+  {
+   "fid": "2024-june-기하-p3-q10-f98",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 1.7763568394002505e-15,
+   "problems": "j1: Region labels A and B are missing. O and Q are placed above the x-axis instead of below it. The axis labels and y=f(x) are upright roman, not italic. The curve's right branch ends much lower than in the original, so it no longer rises above the local maximum height. The proportions differ slightly: the curve is narrower and the minimum is relatively deeper. | j2: Labels A and B are missing fro"
+  },
+  {
+   "fid": "2024-sept-미적분-p12-q30-f112",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 2.44388524671717e-07,
+   "problems": "j1: Proportions differ clearly: C sits much closer to the circle's centre (about 0.2R vs 0.35R left of centre), and the chord PQ is placed much closer to B. As a result angle θ is about 22° instead of about 38°, and triangle CPQ is a thin sliver rather than the original's wide triangle. The θ angle arc is tiny and barely visible, and the θ label floats away from the angle. Line weights are thinner"
+  },
+  {
+   "fid": "2026-sept-기하-p1-q4-f151",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: All dashed guide lines are missing: the horizontals at y=3 and y=2 and the verticals at x=-2, 1 and 2. The curve crosses the x-axis at about x=-1, where the original crosses at about -0.9. Labels are in an upright sans-serif font instead of italic serif math, with hyphens used as minus signs. The '-1' label sits on the curve near the x-axis, and the '-1' label at the open point touches the poi"
+  },
+  {
+   "fid": "2026-sept-기하-p12-q29-f156",
+   "score": 5.0,
+   "cause": "judged_below_7",
+   "residual": 1.138072684632213e-09,
+   "problems": "j1: C1 label placed at lower-left below the ellipse instead of upper-left; C2 label placed below the x-axis near Q instead of upper-right of the small ellipse, which is misleading; F label on the right of the point instead of the left; P label on the left of the point instead of the right; axis labels are upright, not italic; C₁/C₂ labels are not in italic math style; line weights are thinner than"
+  },
+  {
+   "fid": "2021-sept-나형-p2-q6-f21",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Dashed guide lines are missing: x=-2 down to the axis, x=1 from y=1 down to y=-1, and the horizontal lines at y=1 and y=-1. Labels use upright text rather than italic math (x, y, f) and a hyphen instead of a minus sign. Curve lines are thinner than in the original and the dots are smaller. | j2: Missing dashed guide lines (x=-2 drop line, the dashed lines from (1,1) to both axes, and the dashe"
+  },
+  {
+   "fid": "2022-sept-기하-p3-q10-f46",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": 0.0001388879279021204,
+   "problems": "j1: Curve label 'y=asin bπ x' sits below the x-axis next to the 'x' label instead of to the right of the curve near B, so it is crowded and its attachment to the curve is unclear. Labels use upright text with odd spacing ('asin bπ x', 'y=a') rather than italic math. Proportions differ somewhat from the original: the trough reaches less deep relative to the amplitude, and the horizontal line y=a do"
+  },
+  {
+   "fid": "2025-csat-기하-p11-q28-f116",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": 5.498572843302417e-08,
+   "problems": "j1: Label O is placed near the bottom right instead of the top right of the great circle; S sits outside and away from the sphere outline; S and O are upright rather than italic; C is placed inside the sphere rather than on the left edge; A sits outside the sphere to the right rather than below the point; the vertical great circle's shape and tilt differ (its solid front part only hugs the right e"
+  },
+  {
+   "fid": "2025-june-미적분-p10-q26-f128",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Curve label is rendered as raw text 'y=e^x^2-1' instead of a proper superscript exponent, so the equation is not correctly typeset; labels use upright non-italic font rather than the KICE math italic; y=5t and y=t labels sit above the lines rather than below as in the original; horizontal lines and x-axis are shorter, with less extension to the left of the y-axis; the overall figure is somewha"
+  },
+  {
+   "fid": "2021-csat-가형-p3-q9-f0",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Vertical arrangement differs: the original pattern is A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low, while the redraw alternates the other way (A high, B low, …), making A, C, E, 2, 4 high instead of low. Cards are much smaller relative to the canvas, leaving large empty margins. The cards are more uniformly tilted, without the varied rotations of the original. The letter f"
+  },
+  {
+   "fid": "2021-june-가형-p12-q30-f14",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: y-axis label 'y' collides with the tick label '3' near the top of the y-axis; labels use upright serif text rather than math italic; '-1' is drawn with a hyphen instead of a minus sign; the y-axis extends only slightly above 3, so the 'y' label is cramped; the vertical scale is slightly compressed relative to the original. | j2: y-axis label 'y' collides with tick label '3' near the top of the"
+  },
+  {
+   "fid": "2021-june-가형-p7-q17-f10",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Zigzag pattern is inverted: in the original, cards 1, 3, 5, 7 sit low and 2, 4, 6 sit high, while the redraw puts 1, 3, 5, 7 high and 2, 4, 6 low. Cards are smaller and more tightly spaced, with the figure occupying less width. Numerals are smaller and lighter than the original's bold serif digits. Rotation angles differ somewhat. | j2: Zigzag is inverted: odd cards are high and even cards low"
+  },
+  {
+   "fid": "2022-csat-기하-p1-q4-f23",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: The 'y' axis label collides with the '3' tick label. The '1' tick label overlaps the dashed line at y=1. Tick labels sit too close to the axis. Labels use an upright serif font rather than KICE-style math italic, and '-1' uses a hyphen instead of a minus sign. The right horizontal ray is shorter than in the original, and the figure has a lot of extra whitespace. | j2: y-axis label 'y' overlaps"
+  },
+  {
+   "fid": "2022-june-확률과통계-p12-q29-f42",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Chairs are crude and distorted, with odd leg and seat geometry; the front chairs look broken and do not read clearly as folding chairs. Arrangement is roughly the same (6 chairs in a circle facing inward) but the proportions are off. Labels 2 and 1 are upright rather than rotated with the chair backs. The labels in the original use a bold serif style, while here they are plain. The shaded floo"
+  },
+  {
+   "fid": "2022-sept-기하-p10-q26-f49",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 0.0008307808926346075,
+   "problems": "j1: The curve label y²=4px sits in the middle of the figure near the curve below A, not at the upper-right end of the curve as in the original. The labels use an upright sans/serif font instead of italic math (x, y, y²=4px). O is placed to the right of the origin rather than to the lower left. The proportions are slightly different: the figure is more compact, and the origin is relatively farther "
+  },
+  {
+   "fid": "2022-sept-기하-p11-q27-f50",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 5.760032831888936e-06,
+   "problems": "j1: BC is strongly tilted with C much higher than B, while in the original B and C sit at nearly the same height, which changes the base proportions; D's label is placed below D instead of upper-left; the right-angle marker at D is smaller and distorted; AB, AC and BC are drawn thin while the original draws all solid edges uniformly thick, so only AP and DP stand out | j2: BC slopes noticeably upw"
+  },
+  {
+   "fid": "2022-sept-미적분-p11-q28-f57",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 1.2140686026285152e-05,
+   "problems": "j1: Circle label C is placed low on the right side, just above A, instead of on the upper-right arc, so C and A crowd each other. A is placed above the x-axis rather than below-right of the intersection. The x, y and C labels are upright rather than italic. The y-axis extends higher above the circle than in the original. | j2: Label C sits near A at a low angle instead of upper-right of the circle"
+  },
+  {
+   "fid": "2023-csat-확률과통계-p10-q26-f64",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Balls are arranged in a tidy 3+3 grid instead of the original scattered layout. The bag shape is wider and flatter, and the rope drawstring is simplified. The ball count, colours and numbers all match: black 1, black 2 ×3, white 1, white 2. | j2: Ball arrangement changed from a scattered layout to two neat rows of three, and the relative positions of the balls differ. The bag is wider and flat"
+  },
+  {
+   "fid": "2024-csat-확률과통계-p11-q28-f96",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Ball count appears wrong: the original shows about 8 black and 8 white balls in box A, while the redraw shows 9 and 9 in a regular 3×3 grid. The front-row white balls in the redraw are clipped by the box edge. Box proportions differ: the redraw boxes are narrower and deeper with a steep perspective, and box B's inner back edge is drawn oddly. The bag's shape and drawstring are simplified and t"
+  },
+  {
+   "fid": "2025-csat-기하-p5-q13-f113",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 2.9913849175500218e-12,
+   "problems": "j1: Dashed guide lines from P to the y-axis and from P down to x=3 are missing. The A pointer is a plain curve with no arrowhead. Labels use upright serif type rather than the KICE italic math font (x, y, A, B, y=f(x)). The figure is narrower and smaller than the original, so the proportions differ slightly. The local max on the left is lower relative to P than in the original. | j2: Dashed guide "
+  },
+  {
+   "fid": "2025-june-기하-p1-q4-f122",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: 'y' axis label collides with the '3' label; labels are upright rather than italic (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; the left curve is shorter and starts higher, so the proportions differ slightly; the left dashed line from y=1 to the axis is fine but the overall spacing is tighter | j2: 'y' axis label collides with the '3' label near the top of the y-axis; labels are "
+  },
+  {
+   "fid": "2025-june-기하-p4-q12-f123",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 1.3110179608588624e-10,
+   "problems": "j1: Label A is placed above-left of the point instead of below-right. O sits below-right of the origin instead of above-left. The y=2^x label floats above the top of the curve rather than beside it. Labels are set in upright sans-serif rather than italic math, and the minus signs are hyphens. The figure is narrower and taller, so proportions differ somewhat. The vertical lines and the curves are s"
+  },
+  {
+   "fid": "2025-june-확률과통계-p11-q27-f126",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Six chairs are arranged in a circle facing inward, with numbers 4, 2, 6, 5 on the back four. The bottom two are unlabeled, matching the original. Chair style differs: the original shows folding lawn chairs with armrests and fabric seats and backs, while the redraw shows plain folding chairs with no armrests. Chair geometry is somewhat awkward: legs are disjointed and the back/seat connections "
+  },
+  {
+   "fid": "2026-csat-기하-p5-q14-f136",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": 1.5746717976320551e-09,
+   "problems": "j1: The angle mark at C is drawn as a nearly full small circle around C instead of a small arc inside angle HCG. The E label sits above-left of the intersection instead of below it. The C label sits below and right of the point rather than beside it. | j2: Angle mark at C is drawn as a nearly full circle around the point, not a small arc inside angle HCG. Label E sits to the upper-left of the inte"
+  },
+  {
+   "fid": "2021-csat-나형-p12-q29-f7",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: Balls are clustered in the center rather than spread across the bag, and the bottom row is crowded and flattened compared with the original's staggered arrangement. The bag shape is flatter and wider. The left face of the die shows 4 pips, while the original likely shows 3. The die is smaller and the drawstring is rendered thinly. The dice faces should be checked: the original shows 1 on top a"
+  },
+  {
+   "fid": "2023-june-기하-p10-q26-f73",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": 2.985129483977696e-08,
+   "problems": "j1: O is placed above-right of the origin instead of below-left. A is placed above-left of the point instead of to the right. x and y labels are upright roman rather than italic. The ellipse is slightly less wide relative to its height. Curve line weights are thinner than in the original. There is large empty whitespace around the figure. | j2: O label placed above-right of origin instead of below"
+  },
+  {
+   "fid": "2025-june-기하-p11-q27-f125",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": 3.826564150973201e-07,
+   "problems": "j1: F' label placed left of the point rather than below; F label placed above-right instead of below; the rectangle/ellipse is somewhat squatter than the original; line weights are thinner than in the original | j2: Ellipse is noticeably flatter than the original: the rectangle's width-to-height ratio is about 1.06 instead of about 1.06 tall, so the original's taller-than-wide shape is lost. F' an"
+  },
+  {
+   "fid": "2026-csat-기하-p12-q29-f139",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": 2.131331009746045e-06,
+   "problems": "j1: F label is placed above the x-axis instead of below it next to B; labels use upright sans-serif text instead of italic math (x=-p, x, y); line weights are thinner than the original; ellipse proportions are slightly different (relatively taller); minor differences in the A/B layout | j2: F label is placed above the x-axis rather than below it, and it sits away from the ellipse's right vertex on"
+  },
+  {
+   "fid": "2026-sept-기하-p11-q28-f155",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": -0.0,
+   "problems": "j1: S label sits on/touching the sphere outline instead of outside at upper right, and is upright rather than italic; no light gray sphere shading; equator ellipse somewhat taller than in the original; O label slightly crowded near the dot | j2: The S label is upright instead of italic. It sits touching or overlapping the sphere outline, where the original places it outside the sphere at the upper"
+  },
+  {
+   "fid": "2021-csat-가형-p5-q14-f2",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.0010636489161361846,
+   "problems": "solve_ok=false residual=0.0010636489161361846"
+  },
+  {
+   "fid": "2021-june-가형-p11-q28-f13",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 1.423033089562722,
+   "problems": "solve_ok=false residual=1.423033089562722"
+  },
+  {
+   "fid": "2021-june-가형-p8-q20-f11",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 1.089633093320462,
+   "problems": "solve_ok=false residual=1.089633093320462"
+  },
+  {
+   "fid": "2022-csat-기하-p11-q28-f30",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.023609603493899387,
+   "problems": "solve_ok=false residual=0.023609603493899387"
+  },
+  {
+   "fid": "2022-csat-미적분-p12-q29-f35",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.48524530645153185,
+   "problems": "solve_ok=false residual=0.48524530645153185"
+  },
+  {
+   "fid": "2022-june-기하-p11-q27-f39",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.003933426287499538,
+   "problems": "solve_ok=false residual=0.003933426287499538"
+  },
+  {
+   "fid": "2022-june-미적분-p11-q28-f45",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.0022124630280594875,
+   "problems": "solve_ok=false residual=0.0022124630280594875"
+  },
+  {
+   "fid": "2022-sept-기하-p11-q28-f51",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.08239706906496282,
+   "problems": "solve_ok=false residual=0.08239706906496282"
+  },
+  {
+   "fid": "2022-sept-기하-p8-q21-f48",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.0570926691360607,
+   "problems": "solve_ok=false residual=0.0570926691360607"
+  },
+  {
+   "fid": "2022-sept-미적분-p11-q27-f56",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.4086090544444154,
+   "problems": "solve_ok=false residual=0.4086090544444154"
+  },
+  {
+   "fid": "2023-csat-기하-p11-q27-f60",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.23785920217104548,
+   "problems": "solve_ok=false residual=0.23785920217104548"
+  },
+  {
+   "fid": "2023-csat-기하-p11-q28-f61",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.003596935484207895,
+   "problems": "solve_ok=false residual=0.003596935484207895"
+  },
+  {
+   "fid": "2023-csat-기하-p4-q11-f59",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.8969708913681308,
+   "problems": "solve_ok=false residual=0.8969708913681308"
+  },
+  {
+   "fid": "2023-csat-미적분-p11-q28-f69",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.5051719256524662,
+   "problems": "solve_ok=false residual=0.5051719256524662"
+  },
+  {
+   "fid": "2023-june-기하-p11-q27-f74",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.022765382055815797,
+   "problems": "solve_ok=false residual=0.022765382055815797"
+  },
+  {
+   "fid": "2023-june-미적분-p10-q26-f78",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 1.133277674288239,
+   "problems": "solve_ok=false residual=1.133277674288239"
+  },
+  {
+   "fid": "2023-sept-기하-p11-q27-f84",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.6202697802448246,
+   "problems": "solve_ok=false residual=0.6202697802448246"
+  },
+  {
+   "fid": "2023-sept-기하-p11-q28-f85",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.018527380629444146,
+   "problems": "solve_ok=false residual=0.018527380629444146"
+  },
+  {
+   "fid": "2023-sept-미적분-p11-q27-f90",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.2991551509128439,
+   "problems": "solve_ok=false residual=0.2991551509128439"
+  },
+  {
+   "fid": "2024-csat-기하-p11-q28-f94",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.41211592561973615,
+   "problems": "solve_ok=false residual=0.41211592561973615"
+  },
+  {
+   "fid": "2024-june-기하-p5-q13-f100",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.6205739798244085,
+   "problems": "solve_ok=false residual=0.6205739798244085"
+  },
+  {
+   "fid": "2024-sept-기하-p7-q20-f106",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.005325767369288787,
+   "problems": "solve_ok=false residual=0.005325767369288787"
+  },
+  {
+   "fid": "2026-csat-기하-p11-q27-f137",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.20586007769613135,
+   "problems": "solve_ok=false residual=0.20586007769613135"
+  },
+  {
+   "fid": "2026-june-기하-p11-q28-f145",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 1.9558375542645403,
+   "problems": "solve_ok=false residual=1.9558375542645403"
+  },
+  {
+   "fid": "2026-june-미적분-p11-q27-f150",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.0022047201412402836,
+   "problems": "solve_ok=false residual=0.0022047201412402836"
+  },
+  {
+   "fid": "2026-sept-기하-p5-q14-f152",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 0.0025804338396247283,
+   "problems": "solve_ok=false residual=0.0025804338396247283"
+  },
+  {
+   "fid": "2026-sept-기하-p7-q20-f153",
+   "score": 0,
+   "cause": "solve_fail",
+   "residual": 6.156797211904773,
+   "problems": "solve_ok=false residual=6.156797211904773"
+  }
+ ],
+ "passing_scores": [
+  {
+   "fid": "2021-csat-가형-p8-q19-f4",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-june-나형-p2-q7-f15",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-sept-가형-p5-q13-f18",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-sept-나형-p8-q19-f22",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-csat-기하-p4-q11-f26",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-csat-확률과통계-p10-q26-f33",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-june-기하-p1-q4-f36",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-june-기하-p12-q29-f41",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-sept-기하-p12-q29-f53",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-sept-확률과통계-p10-q26-f54",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-june-기하-p1-q4-f70",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-june-기하-p12-q29-f75",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-june-기하-p5-q13-f72",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-기하-p12-q29-f86",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-기하-p4-q12-f80",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-기하-p8-q21-f82",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-미적분-p12-q29-f92",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-확률과통계-p12-q29-f88",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-june-확률과통계-p12-q30-f104",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-sept-기하-p1-q4-f105",
+   "score": 7.0
+  },
+  {
+   "fid": "2025-csat-확률과통계-p11-q27-f119",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-csat-확률과통계-p10-q25-f140",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-june-가형-p11-q27-f12",
+   "score": 7.5
+  },
+  {
+   "fid": "2023-sept-기하-p10-q25-f83",
+   "score": 7.5
+  },
+  {
+   "fid": "2024-sept-확률과통계-p11-q28-f110",
+   "score": 7.5
+  },
+  {
+   "fid": "2024-sept-확률과통계-p9-q24-f109",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-csat-확률과통계-p11-q28-f141",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-june-기하-p12-q29-f146",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-june-확률과통계-p11-q28-f149",
+   "score": 7.5
+  },
+  {
+   "fid": "2021-sept-가형-p4-q12-f17",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-기하-p10-q26-f38",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-확률과통계-p12-q30-f43",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-sept-기하-p12-q29-f52",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-확률과통계-p9-q24-f77",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-기하-p12-q29-f102",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-기하-p12-q30-f103",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-csat-기하-p5-q14-f114",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-sept-기하-p1-q4-f129",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-sept-기하-p12-q30-f133",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-csat-가형-p10-q26-f6",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-csat-기하-p12-q29-f62",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-csat-기하-p12-q30-f63",
+   "score": 8.5
+  },
+  {
+   "fid": "2021-june-가형-p3-q8-f8",
+   "score": 9.0
+  },
+  {
+   "fid": "2021-sept-가형-p3-q9-f16",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-csat-기하-p12-q29-f31",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-june-기하-p12-q30-f76",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-june-기하-p3-q10-f71",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-sept-확률과통계-p10-q26-f87",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-june-기하-p10-q25-f101",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-csat-기하-p12-q30-f118",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-기하-p12-q30-f147",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-확률과통계-p11-q27-f148",
+   "score": 9.0
+  }
+ ],
+ "sheets": [
+  "/workspace/kice-figure/gen/rust2879/sheet_01.png",
+  "/workspace/kice-figure/gen/rust2879/sheet_02.png"
+ ],
+ "delta_vs_rust531": {
+  "rust531_pass": 35,
+  "rust2879_pass": 52,
+  "delta": 17,
+  "still_pass": 32,
+  "newly_pass": [
+   "2021-june-나형-p2-q7-f15",
+   "2021-sept-가형-p5-q13-f18",
+   "2022-csat-기하-p4-q11-f26",
+   "2022-june-기하-p1-q4-f36",
+   "2022-june-기하-p12-q29-f41",
+   "2022-sept-기하-p12-q29-f53",
+   "2023-csat-기하-p12-q29-f62",
+   "2023-csat-기하-p12-q30-f63",
+   "2023-june-기하-p5-q13-f72",
+   "2023-june-기하-p12-q29-f75",
+   "2023-sept-기하-p4-q12-f80",
+   "2023-sept-기하-p8-q21-f82",
+   "2023-sept-기하-p10-q25-f83",
+   "2023-sept-기하-p12-q29-f86",
+   "2023-sept-미적분-p12-q29-f92",
+   "2024-june-기하-p12-q29-f102",
+   "2024-sept-기하-p1-q4-f105",
+   "2024-sept-확률과통계-p9-q24-f109",
+   "2025-csat-기하-p5-q14-f114",
+   "2026-june-기하-p12-q29-f146"
+  ],
+  "newly_fail": [
+   "2021-csat-나형-p12-q29-f7",
+   "2025-june-확률과통계-p11-q27-f126",
+   "2026-sept-기하-p11-q28-f155"
+  ],
+  "solve_ok_gained": [
+   "2021-csat-가형-p10-q24-f5",
+   "2021-sept-가형-p5-q13-f18",
+   "2022-june-기하-p12-q29-f41",
+   "2022-sept-기하-p3-q10-f46",
+   "2022-sept-기하-p11-q27-f50",
+   "2022-sept-기하-p12-q29-f53",
+   "2023-csat-기하-p12-q30-f63",
+   "2023-csat-미적분-p11-q27-f68",
+   "2023-june-기하-p10-q26-f73",
+   "2023-sept-기하-p5-q13-f81",
+   "2023-sept-미적분-p11-q28-f91",
+   "2025-june-기하-p11-q27-f125",
+   "2025-sept-기하-p11-q27-f130",
+   "2025-sept-기하-p12-q29-f132",
+   "2026-csat-기하-p5-q14-f136",
+   "2026-csat-기하-p12-q29-f139",
+   "2026-june-기하-p12-q29-f146"
+  ],
+  "solve_ok_lost": [
+   "2023-csat-미적분-p11-q28-f69",
+   "2023-june-기하-p11-q27-f74",
+   "2023-june-미적분-p10-q26-f78",
+   "2024-csat-기하-p11-q28-f94",
+   "2024-sept-기하-p7-q20-f106",
+   "2026-sept-기하-p5-q14-f152"
+  ]
+ },
+ "themes_among_judged_below_7": {
+  "label_placement_or_collision": 37,
+  "garbled_or_unreadable_labels": 18,
+  "missing_labels": 18,
+  "wrong_or_flipped_geometry": 40,
+  "broken_3d_or_projection": 10,
+  "missing_3d_solid_or_axes": 5,
+  "missing_or_wrong_shading": 22,
+  "missing_dashed_lines": 9,
+  "assets_or_illustrations": 9,
+  "font_or_lineweight_mentioned": 46
+ },
+ "near_miss_6_to_6.5": 20,
+ "judged_fail_score_le4": 40,
+ "judged_score_distribution": {
+  "1.0": 10,
+  "1.5": 1,
+  "2.0": 6,
+  "3.0": 4,
+  "3.5": 1,
+  "4.0": 18,
+  "4.5": 4,
+  "5.0": 9,
+  "5.5": 4,
+  "6.0": 15,
+  "6.5": 5,
+  "7.0": 22,
+  "7.5": 7,
+  "8.0": 10,
+  "8.5": 3,
+  "9.0": 10
+ }
+}

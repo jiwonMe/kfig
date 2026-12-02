@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f53",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p12-q29-f53.png",
+ "residual": 3.759721961367548e-06,
+ "solve_ms": 58,
+ "render_ms": 91,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Q label sits to the right of the point instead of upper-left as in the original. Lines are thinner than the KICE originals. Arc and figure proportions differ slightly: the rhombus is a little flatter and the arc through Q is less tall.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Segment AD is fully dashed; in the original, the part from A to where the arc crosses is solid and only the hidden part is dashed. Label Q sits to the right of the point instead of upper-left. Line weights are thinner than KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Q label sits to the right of the point instead of upper-left as in the original. Lines are thinner than the KICE originals. Arc and figure proportions differ slightly: the rhombus is a little flatter and the arc through Q is less tall. | j2: Segment AD is fully dashed; in the original, the part from A to where the arc crosses is solid and only the hidden part is dashed. Label Q sits to the right of the point instead of upper-left. Line weights are thinner than KICE style."
+}

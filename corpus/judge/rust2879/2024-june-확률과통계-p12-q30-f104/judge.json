@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original (positions of the numbers are shuffled), though the counts and colours match: white 1,2,3,4 and dark 4,5,6,7. The bag silhouette is more bell/trapezoid-shaped than the original rounded sack, and the neck is narrower. The drawstring rope is rendered as a thin flat band rather than a twisted cord.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original (positions reshuffled into a grid), though the same balls are present: white 1–4 and dark 4–7. The bag shape is more trapezoidal, with a narrower top and a different neck/frill. The drawstring is thinner and styled differently. Cosmetic differences only; the same items, numbers and colours are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs from the original (positions of the numbers are shuffled), though the counts and colours match: white 1,2,3,4 and dark 4,5,6,7. The bag silhouette is more bell/trapezoid-shaped than the original rounded sack, and the neck is narrower. The drawstring rope is rendered as a thin flat band rather than a twisted cord. | j2: Ball arrangement differs from the original (positions reshuffled into a grid), though the same balls are present: white 1–4 and dark 4–7. The bag shape is more trapezoidal, with a narrower top and a different neck/frill. The drawstring is thinner and styled differently. Cosmetic differences only; the same items, numbers and colours are conveyed."
+}

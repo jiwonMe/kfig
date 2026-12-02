@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p8-q19-f4.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag shape differs: it is wider and flatter, with a different neck and a crude rope. The balls are placed in a tighter cluster, and the bottom row is more aligned than the scattered arrangement in the original. The die is drawn in a different projection (cube viewed from above), but its faces still show 1, 4 and 6 pips. Ball counts and numbers (3,4,4,4,3) match. The rope rendering is less detailed than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag shape is wider and flatter, with an awkward neck, a thin rope and a compressed tie; the balls are clustered in two tight rows instead of the original's scattered arrangement, though the numbers 3,4,4,4,3 are preserved; the die is drawn smaller with a flatter perspective, but the 1, 4 and 5 faces match; the bag top ruffle is less detailed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag shape differs: it is wider and flatter, with a different neck and a crude rope. The balls are placed in a tighter cluster, and the bottom row is more aligned than the scattered arrangement in the original. The die is drawn in a different projection (cube viewed from above), but its faces still show 1, 4 and 6 pips. Ball counts and numbers (3,4,4,4,3) match. The rope rendering is less detailed than the original. | j2: Bag shape is wider and flatter, with an awkward neck, a thin rope and a compressed tie; the balls are clustered in two tight rows instead of the original's scattered arrangement, though the numbers 3,4,4,4,3 are preserved; the die is drawn smaller with a flatter perspective, but the 1, 4 and 5 faces match; the bag top ruffle is less detailed."
+}

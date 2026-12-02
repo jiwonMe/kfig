@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-미적분-p11-q27-f68",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p11-q27-f68.png",
+ "residual": 1.7656972821630506e-06,
+ "solve_ms": 119,
+ "render_ms": 13,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the redraw fills the entire quarter-circle sectors gray, whereas the original shades only the triangles P1Q1A1 and P2Q2A2. As a result the shaded region that defines the figure series is lost. The R1 and R2 labels are missing. The vertical-dots continuation marks are missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the entire quarter-disc is filled gray, when only triangle P1Q1A1 (and P2Q2A2) should be shaded. The R1 and R2 labels are missing. The vertical dots (⋮) below the figure are missing. Point Q1 sits slightly differently on the arc in R2, but that is acceptable.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the redraw fills the entire quarter-circle sectors gray, whereas the original shades only the triangles P1Q1A1 and P2Q2A2. As a result the shaded region that defines the figure series is lost. The R1 and R2 labels are missing. The vertical-dots continuation marks are missing. | j2: Shading is wrong: the entire quarter-disc is filled gray, when only triangle P1Q1A1 (and P2Q2A2) should be shaded. The R1 and R2 labels are missing. The vertical dots (⋮) below the figure are missing. Point Q1 sits slightly differently on the arc in R2, but that is acceptable."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-기하-p12-q29-f146",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p12-q29-f146.png",
+ "residual": 0.0005287628023487412,
+ "solve_ms": 52767,
+ "render_ms": 457,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "P sits very close to the top end of the right branch, so the curve barely extends beyond P, unlike the original; the axes and asymptote-like line are cropped somewhat differently; x and y labels are upright instead of italic; the prime mark on F' is a plain apostrophe; lines are thinner than the KICE style",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Hyperbola branches are cut off just above P and extend less above and below than in the original, so the figure is more compressed vertically; axis labels x and y are upright rather than italic; the P label sits close to the curve end; line weights are thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: P sits very close to the top end of the right branch, so the curve barely extends beyond P, unlike the original; the axes and asymptote-like line are cropped somewhat differently; x and y labels are upright instead of italic; the prime mark on F' is a plain apostrophe; lines are thinner than the KICE style | j2: Hyperbola branches are cut off just above P and extend less above and below than in the original, so the figure is more compressed vertically; axis labels x and y are upright rather than italic; the P label sits close to the curve end; line weights are thinner than in the original"
+}

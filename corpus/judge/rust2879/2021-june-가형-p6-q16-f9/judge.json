@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p6-q16-f9.png",
+ "residual": 7.182316963394442e-10,
+ "solve_ms": 6372,
+ "render_ms": 155,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels are garbled: the fraction x/2 collides with the '=' and 'e', so 'y=e^{x/2+3t}' and 'y=e^{x/2}' are unreadable. These labels also sit at the top-right ends of the curves instead of the left ends. P and R are placed on the opposite side of the lines compared with the original. Labels use upright text rather than italic math (x, y, x=k). The figure is narrower and taller than the original, and the vertical line x=k sits farther right of the y-axis. Curve line weights are thinner than the original's.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels y=e^{x/2+3t} and y=e^{x/2} are garbled (fraction exponents rendered as overlapping text) and placed at the top-right of the curves instead of at their left ends; the x=k line is offset well to the right of the y-axis compared with the original, so the proportions differ; P and R labels sit on different sides of their points than in the original; the font is non-italic sans/serif rather than KICE math italic; line weights are thinner than the original's thick curves.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels are garbled: the fraction x/2 collides with the '=' and 'e', so 'y=e^{x/2+3t}' and 'y=e^{x/2}' are unreadable. These labels also sit at the top-right ends of the curves instead of the left ends. P and R are placed on the opposite side of the lines compared with the original. Labels use upright text rather than italic math (x, y, x=k). The figure is narrower and taller than the original, and the vertical line x=k sits farther right of the y-axis. Curve line weights are thinner than the original's. | j2: Curve labels y=e^{x/2+3t} and y=e^{x/2} are garbled (fraction exponents rendered as overlapping text) and placed at the top-right of the curves instead of at their left ends; the x=k line is offset well to the right of the y-axis compared with the original, so the proportions differ; P and R labels sit on different sides of their points than in the original; the font is non-italic sans/serif rather than KICE math italic; line weights are thinner than the original's thick curves."
+}

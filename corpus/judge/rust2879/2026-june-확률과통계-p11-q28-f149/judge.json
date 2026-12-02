@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-확률과통계-p11-q28-f149",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-확률과통계-p11-q28-f149.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Figure is rendered smaller, with extra whitespace around it. Line weights are slightly thinner. Small inner floor-edge details are less distinct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Boxes are much shallower: the receding depth is noticeably shorter than in the original, so they look squat rather than long troughs. Balls are flat grey with no shading/gradient and are packed closer together. The overall figure is small, with excess whitespace around it.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Figure is rendered smaller, with extra whitespace around it. Line weights are slightly thinner. Small inner floor-edge details are less distinct. | j2: Boxes are much shallower: the receding depth is noticeably shorter than in the original, so they look squat rather than long troughs. Balls are flat grey with no shading/gradient and are packed closer together. The overall figure is small, with excess whitespace around it."
+}

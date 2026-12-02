@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p4-q12-f47",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p4-q12-f47.png",
+ "residual": 3.3112362537368237e-10,
+ "solve_ms": 178,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "π/3 angle label rendered tiny and illegible (looks like a glyph fragment), placed away from the arc; angle arc small; lines slightly thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The π/3 angle label at A is rendered far too small to read; it looks like a garbled 'π/3' glyph. Line weights are thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: π/3 angle label rendered tiny and illegible (looks like a glyph fragment), placed away from the arc; angle arc small; lines slightly thinner than the original | j2: The π/3 angle label at A is rendered far too small to read; it looks like a garbled 'π/3' glyph. Line weights are thinner than the original."
+}

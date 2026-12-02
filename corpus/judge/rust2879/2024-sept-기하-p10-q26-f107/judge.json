@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p10-q26-f107",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p10-q26-f107.png",
+ "residual": -0.0,
+ "solve_ms": 12,
+ "render_ms": 10,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The redrawn figure is not a rectangular prism. The vertices are scrambled into a distorted polyhedron (E, H, C at the top; B at the bottom). The parallel box edges are lost. Many spurious dashed lines are added. The triangle BEG and the segment DP do not appear correctly. The hidden-edge dashing does not match the original, which dashes only DH, HE and HG. Labels such as F and P sit on cluttered lines and are placed in the wrong positions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The rectangular prism (cuboid) structure is completely lost. Vertices are scrambled into a distorted tangle of solid and dashed lines that bears no resemblance to the original box. The vertex label positions are wrong (E at top-left, B at bottom, etc.). Extra diagonal lines are present everywhere, while the original edges are missing. The hidden-edge dashing is wrong. Triangle BEG and segment DP are not identifiable. Labels F and P collide with lines.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The redrawn figure is not a rectangular prism. The vertices are scrambled into a distorted polyhedron (E, H, C at the top; B at the bottom). The parallel box edges are lost. Many spurious dashed lines are added. The triangle BEG and the segment DP do not appear correctly. The hidden-edge dashing does not match the original, which dashes only DH, HE and HG. Labels such as F and P sit on cluttered lines and are placed in the wrong positions. | j2: The rectangular prism (cuboid) structure is completely lost. Vertices are scrambled into a distorted tangle of solid and dashed lines that bears no resemblance to the original box. The vertex label positions are wrong (E at top-left, B at bottom, etc.). Extra diagonal lines are present everywhere, while the original edges are missing. The hidden-edge dashing is wrong. Triangle BEG and segment DP are not identifiable. Labels F and P collide with lines."
+}

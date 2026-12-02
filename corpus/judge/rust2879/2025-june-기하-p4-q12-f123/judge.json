@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p4-q12-f123",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p4-q12-f123.png",
+ "residual": 1.3110179608588624e-10,
+ "solve_ms": 5,
+ "render_ms": 139,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Label A is placed above-left of the point instead of below-right. O sits below-right of the origin instead of above-left. The y=2^x label floats above the top of the curve rather than beside it. Labels are set in upright sans-serif rather than italic math, and the minus signs are hyphens. The figure is narrower and taller, so proportions differ somewhat. The vertical lines and the curves are shorter, with less extent beyond the region.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Figure is vertically stretched and narrower than the original, with the vertical lines and the curve y=2^x cut off short at the top. Label O is placed below-left of the origin instead of above-left. Label A is above the line instead of below-right. Label y=2^x sits above the figure, detached from its curve. Labels are in an upright sans-serif font rather than italic math, and use '-' instead of a proper minus sign. The y=2^x curve does not extend past B as it does in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label A is placed above-left of the point instead of below-right. O sits below-right of the origin instead of above-left. The y=2^x label floats above the top of the curve rather than beside it. Labels are set in upright sans-serif rather than italic math, and the minus signs are hyphens. The figure is narrower and taller, so proportions differ somewhat. The vertical lines and the curves are shorter, with less extent beyond the region. | j2: Figure is vertically stretched and narrower than the original, with the vertical lines and the curve y=2^x cut off short at the top. Label O is placed below-left of the origin instead of above-left. Label A is above the line instead of below-right. Label y=2^x sits above the figure, detached from its curve. Labels are in an upright sans-serif font rather than italic math, and use '-' instead of a proper minus sign. The y=2^x curve does not extend past B as it does in the original."
+}

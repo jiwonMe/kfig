@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p4-q12-f37",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p4-q12-f37.png",
+ "residual": 6.008258850219635e-11,
+ "solve_ms": 99,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "missing dashed arcs marking lengths AB and AC; missing side-length labels 4 and 5; BC is slightly tilted rather than horizontal; line weight thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the dashed arcs marking lengths AB=4 and AC=5; the length labels 4 and 5 are missing, so the given data is lost; line weight is thinner than in the original; BC is slightly tilted rather than horizontal",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: missing dashed arcs marking lengths AB and AC; missing side-length labels 4 and 5; BC is slightly tilted rather than horizontal; line weight thinner than the original | j2: Missing the dashed arcs marking lengths AB=4 and AC=5; the length labels 4 and 5 are missing, so the given data is lost; line weight is thinner than in the original; BC is slightly tilted rather than horizontal"
+}

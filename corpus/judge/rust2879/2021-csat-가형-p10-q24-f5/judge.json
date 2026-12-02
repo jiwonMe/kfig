@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p10-q24-f5",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p10-q24-f5.png",
+ "residual": 5.23867543770592e-05,
+ "solve_ms": 143,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "Triangle proportions are completely wrong: angle CAB is about 72° instead of about 30°, so the triangle is tall and narrow rather than wide. Angle θ is much larger than in the original. The labels g(θ) and f(θ) are missing from the shaded regions. The θ label is placed inside the figure next to D, and the original's arrow pointing to the angle is missing. The figure is very small with a lot of empty space around it. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "Triangle proportions are completely wrong: angle at A is about 72° instead of about 30°, so the triangle is tall and thin rather than wide. The diagram is tiny, with the arc region cramped near A. Labels g(θ) and f(θ) are missing. The θ label is placed inside the white region near D rather than below AB with an arrow. The θ angle marker is barely visible. Lines are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Triangle proportions are completely wrong: angle CAB is about 72° instead of about 30°, so the triangle is tall and narrow rather than wide. Angle θ is much larger than in the original. The labels g(θ) and f(θ) are missing from the shaded regions. The θ label is placed inside the figure next to D, and the original's arrow pointing to the angle is missing. The figure is very small with a lot of empty space around it. Line weights are thinner than in the original. | j2: Triangle proportions are completely wrong: angle at A is about 72° instead of about 30°, so the triangle is tall and thin rather than wide. The diagram is tiny, with the arc region cramped near A. Labels g(θ) and f(θ) are missing. The θ label is placed inside the white region near D rather than below AB with an arrow. The θ angle marker is barely visible. Lines are thinner than in the original."
+}

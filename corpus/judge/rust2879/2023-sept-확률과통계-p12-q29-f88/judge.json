@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag silhouette differs: it is boxier, with a flat bottom and a narrower neck. Cards are plain rounded rectangles; the original's framed tiles with corner dots and gray shading are missing. The rope and tie are simplified. The cards are larger and positioned relative to the bag differently. The overall content (a bag holding six cards numbered 1-6 in a 2x3 grid) is conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag shape is boxier, with a flatter bottom and straighter sides, than the rounded original. The neck and rope tie are rendered differently: a compact tied neck with a thin hanging cord instead of a rope looping through the bag. The cards are plain rounded rectangles with a slight shadow and lack the metallic framed-tile look with corner screws. The cards sit relatively larger and lower in the bag. Overall the drawing is less detailed than the original illustration.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag silhouette differs: it is boxier, with a flat bottom and a narrower neck. Cards are plain rounded rectangles; the original's framed tiles with corner dots and gray shading are missing. The rope and tie are simplified. The cards are larger and positioned relative to the bag differently. The overall content (a bag holding six cards numbered 1-6 in a 2x3 grid) is conveyed correctly. | j2: Bag shape is boxier, with a flatter bottom and straighter sides, than the rounded original. The neck and rope tie are rendered differently: a compact tied neck with a thin hanging cord instead of a rope looping through the bag. The cards are plain rounded rectangles with a slight shadow and lack the metallic framed-tile look with corner screws. The cards sit relatively larger and lower in the bag. Overall the drawing is less detailed than the original illustration."
+}

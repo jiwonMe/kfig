@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-확률과통계-p12-q29-f34",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-확률과통계-p12-q29-f34.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 26,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and the horizontal dashed line to the y-axis; the 1/4 label is tiny, crowds the y label and does not line up with the plateau height; the y=f(x) label sits close to the graph line; labels use upright sans-serif instead of italic math font; vertical proportions are compressed; the y-axis extends only slightly above the curve.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 5.0,
+   "problems": "Dashed guide lines from (3,1/4) and (5,1/4) down to the x-axis are missing, and so is the horizontal dashed line to the 1/4 tick. The 1/4 label is tiny and crammed directly under the y label, nearly colliding with it. The 1/4 label also sits too close to the axis top instead of aligned with the plateau height. The vertical scale is squashed relative to the original. Labels use an upright sans-serif font rather than italic math (x, y, f(x)). The y-axis does not extend as far above the plateau.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and the horizontal dashed line to the y-axis; the 1/4 label is tiny, crowds the y label and does not line up with the plateau height; the y=f(x) label sits close to the graph line; labels use upright sans-serif instead of italic math font; vertical proportions are compressed; the y-axis extends only slightly above the curve. | j2: Dashed guide lines from (3,1/4) and (5,1/4) down to the x-axis are missing, and so is the horizontal dashed line to the 1/4 tick. The 1/4 label is tiny and crammed directly under the y label, nearly colliding with it. The 1/4 label also sits too close to the axis top instead of aligned with the plateau height. The vertical scale is squashed relative to the original. Labels use an upright sans-serif font rather than italic math (x, y, f(x)). The y-axis does not extend as far above the plateau."
+}

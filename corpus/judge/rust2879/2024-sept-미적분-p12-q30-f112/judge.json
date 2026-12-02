@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-미적분-p12-q30-f112.png",
+ "residual": 2.44388524671717e-07,
+ "solve_ms": 116,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Proportions differ clearly: C sits much closer to the circle's centre (about 0.2R vs 0.35R left of centre), and the chord PQ is placed much closer to B. As a result angle θ is about 22° instead of about 38°, and triangle CPQ is a thin sliver rather than the original's wide triangle. The θ angle arc is tiny and barely visible, and the θ label floats away from the angle. Line weights are thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Angle θ is much smaller (~22° vs ~37°), so triangle CPQ is much narrower and chord PQ sits much closer to B; C is shifted toward the center (≈0.40 vs ≈0.32 of AB from A); θ angle arc is tiny/barely visible; θ label is upright rather than italic and sits away from the vertex",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Proportions differ clearly: C sits much closer to the circle's centre (about 0.2R vs 0.35R left of centre), and the chord PQ is placed much closer to B. As a result angle θ is about 22° instead of about 38°, and triangle CPQ is a thin sliver rather than the original's wide triangle. The θ angle arc is tiny and barely visible, and the θ label floats away from the angle. Line weights are thinner than the original. | j2: Angle θ is much smaller (~22° vs ~37°), so triangle CPQ is much narrower and chord PQ sits much closer to B; C is shifted toward the center (≈0.40 vs ≈0.32 of AB from A); θ angle arc is tiny/barely visible; θ label is upright rather than italic and sits away from the vertex"
+}

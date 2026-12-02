@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-미적분-p10-q26-f142.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 19,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Only the curve is drawn. The x and y axes, the origin O, the lines x=1 and x=2, the solid with its triangular cross-sections, the shading and the dashed edge are all missing. The curve label shows raw LaTeX (\\ln, braces) instead of rendered math. The x=1 and x=2 labels float without the lines they name. The x, y and O labels are missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Almost everything is missing: no axes, no origin O, no solid, no triangular cross-sections, no shading, no dashed edge, no lines x=1 and x=2. Only the curve is drawn. The curve label shows raw LaTeX (\\ln, braces) instead of typeset math. The x=1 and x=2 labels float unattached. Axis labels x and y are missing.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Only the curve is drawn. The x and y axes, the origin O, the lines x=1 and x=2, the solid with its triangular cross-sections, the shading and the dashed edge are all missing. The curve label shows raw LaTeX (\\ln, braces) instead of rendered math. The x=1 and x=2 labels float without the lines they name. The x, y and O labels are missing. | j2: Almost everything is missing: no axes, no origin O, no solid, no triangular cross-sections, no shading, no dashed edge, no lines x=1 and x=2. Only the curve is drawn. The curve label shows raw LaTeX (\\ln, braces) instead of typeset math. The x=1 and x=2 labels float unattached. Axis labels x and y are missing."
+}

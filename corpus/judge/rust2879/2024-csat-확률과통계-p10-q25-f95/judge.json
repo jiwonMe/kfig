@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card arrangement differs: the original has cards 2, 4 and 6 positioned higher and cards 1, 3 and 5 lower, while the redraw puts the odd cards high and the even cards low. The redrawn cards are much smaller and more tightly spaced, so the figure occupies a narrower area. Rotation angles differ from the original. The numerals are in a different, smaller font that is not the Computer Modern style of the original. The drop shadow is lighter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The vertical arrangement is wrong. In the original, cards 1, 3 and 5 sit low and cards 2, 4 and 6 sit high, forming a wide zigzag. The redraw inverts this: cards 1, 3 and 5 are high and cards 2, 4 and 6 are low. The cards are also much smaller and more tightly clustered, leaving large empty margins. The rotation angles differ from the original (e.g. card 1 is tilted the other way). The number font is smaller and lighter than the original's bold-ish serif digits.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card arrangement differs: the original has cards 2, 4 and 6 positioned higher and cards 1, 3 and 5 lower, while the redraw puts the odd cards high and the even cards low. The redrawn cards are much smaller and more tightly spaced, so the figure occupies a narrower area. Rotation angles differ from the original. The numerals are in a different, smaller font that is not the Computer Modern style of the original. The drop shadow is lighter. | j2: The vertical arrangement is wrong. In the original, cards 1, 3 and 5 sit low and cards 2, 4 and 6 sit high, forming a wide zigzag. The redraw inverts this: cards 1, 3 and 5 are high and cards 2, 4 and 6 are low. The cards are also much smaller and more tightly clustered, leaving large empty margins. The rotation angles differ from the original (e.g. card 1 is tilted the other way). The number font is smaller and lighter than the original's bold-ish serif digits."
+}

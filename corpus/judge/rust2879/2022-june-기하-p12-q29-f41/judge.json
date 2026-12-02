@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p12-q29-f41",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p12-q29-f41.png",
+ "residual": 0.00011549292971706956,
+ "solve_ms": 52792,
+ "render_ms": 905,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Lower parabola's vertex sits slightly above the x-axis instead of at O. The line ends at the directrix instead of extending slightly past it. The O label is above the x-axis instead of below-left. The y label sits left of the y-axis, squeezed between the axis and the directrix. The A label is below A instead of to its right. The axis labels x and y are upright, not italic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x and y labels are upright rather than italic. The y label sits on the left of the axis, squeezed between the axis and the vertical line. Label A is placed below the point instead of to its right. O sits above the x-axis instead of below-left of the origin. The slanted line ends exactly on the vertical line instead of extending slightly past it. Lines are thinner overall than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Lower parabola's vertex sits slightly above the x-axis instead of at O. The line ends at the directrix instead of extending slightly past it. The O label is above the x-axis instead of below-left. The y label sits left of the y-axis, squeezed between the axis and the directrix. The A label is below A instead of to its right. The axis labels x and y are upright, not italic. | j2: x and y labels are upright rather than italic. The y label sits on the left of the axis, squeezed between the axis and the vertical line. Label A is placed below the point instead of to its right. O sits above the x-axis instead of below-left of the origin. The slanted line ends exactly on the vertical line instead of extending slightly past it. Lines are thinner overall than in the original."
+}

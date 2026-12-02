@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p12-q29-f117",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p12-q29-f117.png",
+ "residual": 4.611102534754828e-16,
+ "solve_ms": 344,
+ "render_ms": 641,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Equation label x²−y²/35=1 is garbled: the fraction is collapsed and overlapping, illegible, and placed above the y-axis instead of at the upper left. Axis labels and point labels use upright serif text rather than math italic. The y label collides with the axis top area. The hyperbola branches are slightly closer together than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The equation label x^2 - y^2/35 = 1 is garbled: its characters overlap into an unreadable jumble. The label is also placed above the y-axis tip instead of on the upper left. Labels use an upright serif font rather than math italic (x, y). F' uses an apostrophe instead of a prime. The y label sits beside the axis rather than at its arrow tip. The hyperbola branches are slightly narrower than in the original. Overall proportions are somewhat compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Equation label x²−y²/35=1 is garbled: the fraction is collapsed and overlapping, illegible, and placed above the y-axis instead of at the upper left. Axis labels and point labels use upright serif text rather than math italic. The y label collides with the axis top area. The hyperbola branches are slightly closer together than in the original. | j2: The equation label x^2 - y^2/35 = 1 is garbled: its characters overlap into an unreadable jumble. The label is also placed above the y-axis tip instead of on the upper left. Labels use an upright serif font rather than math italic (x, y). F' uses an apostrophe instead of a prime. The y label sits beside the axis rather than at its arrow tip. The hyperbola branches are slightly narrower than in the original. Overall proportions are somewhat compressed."
+}

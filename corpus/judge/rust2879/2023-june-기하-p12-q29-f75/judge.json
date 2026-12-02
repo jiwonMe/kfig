@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p12-q29-f75",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p12-q29-f75.png",
+ "residual": 0.0006701994576707352,
+ "solve_ms": 54271,
+ "render_ms": 84,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Q sits closer to the origin than in the original, which compresses the region near O; the O label is placed below the x-axis and crowds the line F'Q and the Q label; the y²=8x label is moved above the curve end instead of beside the curve; labels are upright serif rather than KICE italic math; the y and x axis labels are offset differently",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "O label sits on/overlaps segment F'Q near the origin; labels use upright font instead of italic math (x, y, y²=8x); the y²=8x label is placed at the top end of the curve rather than beside it as in the original; the figure is slightly squatter overall than the original's taller aspect",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Q sits closer to the origin than in the original, which compresses the region near O; the O label is placed below the x-axis and crowds the line F'Q and the Q label; the y²=8x label is moved above the curve end instead of beside the curve; labels are upright serif rather than KICE italic math; the y and x axis labels are offset differently | j2: O label sits on/overlaps segment F'Q near the origin; labels use upright font instead of italic math (x, y, y²=8x); the y²=8x label is placed at the top end of the curve rather than beside it as in the original; the figure is slightly squatter overall than the original's taller aspect"
+}

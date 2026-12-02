@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p10-q26-f73",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p10-q26-f73.png",
+ "residual": 2.985129483977696e-08,
+ "solve_ms": 54667,
+ "render_ms": 395,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "O is placed above-right of the origin instead of below-left. A is placed above-left of the point instead of to the right. x and y labels are upright roman rather than italic. The ellipse is slightly less wide relative to its height. Curve line weights are thinner than in the original. There is large empty whitespace around the figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "O label placed above-right of origin instead of below-left; A label placed above the point instead of to the right; x, y axis labels upright serif rather than italic math; ellipse is slightly less wide relative to its height; ellipse and line strokes are thin compared with the original's bold ellipse; extra whitespace around the figure",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: O is placed above-right of the origin instead of below-left. A is placed above-left of the point instead of to the right. x and y labels are upright roman rather than italic. The ellipse is slightly less wide relative to its height. Curve line weights are thinner than in the original. There is large empty whitespace around the figure. | j2: O label placed above-right of origin instead of below-left; A label placed above the point instead of to the right; x, y axis labels upright serif rather than italic math; ellipse is slightly less wide relative to its height; ellipse and line strokes are thin compared with the original's bold ellipse; extra whitespace around the figure"
+}

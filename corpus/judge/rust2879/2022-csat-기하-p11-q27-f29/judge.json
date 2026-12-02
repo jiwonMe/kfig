@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p11-q27-f29.png",
+ "residual": -0.0,
+ "solve_ms": 16,
+ "render_ms": 11,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The redrawing does not depict a cube: the vertices are scrambled into a distorted shape with wrong positions. It adds many extra dashed diagonals that are not in the original. Hidden-edge dashing does not match the original (only DH, HE and HG are dashed there). Triangle MEG is not rendered correctly. Labels sit at wrong relative positions, and C overlaps lines. The figure is unusable.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The re-drawing is not a cube. It shows a distorted polyhedron with a wrong vertex arrangement. Many extra dashed diagonals are drawn that do not appear in the original. The hidden-edge dashing does not match the original's three dashed lines (DH, HE, HG). Triangle MEG is not placed correctly: M is not on edge AD, and the labels are attached to wrong positions. The C label sits among crossing lines. The figure is unusable as a replacement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The redrawing does not depict a cube: the vertices are scrambled into a distorted shape with wrong positions. It adds many extra dashed diagonals that are not in the original. Hidden-edge dashing does not match the original (only DH, HE and HG are dashed there). Triangle MEG is not rendered correctly. Labels sit at wrong relative positions, and C overlaps lines. The figure is unusable. | j2: The re-drawing is not a cube. It shows a distorted polyhedron with a wrong vertex arrangement. Many extra dashed diagonals are drawn that do not appear in the original. The hidden-edge dashing does not match the original's three dashed lines (DH, HE, HG). Triangle MEG is not placed correctly: M is not on edge AD, and the labels are attached to wrong positions. The C label sits among crossing lines. The figure is unusable as a replacement."
+}

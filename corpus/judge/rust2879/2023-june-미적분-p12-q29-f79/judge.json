@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-미적분-p12-q29-f79.png",
+ "residual": 0.0009726006692799548,
+ "solve_ms": 62,
+ "render_ms": 10,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Geometry has collapsed. P is placed at B on the x-axis, so H coincides with O and R coincides with S. Line HP lies on OB. Segments OP, PS and RS are missing. The g(θ) shaded triangle is missing, and the f(θ) shaded region is wrong (it covers the large triangle AOS instead). Raw '\\bullet' text is rendered as literal labels. Labels overlap: H/O, R/S and B/P. The f(θ) and g(θ) labels are misplaced outside the figure. The angle marks at A are missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Geometry has collapsed: H coincides with O, P coincides with B, and Q, R and S all lie on segment OB. The horizontal line HP, segment OP, segment PS and the g(θ) shaded triangle are missing. The wrong region is shaded. Raw '\\bullet' text is rendered instead of angle dots, and the bullet labels overlap each other. Labels R and S overlap, as do H and O. The f(θ) and g(θ) labels are misplaced. The θ angle is drawn at the wrong location.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Geometry has collapsed. P is placed at B on the x-axis, so H coincides with O and R coincides with S. Line HP lies on OB. Segments OP, PS and RS are missing. The g(θ) shaded triangle is missing, and the f(θ) shaded region is wrong (it covers the large triangle AOS instead). Raw '\\bullet' text is rendered as literal labels. Labels overlap: H/O, R/S and B/P. The f(θ) and g(θ) labels are misplaced outside the figure. The angle marks at A are missing. | j2: Geometry has collapsed: H coincides with O, P coincides with B, and Q, R and S all lie on segment OB. The horizontal line HP, segment OP, segment PS and the g(θ) shaded triangle are missing. The wrong region is shaded. Raw '\\bullet' text is rendered instead of angle dots, and the bullet labels overlap each other. Labels R and S overlap, as do H and O. The f(θ) and g(θ) labels are misplaced. The θ angle is drawn at the wrong location."
+}

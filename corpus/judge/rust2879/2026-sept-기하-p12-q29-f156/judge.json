@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p12-q29-f156.png",
+ "residual": 1.138072684632213e-09,
+ "solve_ms": 3569,
+ "render_ms": 2690,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "C1 label placed at lower-left below the ellipse instead of upper-left; C2 label placed below the x-axis near Q instead of upper-right of the small ellipse, which is misleading; F label on the right of the point instead of the left; P label on the left of the point instead of the right; axis labels are upright, not italic; C₁/C₂ labels are not in italic math style; line weights are thinner than KICE",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label placed at lower-left instead of upper-left; C2 label placed below the x-axis near Q instead of upper-right of the small ellipse; F label on right of point instead of left; P label on left instead of right; labels upright non-italic (x, y, C1, C2 not italic math font); thinner lines; overall smaller figure scale",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label placed at lower-left below the ellipse instead of upper-left; C2 label placed below the x-axis near Q instead of upper-right of the small ellipse, which is misleading; F label on the right of the point instead of the left; P label on the left of the point instead of the right; axis labels are upright, not italic; C₁/C₂ labels are not in italic math style; line weights are thinner than KICE | j2: C1 label placed at lower-left instead of upper-left; C2 label placed below the x-axis near Q instead of upper-right of the small ellipse; F label on right of point instead of left; P label on left instead of right; labels upright non-italic (x, y, C1, C2 not italic math font); thinner lines; overall smaller figure scale"
+}

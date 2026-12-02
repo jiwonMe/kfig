@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-미적분-p10-q26-f128",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-미적분-p10-q26-f128.png",
+ "residual": -0.0,
+ "solve_ms": 7646,
+ "render_ms": 214,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label is rendered as raw text 'y=e^x^2-1' instead of a proper superscript exponent, so the equation is not correctly typeset; labels use upright non-italic font rather than the KICE math italic; y=5t and y=t labels sit above the lines rather than below as in the original; horizontal lines and x-axis are shorter, with less extension to the left of the y-axis; the overall figure is somewhat narrower in proportion.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "curve label rendered as raw text 'y=e^x^2-1' instead of a proper superscript; labels use upright non-italic font; y=5t and y=t labels sit above the lines instead of below them; the B label is on the left of the point instead of the right; the horizontal lines are shorter and the aspect ratio is changed (narrower plot); the shading covers the triangle ABC including the region between the curve and the chord, which seems the same as the original, OK",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label is rendered as raw text 'y=e^x^2-1' instead of a proper superscript exponent, so the equation is not correctly typeset; labels use upright non-italic font rather than the KICE math italic; y=5t and y=t labels sit above the lines rather than below as in the original; horizontal lines and x-axis are shorter, with less extension to the left of the y-axis; the overall figure is somewhat narrower in proportion. | j2: curve label rendered as raw text 'y=e^x^2-1' instead of a proper superscript; labels use upright non-italic font; y=5t and y=t labels sit above the lines instead of below them; the B label is on the left of the point instead of the right; the horizontal lines are shorter and the aspect ratio is changed (narrower plot); the shading covers the triangle ABC including the region between the curve and the chord, which seems the same as the original, OK"
+}

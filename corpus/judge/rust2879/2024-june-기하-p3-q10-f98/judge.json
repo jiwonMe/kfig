@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p3-q10-f98.png",
+ "residual": 1.7763568394002505e-15,
+ "solve_ms": 21,
+ "render_ms": 52,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Region labels A and B are missing. O and Q are placed above the x-axis instead of below it. The axis labels and y=f(x) are upright roman, not italic. The curve's right branch ends much lower than in the original, so it no longer rises above the local maximum height. The proportions differ slightly: the curve is narrower and the minimum is relatively deeper.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Labels A and B are missing from the shaded regions. The O and Q labels are placed above the x-axis, while the original puts them below. Axis labels x, y and the y=f(x) label are upright roman, not italic. The curve's right branch ends lower and does not rise past the peak height as it does in the original. The peak is narrower and the curve is horizontally compressed. The lower part of the y-axis extends further than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Region labels A and B are missing. O and Q are placed above the x-axis instead of below it. The axis labels and y=f(x) are upright roman, not italic. The curve's right branch ends much lower than in the original, so it no longer rises above the local maximum height. The proportions differ slightly: the curve is narrower and the minimum is relatively deeper. | j2: Labels A and B are missing from the shaded regions. The O and Q labels are placed above the x-axis, while the original puts them below. Axis labels x, y and the y=f(x) label are upright roman, not italic. The curve's right branch ends lower and does not rise past the peak height as it does in the original. The peak is narrower and the curve is horizontally compressed. The lower part of the y-axis extends further than in the original."
+}

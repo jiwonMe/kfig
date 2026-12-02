@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Missing the 앞면/뒷면 labels under the coins. The crane illustration is crude and unrecognisable. The '오백원' text is missing from the front faces, and '한국은행' is missing from the back face. The 500 uses a serif font instead of the bold sans-serif in the original. The coins are smaller and the figure has a large empty margin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Missing the 앞면/뒷면 labels under the coins. The front faces lack the '오백원' text. The back face lacks '한국은행'. The crane illustration is crude and unrecognisable. The coins are small with large empty whitespace below and to the sides. The 500 is set in a serif font instead of bold sans.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the 앞면/뒷면 labels under the coins. The crane illustration is crude and unrecognisable. The '오백원' text is missing from the front faces, and '한국은행' is missing from the back face. The 500 uses a serif font instead of the bold sans-serif in the original. The coins are smaller and the figure has a large empty margin. | j2: Missing the 앞면/뒷면 labels under the coins. The front faces lack the '오백원' text. The back face lacks '한국은행'. The crane illustration is crude and unrecognisable. The coins are small with large empty whitespace below and to the sides. The 500 is set in a serif font instead of bold sans."
+}

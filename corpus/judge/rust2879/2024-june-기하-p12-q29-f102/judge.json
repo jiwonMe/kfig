@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p12-q29-f102",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p12-q29-f102.png",
+ "residual": 3.1401849173539514e-16,
+ "solve_ms": 27466,
+ "render_ms": 191,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels C1, C2, x, y are upright rather than italic, and the subscripts look like small plain digits; F′ uses a straight apostrophe; overall the figure is slightly smaller and compressed, with minor proportion differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Axis labels x, y and curve labels C₁, C₂ are upright rather than italic; F' uses a plain apostrophe instead of a prime; line weights are thinner than the original; minor cosmetic font differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels C1, C2, x, y are upright rather than italic, and the subscripts look like small plain digits; F′ uses a straight apostrophe; overall the figure is slightly smaller and compressed, with minor proportion differences | j2: Axis labels x, y and curve labels C₁, C₂ are upright rather than italic; F' uses a plain apostrophe instead of a prime; line weights are thinner than the original; minor cosmetic font differences."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p12-q29-f86.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "No gray gradient shading on either sphere, which the original has; axis labels x, y, z are upright roman instead of italic; O is placed right of the z-axis instead of left; the figure is slightly smaller with a thinner overall look",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "No gray gradient shading on the spheres, which the original has; axis labels x, y, z are upright roman instead of italic; the O label sits to the right of the z-axis instead of the left; the figure is slightly smaller relative to the axes",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: No gray gradient shading on either sphere, which the original has; axis labels x, y, z are upright roman instead of italic; O is placed right of the z-axis instead of left; the figure is slightly smaller with a thinner overall look | j2: No gray gradient shading on the spheres, which the original has; axis labels x, y, z are upright roman instead of italic; the O label sits to the right of the z-axis instead of the left; the figure is slightly smaller relative to the axes"
+}

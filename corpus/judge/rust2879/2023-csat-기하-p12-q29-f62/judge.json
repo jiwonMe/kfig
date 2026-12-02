@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-기하-p12-q29-f62",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q29-f62.png",
+ "residual": 1.276553643961806e-11,
+ "solve_ms": 80,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "slightly thinner line weight than the original; extra whitespace margin; label font slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weight slightly thinner than the original; labels sit slightly more above the vertices rather than to the side (cosmetic).",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: slightly thinner line weight than the original; extra whitespace margin; label font slightly different | j2: Line weight slightly thinner than the original; labels sit slightly more above the vertices rather than to the side (cosmetic)."
+}

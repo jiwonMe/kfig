@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p11-q27-f115.png",
+ "residual": 2.4167877060102783e-11,
+ "solve_ms": 36,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 4.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "Completely different projection: the tetrahedron is collapsed almost flat, with D lying on segment BC and A placed far right. The 3D tetrahedron shape is lost. The dashed hidden edges BD and MD are missing. The ellipse is small, nearly horizontal and in the wrong position; it is not inscribed in face ACD as in the original. Edges AD and CD are not distinguishable. Labels are present, but they are attached to a degenerate configuration.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "Completely different projection: the tetrahedron appears nearly flat, with D lying almost on segment BC; the vertex positions do not match the original (A at right instead of top); the dashed hidden edges BD and MD are missing and are drawn as solid or absent; the ellipse is the wrong size, orientation and position; the 3D tetrahedron appearance is lost.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Completely different projection: the tetrahedron is collapsed almost flat, with D lying on segment BC and A placed far right. The 3D tetrahedron shape is lost. The dashed hidden edges BD and MD are missing. The ellipse is small, nearly horizontal and in the wrong position; it is not inscribed in face ACD as in the original. Edges AD and CD are not distinguishable. Labels are present, but they are attached to a degenerate configuration. | j2: Completely different projection: the tetrahedron appears nearly flat, with D lying almost on segment BC; the vertex positions do not match the original (A at right instead of top); the dashed hidden edges BD and MD are missing and are drawn as solid or absent; the ellipse is the wrong size, orientation and position; the 3D tetrahedron appearance is lost."
+}

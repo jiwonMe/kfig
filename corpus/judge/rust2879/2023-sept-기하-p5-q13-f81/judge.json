@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p5-q13-f81.png",
+ "residual": 8.605079983781643e-05,
+ "solve_ms": 112,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The angle label 3/4π is misplaced below the baseline near O instead of beside the angle mark at E. It is also tiny and garbled, rendered as a cramped inline fraction. Label E sits on the wrong side: above-left of the intersection instead of below-right. The angle mark is drawn as a near-full circle around E rather than a small arc marking the angle between EA and EC. Line weights are thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The 3/4π angle label is misplaced: it sits below the diameter near O instead of beside the arc at E, and it is rendered tiny and illegibly. Label E is placed above-left of the intersection where the original puts it below-right. The angle arc is drawn as an almost full circle around E rather than the small arc marking the specific angle. Lines are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The angle label 3/4π is misplaced below the baseline near O instead of beside the angle mark at E. It is also tiny and garbled, rendered as a cramped inline fraction. Label E sits on the wrong side: above-left of the intersection instead of below-right. The angle mark is drawn as a near-full circle around E rather than a small arc marking the angle between EA and EC. Line weights are thinner than the original. | j2: The 3/4π angle label is misplaced: it sits below the diameter near O instead of beside the arc at E, and it is rendered tiny and illegibly. Label E is placed above-left of the intersection where the original puts it below-right. The angle arc is drawn as an almost full circle around E rather than the small arc marking the specific angle. Lines are thinner than in the original."
+}

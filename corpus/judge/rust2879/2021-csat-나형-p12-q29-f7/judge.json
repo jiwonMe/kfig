@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-나형-p12-q29-f7.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are clustered in the center rather than spread across the bag, and the bottom row is crowded and flattened compared with the original's staggered arrangement. The bag shape is flatter and wider. The left face of the die shows 4 pips, while the original likely shows 3. The die is smaller and the drawstring is rendered thinly. The dice faces should be checked: the original shows 1 on top and 6 on the right face, and the left face appears to be 3.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball arrangement differs: the original has a staggered layout (two balls in the upper row, three spread lower with the middle one lowest), while the redraw packs the balls into a cluster that reads as two rows. Bag shape differs: the redraw is wider and flatter with an oddly shaped neck and a thin rope. The die's left face appears to show 4 pips, which seems fine, but the right face shows 5 pips instead of 6 (original: 1 top, 4 left, 6 right). The die and bag are smaller in proportion. The cinched cloth top is less detailed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Balls are clustered in the center rather than spread across the bag, and the bottom row is crowded and flattened compared with the original's staggered arrangement. The bag shape is flatter and wider. The left face of the die shows 4 pips, while the original likely shows 3. The die is smaller and the drawstring is rendered thinly. The dice faces should be checked: the original shows 1 on top and 6 on the right face, and the left face appears to be 3. | j2: Ball arrangement differs: the original has a staggered layout (two balls in the upper row, three spread lower with the middle one lowest), while the redraw packs the balls into a cluster that reads as two rows. Bag shape differs: the redraw is wider and flatter with an oddly shaped neck and a thin rope. The die's left face appears to show 4 pips, which seems fine, but the right face shows 5 pips instead of 6 (original: 1 top, 4 left, 6 right). The die and bag are smaller in proportion. The cinched cloth top is less detailed."
+}

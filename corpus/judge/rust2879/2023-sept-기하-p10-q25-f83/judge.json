@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p10-q25-f83",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p10-q25-f83.png",
+ "residual": 0.0,
+ "solve_ms": 20034,
+ "render_ms": 363,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ellipse is noticeably smaller relative to the axes and the vertical line than in the original, so the lines extend much farther beyond it. Axis labels x and y are upright rather than italic. The prime on F' is a straight apostrophe. Ellipse line weight is thinner than KICE's bold curve. Minor spacing differences in label placement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "x and y axis labels are upright rather than italic; F′ is drawn with a straight apostrophe instead of a prime; ellipse and axes are drawn with thinner lines than the original's bold curve; the ellipse is slightly smaller relative to the canvas",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ellipse is noticeably smaller relative to the axes and the vertical line than in the original, so the lines extend much farther beyond it. Axis labels x and y are upright rather than italic. The prime on F' is a straight apostrophe. Ellipse line weight is thinner than KICE's bold curve. Minor spacing differences in label placement. | j2: x and y axis labels are upright rather than italic; F′ is drawn with a straight apostrophe instead of a prime; ellipse and axes are drawn with thinner lines than the original's bold curve; the ellipse is slightly smaller relative to the canvas"
+}

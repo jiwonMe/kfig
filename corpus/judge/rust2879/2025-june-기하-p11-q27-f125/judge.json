@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p11-q27-f125",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p11-q27-f125.png",
+ "residual": 3.826564150973201e-07,
+ "solve_ms": 171,
+ "render_ms": 84,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "F' label placed left of the point rather than below; F label placed above-right instead of below; the rectangle/ellipse is somewhat squatter than the original; line weights are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Ellipse is noticeably flatter than the original: the rectangle's width-to-height ratio is about 1.06 instead of about 1.06 tall, so the original's taller-than-wide shape is lost. F' and F labels are placed beside and above the points rather than below them as in the original; the F label sits close to its point. Line weights are thinner than the KICE original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: F' label placed left of the point rather than below; F label placed above-right instead of below; the rectangle/ellipse is somewhat squatter than the original; line weights are thinner than in the original | j2: Ellipse is noticeably flatter than the original: the rectangle's width-to-height ratio is about 1.06 instead of about 1.06 tall, so the original's taller-than-wide shape is lost. F' and F labels are placed beside and above the points rather than below them as in the original; the F label sits close to its point. Line weights are thinner than the KICE original."
+}

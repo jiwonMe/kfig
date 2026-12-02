@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p11-q28-f116.png",
+ "residual": 5.498572843302417e-08,
+ "solve_ms": 167,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Label O is placed near the bottom right instead of the top right of the great circle; S sits outside and away from the sphere outline; S and O are upright rather than italic; C is placed inside the sphere rather than on the left edge; A sits outside the sphere to the right rather than below the point; the vertical great circle's shape and tilt differ (its solid front part only hugs the right edge); there is no sphere shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Label O is at the bottom-right of circle O instead of the top-right. S and O are upright rather than italic. S sits farther from the sphere. C sits slightly inside the sphere on the back arc rather than at the left edge of the equator. The sphere has no shading.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label O is placed near the bottom right instead of the top right of the great circle; S sits outside and away from the sphere outline; S and O are upright rather than italic; C is placed inside the sphere rather than on the left edge; A sits outside the sphere to the right rather than below the point; the vertical great circle's shape and tilt differ (its solid front part only hugs the right edge); there is no sphere shading. | j2: Label O is at the bottom-right of circle O instead of the top-right. S and O are upright rather than italic. S sits farther from the sphere. C sits slightly inside the sphere on the back arc rather than at the left edge of the equator. The sphere has no shading."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-미적분-p10-q26-f121",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-미적분-p10-q26-f121.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 34,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The 3D solid is missing entirely: no shaded surfaces, no square cross-section, no vertical edges. The x and y axes and the origin O are missing. The curve shape and placement are wrong. Labels are broken: the formula is garbled and overlapping (raw LaTeX remnants like '\\ln' and '{}'). The x=1 and x=e labels are misplaced. There is no shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 1.0,
+   "overall": 1.0,
+   "problems": "Missing the x and y axes, the origin O, the shaded solid, the cross-section square, the surface curves and the vertical edges. Only two lines and a single curve are drawn, and the curve is in the wrong configuration. The equation label is a garbled, overlapping LaTeX fragment. The x=1 and x=e labels are misplaced. There is no shading and the overall look is not KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 3D solid is missing entirely: no shaded surfaces, no square cross-section, no vertical edges. The x and y axes and the origin O are missing. The curve shape and placement are wrong. Labels are broken: the formula is garbled and overlapping (raw LaTeX remnants like '\\ln' and '{}'). The x=1 and x=e labels are misplaced. There is no shading. | j2: Missing the x and y axes, the origin O, the shaded solid, the cross-section square, the surface curves and the vertical edges. Only two lines and a single curve are drawn, and the curve is in the wrong configuration. The equation label is a garbled, overlapping LaTeX fragment. The x=1 and x=e labels are misplaced. There is no shading and the overall look is not KICE style."
+}

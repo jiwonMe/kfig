@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q13-f143.png",
+ "residual": 2.8042266999105612e-09,
+ "solve_ms": 27635,
+ "render_ms": 102,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Line label y=(1/3)x-(2/3) is garbled into overlapping tiny fractions and is unreadable. Region labels B and C are missing. Labels use upright plain font instead of italic math. A thick dark segment on the y-axis along the boundary of region A is not in the original. The 'y' axis label overlaps the curve. Proportions are slightly different: the x-axis does not extend as far left and the figure is narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Labels B and C are missing. The line label y=(1/3)x-2/3 is garbled: the fractions overlap and are unreadable. Labels are upright rather than italic math. The segment of the y-axis bounding region A is drawn thick. The A arrow is straight rather than curved. The line's slope and proportions differ somewhat from the original, and the line does not extend as far left. The y-label collides with the curve.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Line label y=(1/3)x-(2/3) is garbled into overlapping tiny fractions and is unreadable. Region labels B and C are missing. Labels use upright plain font instead of italic math. A thick dark segment on the y-axis along the boundary of region A is not in the original. The 'y' axis label overlaps the curve. Proportions are slightly different: the x-axis does not extend as far left and the figure is narrower. | j2: Labels B and C are missing. The line label y=(1/3)x-2/3 is garbled: the fractions overlap and are unreadable. Labels are upright rather than italic math. The segment of the y-axis bounding region A is drawn thick. The A arrow is straight rather than curved. The line's slope and proportions differ somewhat from the original, and the line does not extend as far left. The y-label collides with the curve."
+}

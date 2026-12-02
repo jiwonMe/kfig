@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p1-q4-f151",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p1-q4-f151.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 33,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 5.0,
+   "problems": "All dashed guide lines are missing: the horizontals at y=3 and y=2 and the verticals at x=-2, 1 and 2. The curve crosses the x-axis at about x=-1, where the original crosses at about -0.9. Labels are in an upright sans-serif font instead of italic serif math, with hyphens used as minus signs. The '-1' label sits on the curve near the x-axis, and the '-1' label at the open point touches the point. The 'y=f(x)' label is set higher. Dots and lines are thinner than in the KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 5.0,
+   "problems": "All dashed guide lines are missing: the lines from (-2,3) and (2,3) to the axes, the line from the open point (1,2) to the y-axis, and the line from x=1 up to (1,2). The labels are in a non-italic sans/serif font with hyphen minus signs instead of italic math. The label -1 on the x-axis sits right where the curve crosses, close to a collision. The curve's x-intercept looks slightly off from the original (about -0.9 in the original). Line weights are thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All dashed guide lines are missing: the horizontals at y=3 and y=2 and the verticals at x=-2, 1 and 2. The curve crosses the x-axis at about x=-1, where the original crosses at about -0.9. Labels are in an upright sans-serif font instead of italic serif math, with hyphens used as minus signs. The '-1' label sits on the curve near the x-axis, and the '-1' label at the open point touches the point. The 'y=f(x)' label is set higher. Dots and lines are thinner than in the KICE style. | j2: All dashed guide lines are missing: the lines from (-2,3) and (2,3) to the axes, the line from the open point (1,2) to the y-axis, and the line from x=1 up to (1,2). The labels are in a non-italic sans/serif font with hyphen minus signs instead of italic math. The label -1 on the x-axis sits right where the curve crosses, close to a collision. The curve's x-intercept looks slightly off from the original (about -0.9 in the original). Line weights are thinner than the original."
+}

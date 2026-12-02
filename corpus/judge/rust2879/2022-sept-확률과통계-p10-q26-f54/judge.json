@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts match the original (A: 2 white and 4 black; B: 3 white and 3 black), but the balls are arranged in two rows instead of the original scattered layout. The bags are wider and flatter, with a narrower neck and a different rope/tie drawing. The die is drawn smaller relative to the bags. Black balls use a grey radial gradient instead of the original's solid black fill.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Black balls are rendered as gradient-shaded dark grey spheres instead of flat solid black; bags are wider and flatter with a different neck/rope rendering; ball arrangement differs from the original, though counts match (A: 4 black, 2 white; B: 3 black, 3 white); die is drawn noticeably smaller relative to the bags",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball counts match the original (A: 2 white and 4 black; B: 3 white and 3 black), but the balls are arranged in two rows instead of the original scattered layout. The bags are wider and flatter, with a narrower neck and a different rope/tie drawing. The die is drawn smaller relative to the bags. Black balls use a grey radial gradient instead of the original's solid black fill. | j2: Black balls are rendered as gradient-shaded dark grey spheres instead of flat solid black; bags are wider and flatter with a different neck/rope rendering; ball arrangement differs from the original, though counts match (A: 4 black, 2 white; B: 3 black, 3 white); die is drawn noticeably smaller relative to the bags"
+}

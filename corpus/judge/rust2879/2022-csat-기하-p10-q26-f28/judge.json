@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p10-q26-f28",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p10-q26-f28.png",
+ "residual": 1.2984002995024748e-05,
+ "solve_ms": 920,
+ "render_ms": 872,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Equation label x²/64+y²/16=1 is garbled and overlapping, so it is unreadable. Circle label C is placed at the tangent point on the right instead of at the lower left of the circle, which makes it look like a point label. The ellipse is too tall relative to its width (original ratio 2:1), so its proportions are off. The circle center B and the circle size differ somewhat. Labels use a non-KICE font (upright x, y, C). The steep line does not pass through the ellipse focus F the way it does in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Ellipse equation label is garbled: the fraction x²/64 + y²/16 = 1 renders as overlapping tiny unreadable glyphs. Circle label C is placed at the tangent point on the right instead of at the lower left of the circle, so it reads as a point label. Labels use an upright serif font, not KICE italic math (x, y, C). The circle in the original is larger relative to the ellipse; here it is smaller. The tangent line does not run through F as clearly as in the original; its passage near F is ambiguous. The lines are thinner than KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Equation label x²/64+y²/16=1 is garbled and overlapping, so it is unreadable. Circle label C is placed at the tangent point on the right instead of at the lower left of the circle, which makes it look like a point label. The ellipse is too tall relative to its width (original ratio 2:1), so its proportions are off. The circle center B and the circle size differ somewhat. Labels use a non-KICE font (upright x, y, C). The steep line does not pass through the ellipse focus F the way it does in the original. | j2: Ellipse equation label is garbled: the fraction x²/64 + y²/16 = 1 renders as overlapping tiny unreadable glyphs. Circle label C is placed at the tangent point on the right instead of at the lower left of the circle, so it reads as a point label. Labels use an upright serif font, not KICE italic math (x, y, C). The circle in the original is larger relative to the ellipse; here it is smaller. The tangent line does not run through F as clearly as in the original; its passage near F is ambiguous. The lines are thinner than KICE style."
+}

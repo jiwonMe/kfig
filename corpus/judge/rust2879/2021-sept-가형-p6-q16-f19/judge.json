@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p6-q16-f19.png",
+ "residual": 6.867429879830274e-12,
+ "solve_ms": 33,
+ "render_ms": 95,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Label y=√{3x} shows raw LaTeX braces instead of a rendered square root; subscripts are rendered as plain text (Qn, Pn+1) rather than proper subscripts; italic math font is missing for x and y; P_n and Q_n sit much closer to the origin than in the original, which changes the proportions (the P spacing is very uneven); the right-angle marks are cramped near P_n/Q_n; the curve is drawn with a thin line instead of the original's bold curve.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "The label y=√{3x} shows raw LaTeX braces instead of being typeset as a square root. All labels use upright sans-serif text rather than math italic, so subscripts like n, n+1 and n+2 render as plain text. Proportions differ from the original: P_n sits very close to O while P_{n+1} and P_{n+2} are spread far apart, whereas in the original the spacing is nearly even. Because of this, Q_n is crowded near the origin and its right-angle marks are cramped. The curve is drawn in a thin line instead of the original's bold stroke.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label y=√{3x} shows raw LaTeX braces instead of a rendered square root; subscripts are rendered as plain text (Qn, Pn+1) rather than proper subscripts; italic math font is missing for x and y; P_n and Q_n sit much closer to the origin than in the original, which changes the proportions (the P spacing is very uneven); the right-angle marks are cramped near P_n/Q_n; the curve is drawn with a thin line instead of the original's bold curve. | j2: The label y=√{3x} shows raw LaTeX braces instead of being typeset as a square root. All labels use upright sans-serif text rather than math italic, so subscripts like n, n+1 and n+2 render as plain text. Proportions differ from the original: P_n sits very close to O while P_{n+1} and P_{n+2} are spread far apart, whereas in the original the spacing is nearly even. Because of this, Q_n is crowded near the origin and its right-angle marks are cramped. The curve is drawn in a thin line instead of the original's bold stroke."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag neck is narrower and the rope is drawn differently: a thin drawstring instead of a braided rope. The cards are plain rounded rectangles without the original's dark bottom band and corner rivets. The cards sit closer together, with the top row less spread out. The bag's overall proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards are plain rounded rectangles, missing the original's grey frame with corner dots and shaded bottom band; the cards sit closer together and the top row is less separated; the bag neck and rope are drawn more simply (the rope is a thin band rather than a twisted cord); the bag shape is slightly narrower at the top. Same items, numbers and arrangement are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag neck is narrower and the rope is drawn differently: a thin drawstring instead of a braided rope. The cards are plain rounded rectangles without the original's dark bottom band and corner rivets. The cards sit closer together, with the top row less spread out. The bag's overall proportions differ slightly. | j2: Cards are plain rounded rectangles, missing the original's grey frame with corner dots and shaded bottom band; the cards sit closer together and the top row is less separated; the bag neck and rope are drawn more simply (the rope is a thin band rather than a twisted cord); the bag shape is slightly narrower at the top. Same items, numbers and arrangement are conveyed."
+}

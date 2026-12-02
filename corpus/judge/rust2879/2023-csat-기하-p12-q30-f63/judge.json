@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q30-f63.png",
+ "residual": 0.00012820148942527224,
+ "solve_ms": 386,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line weights are uniform: the original draws the tetrahedron edges and sphere outline thicker than the front equator arc. The right base vertex sits essentially on the sphere's silhouette rather than slightly inside it. Otherwise the configuration is faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines are slightly thinner than in the original, and the equator front arc has the same weight as the other edges. Proportions differ very slightly. Otherwise the figure is faithful.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weights are uniform: the original draws the tetrahedron edges and sphere outline thicker than the front equator arc. The right base vertex sits essentially on the sphere's silhouette rather than slightly inside it. Otherwise the configuration is faithful. | j2: Lines are slightly thinner than in the original, and the equator front arc has the same weight as the other edges. Proportions differ very slightly. Otherwise the figure is faithful."
+}

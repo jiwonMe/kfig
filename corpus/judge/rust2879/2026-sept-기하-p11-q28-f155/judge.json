@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p11-q28-f155",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p11-q28-f155.png",
+ "residual": -0.0,
+ "solve_ms": 1,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "S label sits on/touching the sphere outline instead of outside at upper right, and is upright rather than italic; no light gray sphere shading; equator ellipse somewhat taller than in the original; O label slightly crowded near the dot",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The S label is upright instead of italic. It sits touching or overlapping the sphere outline, where the original places it outside the sphere at the upper right. The gray radial shading of the sphere is missing. The equator ellipse is somewhat taller (flatter perspective differs). The O label is slightly closer to the dot.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: S label sits on/touching the sphere outline instead of outside at upper right, and is upright rather than italic; no light gray sphere shading; equator ellipse somewhat taller than in the original; O label slightly crowded near the dot | j2: The S label is upright instead of italic. It sits touching or overlapping the sphere outline, where the original places it outside the sphere at the upper right. The gray radial shading of the sphere is missing. The equator ellipse is somewhat taller (flatter perspective differs). The O label is slightly closer to the dot."
+}

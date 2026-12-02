@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-확률과통계-p10-q26-f64",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p10-q26-f64.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Balls are arranged in a tidy 3+3 grid instead of the original scattered layout. The bag shape is wider and flatter, and the rope drawstring is simplified. The ball count, colours and numbers all match: black 1, black 2 ×3, white 1, white 2.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Ball arrangement changed from a scattered layout to two neat rows of three, and the relative positions of the balls differ. The bag is wider and flatter, with a squat shape compared with the original rounded pouch. The rope is drawn as a thin flat strip rather than a twisted cord. The counts are preserved: black 1, black 2 ×3, white 1, white 2.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Balls are arranged in a tidy 3+3 grid instead of the original scattered layout. The bag shape is wider and flatter, and the rope drawstring is simplified. The ball count, colours and numbers all match: black 1, black 2 ×3, white 1, white 2. | j2: Ball arrangement changed from a scattered layout to two neat rows of three, and the relative positions of the balls differ. The bag is wider and flatter, with a squat shape compared with the original rounded pouch. The rope is drawn as a thin flat strip rather than a twisted cord. The counts are preserved: black 1, black 2 ×3, white 1, white 2."
+}

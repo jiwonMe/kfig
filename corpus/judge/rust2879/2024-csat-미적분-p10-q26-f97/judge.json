@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-미적분-p10-q26-f97.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 89,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 2.0,
+   "problems": "Missing x and y axes and origin O; the entire solid (shaded cross-sections, top curves, vertical edges, dashed edge) is absent; the parallel lines are oriented at a different angle; the curve shape and position differ, and the dashed portion does not meet the x-axis. Labels are broken: the fractions render as garbled overlapping text 'x¾=π', the label shows raw LaTeX-like text 'y=√{(1-2x)cos x}', and labels are misplaced (mid-line rather than at the line ends). There is no shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x and y axes, the origin O and the axis arrows; the solid itself is missing entirely (no shaded cross-sections, no vertical faces, no top curves); the base curve is distorted and does not meet the x-axis; labels are garbled, with the x=3/4π and x=5/4π fractions overlapping and unreadable; the equation label shows raw LaTeX-like text 'y=√{(1-2x)cos x}' instead of a proper radical; labels are placed in the wrong positions; no shading.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing x and y axes and origin O; the entire solid (shaded cross-sections, top curves, vertical edges, dashed edge) is absent; the parallel lines are oriented at a different angle; the curve shape and position differ, and the dashed portion does not meet the x-axis. Labels are broken: the fractions render as garbled overlapping text 'x¾=π', the label shows raw LaTeX-like text 'y=√{(1-2x)cos x}', and labels are misplaced (mid-line rather than at the line ends). There is no shading. | j2: Missing x and y axes, the origin O and the axis arrows; the solid itself is missing entirely (no shaded cross-sections, no vertical faces, no top curves); the base curve is distorted and does not meet the x-axis; labels are garbled, with the x=3/4π and x=5/4π fractions overlapping and unreadable; the equation label shows raw LaTeX-like text 'y=√{(1-2x)cos x}' instead of a proper radical; labels are placed in the wrong positions; no shading."
+}
