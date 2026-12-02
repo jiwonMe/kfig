@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Geist Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --accent: #5e6ad2;
+  --accent-soft: rgba(94, 106, 210, 0.15);
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark {
+  --bg: #09090b;
+  --bg-elevated: #111113;
+  --fg: #fafafa;
+  --muted: #a1a1aa;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.14);
+  --preview-bg: #18181b;
+  --preview-canvas: #ffffff;
+}
+
+html:not(.dark) {
+  --bg: #ffffff;
+  --bg-elevated: #fafafa;
+  --fg: #0a0a0a;
+  --muted: #71717a;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-hover: rgba(0, 0, 0, 0.14);
+  --preview-bg: #f4f4f5;
+  --preview-canvas: #ffffff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.cm-editor {
+  height: 100% !important;
+}
+
+.cm-editor,
+.cm-scroller {
+  background: var(--bg-elevated) !important;
+  color: var(--fg) !important;
+}
+
+.preview-host svg {
+  max-width: none;
+  display: block;
+}
