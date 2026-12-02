@@ -26,8 +26,8 @@
 
 <text x="138.270" y="131.668" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
 
-<text x="272.258" y="244.731" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan></text>
-
 <text x="78.710" y="244.731" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan>'</text>
+
+<text x="272.258" y="244.731" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan></text>
 
 </svg>

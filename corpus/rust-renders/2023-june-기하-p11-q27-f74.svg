@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="414" height="199" viewBox="0 0 414 199">
-<g transform="translate(40.461,99.500) scale(1,-1)">
-<path d="M 91.539 37.690 L 16.539 -37.310 L 316.539 -37.310 L 241.539 37.690 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 91.539 37.690 L 316.539 -37.310" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
-<path d="M 16.539 -37.310 L 241.539 37.690" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
-<path d="M 91.539 -12.310 L 91.539 -37.310" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
-<path d="M 91.539 37.690 L 91.539 -12.310" fill="none" stroke="#000000" stroke-width="2.400" stroke-linecap="round"/>
-<path d="M 316.539 -37.310 L 166.539 12.690" fill="none" stroke="#000000" stroke-width="2.400" stroke-linecap="round"/>
-<path d="M 91.539 -29.310 L 99.539 -29.310 L 99.539 -37.310" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
-<path d="M 91.539 -12.310 L 95.979 -2.410 L 91.539 -5.182 L 87.099 -2.410 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
-<path d="M 166.539 12.690 L 174.527 5.347 L 173.302 10.436 L 177.335 13.772 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="390" viewBox="0 0 406 390">
+<g transform="translate(40.285,195.000) scale(1,-1)">
+<path d="M 278.285 -133.557 L 163.924 16.348 L 169.095 15.600 L 16.824 -95.697 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 278.285 -133.557 L 169.095 15.600" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
+<path d="M 163.924 16.348 L 16.824 -95.697" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
+<path d="M 316.824 132.811 L 297.184 -2.933" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
+<path d="M 278.285 -133.557 L 316.824 132.811" fill="none" stroke="#000000" stroke-width="2.400" stroke-linecap="round"/>
+<path d="M 169.095 15.600 L 166.892 18.609" fill="none" stroke="#000000" stroke-width="2.400" stroke-linecap="round"/>
+<path d="M 296.038 -10.850 L 288.121 -9.705 L 289.266 -1.787" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 316.824 132.811 L 311.012 123.648 L 315.803 125.756 L 319.801 122.377 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
+<path d="M 166.892 18.609 L 169.158 7.998 L 171.103 12.857 L 176.323 13.243 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
 </g>
-<text x="196.387" y="102.693" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">E</tspan></text>
+<text x="326.960" y="341.115" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
-<text x="132.000" y="150.210" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">H</tspan></text>
+<text x="46.245" y="292.858" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan></text>
 
-<text x="126.607" y="48.790" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
+<text x="195.818" y="166.095" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
 
-<text x="119.676" y="99.486" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan></text>
+<text x="201.784" y="163.372" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">E</tspan></text>
 
-<text x="287.393" y="48.790" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan></text>
+<text x="359.755" y="48.885" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">F</tspan></text>
 
-<text x="46.421" y="141.192" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
+<text x="217.771" y="166.843" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
 
-<text x="367.579" y="141.192" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
+<text x="348.333" y="200.094" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">H</tspan></text>
 
 </svg>

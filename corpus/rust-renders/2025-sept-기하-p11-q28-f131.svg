@@ -6,14 +6,14 @@
 <path d="M 51.270 0.184 L 51.264 -0.368 L 51.331 -1.472 L 51.479 -2.575 L 51.707 -3.676 L 52.016 -4.775 L 52.405 -5.870 L 52.873 -6.962 L 53.422 -8.048 L 54.049 -9.129 L 54.755 -10.204 L 55.540 -11.272 L 56.402 -12.332 L 57.341 -13.384 L 58.357 -14.426 L 59.449 -15.459 L 60.616 -16.481 L 61.857 -17.491 L 63.171 -18.490 L 64.558 -19.476 L 66.016 -20.449 L 67.545 -21.407 L 69.144 -22.351 L 70.810 -23.280 L 72.545 -24.193 L 74.345 -25.089 L 76.210 -25.968 L 78.138 -26.829 L 80.129 -27.672 L 82.181 -28.496 L 84.292 -29.300 L 86.461 -30.084 L 88.687 -30.848 L 90.968 -31.590 L 93.302 -32.311" fill="none" stroke="#000000" stroke-width="0.800" stroke-linecap="round"/>
 <circle cx="-3.536" cy="-73.669" r="2.60" fill="#000000" stroke="none"/>
 <circle cx="296.464" cy="-38.342" r="2.60" fill="#000000" stroke="none"/>
-<circle cx="130.946" cy="85.853" r="2.60" fill="#000000" stroke="none"/>
-<circle cx="251.355" cy="61.617" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="122.600" cy="87.224" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="240.528" cy="61.030" r="2.60" fill="#000000" stroke="none"/>
 </g>
+<text x="276.372" y="92.587" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
+
+<text x="179.888" y="72.937" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
+
 <text x="52.384" y="222.174" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
-
-<text x="286.915" y="94.222" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
-
-<text x="188.234" y="74.308" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
 
 <text x="353.752" y="198.503" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
 
