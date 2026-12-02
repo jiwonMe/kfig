@@ -1,21 +1,172 @@
-import init, { render } from "./wasm/kfig_wasm.js";
+import { createKfigEditor, setEditorDoc, getEditorText } from "./editor.js";
 
-async function loadWasm() {
-  const wasmCandidates = [
-    new URL("./wasm/kfig_wasm_bg.wasm", import.meta.url),
-    new URL("./pkg/kfig_wasm_bg.wasm", import.meta.url),
-    new URL("../kfig-rs/kfig-wasm/pkg/kfig_wasm_bg.wasm", import.meta.url),
-  ];
-  let lastErr;
-  for (const wasmUrl of wasmCandidates) {
-    try {
-      await init({ module_or_path: wasmUrl });
-      return;
-    } catch (e) {
-      lastErr = e;
-    }
+const WASM_URLS = [
+  new URL("./wasm/kfig_wasm_bg.wasm", import.meta.url),
+  new URL("./pkg/kfig_wasm_bg.wasm", import.meta.url),
+  new URL("../kfig-rs/kfig-wasm/pkg/kfig_wasm_bg.wasm", import.meta.url),
+];
+
+let editorView = null;
+let lastSvg = "";
+let renderSeq = 0;
+let activeRenderId = 0;
+let worker = null;
+let workerReady = false;
+let wasmLoading = true;
+let renderInFlight = false;
+let pendingRender = null;
+let debounceTimer;
+
+function setPreviewStatus(msg, isError = false) {
+  const el = document.getElementById("preview-status");
+  el.textContent = msg;
+  el.classList.toggle("error", isError);
+  el.hidden = !msg;
+}
+
+function refreshStatusLine() {
+  if (wasmLoading) {
+    setPreviewStatus("WASM 로딩 중…");
+    return;
   }
-  throw lastErr ?? new Error("Could not load kfig-wasm (run tools/build-wasm.sh)");
+  if (renderInFlight) {
+    setPreviewStatus("렌더링 중…");
+    return;
+  }
+  const err = document.getElementById("preview-status").classList.contains("error");
+  if (!err) setPreviewStatus("");
+}
+
+function renderKaTeX(root) {
+  if (!window.katex) return;
+  root.querySelectorAll(".kfig-katex[data-katex], [data-katex].kfig-katex").forEach((el) => {
+    const tex = el.getAttribute("data-katex");
+    if (!tex || el.dataset.katexDone) return;
+    try {
+      window.katex.render(tex, el, { throwOnError: false, displayMode: false });
+      el.dataset.katexDone = "1";
+    } catch {
+      el.textContent = tex;
+    }
+  });
+}
+
+function showSvg(svg) {
+  const pane = document.getElementById("preview");
+  pane.innerHTML = svg;
+  renderKaTeX(pane);
+  lastSvg = svg;
+  document.getElementById("preview-status").classList.remove("error");
+}
+
+function terminateWorker() {
+  if (worker) {
+    worker.terminate();
+    worker = null;
+  }
+  workerReady = false;
+  renderInFlight = false;
+}
+
+function onWorkerMessage(ev) {
+  const msg = ev.data;
+  if (msg.type === "ready") {
+    wasmLoading = false;
+    workerReady = true;
+    if (pendingRender && pendingRender.id === activeRenderId) {
+      const { id, source } = pendingRender;
+      pendingRender = null;
+      renderInFlight = true;
+      worker.postMessage({
+        type: "render",
+        id,
+        source,
+        wasmUrl: WASM_URLS[0].href,
+      });
+    }
+    refreshStatusLine();
+    return;
+  }
+  if (msg.type === "result" || msg.type === "error") {
+    renderInFlight = false;
+    if (msg.id !== activeRenderId) {
+      refreshStatusLine();
+      return;
+    }
+    pendingRender = null;
+    if (msg.type === "error") {
+      setPreviewStatus(msg.error || "Render failed", true);
+      return;
+    }
+    try {
+      const out = JSON.parse(msg.raw);
+      if (out.ok) {
+        showSvg(out.svg);
+        setPreviewStatus("");
+      } else {
+        setPreviewStatus(out.error || "Render failed", true);
+      }
+    } catch (e) {
+      setPreviewStatus(String(e), true);
+    }
+    refreshStatusLine();
+  }
+}
+
+function spawnWorker() {
+  terminateWorker();
+  wasmLoading = true;
+  worker = new Worker(new URL("./render-worker.js", import.meta.url), { type: "module" });
+  worker.addEventListener("message", onWorkerMessage);
+  worker.addEventListener("error", (e) => {
+    renderInFlight = false;
+    wasmLoading = false;
+    setPreviewStatus(String(e.message || e), true);
+  });
+  refreshStatusLine();
+  worker.postMessage({ type: "init", wasmUrl: WASM_URLS[0].href });
+}
+
+function queueRender(source) {
+  const id = ++renderSeq;
+  activeRenderId = id;
+  pendingRender = { id, source };
+
+  if (renderInFlight && worker) {
+    spawnWorker();
+    refreshStatusLine();
+    return;
+  }
+  if (!worker) {
+    spawnWorker();
+    return;
+  }
+  if (!workerReady) {
+    refreshStatusLine();
+    return;
+  }
+  renderInFlight = true;
+  worker.postMessage({
+    type: "render",
+    id,
+    source,
+    wasmUrl: WASM_URLS[0].href,
+  });
+  refreshStatusLine();
+}
+
+function scheduleRender() {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => {
+    if (!editorView) return;
+    queueRender(getEditorText(editorView));
+  }, 400);
+}
+
+function renderNow() {
+  clearTimeout(debounceTimer);
+  if (!editorView) return;
+  queueRender(getEditorText(editorView));
 }
 
 async function loadManifest() {
@@ -34,52 +185,6 @@ async function loadExampleSource(path) {
     }
   }
   throw new Error(`Could not load ${path}`);
-}
-
-function renderKaTeX(root) {
-  if (!window.katex) return;
-  root.querySelectorAll(".kfig-katex[data-katex], [data-katex].kfig-katex").forEach((el) => {
-    const tex = el.getAttribute("data-katex");
-    if (!tex || el.dataset.katexDone) return;
-    try {
-      window.katex.render(tex, el, { throwOnError: false, displayMode: false });
-      el.dataset.katexDone = "1";
-    } catch {
-      el.textContent = tex;
-    }
-  });
-}
-
-function setStatus(msg, isError = false) {
-  const el = document.getElementById("status");
-  el.textContent = msg;
-  el.classList.toggle("error", isError);
-}
-
-let lastSvg = "";
-
-function showSvg(svg) {
-  const preview = document.getElementById("preview");
-  preview.innerHTML = svg;
-  renderKaTeX(preview);
-  lastSvg = svg;
-}
-
-async function doRender() {
-  const source = document.getElementById("source").value;
-  setStatus("Rendering…");
-  try {
-    const raw = render(source);
-    const out = JSON.parse(raw);
-    if (out.ok) {
-      showSvg(out.svg);
-      setStatus("ok");
-    } else {
-      setStatus(out.error || "Render failed", true);
-    }
-  } catch (e) {
-    setStatus(String(e), true);
-  }
 }
 
 function downloadBlob(blob, filename) {
@@ -162,10 +267,10 @@ function buildExampleList(examples) {
         draw(filter.value);
         try {
           const text = await loadExampleSource(ex.path);
-          document.getElementById("source").value = text;
-          await doRender();
+          setEditorDoc(editorView, text);
+          renderNow();
         } catch (e) {
-          setStatus(String(e), true);
+          setPreviewStatus(String(e), true);
         }
       });
       li.appendChild(btn);
@@ -178,29 +283,26 @@ function buildExampleList(examples) {
 }
 
 async function main() {
-  await loadWasm();
-  const manifest = await loadManifest();
-  buildExampleList(manifest.examples);
+  spawnWorker();
+  const mount = document.getElementById("editor-mount");
+  editorView = createKfigEditor(mount, "", scheduleRender);
 
-  document.getElementById("render-btn").addEventListener("click", doRender);
+  document.getElementById("render-btn").addEventListener("click", renderNow);
   document.getElementById("download-svg").addEventListener("click", downloadSvg);
   document.getElementById("download-png").addEventListener("click", downloadPng);
 
-  let debounce;
-  document.getElementById("source").addEventListener("input", () => {
-    clearTimeout(debounce);
-    debounce = setTimeout(doRender, 400);
-  });
+  const manifest = await loadManifest();
+  buildExampleList(manifest.examples);
 
   const first = manifest.examples[0];
   if (first) {
-    try {
-      document.getElementById("source").value = await loadExampleSource(first.path);
-      await doRender();
-    } catch (e) {
-      setStatus(String(e), true);
-    }
+    loadExampleSource(first.path)
+      .then((text) => {
+        setEditorDoc(editorView, text);
+        renderNow();
+      })
+      .catch((e) => setPreviewStatus(String(e), true));
   }
 }
 
-main().catch((e) => setStatus(String(e), true));
+main().catch((e) => setPreviewStatus(String(e), true));
