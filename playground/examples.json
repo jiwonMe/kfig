@@ -1,0 +1,178 @@
+{
+  "examples": [
+    {
+      "id": "specs/2021-csat-14-2.kfig",
+      "title": "2021-csat-14-2.kfig",
+      "path": "specs/2021-csat-14-2.kfig",
+      "thumbnail": "sheets/2021-csat-14-2.png"
+    },
+    {
+      "id": "specs/2021-csat-16-3.kfig",
+      "title": "2021-csat-16-3.kfig",
+      "path": "specs/2021-csat-16-3.kfig",
+      "thumbnail": "sheets/2021-csat-16-3.png"
+    },
+    {
+      "id": "specs/2021-sept-06-23.kfig",
+      "title": "2021-sept-06-23.kfig",
+      "path": "specs/2021-sept-06-23.kfig",
+      "thumbnail": "sheets/2021-sept-06-23.png"
+    },
+    {
+      "id": "specs/2022-csat-15-29.kfig",
+      "title": "2022-csat-15-29.kfig",
+      "path": "specs/2022-csat-15-29.kfig",
+      "thumbnail": "sheets/2022-csat-15-29.png"
+    },
+    {
+      "id": "specs/2022-csat-26-30.kfig",
+      "title": "2022-csat-26-30.kfig",
+      "path": "specs/2022-csat-26-30.kfig",
+      "thumbnail": "sheets/2022-csat-26-30.png"
+    },
+    {
+      "id": "specs/2022-csat-27-32.kfig",
+      "title": "2022-csat-27-32.kfig",
+      "path": "specs/2022-csat-27-32.kfig",
+      "thumbnail": "sheets/2022-csat-27-32.png"
+    },
+    {
+      "id": "specs/2022-june-26-44.kfig",
+      "title": "2022-june-26-44.kfig",
+      "path": "specs/2022-june-26-44.kfig",
+      "thumbnail": "sheets/2022-june-26-44.png"
+    },
+    {
+      "id": "specs/2022-june-26-52.kfig",
+      "title": "2022-june-26-52.kfig",
+      "path": "specs/2022-june-26-52.kfig",
+      "thumbnail": "sheets/2022-june-26-52.png"
+    },
+    {
+      "id": "specs/2022-june-28-53.kfig",
+      "title": "2022-june-28-53.kfig",
+      "path": "specs/2022-june-28-53.kfig",
+      "thumbnail": "sheets/2022-june-28-53.png"
+    },
+    {
+      "id": "specs/2022-sept-10-54.kfig",
+      "title": "2022-sept-10-54.kfig",
+      "path": "specs/2022-sept-10-54.kfig",
+      "thumbnail": "sheets/2022-sept-10-54.png"
+    },
+    {
+      "id": "specs/2022-sept-12-55.kfig",
+      "title": "2022-sept-12-55.kfig",
+      "path": "specs/2022-sept-12-55.kfig",
+      "thumbnail": "sheets/2022-sept-12-55.png"
+    },
+    {
+      "id": "specs/2022-sept-21-56.kfig",
+      "title": "2022-sept-21-56.kfig",
+      "path": "specs/2022-sept-21-56.kfig",
+      "thumbnail": "sheets/2022-sept-21-56.png"
+    },
+    {
+      "id": "specs/2023-csat-26-79.kfig",
+      "title": "2023-csat-26-79.kfig",
+      "path": "specs/2023-csat-26-79.kfig",
+      "thumbnail": "sheets/2023-csat-26-79.png"
+    },
+    {
+      "id": "specs/2023-june-10-84.kfig",
+      "title": "2023-june-10-84.kfig",
+      "path": "specs/2023-june-10-84.kfig",
+      "thumbnail": "sheets/2023-june-10-84.png"
+    },
+    {
+      "id": "specs/2023-june-29-92.kfig",
+      "title": "2023-june-29-92.kfig",
+      "path": "specs/2023-june-29-92.kfig",
+      "thumbnail": "sheets/2023-june-29-92.png"
+    },
+    {
+      "id": "specs/2024-sept-24-163.kfig",
+      "title": "2024-sept-24-163.kfig",
+      "path": "specs/2024-sept-24-163.kfig",
+      "thumbnail": "sheets/2024-sept-24-163.png"
+    },
+    {
+      "id": "specs/2025-csat-27-171.kfig",
+      "title": "2025-csat-27-171.kfig",
+      "path": "specs/2025-csat-27-171.kfig",
+      "thumbnail": "sheets/2025-csat-27-171.png"
+    },
+    {
+      "id": "specs/2025-june-12-183.kfig",
+      "title": "2025-june-12-183.kfig",
+      "path": "specs/2025-june-12-183.kfig",
+      "thumbnail": "sheets/2025-june-12-183.png"
+    },
+    {
+      "id": "specs/2025-june-13-185.kfig",
+      "title": "2025-june-13-185.kfig",
+      "path": "specs/2025-june-13-185.kfig",
+      "thumbnail": "sheets/2025-june-13-185.png"
+    },
+    {
+      "id": "specs/2026-csat-14-204.kfig",
+      "title": "2026-csat-14-204.kfig",
+      "path": "specs/2026-csat-14-204.kfig",
+      "thumbnail": "sheets/2026-csat-14-204.png"
+    },
+    {
+      "id": "specs/2026-csat-25-208.kfig",
+      "title": "2026-csat-25-208.kfig",
+      "path": "specs/2026-csat-25-208.kfig",
+      "thumbnail": "sheets/2026-csat-25-208.png"
+    },
+    {
+      "id": "specs/2026-csat-27-205.kfig",
+      "title": "2026-csat-27-205.kfig",
+      "path": "specs/2026-csat-27-205.kfig",
+      "thumbnail": "sheets/2026-csat-27-205.png"
+    },
+    {
+      "id": "specs/2026-csat-29-207.kfig",
+      "title": "2026-csat-29-207.kfig",
+      "path": "specs/2026-csat-29-207.kfig",
+      "thumbnail": "sheets/2026-csat-29-207.png"
+    },
+    {
+      "id": "specs/2026-june-27-229.kfig",
+      "title": "2026-june-27-229.kfig",
+      "path": "specs/2026-june-27-229.kfig",
+      "thumbnail": "sheets/2026-june-27-229.png"
+    },
+    {
+      "id": "specs/2026-sept-20-237.kfig",
+      "title": "2026-sept-20-237.kfig",
+      "path": "specs/2026-sept-20-237.kfig",
+      "thumbnail": "sheets/2026-sept-20-237.png"
+    },
+    {
+      "id": "examples/2023-csat-기하-p12-q30-f63.kfig",
+      "title": "2023-csat-기하-p12-q30-f63.kfig",
+      "path": "examples/2023-csat-기하-p12-q30-f63.kfig",
+      "thumbnail": null
+    },
+    {
+      "id": "examples/2024-sept-기하-p7-q20-f106.kfig",
+      "title": "2024-sept-기하-p7-q20-f106.kfig",
+      "path": "examples/2024-sept-기하-p7-q20-f106.kfig",
+      "thumbnail": null
+    },
+    {
+      "id": "examples/2025-june-기하-p5-q13-f124.kfig",
+      "title": "2025-june-기하-p5-q13-f124.kfig",
+      "path": "examples/2025-june-기하-p5-q13-f124.kfig",
+      "thumbnail": null
+    },
+    {
+      "id": "examples/2026-june-기하-p11-q28-f145.kfig",
+      "title": "2026-june-기하-p11-q28-f145.kfig",
+      "path": "examples/2026-june-기하-p11-q28-f145.kfig",
+      "thumbnail": null
+    }
+  ]
+}

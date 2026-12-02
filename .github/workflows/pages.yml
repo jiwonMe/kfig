@@ -1,0 +1,56 @@
+name: Deploy playground (GitHub Pages)
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install wasm-pack
+        run: cargo install wasm-pack --locked
+
+      - name: Build kfig-wasm
+        run: bash tools/build-wasm.sh
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r playground/* _site/
+          cp -r specs _site/specs
+          cp -r examples _site/examples
+          mkdir -p _site/sheets _site/corpus/crops
+          cp sheets/*.png _site/sheets/ 2>/dev/null || true
+          cp corpus/crops/*.png _site/corpus/crops/ 2>/dev/null || true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

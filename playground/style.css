@@ -1,0 +1,244 @@
+:root {
+  color-scheme: light;
+  --ink: #0a0a0a;
+  --paper: #ffffff;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #111111;
+  --mono: "IBM Plex Mono", "SF Mono", ui-monospace, Menlo, monospace;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.top {
+  padding: 1.25rem 1.5rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0.35rem 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.links a {
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(280px, 1fr) minmax(320px, 1.1fr);
+  height: calc(100vh - 5.5rem);
+  min-height: 420px;
+}
+
+.sidebar {
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0.75rem;
+  gap: 0.5rem;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+#example-filter {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.45rem 0.55rem;
+  font: inherit;
+}
+
+.example-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  flex: 1;
+}
+
+.example-list li button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0.45rem 0.35rem;
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 0.5rem;
+  align-items: center;
+  font: inherit;
+  color: var(--ink);
+}
+
+.example-list li button:hover,
+.example-list li button[aria-current="true"] {
+  background: #f4f4f4;
+}
+
+.example-list img,
+.thumb-fallback {
+  width: 52px;
+  height: 38px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: #fafafa;
+}
+
+.thumb-fallback {
+  display: block;
+}
+
+.example-title {
+  font-size: 0.82rem;
+  word-break: break-all;
+}
+
+.editor-pane,
+.preview-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.editor-pane {
+  border-right: 1px solid var(--line);
+}
+
+#source {
+  flex: 1;
+  resize: none;
+  border: none;
+  padding: 1rem;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.5;
+  outline: none;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.preview-pane {
+  padding: 0.75rem;
+  gap: 0.5rem;
+}
+
+.preview-toolbar {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 1.25rem;
+  padding: 0 1rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  white-space: pre-wrap;
+}
+
+.status.error {
+  color: #8b1a1a;
+}
+
+.preview {
+  flex: 1;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.preview svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr 1fr;
+    height: auto;
+  }
+  .sidebar {
+    max-height: 220px;
+  }
+}

@@ -1,0 +1,3 @@
+[workspace]
+members = ["kfig-rs/kfig-core", "kfig-rs/kfig-wasm"]
+resolver = "2"
