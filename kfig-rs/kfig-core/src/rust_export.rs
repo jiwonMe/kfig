@@ -65,9 +65,6 @@ pub fn solve_render_export(
             if past_solve_deadline() {
                 break;
             }
-            if seed == solve_seed && best_h.sqrt() <= 1e-3 {
-                break;
-            }
             match panel.solve(30, seed) {
                 Ok(()) => {
                     let h = hard_cost(&panel, &panel.x);
