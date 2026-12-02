@@ -114,7 +114,7 @@ fn keep(p: &Point, o: &Value) -> bool {
     match o {
         Value::Line(l) if l.kind != LineKind::Line => {
             let t = l.param(p);
-            t >= -1e-7 && (l.kind == LineKind::Ray || t <= 1.0 + 1e-7)
+            t >= -1e-5 && (l.kind == LineKind::Ray || t <= 1.0 + 1e-5)
         }
         Value::Arc(a) => on_arc(p, a),
         Value::Graph(g) => {

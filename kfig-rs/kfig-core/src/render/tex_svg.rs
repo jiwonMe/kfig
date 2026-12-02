@@ -18,11 +18,52 @@ const GREEK: &[(&str, &str)] = &[
 ];
 
 pub fn write_tex_text(out: &mut String, tex: &str, x: f64, y: f64, fs: f64, color: &str) {
+    if let Some((num, den, rest)) = split_frac(tex) {
+        let hf = fs * 0.55;
+        let ynum = y - fs * 0.18;
+        let yden = y + fs * 0.22;
+        let lw = fs * 0.7;
+        let ff = r#"'Noto Sans CJK KR','DejaVu Serif',serif"#;
+        out.push_str("<g>\n");
+        out.push_str(&format!(
+            r#"<text x="{x:.3}" y="{ynum:.3}" font-family="{ff}" font-size="{hf:.1}" fill="{color}" text-anchor="middle" dominant-baseline="middle">"#
+        ));
+        write_fragments(out, &num, hf);
+        out.push_str("</text>\n");
+        out.push_str(&format!(
+            r#"<line x1="{:.3}" y1="{:.3}" x2="{:.3}" y2="{:.3}" stroke="{color}" stroke-width="1"/>"#,
+            x - lw * 0.5,
+            y,
+            x + lw * 0.5,
+            y,
+        ));
+        out.push_str(&format!(
+            r#"<text x="{x:.3}" y="{yden:.3}" font-family="{ff}" font-size="{hf:.1}" fill="{color}" text-anchor="middle" dominant-baseline="middle">"#
+        ));
+        write_fragments(out, &den, hf);
+        out.push_str("</text>\n");
+        out.push_str("</g>\n");
+        if !rest.is_empty() {
+            write_tex_text(out, &rest, x + lw * 0.55, y, fs, color);
+        }
+        return;
+    }
     out.push_str(&format!(
-        r#"<text x="{x:.3}" y="{y:.3}" font-family="'STIX Two Math','Latin Modern Math','Noto Serif KR',serif" font-size="{fs:.1}" fill="{color}" text-anchor="middle" dominant-baseline="middle">"#
+        r#"<text x="{x:.3}" y="{y:.3}" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="{fs:.1}" fill="{color}" text-anchor="middle" dominant-baseline="middle">"#
     ));
     write_fragments(out, tex, fs);
     out.push_str("</text>\n");
+}
+
+fn split_frac(tex: &str) -> Option<(String, String, String)> {
+    let t = tex.trim();
+    let i = t.find(r"\frac")?;
+    let mut cur = &t[i + 5..];
+    let (num, n1) = brace_after(cur)?;
+    cur = &cur[n1..];
+    let (den, n2) = brace_after(cur)?;
+    let rest = format!("{}{}", &t[..i], cur[n2..].trim());
+    Some((num, den, rest))
 }
 
 fn write_fragments(out: &mut String, tex: &str, fs: f64) {

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="398" viewBox="0 0 396 398">
+<g transform="translate(40.272,199.000) scale(1,-1)">
+<path d="M 15.456 -141.052 L 15.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 45.456 -141.052 L 45.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 75.456 -141.052 L 75.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 105.456 -141.052 L 105.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 135.456 -141.052 L 135.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 165.456 -141.052 L 165.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 195.456 -141.052 L 195.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 225.456 -141.052 L 225.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 255.456 -141.052 L 255.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 285.456 -141.052 L 285.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 315.456 -141.052 L 315.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -141.052 L 315.456 -141.052" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -111.052 L 315.456 -111.052" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -81.052 L 315.456 -81.052" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -51.052 L 315.456 -51.052" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -21.052 L 315.456 -21.052" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 8.948 L 315.456 8.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 38.948 L 315.456 38.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 68.948 L 315.456 68.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 98.948 L 315.456 98.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 128.948 L 315.456 128.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 158.948 L 315.456 158.948" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<circle cx="15.456" cy="-141.052" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="135.456" cy="-81.052" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="105.456" cy="-111.052" r="2.60" fill="#000000" stroke="none"/>
+</g>
+<text x="46.232" y="349.548" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">A</tspan></text>
+
+<text x="167.337" y="267.495" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">B</tspan></text>
+
+<text x="137.337" y="297.495" font-family="'Noto Sans CJK KR','DejaVu Serif',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-style="italic">P</tspan></text>
+
+</svg>

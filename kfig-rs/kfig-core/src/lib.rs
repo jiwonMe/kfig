@@ -9,6 +9,7 @@ pub mod parse;
 pub mod parse_line;
 pub mod program;
 pub mod render;
+pub mod rust_export;
 pub mod scene;
 
 pub use ast::*;
@@ -16,13 +17,13 @@ pub use error::KFigError;
 pub use model::build;
 pub use model::{Evaluator, Env, Panel, UserFn, Value};
 pub use program::parse_program;
-pub use render::{render_panels, render_source};
+pub use render::{render_from_panels, render_panels, render_source};
+pub use rust_export::{solve_render_export, FigureStatus};
 
 #[cfg(test)]
 mod tests {
     use super::*;
 
-    #[test]
     #[test]
     fn test_parse_basic_kinds() {
         let text = concat!(

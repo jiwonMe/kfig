@@ -1,3 +1,18 @@
+use std::cell::Cell;
+use std::time::Instant;
+
+thread_local! {
+    static SOLVE_DEADLINE: Cell<Option<Instant>> = const { Cell::new(None) };
+}
+
+pub fn set_solve_deadline(deadline: Option<Instant>) {
+    SOLVE_DEADLINE.with(|c| c.set(deadline));
+}
+
+fn past_deadline() -> bool {
+    SOLVE_DEADLINE.with(|c| c.get().is_some_and(|d| Instant::now() >= d))
+}
+
 #[derive(Clone, Copy)]
 pub struct SolveOpts {
     pub max_iter: usize,
@@ -29,14 +44,14 @@ pub fn lm_solve(
     }
     let mut lambda = 1e-3;
     let eps = if n > 8 { 2e-4 } else { 1e-5 };
-    let budget = opts.max_iter.max(n + 2);
+    let budget = opts.max_iter.max(n + 2).min(80 + 12 * (n + 1));
     let mut nfev = 0usize;
     let mut r0 = resid(&x);
     nfev += 1;
     let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
     let outer = budget.saturating_div((n + 1) * 2).max(1);
     for _ in 0..outer {
-        if nfev >= budget {
+        if past_deadline() || nfev >= budget {
             break;
         }
         let m = r0.len();

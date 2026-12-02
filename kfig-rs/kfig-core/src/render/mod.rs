@@ -7,6 +7,6 @@ mod layout;
 mod panels_layout;
 mod svg;
 
-pub use api::{render_panels, render_source};
+pub use api::{render_from_panels, render_panels, render_source};
 pub use build_px::build_px;
 pub use svg::render_svg;

@@ -16,7 +16,8 @@ pub use construct::{
 pub use error::{GeoFail, GeoResult};
 pub use implicit::{implicit_of, implicit_vec, on_object_residual, ImplicitScalar};
 pub use meet::{
-    generic_meet, graph_graph_min_gap, meet_graph_graph, select_candidates, MeetSelect, Which,
+    generic_meet, graph_graph_min_gap, meet_graph_graph, select_candidates, set_meet_poly_samples,
+    MeetSelect, Which,
 };
 pub use sample::{polyline_curve, split_finite, View};
 pub use types::*;

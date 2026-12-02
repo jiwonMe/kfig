@@ -1,4 +1,12 @@
+use std::sync::atomic::{AtomicUsize, Ordering};
+
 use nalgebra::{Matrix2, Vector2};
+
+static MEET_POLY_SAMPLES: AtomicUsize = AtomicUsize::new(280);
+
+pub fn set_meet_poly_samples(n: usize) {
+    MEET_POLY_SAMPLES.store(n.max(48), Ordering::Relaxed);
+}
 
 use super::construct::{dedup_points, sorted_candidates};
 use super::error::{GeoFail, GeoResult};
@@ -299,7 +307,8 @@ pub fn generic_meet(a: &GeoObject, b: &GeoObject, view: View) -> GeoResult<Vec<P
     let fb = implicit_of(b)?;
     let fv = implicit_vec(b);
     let mut out = Vec::new();
-    for pl in polyline_curve(a, view, 280)? {
+    let ns = MEET_POLY_SAMPLES.load(Ordering::Relaxed);
+    for pl in polyline_curve(a, view, ns)? {
         let vals: Vec<f64> = if let Some(ref fvb) = fv {
             fvb(&pl)
         } else {

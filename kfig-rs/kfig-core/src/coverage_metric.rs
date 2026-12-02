@@ -1,14 +1,22 @@
 use image::GrayImage;
+use std::path::Path;
 
-pub const VISUAL_IOU_THRESH: f64 = 0.38;
-pub const VISUAL_CHAMFER_THRESH: f64 = 4.2;
+pub fn configure_fonts(opt: &mut usvg::Options) {
+    let bundled = Path::new(env!("CARGO_MANIFEST_DIR")).join("fonts");
+    if bundled.is_dir() {
+        opt.fontdb_mut().load_fonts_dir(&bundled);
+    } else {
+        opt.fontdb_mut().load_system_fonts();
+    }
+    opt.font_family = "Noto Sans CJK KR".to_string();
+}
 
-pub fn rasterize_png(svg: &str, w: u32, h: u32) -> Result<Vec<u8>, String> {
+pub fn rasterize_png_white(svg: &str, w: u32, h: u32) -> Result<Vec<u8>, String> {
     let mut opt = usvg::Options::default();
-    opt.fontdb_mut().load_system_fonts();
-    opt.font_family = "Noto Serif CJK KR".to_string();
+    configure_fonts(&mut opt);
     let tree = usvg::Tree::from_str(svg, &opt).map_err(|e| e.to_string())?;
     let mut pixmap = tiny_skia::Pixmap::new(w, h).ok_or("pixmap")?;
+    pixmap.fill(tiny_skia::Color::WHITE);
     let vb = tree.size();
     let sx = w as f32 / vb.width().max(1.0);
     let sy = h as f32 / vb.height().max(1.0);
@@ -18,6 +26,10 @@ pub fn rasterize_png(svg: &str, w: u32, h: u32) -> Result<Vec<u8>, String> {
     let tr = tiny_skia::Transform::from_translate(tx, ty).pre_scale(scale, scale);
     resvg::render(&tree, tr, &mut pixmap.as_mut());
     Ok(pixmap.take())
+}
+
+pub fn rasterize_png(svg: &str, w: u32, h: u32) -> Result<Vec<u8>, String> {
+    rasterize_png_white(svg, w, h)
 }
 
 pub fn load_gray_png(path: &std::path::Path) -> Result<GrayImage, String> {
@@ -204,7 +216,11 @@ fn mean_min_dist(from: &[(u32, u32)], to: &[(u32, u32)]) -> f64 {
     sum / from.len() as f64
 }
 
-pub fn visual_pass(iou: f64, chamfer: f64) -> bool {
+/// Diagnostic only — not used as a release pass criterion.
+pub const VISUAL_IOU_THRESH: f64 = 0.38;
+pub const VISUAL_CHAMFER_THRESH: f64 = 4.2;
+
+pub fn visual_pass_diag(iou: f64, chamfer: f64) -> bool {
     iou >= VISUAL_IOU_THRESH || chamfer <= VISUAL_CHAMFER_THRESH
 }
 

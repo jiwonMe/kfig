@@ -227,7 +227,7 @@ pub mod finish;
 #[path = "panel/priors.rs"]
 pub mod priors;
 #[path = "panel/solve_score.rs"]
-mod solve_score;
+pub mod solve_score;
 #[path = "panel/solve.rs"]
 pub mod solve;
 
