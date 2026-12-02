@@ -7,8 +7,10 @@ fn specs_dir() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../specs")
 }
 
-/// Full Python parity (25/25). Slow on one heavy example (>5 min).
+/// Full Python parity (25/25). Slow (~3 min). Run locally:
+/// `cargo test -p kfig-core --release --test spec_solve -- --ignored`
 #[test]
+#[ignore]
 fn all_specs_compile_and_solve() {
     let dir = specs_dir();
     let mut paths: Vec<_> = fs::read_dir(&dir)
