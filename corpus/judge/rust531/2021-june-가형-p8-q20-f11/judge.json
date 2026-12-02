@@ -1,0 +1,14 @@
+{
+ "fid": "2021-june-가형-p8-q20-f11",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p8-q20-f11.png",
+ "residual": 1.2783936652052004,
+ "solve_ms": 105,
+ "render_ms": 9,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=1.2783936652052004"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p1-q4-f129.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 218,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are set in a sans-serif upright font rather than italic serif math (x, y, y=f(x)), and use a hyphen instead of a minus sign in -2. The -2 x-label sits slightly left and below, close to the curve end. Filled dots are slightly small. Geometry matches the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are set in an upright sans-serif font (y=f(x), x, y, O) instead of KICE italic serif math. Minus signs are rendered as hyphens ('-2'). The filled dots are slightly smaller than in the original. The geometry matches the original closely.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are set in a sans-serif upright font rather than italic serif math (x, y, y=f(x)), and use a hyphen instead of a minus sign in -2. The -2 x-label sits slightly left and below, close to the curve end. Filled dots are slightly small. Geometry matches the original. | j2: Labels are set in an upright sans-serif font (y=f(x), x, y, O) instead of KICE italic serif math. Minus signs are rendered as hyphens ('-2'). The filled dots are slightly smaller than in the original. The geometry matches the original closely."
+}

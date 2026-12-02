@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p12-q29-f31",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p12-q29-f31.png",
+ "residual": 1.583201169067773e-11,
+ "solve_ms": 1,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sans-serif label font instead of serif; slightly thinner lines; B label placed above vertex rather than to its left; minor proportion differences (slightly less tall)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sans-serif label font instead of KICE serif; thinner lines; labels slightly offset (B above vertex rather than left, A below-right)",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: sans-serif label font instead of serif; slightly thinner lines; B label placed above vertex rather than to its left; minor proportion differences (slightly less tall) | j2: sans-serif label font instead of KICE serif; thinner lines; labels slightly offset (B above vertex rather than left, A below-right)"
+}

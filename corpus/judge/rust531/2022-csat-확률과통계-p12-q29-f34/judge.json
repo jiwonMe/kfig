@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-확률과통계-p12-q29-f34",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-확률과통계-p12-q29-f34.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 25,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and from the y-axis to the plateau; the 1/4 label is tiny and crowds the y axis label; labels use a sans-serif upright font instead of italic math (x, y, f(x)); the figure is small within a large blank canvas; the vertical proportions are slightly compressed",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and from the y-axis to the plateau. The 1/4 label is tiny and crowds against the y-axis label 'y'. Labels use a sans-serif upright font instead of italic math. The y-axis is very short, leaving little headroom above 1/4. The plateau sits relatively lower in the figure, so vertical proportions differ.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and from the y-axis to the plateau; the 1/4 label is tiny and crowds the y axis label; labels use a sans-serif upright font instead of italic math (x, y, f(x)); the figure is small within a large blank canvas; the vertical proportions are slightly compressed | j2: Missing dashed guide lines from (3,1/4) and (5,1/4) to the x-axis and from the y-axis to the plateau. The 1/4 label is tiny and crowds against the y-axis label 'y'. Labels use a sans-serif upright font instead of italic math. The y-axis is very short, leaving little headroom above 1/4. The plateau sits relatively lower in the figure, so vertical proportions differ."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p10-q26-f154.png",
+ "residual": -0.0,
+ "solve_ms": 1,
+ "render_ms": 8,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Image 2 does not show a rectangular box. Its vertices are scrambled into a tangled polyhedron, and many extra dashed diagonals are drawn. The box shape, the correct hidden edges and the vertex positions are all wrong. Labels sit at the wrong locations (e.g., H at left, F at top) and the A label lies on crossing lines. The thick FH diagonal is not shown correctly. Non-KICE font.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Image 2 does not show a rectangular box. The vertices are scrambled into a tangle of many crossing dashed lines that are not edges of the box. The relative positions are wrong: F is at the top and H at the left. The thin box shape with a bold diagonal FH is lost; FH is bold but placed incorrectly. Labels A, B and E sit cluttered among the crossing lines. The solid/dashed hidden-edge convention is not preserved. The font is sans-serif rather than KICE serif.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Image 2 does not show a rectangular box. Its vertices are scrambled into a tangled polyhedron, and many extra dashed diagonals are drawn. The box shape, the correct hidden edges and the vertex positions are all wrong. Labels sit at the wrong locations (e.g., H at left, F at top) and the A label lies on crossing lines. The thick FH diagonal is not shown correctly. Non-KICE font. | j2: Image 2 does not show a rectangular box. The vertices are scrambled into a tangle of many crossing dashed lines that are not edges of the box. The relative positions are wrong: F is at the top and H at the left. The thin box shape with a bold diagonal FH is lost; FH is bold but placed incorrectly. Labels A, B and E sit cluttered among the crossing lines. The solid/dashed hidden-edge convention is not preserved. The font is sans-serif rather than KICE serif."
+}

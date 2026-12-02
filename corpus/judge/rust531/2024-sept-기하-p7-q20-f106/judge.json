@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p7-q20-f106.png",
+ "residual": 2.4304074386776023e-08,
+ "solve_ms": 74,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "R1 and R2 labels and their dashed arcs are missing; the angle labels 2/3π and 3/4π are rendered as tiny, garbled fractions that overlap the π and the lines; the angle arcs are larger and differ from the original; the lines are thicker and the font is sans-serif rather than KICE serif",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "R1 and R2 labels are missing, and so are the dashed arcs marking the radii. The angle labels 2/3π and 3/4π are rendered as tiny, garbled fractions that overlap the π and the segment BD, so they are unreadable. The font is sans-serif rather than the KICE serif style. Line weights are heavier than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: R1 and R2 labels and their dashed arcs are missing; the angle labels 2/3π and 3/4π are rendered as tiny, garbled fractions that overlap the π and the lines; the angle arcs are larger and differ from the original; the lines are thicker and the font is sans-serif rather than KICE serif | j2: R1 and R2 labels are missing, and so are the dashed arcs marking the radii. The angle labels 2/3π and 3/4π are rendered as tiny, garbled fractions that overlap the π and the segment BD, so they are unreadable. The font is sans-serif rather than the KICE serif style. Line weights are heavier than in the original."
+}

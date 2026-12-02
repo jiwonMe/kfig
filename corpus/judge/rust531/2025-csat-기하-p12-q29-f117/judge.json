@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p12-q29-f117",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p12-q29-f117.png",
+ "residual": 2.9653859625950096e-10,
+ "solve_ms": 4,
+ "render_ms": 547,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "equation label x²−y²/35=1 is garbled and unreadable, collapsed into overlapping glyphs; it is also misplaced inside the triangle near P–F instead of in the upper left beside the left branch; labels use sans-serif upright font instead of KICE italic serif (x, y); hyperbola branches are slightly thinner/less curved and the proportions are somewhat compressed; F' prime rendered as an apostrophe",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The equation label x²−y²/35=1 is garbled into an unreadable overlapping fraction. It is also misplaced: it sits inside triangle PFQ instead of at the upper left near the left branch. Labels use a sans-serif font rather than KICE serif/math italic (x, y). The hyperbola branches are slightly less curved. Q is placed lower relative to the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: equation label x²−y²/35=1 is garbled and unreadable, collapsed into overlapping glyphs; it is also misplaced inside the triangle near P–F instead of in the upper left beside the left branch; labels use sans-serif upright font instead of KICE italic serif (x, y); hyperbola branches are slightly thinner/less curved and the proportions are somewhat compressed; F' prime rendered as an apostrophe | j2: The equation label x²−y²/35=1 is garbled into an unreadable overlapping fraction. It is also misplaced: it sits inside triangle PFQ instead of at the upper left near the left branch. Labels use a sans-serif font rather than KICE serif/math italic (x, y). The hyperbola branches are slightly less curved. Q is placed lower relative to the original."
+}

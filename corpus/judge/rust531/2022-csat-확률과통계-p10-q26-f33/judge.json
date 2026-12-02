@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-확률과통계-p10-q26-f33",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-확률과통계-p10-q26-f33.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original's rounder shape; the neck is smaller and narrower; the rope is a single thin cord instead of the two twisted ropes with tassels; the cards have no patterned bottom strip and use a drop shadow instead; card numbers are in a sans-serif font instead of the serif font; extra whitespace above the bag",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is much wider and flatter than the original's rounded, near-circular shape. The rope is a single thin cord, whereas the original has two twisted rope ends with tassels. The cards have rounded corners and drop shadows instead of the decorative patterned bottom strip. Numbers are set in a sans-serif font rather than the original serif style. Overall the figure still clearly conveys a bag holding 10 cards numbered 1-10 in two rows.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag is wider and flatter than the original's rounder shape; the neck is smaller and narrower; the rope is a single thin cord instead of the two twisted ropes with tassels; the cards have no patterned bottom strip and use a drop shadow instead; card numbers are in a sans-serif font instead of the serif font; extra whitespace above the bag | j2: Bag is much wider and flatter than the original's rounded, near-circular shape. The rope is a single thin cord, whereas the original has two twisted rope ends with tassels. The cards have rounded corners and drop shadows instead of the decorative patterned bottom strip. Numbers are set in a sans-serif font rather than the original serif style. Overall the figure still clearly conveys a bag holding 10 cards numbered 1-10 in two rows."
+}

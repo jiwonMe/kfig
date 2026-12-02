@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p1-q4-f36.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 165,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The y=f(x) label sits in the middle of the figure, just below the dashed line from x=1 and the y=1 dashed line, and collides with them. In the original it is at the upper right next to the rising line. Labels use an upright sans-serif font rather than the italic serif math font. The minus signs are hyphens. The left line extends less far than in the original. The dashed lines are heavier than the original's thin dashes.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The y=f(x) label sits below the segment at y=1 near x=1, where it collides with the dashed vertical line; in the original it is at the upper right beside the rising line. Labels use an upright sans-serif font instead of italic serif math, and the minus signs are hyphens. The dashed lines are heavier and longer-dashed than the original's fine dashes. The origin label uses the letter O in a sans-serif font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The y=f(x) label sits in the middle of the figure, just below the dashed line from x=1 and the y=1 dashed line, and collides with them. In the original it is at the upper right next to the rising line. Labels use an upright sans-serif font rather than the italic serif math font. The minus signs are hyphens. The left line extends less far than in the original. The dashed lines are heavier than the original's thin dashes. | j2: The y=f(x) label sits below the segment at y=1 near x=1, where it collides with the dashed vertical line; in the original it is at the upper right beside the rising line. Labels use an upright sans-serif font instead of italic serif math, and the minus signs are hyphens. The dashed lines are heavier and longer-dashed than the original's fine dashes. The origin label uses the letter O in a sans-serif font."
+}

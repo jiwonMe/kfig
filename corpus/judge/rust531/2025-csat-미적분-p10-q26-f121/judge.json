@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-미적분-p10-q26-f121",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-미적분-p10-q26-f121.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 34,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The 3D solid is missing entirely: no shaded faces, no vertical walls, no top curved edge and no cross-section square. The x and y axes and the origin O are missing. The curve is wrongly shaped and wrongly placed. The formula label renders as broken text ('y=sqrt{}' overlapped with garbled characters). The labels x=1 and x=e sit in the wrong places, and the axis labels x, y and O are missing. There is no shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The solid itself is missing: no shaded faces, no vertical edges, no cross-section square, and no top curve. The x-axis, y-axis and origin O are missing. Only two slanted lines and one curve are drawn, and the curve shape and placement are wrong. The function label is broken, rendering as raw 'sqrt{}' text with overlapping garbage. The labels x=1 and x=e are placed incorrectly, and the x and y axis labels are missing. Plain sans-serif font instead of math font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 3D solid is missing entirely: no shaded faces, no vertical walls, no top curved edge and no cross-section square. The x and y axes and the origin O are missing. The curve is wrongly shaped and wrongly placed. The formula label renders as broken text ('y=sqrt{}' overlapped with garbled characters). The labels x=1 and x=e sit in the wrong places, and the axis labels x, y and O are missing. There is no shading. | j2: The solid itself is missing: no shaded faces, no vertical edges, no cross-section square, and no top curve. The x-axis, y-axis and origin O are missing. Only two slanted lines and one curve are drawn, and the curve shape and placement are wrong. The function label is broken, rendering as raw 'sqrt{}' text with overlapping garbage. The labels x=1 and x=e are placed incorrectly, and the x and y axis labels are missing. Plain sans-serif font instead of math font."
+}

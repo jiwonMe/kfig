@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p5-q13-f124",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p5-q13-f124.png",
+ "residual": 3.186340080674199e-14,
+ "solve_ms": 345,
+ "render_ms": 81,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve label is garbled: the fractions overlap and render as 'y=¼½x³+x', so the 1/2 coefficient on x is lost or illegible; the curve label also floats far from the curve. Labels use a sans-serif upright font instead of math italic. The O label sits left of the origin rather than below-right. The y=mx+2 label is detached from its line. Line weights are thinner than in the original. The overall figure is somewhat smaller, with extra whitespace.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Cubic label 'y=1/4x^3+1/2x' is garbled: the fractions overlap and collide into an unreadable glyph. The cubic label also sits far from its curve. All labels use a sans-serif upright font instead of italic math. The O label is placed left of the origin instead of to the right. Curve lines are thinner than KICE weight. Overall proportions are similar, with slight differences in figure extent and a smaller drawing within the canvas.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label is garbled: the fractions overlap and render as 'y=¼½x³+x', so the 1/2 coefficient on x is lost or illegible; the curve label also floats far from the curve. Labels use a sans-serif upright font instead of math italic. The O label sits left of the origin rather than below-right. The y=mx+2 label is detached from its line. Line weights are thinner than in the original. The overall figure is somewhat smaller, with extra whitespace. | j2: Cubic label 'y=1/4x^3+1/2x' is garbled: the fractions overlap and collide into an unreadable glyph. The cubic label also sits far from its curve. All labels use a sans-serif upright font instead of italic math. The O label is placed left of the origin instead of to the right. Curve lines are thinner than KICE weight. Overall proportions are similar, with slight differences in figure extent and a smaller drawing within the canvas."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p11-q28-f131.png",
+ "residual": 1.1129732465199827e-07,
+ "solve_ms": 2,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All three coordinate axes (x, y, z) are missing, including their arrows and the dashed segments inside the sphere; origin O and its label are missing; axis labels x, y, z are missing; points A and B no longer lie on any axis; labels use a sans-serif font instead of the KICE serif style; the sphere's light shading is missing",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All three coordinate axes (x, y, z) are missing, including their solid outer parts and dashed inner parts. Origin O and its label are missing. Axis labels x, y, z are missing. Points A and B float in space with no axis to place them on. The sphere's light gray shading is missing. Labels use a sans-serif font instead of the KICE serif style. Label placement differs from the original: P, Q and A sit beside their points rather than above them.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All three coordinate axes (x, y, z) are missing, including their arrows and the dashed segments inside the sphere; origin O and its label are missing; axis labels x, y, z are missing; points A and B no longer lie on any axis; labels use a sans-serif font instead of the KICE serif style; the sphere's light shading is missing | j2: All three coordinate axes (x, y, z) are missing, including their solid outer parts and dashed inner parts. Origin O and its label are missing. Axis labels x, y, z are missing. Points A and B float in space with no axis to place them on. The sphere's light gray shading is missing. Labels use a sans-serif font instead of the KICE serif style. Label placement differs from the original: P, Q and A sit beside their points rather than above them."
+}

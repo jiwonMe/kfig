@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p12-q30-f14",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p12-q30-f14.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 60,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "'y' axis label collides with the '3' tick label; '1' label sits close to the dashed line; labels use a sans-serif upright font instead of KICE italic serif (y=f(x), x, y); '-1' uses a hyphen rather than a minus sign; the vertical scale is somewhat compressed relative to the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "'y' axis label collides with the '3' tick label; '1' label sits close to the dashed line and the curve; labels use a sans-serif upright font instead of italic math (y=f(x), x, y) and a hyphen instead of a minus sign in '-1'; the figure is smaller with large whitespace margins",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: 'y' axis label collides with the '3' tick label; '1' label sits close to the dashed line; labels use a sans-serif upright font instead of KICE italic serif (y=f(x), x, y); '-1' uses a hyphen rather than a minus sign; the vertical scale is somewhat compressed relative to the original | j2: 'y' axis label collides with the '3' tick label; '1' label sits close to the dashed line and the curve; labels use a sans-serif upright font instead of italic math (y=f(x), x, y) and a hyphen instead of a minus sign in '-1'; the figure is smaller with large whitespace margins"
+}

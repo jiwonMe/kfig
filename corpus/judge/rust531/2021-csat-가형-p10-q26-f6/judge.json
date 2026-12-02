@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p10-q26-f6",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p10-q26-f6.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles sit slightly farther from the big circle than in the original, and the line weight is a bit thinner. Otherwise the same six seats arranged around a round table, with no labels.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles sit slightly farther from the central circle relative to its size; line weight slightly thinner. Otherwise the same six seats around the table in the same arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Small circles sit slightly farther from the big circle than in the original, and the line weight is a bit thinner. Otherwise the same six seats arranged around a round table, with no labels. | j2: Small circles sit slightly farther from the central circle relative to its size; line weight slightly thinner. Otherwise the same six seats around the table in the same arrangement."
+}

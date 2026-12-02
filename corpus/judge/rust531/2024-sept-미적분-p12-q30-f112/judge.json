@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-미적분-p12-q30-f112.png",
+ "residual": 2.672812359526942e-07,
+ "solve_ms": 28,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Proportions differ: C is much closer to the circle centre and chord PQ is much closer to the centre than in the original, so the shaded triangle is narrower and θ is about 60° instead of about 37°. Labels use a sans-serif font, and θ is upright rather than italic. Lines are somewhat thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Angle θ is about 59° instead of about 38°, so triangle CPQ is much narrower; chord PQ sits closer to the centre than in the original; C is placed at about 0.40 of AB instead of about 0.33; labels use a sans-serif font instead of KICE serif; lines are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Proportions differ: C is much closer to the circle centre and chord PQ is much closer to the centre than in the original, so the shaded triangle is narrower and θ is about 60° instead of about 37°. Labels use a sans-serif font, and θ is upright rather than italic. Lines are somewhat thinner than in the original. | j2: Angle θ is about 59° instead of about 38°, so triangle CPQ is much narrower; chord PQ sits closer to the centre than in the original; C is placed at about 0.40 of AB instead of about 0.33; labels use a sans-serif font instead of KICE serif; lines are thinner than the original"
+}

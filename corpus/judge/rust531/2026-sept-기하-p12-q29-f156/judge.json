@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p12-q29-f156.png",
+ "residual": 1.138073288997472e-09,
+ "solve_ms": 1382,
+ "render_ms": 2489,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label missing; C2 label placed inside C2 near Q instead of outside at upper right; F label on right side of point instead of left; P label on left of point instead of right; labels use sans-serif upright font (x, y, C2 not italic) instead of KICE serif/italic; thinner lines",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label missing; C2 label misplaced inside the small ellipse near Q instead of outside at the upper right; P label sits left of the point (inside C2) rather than to its right; labels are in an upright sans-serif font instead of KICE italic serif (x, y, C); F label is to the right of the point instead of the left; geometry is otherwise close (ellipses, P, Q, R, F, F' segment)",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label missing; C2 label placed inside C2 near Q instead of outside at upper right; F label on right side of point instead of left; P label on left of point instead of right; labels use sans-serif upright font (x, y, C2 not italic) instead of KICE serif/italic; thinner lines | j2: C1 label missing; C2 label misplaced inside the small ellipse near Q instead of outside at the upper right; P label sits left of the point (inside C2) rather than to its right; labels are in an upright sans-serif font instead of KICE italic serif (x, y, C); F label is to the right of the point instead of the left; geometry is otherwise close (ellipses, P, Q, R, F, F' segment)"
+}

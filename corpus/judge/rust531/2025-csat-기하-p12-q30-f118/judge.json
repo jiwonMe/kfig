@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p12-q30-f118",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p12-q30-f118.png",
+ "residual": 9.424035720696064e-07,
+ "solve_ms": 1,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Labels are in a sans-serif font instead of KICE serif; the line is slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Labels use a sans-serif font rather than KICE's serif font; the square's outline is slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are in a sans-serif font instead of KICE serif; the line is slightly thinner | j2: Labels use a sans-serif font rather than KICE's serif font; the square's outline is slightly thinner than in the original."
+}

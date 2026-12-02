@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-기하-p12-q30-f147",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p12-q30-f147.png",
+ "residual": 4.0049372862825705e-06,
+ "solve_ms": 1,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of KICE serif; labels sit diagonally outside the corners rather than beside the vertices; slightly thinner line weight; extra whitespace margin",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of the KICE serif font; labels sit diagonally off the corners rather than beside them at vertex height; rectangle lines are slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels use a sans-serif font instead of KICE serif; labels sit diagonally outside the corners rather than beside the vertices; slightly thinner line weight; extra whitespace margin | j2: labels use a sans-serif font instead of the KICE serif font; labels sit diagonally off the corners rather than beside them at vertex height; rectangle lines are slightly thinner than the original"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p5-q14-f114",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p5-q14-f114.png",
+ "residual": 1.075756807122067e-11,
+ "solve_ms": 13,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Circle label O is misplaced inside the circle near chord DE, where it could be read as a point, instead of outside on the upper-right arc; labels D and E are placed below/inside rather than left/right of their points; sans-serif upright font instead of KICE serif with italic O; thinner lines",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Circle label O is placed inside the triangle near chord DE instead of outside on the circle's upper right, so it reads as a point label; D and E labels are placed below/inside rather than to the left/right as in the original; labels use a sans-serif upright font instead of KICE serif with an italic O; line weights are thinner",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Circle label O is misplaced inside the circle near chord DE, where it could be read as a point, instead of outside on the upper-right arc; labels D and E are placed below/inside rather than left/right of their points; sans-serif upright font instead of KICE serif with italic O; thinner lines | j2: Circle label O is placed inside the triangle near chord DE instead of outside on the circle's upper right, so it reads as a point label; D and E labels are placed below/inside rather than to the left/right as in the original; labels use a sans-serif upright font instead of KICE serif with an italic O; line weights are thinner"
+}

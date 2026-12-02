@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p11-q27-f115.png",
+ "residual": 3.791213376444095e-08,
+ "solve_ms": 8,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Completely wrong configuration: the tetrahedron is collapsed into a flat sliver with wrong vertex positions (B on the right, C on the left, D between C and M). Edges are missing and there are no dashed hidden lines (BD, MD). The ellipse is tiny and misplaced, not inscribed in face ACD. The figure occupies only a thin band of the canvas, leaving large empty space. Labels are attached to the wrong positions relative to the original, and the font is sans-serif rather than KICE serif.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Wrong projection: the tetrahedron is collapsed into a flat sliver and no longer reads as a 3D solid. Vertex positions are rearranged: B is at the far right, C at the left, and D lies on segment CB. The shaded ellipse is tiny and not inscribed in face ACD. The dashed hidden edges BD and MD are missing. Labels D and M crowd the lines. Large empty whitespace surrounds the figure. Labels use a sans-serif font instead of the KICE serif style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Completely wrong configuration: the tetrahedron is collapsed into a flat sliver with wrong vertex positions (B on the right, C on the left, D between C and M). Edges are missing and there are no dashed hidden lines (BD, MD). The ellipse is tiny and misplaced, not inscribed in face ACD. The figure occupies only a thin band of the canvas, leaving large empty space. Labels are attached to the wrong positions relative to the original, and the font is sans-serif rather than KICE serif. | j2: Wrong projection: the tetrahedron is collapsed into a flat sliver and no longer reads as a 3D solid. Vertex positions are rearranged: B is at the far right, C at the left, and D lies on segment CB. The shaded ellipse is tiny and not inscribed in face ACD. The dashed hidden edges BD and MD are missing. Labels D and M crowd the lines. Large empty whitespace surrounds the figure. Labels use a sans-serif font instead of the KICE serif style."
+}

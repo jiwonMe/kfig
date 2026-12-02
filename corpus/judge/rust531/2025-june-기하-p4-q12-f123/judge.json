@@ -1,0 +1,31 @@
+{
+ "fid": "2025-june-기하-p4-q12-f123",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p4-q12-f123.png",
+ "residual": 1.3110268426430594e-10,
+ "solve_ms": 0,
+ "render_ms": 130,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels y=2^x and y=1-2^{-x} are misplaced in the middle of the shaded region, overlap each other, and are not attached to their curves. The O label sits below-right of the origin and collides with the curve and segment. A is placed above the line instead of below-right of the point. Fonts are sans-serif and upright rather than the KICE serif/italic style, and minus signs are rendered as hyphens. Proportions are taller and narrower than the original, the curves are shorter, and the horizontal line through C and A is truncated.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels 'y=2^x' and 'y=1-2^-x' are misplaced in the middle of the shaded region, overlapping each other instead of sitting next to their curves; label O overlaps the curve/segment and sits below-right of the origin instead of upper-left; A is placed above the line rather than below; the horizontal line y=1 and the curves are truncated short of the original extent; the aspect ratio is narrower and taller than the original; non-italic sans-serif font instead of the KICE serif/italic style; line weights are thinner",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels y=2^x and y=1-2^{-x} are misplaced in the middle of the shaded region, overlap each other, and are not attached to their curves. The O label sits below-right of the origin and collides with the curve and segment. A is placed above the line instead of below-right of the point. Fonts are sans-serif and upright rather than the KICE serif/italic style, and minus signs are rendered as hyphens. Proportions are taller and narrower than the original, the curves are shorter, and the horizontal line through C and A is truncated. | j2: Curve labels 'y=2^x' and 'y=1-2^-x' are misplaced in the middle of the shaded region, overlapping each other instead of sitting next to their curves; label O overlaps the curve/segment and sits below-right of the origin instead of upper-left; A is placed above the line rather than below; the horizontal line y=1 and the curves are truncated short of the original extent; the aspect ratio is narrower and taller than the original; non-italic sans-serif font instead of the KICE serif/italic style; line weights are thinner"
+}

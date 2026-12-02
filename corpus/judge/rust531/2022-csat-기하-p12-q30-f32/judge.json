@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p12-q30-f32.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "The x, y, z coordinate axes are missing entirely, along with their dashed hidden parts inside the sphere. The origin O and the axis labels x, y, z are missing. Point P is placed incorrectly: it should sit on the z-axis just above O, but here it floats inside the sphere. The sphere is centered in the frame instead of being offset relative to the axes. P is labeled in a sans-serif font rather than the exam's serif style. The equator front arc is drawn thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 2.0,
+   "problems": "The x, y and z coordinate axes are missing entirely, including the dashed hidden parts of the z and y axes. The origin O and the axis labels x, y, z are missing. Point P should lie on the z-axis just above O, but here it floats inside the sphere with no reference frame. The sphere is centred differently relative to the (missing) axes. The equator front arc is thinner than in the original. Sans-serif labels are used instead of the KICE serif style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The x, y, z coordinate axes are missing entirely, along with their dashed hidden parts inside the sphere. The origin O and the axis labels x, y, z are missing. Point P is placed incorrectly: it should sit on the z-axis just above O, but here it floats inside the sphere. The sphere is centered in the frame instead of being offset relative to the axes. P is labeled in a sans-serif font rather than the exam's serif style. The equator front arc is drawn thinner than in the original. | j2: The x, y and z coordinate axes are missing entirely, including the dashed hidden parts of the z and y axes. The origin O and the axis labels x, y, z are missing. Point P should lie on the z-axis just above O, but here it floats inside the sphere with no reference frame. The sphere is centred differently relative to the (missing) axes. The equator front arc is thinner than in the original. Sans-serif labels are used instead of the KICE serif style."
+}

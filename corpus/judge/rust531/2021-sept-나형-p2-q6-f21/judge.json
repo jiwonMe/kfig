@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p2-q6-f21.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 26,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Missing dashed guide lines (x=-2 down to axis, x=1 from y=1 to axis, y=1 from axis to x=1, y=-1 from axis to x=1); labels set in upright sans-serif rather than italic serif math (x, y, y=f(x)); hyphen minus signs; graph lines thinner than KICE bold segments; dots smaller",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Missing all dashed guide lines (x=-2 drop, from (1,1) to the y-axis and down to the x-axis, from (1,-1) to the y-axis); labels use an upright sans-serif font instead of italic math serif (x, y, y=f(x)); minus signs are hyphens; '2' label at x=2 nearly touches the filled dot; graph lines and dots are thinner and smaller than the original's bold KICE style",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines (x=-2 down to axis, x=1 from y=1 to axis, y=1 from axis to x=1, y=-1 from axis to x=1); labels set in upright sans-serif rather than italic serif math (x, y, y=f(x)); hyphen minus signs; graph lines thinner than KICE bold segments; dots smaller | j2: Missing all dashed guide lines (x=-2 drop, from (1,1) to the y-axis and down to the x-axis, from (1,-1) to the y-axis); labels use an upright sans-serif font instead of italic math serif (x, y, y=f(x)); minus signs are hyphens; '2' label at x=2 nearly touches the filled dot; graph lines and dots are thinner and smaller than the original's bold KICE style"
+}

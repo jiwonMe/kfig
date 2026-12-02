@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-기하-p11-q28-f40",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p11-q28-f40.png",
+ "residual": 1.371884812181989e-09,
+ "solve_ms": 6,
+ "render_ms": 328,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "ellipse is drawn as a coarse, irregular polygon (visible straight segments and corners) instead of a smooth curve, and it looks asymmetric; F' label sits above-right of the point instead of below it; labels use a sans-serif font, not KICE serif; line weight is thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 6.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Ellipse rendered as a coarse, irregular polygon instead of a smooth curve; the ellipse's left vertex does not sit cleanly on its own outline. Labels F' and F are placed upper-right/right instead of below the points, and use a sans-serif font rather than the KICE serif. Line weight is thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: ellipse is drawn as a coarse, irregular polygon (visible straight segments and corners) instead of a smooth curve, and it looks asymmetric; F' label sits above-right of the point instead of below it; labels use a sans-serif font, not KICE serif; line weight is thinner than the original | j2: Ellipse rendered as a coarse, irregular polygon instead of a smooth curve; the ellipse's left vertex does not sit cleanly on its own outline. Labels F' and F are placed upper-right/right instead of below the points, and use a sans-serif font rather than the KICE serif. Line weight is thinner than the original."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p8-q21-f82.png",
+ "residual": 4.293212552591704e-05,
+ "solve_ms": 39,
+ "render_ms": 298,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label y=2^x is placed mid-figure beside the curve instead of at its top end. Q label is on the left of the intersection rather than the right. A label sits above the x-axis instead of below. O label is to the right of the y-axis instead of the left. Labels use a sans-serif font rather than KICE serif/italic math. Plotted region proportions differ slightly: the left part of the curve and lines is shorter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curve label y=2^x sits mid-figure beside the curve instead of at the top end of the curve. Q label is on the left of the intersection instead of the right. A label is above the x-axis instead of below it. Labels use a sans-serif, non-italic font rather than the KICE serif/italic style. The figure is shifted and has extra whitespace. Proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label y=2^x is placed mid-figure beside the curve instead of at its top end. Q label is on the left of the intersection rather than the right. A label sits above the x-axis instead of below. O label is to the right of the y-axis instead of the left. Labels use a sans-serif font rather than KICE serif/italic math. Plotted region proportions differ slightly: the left part of the curve and lines is shorter. | j2: Curve label y=2^x sits mid-figure beside the curve instead of at the top end of the curve. Q label is on the left of the intersection instead of the right. A label is above the x-axis instead of below it. Labels use a sans-serif, non-italic font rather than the KICE serif/italic style. The figure is shifted and has extra whitespace. Proportions are slightly compressed."
+}

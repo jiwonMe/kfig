@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-미적분-p11-q28-f57",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p11-q28-f57.png",
+ "residual": 1.333229970867933e-09,
+ "solve_ms": 6,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Curve label C is misplaced inside the circle near the origin, where it reads like a point label, instead of sitting on the circle at the upper right. Label A is placed above the point rather than below-right. Labels are in a sans-serif upright font instead of KICE italic/serif (x, y, C). P sits higher on the circle and the line through P and B is steeper than in the original. The y-axis does not extend as far above the circle.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Curve label C is placed inside the circle near O, where it reads as the label of a point instead of naming the circle. In the original, C sits on the circle's upper right arc. A is placed above the x-axis instead of below right. P sits higher on the circle than in the original, so the chord PA is steeper. Labels use a sans-serif upright font instead of the KICE serif and italic style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label C is misplaced inside the circle near the origin, where it reads like a point label, instead of sitting on the circle at the upper right. Label A is placed above the point rather than below-right. Labels are in a sans-serif upright font instead of KICE italic/serif (x, y, C). P sits higher on the circle and the line through P and B is steeper than in the original. The y-axis does not extend as far above the circle. | j2: Curve label C is placed inside the circle near O, where it reads as the label of a point instead of naming the circle. In the original, C sits on the circle's upper right arc. A is placed above the x-axis instead of below right. P sits higher on the circle than in the original, so the chord PA is steeper. Labels use a sans-serif upright font instead of the KICE serif and italic style."
+}

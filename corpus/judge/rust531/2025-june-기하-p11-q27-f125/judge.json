@@ -1,0 +1,14 @@
+{
+ "fid": "2025-june-기하-p11-q27-f125",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p11-q27-f125.png",
+ "residual": 10.72450925142299,
+ "solve_ms": 72,
+ "render_ms": 82,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=10.72450925142299"
+}

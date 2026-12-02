@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p6-q15-f27",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p6-q15-f27.png",
+ "residual": 8.859777598458219e-10,
+ "solve_ms": 47,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "C1 and C2 circle labels are missing from below the circles; a stray, garbled 'C2'/'C1' overlapping label sits next to O1 inside the figure; θ2 is placed far from its angle arc at O1 and lies on the dashed line; θ1 is displaced from its arc; θ3 is placed beside O2 instead of below-left near its arc; sans-serif upright font instead of the KICE italic serif; lines are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "C1 and C2 circle labels are missing from below the circles; a garbled overlapping 'C1/C2' label sits at O1 inside the figure, colliding with the angle arcs; θ2 is misplaced on the dashed line far from its arc at O1; θ1 and θ3 are offset from their arcs; labels use a sans-serif upright font instead of KICE serif italic; line weights are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 and C2 circle labels are missing from below the circles; a stray, garbled 'C2'/'C1' overlapping label sits next to O1 inside the figure; θ2 is placed far from its angle arc at O1 and lies on the dashed line; θ1 is displaced from its arc; θ3 is placed beside O2 instead of below-left near its arc; sans-serif upright font instead of the KICE italic serif; lines are thinner than in the original | j2: C1 and C2 circle labels are missing from below the circles; a garbled overlapping 'C1/C2' label sits at O1 inside the figure, colliding with the angle arcs; θ2 is misplaced on the dashed line far from its arc at O1; θ1 and θ3 are offset from their arcs; labels use a sans-serif upright font instead of KICE serif italic; line weights are thinner than the original"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": 1.2396936484597913e-12,
+ "solve_ms": 0,
+ "render_ms": 40,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines from (b,c) to the y-axis and to the x-axis are missing. Label c sits at the top of the y-axis next to y, well above the peak height, so it collides with y and is misplaced. Labels use an upright sans-serif font instead of italic serif math. The y-axis is too short above the peak and its proportions are compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines from the peak to c on the y-axis and down to b on the x-axis are missing; label c sits next to the y-axis label near the top of the axis instead of at the peak's height (the peak is lower than c), so c does not match the peak; labels use an upright sans-serif font instead of italic serif; the y-axis is short and the y and c labels are crowded together; the whole figure is drawn smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Dashed guide lines from (b,c) to the y-axis and to the x-axis are missing. Label c sits at the top of the y-axis next to y, well above the peak height, so it collides with y and is misplaced. Labels use an upright sans-serif font instead of italic serif math. The y-axis is too short above the peak and its proportions are compressed. | j2: Dashed guide lines from the peak to c on the y-axis and down to b on the x-axis are missing; label c sits next to the y-axis label near the top of the axis instead of at the peak's height (the peak is lower than c), so c does not match the peak; labels use an upright sans-serif font instead of italic serif; the y-axis is short and the y and c labels are crowded together; the whole figure is drawn smaller."
+}

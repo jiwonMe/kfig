@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p10-q26-f49",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p10-q26-f49.png",
+ "residual": 0.0008307808860319759,
+ "solve_ms": 20639,
+ "render_ms": 653,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "curve label y²=4px is placed inside the region near C, to the left of the curve, instead of near the upper right end of the curve; the label is ambiguous and crowds the figure. Labels use an upright sans-serif font rather than KICE serif/italic math (x, y, the equation). The superscript in y² is small and awkward. The directrix extends well below the curve end, which differs slightly in proportion. Large empty margins.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Curve label y²=4px is placed inside the region near C instead of at the upper-right end of the parabola. All labels use an upright sans-serif font rather than the KICE serif/italic math font. The figure is smaller with extra whitespace, and its proportions are slightly compressed vertically. The x-axis extends less far to the left.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: curve label y²=4px is placed inside the region near C, to the left of the curve, instead of near the upper right end of the curve; the label is ambiguous and crowds the figure. Labels use an upright sans-serif font rather than KICE serif/italic math (x, y, the equation). The superscript in y² is small and awkward. The directrix extends well below the curve end, which differs slightly in proportion. Large empty margins. | j2: Curve label y²=4px is placed inside the region near C instead of at the upper-right end of the parabola. All labels use an upright sans-serif font rather than the KICE serif/italic math font. The figure is smaller with extra whitespace, and its proportions are slightly compressed vertically. The x-axis extends less far to the left."
+}

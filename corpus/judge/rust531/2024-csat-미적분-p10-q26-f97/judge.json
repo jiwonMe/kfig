@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-미적분-p10-q26-f97.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 89,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x-axis, y-axis and origin O; the shaded solid (cross-section rectangles, top curves, vertical edges, internal dashed line) is missing entirely; the curve's position relative to the axis is lost; labels x=3/4π and x=5/4π are garbled into overlapping text and misplaced; the y=sqrt{...} label shows raw LaTeX and is not rendered; axis labels x and y are missing; the fonts do not match KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x and y axes, origin O, and axis labels. The entire 3D solid is missing: shaded cross-sections, the cross-section rectangles/squares, and the top curves. The curve placement does not match the original (it should sit on the x-axis plane between the lines). Labels are broken: the fractions in 'x=3/4π' and 'x=5/4π' are garbled and overlapping, the labels sit in the wrong positions (mid-line instead of at the bottom ends), and the equation is rendered as raw text 'sqrt{...}'. The KICE look is absent.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing x-axis, y-axis and origin O; the shaded solid (cross-section rectangles, top curves, vertical edges, internal dashed line) is missing entirely; the curve's position relative to the axis is lost; labels x=3/4π and x=5/4π are garbled into overlapping text and misplaced; the y=sqrt{...} label shows raw LaTeX and is not rendered; axis labels x and y are missing; the fonts do not match KICE style. | j2: Missing x and y axes, origin O, and axis labels. The entire 3D solid is missing: shaded cross-sections, the cross-section rectangles/squares, and the top curves. The curve placement does not match the original (it should sit on the x-axis plane between the lines). Labels are broken: the fractions in 'x=3/4π' and 'x=5/4π' are garbled and overlapping, the labels sit in the wrong positions (mid-line instead of at the bottom ends), and the equation is rendered as raw text 'sqrt{...}'. The KICE look is absent."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the '앞면' and '뒷면' labels under the cards. The flip arrow is drawn as a nearly closed circular loop, not the original's horizontal elliptical flip arrow. The card border shading is much darker gray and thinner than the original's light gray frame. A and B use a sans-serif font instead of serif. The cards are smaller, with large empty space at the bottom and right.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the '앞면' and '뒷면' labels under the cards. The flip arrow is drawn as a near-closed circular loop rather than the original's flattened elliptical flip arrow. The card borders are dark grey and thinner instead of the original's light grey wide frame. Labels A and B are in a sans-serif font rather than serif. The cards are smaller and there is a large empty area below them.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the '앞면' and '뒷면' labels under the cards. The flip arrow is drawn as a nearly closed circular loop, not the original's horizontal elliptical flip arrow. The card border shading is much darker gray and thinner than the original's light gray frame. A and B use a sans-serif font instead of serif. The cards are smaller, with large empty space at the bottom and right. | j2: Missing the '앞면' and '뒷면' labels under the cards. The flip arrow is drawn as a near-closed circular loop rather than the original's flattened elliptical flip arrow. The card borders are dark grey and thinner instead of the original's light grey wide frame. Labels A and B are in a sans-serif font rather than serif. The cards are smaller and there is a large empty area below them."
+}

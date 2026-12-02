@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p6-q16-f19.png",
+ "residual": 1.440023399880907e-09,
+ "solve_ms": 6,
+ "render_ms": 93,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Curve label is rendered as raw text 'y=sqrt{3x}' instead of y=√(3x), is misplaced in the middle of the figure rather than at the curve's right end, and collides with the lines near Q_n. Labels use a sans-serif, non-italic font with poorly formatted subscripts (e.g. 'n+1' tiny and misaligned). The x-axis label nearly touches P_{n+2}. The curve uses a thin line weight where the original is bold. Geometry is broadly similar but the proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve label is rendered as raw text 'y=sqrt{3x}' instead of y=√(3x), is misplaced in the middle of the figure rather than at the curve's right end, and collides with the segments near Q_n. The x-axis is short, so the x label crowds P_{n+2}. Fonts are sans-serif and upright rather than KICE italic math. The curve is drawn thin instead of bold. Proportions are somewhat compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label is rendered as raw text 'y=sqrt{3x}' instead of y=√(3x), is misplaced in the middle of the figure rather than at the curve's right end, and collides with the lines near Q_n. Labels use a sans-serif, non-italic font with poorly formatted subscripts (e.g. 'n+1' tiny and misaligned). The x-axis label nearly touches P_{n+2}. The curve uses a thin line weight where the original is bold. Geometry is broadly similar but the proportions differ slightly. | j2: Curve label is rendered as raw text 'y=sqrt{3x}' instead of y=√(3x), is misplaced in the middle of the figure rather than at the curve's right end, and collides with the segments near Q_n. The x-axis is short, so the x label crowds P_{n+2}. Fonts are sans-serif and upright rather than KICE italic math. The curve is drawn thin instead of bold. Proportions are somewhat compressed."
+}

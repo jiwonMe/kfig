@@ -1,0 +1,31 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p11-q28-f108.png",
+ "residual": 0.0005633025182058742,
+ "solve_ms": 86,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Hidden parts of the spheres are drawn as solid full circles instead of dashed, so the inner arcs of S and T appear as visible outlines. The intersection-circle ellipse has its dashed and solid halves arranged differently from the original. Label C sits inside the disc near segment PQ instead of outside with a leader arrow pointing to the circle edge. Labels S and T are upright sans-serif rather than italic, and S floats away from the sphere outline. Line weights do not match the KICE style, since the outer sphere outlines are thin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "The hidden parts of both spheres are drawn as full solid circles; in the original, the interior parts of S and T are dashed and only the outer silhouette is solid. The intersection ellipse has its dashed/solid parts swapped or wrong: its left part is dashed and its outer part solid. The front half of the shaded disk C has no solid lower edge; only its outline is drawn, with a dashed top. Label C sits inside the disk next to the chord PQ instead of outside with a leader arrow pointing to the circle's edge. S and T are upright roman letters, not italic. Q is placed below the point rather than to its upper right. The overall silhouette differs: the original is the union outline of two overlapping spheres, while this shows two complete overlapping circles.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Hidden parts of the spheres are drawn as solid full circles instead of dashed, so the inner arcs of S and T appear as visible outlines. The intersection-circle ellipse has its dashed and solid halves arranged differently from the original. Label C sits inside the disc near segment PQ instead of outside with a leader arrow pointing to the circle edge. Labels S and T are upright sans-serif rather than italic, and S floats away from the sphere outline. Line weights do not match the KICE style, since the outer sphere outlines are thin. | j2: The hidden parts of both spheres are drawn as full solid circles; in the original, the interior parts of S and T are dashed and only the outer silhouette is solid. The intersection ellipse has its dashed/solid parts swapped or wrong: its left part is dashed and its outer part solid. The front half of the shaded disk C has no solid lower edge; only its outline is drawn, with a dashed top. Label C sits inside the disk next to the chord PQ instead of outside with a leader arrow pointing to the circle's edge. S and T are upright roman letters, not italic. Q is placed below the point rather than to its upper right. The overall silhouette differs: the original is the union outline of two overlapping spheres, while this shows two complete overlapping circles."
+}

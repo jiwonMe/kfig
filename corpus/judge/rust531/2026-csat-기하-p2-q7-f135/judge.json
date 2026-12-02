@@ -1,0 +1,31 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p2-q7-f135.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 52,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "label y=-1/5x^2+3 is broken: the minus sign and the stacked fraction 1/5 are crushed into an illegible overlapping glyph; labels use a sans-serif upright font instead of the KICE math italic serif; superscripts are rendered poorly; the figure is slightly smaller with extra whitespace",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "label y=-1/5x^2+3 is garbled: the fraction is rendered tiny and overlaps the minus sign, so it is unreadable; labels use a sans-serif upright font instead of the KICE math italic; superscripts render poorly; the figure is smaller with extra whitespace; line weights are thinner",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: label y=-1/5x^2+3 is broken: the minus sign and the stacked fraction 1/5 are crushed into an illegible overlapping glyph; labels use a sans-serif upright font instead of the KICE math italic serif; superscripts are rendered poorly; the figure is slightly smaller with extra whitespace | j2: label y=-1/5x^2+3 is garbled: the fraction is rendered tiny and overlaps the minus sign, so it is unreadable; labels use a sans-serif upright font instead of the KICE math italic; superscripts render poorly; the figure is smaller with extra whitespace; line weights are thinner"
+}

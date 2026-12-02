@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p10-q26-f67.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 58,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x-axis, origin O, the solid (vertical walls, top curve, cross-section square, shading, dashed hidden edge); only y-axis, base curve and line x=π/3 drawn; labels broken: raw 'sqrt{sec² x+tan x}' text instead of typeset radical, 'x=π/3' collapsed into an overlapping glyph mess, missing 'x', 'y', 'O' axis labels",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 1.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Missing x-axis, origin O, the entire solid (shaded cross-section walls, top curve, vertical edges, dashed hidden edge, highlighted square cross-section); y-axis and curve positions don't match the original layout; the 'y' axis label is missing; the 'x' label is missing; the 'x=π/3' label is garbled into overlapping characters; the equation is rendered as raw text 'y=sqrt{sec² x+tan x}' instead of math typesetting; no shading.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing x-axis, origin O, the solid (vertical walls, top curve, cross-section square, shading, dashed hidden edge); only y-axis, base curve and line x=π/3 drawn; labels broken: raw 'sqrt{sec² x+tan x}' text instead of typeset radical, 'x=π/3' collapsed into an overlapping glyph mess, missing 'x', 'y', 'O' axis labels | j2: Missing x-axis, origin O, the entire solid (shaded cross-section walls, top curve, vertical edges, dashed hidden edge, highlighted square cross-section); y-axis and curve positions don't match the original layout; the 'y' axis label is missing; the 'x' label is missing; the 'x=π/3' label is garbled into overlapping characters; the equation is rendered as raw text 'y=sqrt{sec² x+tan x}' instead of math typesetting; no shading."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p6-q16-f9.png",
+ "residual": 7.182314742948392e-10,
+ "solve_ms": 3740,
+ "render_ms": 151,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The two curve labels (y=e^{x/2} and y=e^{x/2+3t}) are not at the left ends of their curves. They are piled on top of each other in the middle of the figure, near the line x=k, and cannot be read. The exponents do not render as proper fractions or superscripts. The vertical line x=k sits too far right relative to the y-axis compared with the original. The curves are vertically compressed differently from the original. The label R is placed below-right of the intersection instead of above-left. Labels use a sans-serif font instead of KICE's serif math font. Curves are drawn with thin lines instead of the original's thicker lines.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve labels y=e^{x/2} and y=e^{x/2+3t} are not beside their curves at the left; both are collapsed onto each other in the middle of the figure as garbled overlapping text, so they cannot be read. Exponents are not rendered as superscripts. R is placed below the line instead of above it. The vertical line x=k sits farther right than in the original, so the proportions differ. Fonts are sans-serif instead of the KICE serif/italic style. The upper curve is thin rather than bold, the same weight as the lower curve.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The two curve labels (y=e^{x/2} and y=e^{x/2+3t}) are not at the left ends of their curves. They are piled on top of each other in the middle of the figure, near the line x=k, and cannot be read. The exponents do not render as proper fractions or superscripts. The vertical line x=k sits too far right relative to the y-axis compared with the original. The curves are vertically compressed differently from the original. The label R is placed below-right of the intersection instead of above-left. Labels use a sans-serif font instead of KICE's serif math font. Curves are drawn with thin lines instead of the original's thicker lines. | j2: Curve labels y=e^{x/2} and y=e^{x/2+3t} are not beside their curves at the left; both are collapsed onto each other in the middle of the figure as garbled overlapping text, so they cannot be read. Exponents are not rendered as superscripts. R is placed below the line instead of above it. The vertical line x=k sits farther right than in the original, so the proportions differ. Fonts are sans-serif instead of the KICE serif/italic style. The upper curve is thin rather than bold, the same weight as the lower curve."
+}

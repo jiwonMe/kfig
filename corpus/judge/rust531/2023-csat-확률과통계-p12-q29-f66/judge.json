@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-확률과통계-p12-q29-f66",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p12-q29-f66.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "All position labels ('1번째 자리' … '6번째 자리') are missing beneath the arrows; numbers are in sans-serif instead of serif; cards are smaller and more tightly spaced, with large empty whitespace below; there is a lot of unused canvas",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "All position labels ('1번째 자리' through '6번째 자리') are missing beneath the arrows. The numbers are set in a sans-serif font instead of the original serif. The cards are packed closer together and leave a large empty margin, so the layout proportions differ from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All position labels ('1번째 자리' … '6번째 자리') are missing beneath the arrows; numbers are in sans-serif instead of serif; cards are smaller and more tightly spaced, with large empty whitespace below; there is a lot of unused canvas | j2: All position labels ('1번째 자리' through '6번째 자리') are missing beneath the arrows. The numbers are set in a sans-serif font instead of the original serif. The cards are packed closer together and leave a large empty margin, so the layout proportions differ from the original."
+}

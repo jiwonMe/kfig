@@ -1,0 +1,31 @@
+{
+ "fid": "2023-sept-기하-p10-q25-f83",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p10-q25-f83.png",
+ "residual": 5.455293001489705e-10,
+ "solve_ms": 5271,
+ "render_ms": 355,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "The ellipse is drawn smaller relative to the frame, and its proportions differ from the original (original semi-axes ratio about 1.35, redraw about 1.35, so this is acceptable). The vertical line at F is drawn heavier than the axes, while in the original it is a thin line like the axes. Labels use a sans-serif font instead of the KICE serif/italic style: x and y are not italic, and F′ is written with an apostrophe. The ellipse line weight is thin, whereas the original ellipse is bold. There is a large amount of empty whitespace around the figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels use a sans-serif font rather than KICE serif/italic (x, y not italic; F' uses a straight apostrophe instead of a prime). The ellipse is drawn with a thin line where the original's curve is bold. The figure is smaller with extra whitespace. The vertical line is heavier than the axes, while in the original they look similar. Overall proportions are close.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The ellipse is drawn smaller relative to the frame, and its proportions differ from the original (original semi-axes ratio about 1.35, redraw about 1.35, so this is acceptable). The vertical line at F is drawn heavier than the axes, while in the original it is a thin line like the axes. Labels use a sans-serif font instead of the KICE serif/italic style: x and y are not italic, and F′ is written with an apostrophe. The ellipse line weight is thin, whereas the original ellipse is bold. There is a large amount of empty whitespace around the figure. | j2: Labels use a sans-serif font rather than KICE serif/italic (x, y not italic; F' uses a straight apostrophe instead of a prime). The ellipse is drawn with a thin line where the original's curve is bold. The figure is smaller with extra whitespace. The vertical line is heavier than the axes, while in the original they look similar. Overall proportions are close."
+}

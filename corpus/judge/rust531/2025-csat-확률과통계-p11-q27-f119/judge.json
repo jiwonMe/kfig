@@ -1,0 +1,31 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag shape is narrower at the top with a smaller neck; the cards lack the original's grey bottom band and corner-dot frame styling; the card number font is sans-serif instead of serif; the rope is simplified; the cards are spaced more tightly and sit closer together",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards are plain rounded rectangles without the original's dark frame, corner rivets and grey bottom band; card numbers use a sans-serif font instead of the serif font; the bag neck is narrower and the rope/tie is drawn differently (a thin cord rather than the original's thick twisted rope looping through the neck); the cards sit closer together and lower in the bag; overall the items, counts and numbers (1, 3, 5, 7, 9) are conveyed correctly",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag shape is narrower at the top with a smaller neck; the cards lack the original's grey bottom band and corner-dot frame styling; the card number font is sans-serif instead of serif; the rope is simplified; the cards are spaced more tightly and sit closer together | j2: Cards are plain rounded rectangles without the original's dark frame, corner rivets and grey bottom band; card numbers use a sans-serif font instead of the serif font; the bag neck is narrower and the rope/tie is drawn differently (a thin cord rather than the original's thick twisted rope looping through the neck); the cards sit closer together and lower in the bag; overall the items, counts and numbers (1, 3, 5, 7, 9) are conveyed correctly"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p1-q4-f151",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p1-q4-f151.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 32,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "All dashed guide lines are missing: the lines from (-2,3) and (2,3) to the axes, the horizontal line at y=3, and the dashed lines from (1,2) to the y-axis and x-axis; the x-axis label '-1' sits on/overlaps the curve; labels use upright sans-serif font with hyphens instead of italic math with proper minus signs; the curve's x-intercept looks to be at -1 rather than slightly right of it",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "All dashed guide lines are missing: the horizontals at y=3 and y=2 and the verticals at x=-2, 1 and 2. The curve's x-intercept sits essentially at -1, not slightly right of it, and the curve collides with the '-1' tick label. Labels use a sans-serif, non-italic font (y=f(x), x, y) instead of KICE serif italic math. Minus signs are rendered as hyphens.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All dashed guide lines are missing: the lines from (-2,3) and (2,3) to the axes, the horizontal line at y=3, and the dashed lines from (1,2) to the y-axis and x-axis; the x-axis label '-1' sits on/overlaps the curve; labels use upright sans-serif font with hyphens instead of italic math with proper minus signs; the curve's x-intercept looks to be at -1 rather than slightly right of it | j2: All dashed guide lines are missing: the horizontals at y=3 and y=2 and the verticals at x=-2, 1 and 2. The curve's x-intercept sits essentially at -1, not slightly right of it, and the curve collides with the '-1' tick label. Labels use a sans-serif, non-italic font (y=f(x), x, y) instead of KICE serif italic math. Minus signs are rendered as hyphens."
+}

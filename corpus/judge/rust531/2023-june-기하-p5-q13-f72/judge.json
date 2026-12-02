@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p5-q13-f72.png",
+ "residual": -0.0,
+ "solve_ms": 889,
+ "render_ms": 270,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels y=16^x and y=2^x are misplaced: they sit on top of each other near P3 instead of beside the curve tops, producing an unreadable overlapped mess that also collides with P2/P3. Fonts are sans-serif and upright rather than KICE serif/italic. Curve lines are thin. The overall figure is somewhat compressed and has extra whitespace.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Curve labels y=16^x and y=2^x are drawn on top of each other near P3 instead of beside the upper ends of their curves, so both are unreadable. That overlap also collides with the P3 label. Labels use a sans-serif upright font rather than the KICE serif/italic style. Curve lines are thinner than in the original. Figure proportions are somewhat compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels y=16^x and y=2^x are misplaced: they sit on top of each other near P3 instead of beside the curve tops, producing an unreadable overlapped mess that also collides with P2/P3. Fonts are sans-serif and upright rather than KICE serif/italic. Curve lines are thin. The overall figure is somewhat compressed and has extra whitespace. | j2: Curve labels y=16^x and y=2^x are drawn on top of each other near P3 instead of beside the upper ends of their curves, so both are unreadable. That overlap also collides with the P3 label. Labels use a sans-serif upright font rather than the KICE serif/italic style. Curve lines are thinner than in the original. Figure proportions are somewhat compressed."
+}

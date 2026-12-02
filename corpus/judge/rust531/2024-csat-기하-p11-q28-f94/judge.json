@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-기하-p11-q28-f94.png",
+ "residual": 1.8167296203098008e-07,
+ "solve_ms": 58,
+ "render_ms": 198,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "C1 and C2 labels are misplaced inside the figure: C1 collides with F' and C2 sits on line AF next to the F point. The B label is placed near P instead of at the intersection point. The F label is detached from its point. Labels use a sans-serif font instead of KICE serif/italic. The whole figure is shrunk and compressed, so the ellipses are small and crowded. The dashed part of C1 below β is different in shape. The dashed line on α below β is drawn oddly. The θ arc placement is roughly okay.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "C1 label sits on the ellipse near F' and overlaps it (reads 'CF'), while C2 is placed on line AF instead of outside the left of the C2 ellipse; F label is displaced from the F dot; B label is placed near P/the dashed line instead of at point B; the figure is compressed and labels crowd each other; the dashed edge of the alpha plane behind beta is wrongly drawn; fonts are sans-serif and non-italic rather than KICE serif/italic; overall the figure is cluttered and hard to read",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 and C2 labels are misplaced inside the figure: C1 collides with F' and C2 sits on line AF next to the F point. The B label is placed near P instead of at the intersection point. The F label is detached from its point. Labels use a sans-serif font instead of KICE serif/italic. The whole figure is shrunk and compressed, so the ellipses are small and crowded. The dashed part of C1 below β is different in shape. The dashed line on α below β is drawn oddly. The θ arc placement is roughly okay. | j2: C1 label sits on the ellipse near F' and overlaps it (reads 'CF'), while C2 is placed on line AF instead of outside the left of the C2 ellipse; F label is displaced from the F dot; B label is placed near P/the dashed line instead of at point B; the figure is compressed and labels crowd each other; the dashed edge of the alpha plane behind beta is wrongly drawn; fonts are sans-serif and non-italic rather than KICE serif/italic; overall the figure is cluttered and hard to read"
+}

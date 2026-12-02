@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p12-q30-f103",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p12-q30-f103.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 249,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Axis labels x, y use an upright sans-serif font instead of italic serif math font; the O label is also sans-serif; the axes are somewhat shorter than in the original; the curve line weight is slightly thinner.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Axis labels x and y use an upright sans-serif font instead of KICE italic serif math; the O label is sans-serif; the x-axis is shorter on the left; the ellipse is slightly larger relative to the axes; the curve strokes are somewhat thin.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Axis labels x, y use an upright sans-serif font instead of italic serif math font; the O label is also sans-serif; the axes are somewhat shorter than in the original; the curve line weight is slightly thinner. | j2: Axis labels x and y use an upright sans-serif font instead of KICE italic serif math; the O label is sans-serif; the x-axis is shorter on the left; the ellipse is slightly larger relative to the axes; the curve strokes are somewhat thin."
+}

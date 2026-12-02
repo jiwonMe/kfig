@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards in bag A sit higher than in the original (upper middle rather than center). The bag shape is more flat-bottomed and trapezoidal than the original's round sack. The cards are plain rounded rectangles without the original's shaded frame and corner rivets. The rope is drawn as a thin band and lacks the twisted look. Numerals and labels use a sans-serif font instead of the KICE serif.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag outline has a flat bottom and straight upper sides instead of the original's rounded, pear-like belly. The rope is a flat ribbon that does not hang across the bag the way the original's twisted rope does. Cards are plain rounded rectangles without the original's dark-framed card look and corner dots. Numbers and labels A and B use a sans-serif font instead of the original's serif font. In bag A the cards sit high, leaving a large empty lower area. Overall the line weights are lighter than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Cards in bag A sit higher than in the original (upper middle rather than center). The bag shape is more flat-bottomed and trapezoidal than the original's round sack. The cards are plain rounded rectangles without the original's shaded frame and corner rivets. The rope is drawn as a thin band and lacks the twisted look. Numerals and labels use a sans-serif font instead of the KICE serif. | j2: Bag outline has a flat bottom and straight upper sides instead of the original's rounded, pear-like belly. The rope is a flat ribbon that does not hang across the bag the way the original's twisted rope does. Cards are plain rounded rectangles without the original's dark-framed card look and corner dots. Numbers and labels A and B use a sans-serif font instead of the original's serif font. In bag A the cards sit high, leaving a large empty lower area. Overall the line weights are lighter than the original."
+}

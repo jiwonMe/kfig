@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p3-q10-f58.png",
+ "residual": 2.2914001252529803e-10,
+ "solve_ms": 311,
+ "render_ms": 75,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Labels use an upright sans-serif font rather than italic serif math, and the superscripts are poorly rendered (x³, x² appear as inline small digits). Label B sits higher, above the intersection point, rather than next to it. The y=-x²+k label sits higher, near the parabola's vertex level. The figure is narrower and more compressed, with a large empty margin, though the proportions are roughly similar. The x-axis extends less to the left. Line weights are slightly different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Labels use an upright sans-serif font instead of italic serif math, and the minus sign renders as a hyphen. The 'B' label sits in the upper part of region B rather than near the curve intersection as in the original. The figure is narrower and more compressed horizontally. The cubic's local max bump is less pronounced. Proportions differ somewhat, with the parabola vertex lower relative to the height of the x=2 intersection.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Labels use an upright sans-serif font rather than italic serif math, and the superscripts are poorly rendered (x³, x² appear as inline small digits). Label B sits higher, above the intersection point, rather than next to it. The y=-x²+k label sits higher, near the parabola's vertex level. The figure is narrower and more compressed, with a large empty margin, though the proportions are roughly similar. The x-axis extends less to the left. Line weights are slightly different. | j2: Labels use an upright sans-serif font instead of italic serif math, and the minus sign renders as a hyphen. The 'B' label sits in the upper part of region B rather than near the curve intersection as in the original. The figure is narrower and more compressed horizontally. The cubic's local max bump is less pronounced. Proportions differ somewhat, with the parabola vertex lower relative to the height of the x=2 intersection."
+}

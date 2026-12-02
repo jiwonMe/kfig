@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-미적분-p11-q28-f69",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p11-q28-f69.png",
+ "residual": 2.46309607907936e-07,
+ "solve_ms": 33,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "f(θ) and g(θ) labels are overlapped into one illegible blob placed outside both shaded regions; the θ angle arc is missing and the θ label overlaps segment AP near A; the dashed dimension arc with the label '2' under AB is missing; θ is much smaller than in the original, so P sits too low and the shaded regions are much thinner; the font is sans-serif instead of KICE serif and the lines are thin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "f(θ) and g(θ) labels are overlapped into one unreadable glyph cluster placed outside both shaded regions; θ label sits on line AO near A with no angle arc; the '2' dimension label and dashed brace under AB are missing; θ is much smaller than in the original, which narrows quadrilateral QRSC and flattens triangle OBP; P is placed too low; sans-serif font instead of serif KICE style; lines are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: f(θ) and g(θ) labels are overlapped into one illegible blob placed outside both shaded regions; the θ angle arc is missing and the θ label overlaps segment AP near A; the dashed dimension arc with the label '2' under AB is missing; θ is much smaller than in the original, so P sits too low and the shaded regions are much thinner; the font is sans-serif instead of KICE serif and the lines are thin. | j2: f(θ) and g(θ) labels are overlapped into one unreadable glyph cluster placed outside both shaded regions; θ label sits on line AO near A with no angle arc; the '2' dimension label and dashed brace under AB are missing; θ is much smaller than in the original, which narrows quadrilateral QRSC and flattens triangle OBP; P is placed too low; sans-serif font instead of serif KICE style; lines are thinner than the original"
+}

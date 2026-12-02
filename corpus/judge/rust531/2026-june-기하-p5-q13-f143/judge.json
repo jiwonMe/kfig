@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q13-f143.png",
+ "residual": 2.8042264419615693e-09,
+ "solve_ms": 10282,
+ "render_ms": 104,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Line label y=1/3x-2/3 is garbled: the fraction glyphs overlap into an unreadable mess. Labels B and C are misplaced: B sits above the x-axis instead of inside the lower region, and C is floating between the curves outside its region. Fonts are sans-serif rather than KICE math italic. The segment of the y-axis bounding region A is drawn bold. The curve and line weights are thinner than the original. The x-axis has a shorter left extent. Overall proportions are somewhat narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Line label y=(1/3)x-(2/3) is garbled: fraction characters overlap into an unreadable glyph. Labels B and C are misplaced: they float together above the x-axis near the middle, outside their regions. B should sit inside the lower region and C inside the right region. Label y=f(x) is detached from the curve. Non-KICE sans-serif upright font is used instead of italic math font. The segment of the y-axis bounding A is drawn thick. Proportions differ slightly: the figure is narrower and the parabola vertex sits higher relative to the axes.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Line label y=1/3x-2/3 is garbled: the fraction glyphs overlap into an unreadable mess. Labels B and C are misplaced: B sits above the x-axis instead of inside the lower region, and C is floating between the curves outside its region. Fonts are sans-serif rather than KICE math italic. The segment of the y-axis bounding region A is drawn bold. The curve and line weights are thinner than the original. The x-axis has a shorter left extent. Overall proportions are somewhat narrower. | j2: Line label y=(1/3)x-(2/3) is garbled: fraction characters overlap into an unreadable glyph. Labels B and C are misplaced: they float together above the x-axis near the middle, outside their regions. B should sit inside the lower region and C inside the right region. Label y=f(x) is detached from the curve. Non-KICE sans-serif upright font is used instead of italic math font. The segment of the y-axis bounding A is drawn thick. Proportions differ slightly: the figure is narrower and the parabola vertex sits higher relative to the axes."
+}

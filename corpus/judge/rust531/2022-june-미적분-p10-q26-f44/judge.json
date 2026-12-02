@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-미적분-p10-q26-f44.png",
+ "residual": 0.0,
+ "solve_ms": 0,
+ "render_ms": 127,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the original shades only sector O1A1B1 (and O2A2B2); the redraw shades the whole sector including the O1B1O2 region, which changes the meaning. The ellipsis '…' is rendered as '·s' (broken glyph). The π/6 and π/4 fraction labels are tiny and hard to read. R1/R2 are upright sans-serif instead of italic. Labels use a sans-serif font rather than the KICE serif. Overall the angle marks are less distinct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the original shades only the sector O1A1B1 (and O2A2B2), but the redraw shades the whole sector including the region O1B1O2 (and O2B2O3). The ellipsis '…' is rendered as '·s'. The π/6 and π/4 fraction labels are tiny and hard to read. Labels use a sans-serif font instead of the KICE serif font, and R1/R2 are not italic. Line weights differ slightly from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the original shades only sector O1A1B1 (and O2A2B2); the redraw shades the whole sector including the O1B1O2 region, which changes the meaning. The ellipsis '…' is rendered as '·s' (broken glyph). The π/6 and π/4 fraction labels are tiny and hard to read. R1/R2 are upright sans-serif instead of italic. Labels use a sans-serif font rather than the KICE serif. Overall the angle marks are less distinct. | j2: Shading is wrong: the original shades only the sector O1A1B1 (and O2A2B2), but the redraw shades the whole sector including the region O1B1O2 (and O2B2O3). The ellipsis '…' is rendered as '·s'. The π/6 and π/4 fraction labels are tiny and hard to read. Labels use a sans-serif font instead of the KICE serif font, and R1/R2 are not italic. Line weights differ slightly from the original."
+}

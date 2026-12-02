@@ -1,0 +1,14 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q30-f63.png",
+ "residual": 1.7210378557748813,
+ "solve_ms": 148,
+ "render_ms": 1,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=1.7210378557748813"
+}

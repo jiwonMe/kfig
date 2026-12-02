@@ -1,0 +1,31 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Box A ball count appears changed: the original looks like 8 dark and 8 white balls, while the redraw shows a regular 3×3 grid of each (about 9 and 9), which may matter for the problem. Box B's interior edges are drawn incorrectly: there is an odd vertical notch line and the open-top inner edges do not match the original. Both boxes are narrower and taller than in the original. The bag has a different drawstring and neck style, and its cards are spaced closer together. Labels use a sans-serif font instead of the KICE serif font.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Ball counts differ: the original shows about 8 black and 8 white balls, while the redraw shows 9 black and 9 white in a 3-per-row grid. Box B's inner far edge is drawn as an odd vertical rectangle notch instead of the original short inner edge. The bag's drawstring and rope look different. Labels use a sans-serif font instead of the KICE serif style. The cards are not grey-shaded the way the originals are. The boxes are narrower and deeper than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Box A ball count appears changed: the original looks like 8 dark and 8 white balls, while the redraw shows a regular 3×3 grid of each (about 9 and 9), which may matter for the problem. Box B's interior edges are drawn incorrectly: there is an odd vertical notch line and the open-top inner edges do not match the original. Both boxes are narrower and taller than in the original. The bag has a different drawstring and neck style, and its cards are spaced closer together. Labels use a sans-serif font instead of the KICE serif font. | j2: Ball counts differ: the original shows about 8 black and 8 white balls, while the redraw shows 9 black and 9 white in a 3-per-row grid. Box B's inner far edge is drawn as an odd vertical rectangle notch instead of the original short inner edge. The bag's drawstring and rope look different. Labels use a sans-serif font instead of the KICE serif style. The cards are not grey-shaded the way the originals are. The boxes are narrower and deeper than in the original."
+}

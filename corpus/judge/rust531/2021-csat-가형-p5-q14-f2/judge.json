@@ -1,0 +1,14 @@
+{
+ "fid": "2021-csat-가형-p5-q14-f2",
+ "solve_ok": false,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p5-q14-f2.png",
+ "residual": 1.5888561454108099,
+ "solve_ms": 94,
+ "render_ms": 8,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "solve_fail",
+ "problems": "solve_ok=false residual=1.5888561454108099"
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2021-sept-가형-p4-q12-f17",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p4-q12-f17.png",
+ "residual": 1.038804912908103e-06,
+ "solve_ms": 3,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sans-serif label font instead of KICE serif; slightly thinner line weight; extra whitespace margins",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use a sans-serif font instead of KICE serif; lines slightly thinner than original; minor proportion differences only",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: sans-serif label font instead of KICE serif; slightly thinner line weight; extra whitespace margins | j2: labels use a sans-serif font instead of KICE serif; lines slightly thinner than original; minor proportion differences only"
+}

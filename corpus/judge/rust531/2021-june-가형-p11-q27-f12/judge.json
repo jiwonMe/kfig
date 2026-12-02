@@ -1,0 +1,31 @@
+{
+ "fid": "2021-june-가형-p11-q27-f12",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p11-q27-f12.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Same balls are present: white 1,2,3,4 and black 3,4,5,6. They are arranged in a neat grid rather than scattered as in the original. The bag is more flask-shaped, with a flatter bottom and a narrower neck. The rope and tie are drawn simpler and thinner. The ruffled top is rendered differently. These are cosmetic differences only.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs from the original, though the same balls and colours are shown (white 1,2,3,4; black 3,4,5,6). Bag shape differs: narrower neck and a more rectangular body. The rope is drawn as a thin flat strand rather than a twisted cord.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Same balls are present: white 1,2,3,4 and black 3,4,5,6. They are arranged in a neat grid rather than scattered as in the original. The bag is more flask-shaped, with a flatter bottom and a narrower neck. The rope and tie are drawn simpler and thinner. The ruffled top is rendered differently. These are cosmetic differences only. | j2: Ball arrangement differs from the original, though the same balls and colours are shown (white 1,2,3,4; black 3,4,5,6). Bag shape differs: narrower neck and a more rectangular body. The rope is drawn as a thin flat strand rather than a twisted cord."
+}

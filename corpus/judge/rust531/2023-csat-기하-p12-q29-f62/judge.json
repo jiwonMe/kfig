@@ -1,0 +1,31 @@
+{
+ "fid": "2023-csat-기하-p12-q29-f62",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q29-f62.png",
+ "residual": 2.9485412622667227e-09,
+ "solve_ms": 19,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "figure is vertically flipped: AD is drawn at the bottom and BC at the top, inverting the trapezoid; labels use sans-serif font instead of KICE serif; line weight thinner than original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down relative to the original. Labels use a sans-serif font instead of the KICE serif font. Line weight is thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: figure is vertically flipped: AD is drawn at the bottom and BC at the top, inverting the trapezoid; labels use sans-serif font instead of KICE serif; line weight thinner than original | j2: Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down relative to the original. Labels use a sans-serif font instead of the KICE serif font. Line weight is thinner than in the original."
+}

@@ -1,0 +1,31 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p3-q10-f98.png",
+ "residual": 6.217248937900877e-15,
+ "solve_ms": 9,
+ "render_ms": 50,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The 'y=f(x)' label is misplaced inside region A instead of at the right end of the curve, and it overlaps the A label. The B label sits in region A above the x-axis instead of in the lower region between P and Q. Q is placed above the axis rather than below it. The right branch is too short and does not rise as high as in the original. Labels use a sans-serif font instead of italic math, and x/y are not italic. The curve's proportions differ somewhat (lower peak relative to the axis).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The curve label y=f(x) is placed inside region A, where it overlaps the label A, instead of sitting at the upper right end of the curve. Label B is placed inside region A, above the x-axis, instead of in the lower region between P and Q. Label O is drawn above the axis instead of below-left, and Q is drawn above the axis instead of below. The right branch of the curve is shorter and ends well below the original height. The local minimum is relatively deeper compared with the original. The labels use a sans-serif, non-italic font instead of KICE-style serif italic math text.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y=f(x)' label is misplaced inside region A instead of at the right end of the curve, and it overlaps the A label. The B label sits in region A above the x-axis instead of in the lower region between P and Q. Q is placed above the axis rather than below it. The right branch is too short and does not rise as high as in the original. Labels use a sans-serif font instead of italic math, and x/y are not italic. The curve's proportions differ somewhat (lower peak relative to the axis). | j2: The curve label y=f(x) is placed inside region A, where it overlaps the label A, instead of sitting at the upper right end of the curve. Label B is placed inside region A, above the x-axis, instead of in the lower region between P and Q. Label O is drawn above the axis instead of below-left, and Q is drawn above the axis instead of below. The right branch of the curve is shorter and ends well below the original height. The local minimum is relatively deeper compared with the original. The labels use a sans-serif, non-italic font instead of KICE-style serif italic math text."
+}

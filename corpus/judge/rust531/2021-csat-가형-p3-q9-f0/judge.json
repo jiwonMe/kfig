@@ -1,0 +1,31 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q9-f0.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Card heights are reversed: in the original A, C, E, 2, 4 sit low and B, D, 1, 3 sit high, while the re-drawing has A, C, E, 2, 4 high and B, D, 1, 3 low. Cards are smaller and more tightly clustered, covering less of the canvas width. Labels use a sans-serif font instead of the original serif (Computer Modern) font and are relatively small. Rotation angles differ somewhat. The same 9 cards with the same labels are present.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Same 9 cards (A–E, 1–4) in the same order, but the up/down zigzag is inverted: in the original A, C, E, 2, 4 sit low and B, D, 1, 3 sit high, while the redraw has A, C, E, 2, 4 high. Cards are smaller and tightly packed in the centre of a wide canvas. Labels use a sans-serif font instead of the original serif (Computer Modern) style. Tilt angles differ from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card heights are reversed: in the original A, C, E, 2, 4 sit low and B, D, 1, 3 sit high, while the re-drawing has A, C, E, 2, 4 high and B, D, 1, 3 low. Cards are smaller and more tightly clustered, covering less of the canvas width. Labels use a sans-serif font instead of the original serif (Computer Modern) font and are relatively small. Rotation angles differ somewhat. The same 9 cards with the same labels are present. | j2: Same 9 cards (A–E, 1–4) in the same order, but the up/down zigzag is inverted: in the original A, C, E, 2, 4 sit low and B, D, 1, 3 sit high, while the redraw has A, C, E, 2, 4 high. Cards are smaller and tightly packed in the centre of a wide canvas. Labels use a sans-serif font instead of the original serif (Computer Modern) style. Tilt angles differ from the original."
+}

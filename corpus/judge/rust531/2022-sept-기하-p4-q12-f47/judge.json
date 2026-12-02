@@ -1,0 +1,31 @@
+{
+ "fid": "2022-sept-기하-p4-q12-f47",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p4-q12-f47.png",
+ "residual": 3.311233305053188e-10,
+ "solve_ms": 3,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "π/3 angle label is rendered tiny and nearly unreadable, and it sits detached from the angle arc at A instead of next to it; labels use a sans-serif font rather than the KICE serif style; line weights are slightly thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "π/3 angle label is drawn tiny and hard to read, and it sits away from the angle arc; labels use a sans-serif font instead of KICE serif; overall layout is slightly smaller, though the circle, triangle and chords BD, CD match the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: π/3 angle label is rendered tiny and nearly unreadable, and it sits detached from the angle arc at A instead of next to it; labels use a sans-serif font rather than the KICE serif style; line weights are slightly thinner than the original | j2: π/3 angle label is drawn tiny and hard to read, and it sits away from the angle arc; labels use a sans-serif font instead of KICE serif; overall layout is slightly smaller, though the circle, triangle and chords BD, CD match the original"
+}

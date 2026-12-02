@@ -1,0 +1,31 @@
+{
+ "fid": "2026-sept-기하-p5-q14-f152",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p5-q14-f152.png",
+ "residual": 2.7765412932622198e-09,
+ "solve_ms": 20069,
+ "render_ms": 145,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "The 'y=f(x)' label sits inside the shaded triangle, which suggests it belongs to the wrong object; in the original it is at the top right next to the right curve. Labels P and A are placed below the horizontal line, while the original puts them above it. Labels use a sans-serif upright font rather than the KICE serif/italic style. Line weights are thinner than the original's.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The 'y=f(x)' label is misplaced: it sits inside the shaded triangle near the x-intercept instead of at the top-right end of the curve. P and A are placed below the line y=k instead of above it. Labels use a sans-serif upright font instead of KICE serif/italic math. Line weights are thinner overall, and the axes are not visually distinguished from the curves.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y=f(x)' label sits inside the shaded triangle, which suggests it belongs to the wrong object; in the original it is at the top right next to the right curve. Labels P and A are placed below the horizontal line, while the original puts them above it. Labels use a sans-serif upright font rather than the KICE serif/italic style. Line weights are thinner than the original's. | j2: The 'y=f(x)' label is misplaced: it sits inside the shaded triangle near the x-intercept instead of at the top-right end of the curve. P and A are placed below the line y=k instead of above it. Labels use a sans-serif upright font instead of KICE serif/italic math. Line weights are thinner overall, and the axes are not visually distinguished from the curves."
+}

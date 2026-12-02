@@ -1,0 +1,31 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are smaller relative to the bag and clustered closer together; rope is a flat thin strip rather than a twisted cord, and the tie is a continuous band instead of separate knots; numbers use a sans-serif font instead of serif; bag shape is slightly narrower at the top",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are smaller relative to the bag and more tightly clustered; the bag is narrower at the top. The rope is a thin flat band rather than a twisted cord. Labels use a sans-serif font instead of the original serif font. Otherwise it shows the same bag with three shaded balls numbered 3, 2, 1 in the same arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: balls are smaller relative to the bag and clustered closer together; rope is a flat thin strip rather than a twisted cord, and the tie is a continuous band instead of separate knots; numbers use a sans-serif font instead of serif; bag shape is slightly narrower at the top | j2: Balls are smaller relative to the bag and more tightly clustered; the bag is narrower at the top. The rope is a thin flat band rather than a twisted cord. Labels use a sans-serif font instead of the original serif font. Otherwise it shows the same bag with three shaded balls numbered 3, 2, 1 in the same arrangement."
+}

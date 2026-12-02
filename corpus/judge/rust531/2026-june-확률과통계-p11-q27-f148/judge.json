@@ -1,0 +1,31 @@
+{
+ "fid": "2026-june-확률과통계-p11-q27-f148",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-확률과통계-p11-q27-f148.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line weights are slightly thinner than the original. The small circles are a flat gray without the subtle edge shading of the original. Small-circle size relative to the big circle is roughly similar but slightly different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original's bold outlines, and the small circles lack the subtle inner shading ring. Otherwise the figure matches: five gray seats in a regular pentagon around a large circle.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weights are slightly thinner than the original. The small circles are a flat gray without the subtle edge shading of the original. Small-circle size relative to the big circle is roughly similar but slightly different. | j2: Line weights are slightly thinner than the original's bold outlines, and the small circles lack the subtle inner shading ring. Otherwise the figure matches: five gray seats in a regular pentagon around a large circle."
+}

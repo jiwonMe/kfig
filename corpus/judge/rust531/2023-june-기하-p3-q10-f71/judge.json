@@ -1,0 +1,31 @@
+{
+ "fid": "2023-june-기하-p3-q10-f71",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p3-q10-f71.png",
+ "residual": 1.913307179757876e-10,
+ "solve_ms": 2,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "M label placed below the intersection rather than above; labels use a sans-serif font instead of the serif font in the original; lines slightly thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "M label placed below the intersection instead of above; sans-serif font instead of KICE serif font; slightly thinner lines",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: M label placed below the intersection rather than above; labels use a sans-serif font instead of the serif font in the original; lines slightly thinner than the original | j2: M label placed below the intersection instead of above; sans-serif font instead of KICE serif font; slightly thinner lines"
+}

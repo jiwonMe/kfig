@@ -1,0 +1,31 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p3-q9-f25.png",
+ "residual": 1.592976417441605e-08,
+ "solve_ms": 6369,
+ "render_ms": 202,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Both curve equation labels are garbled: they are rendered as overlapping, unreadable text in the middle of the figure instead of sitting beside their curves. The fraction formatting is broken. The y=2x+k label is misplaced at the middle left, away from the top of its line. Q is placed above the intersection rather than below it. The font is sans-serif rather than the KICE serif/italic math style, and the line weights are thinner. The left curve endpoints and the proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The two curve equation labels are garbled: their broken LaTeX renders as overlapping, unreadable text in the middle of the figure, and they are not placed next to their curves. The y=2x+k label sits mid-figure on the left of the line instead of near its top end. The Q label is above the intersection instead of below it. The font is sans-serif rather than KICE serif, and the curve labels are not typeset as math. Proportions are roughly right, but the plot is narrower and the top curve is less steep at the left.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Both curve equation labels are garbled: they are rendered as overlapping, unreadable text in the middle of the figure instead of sitting beside their curves. The fraction formatting is broken. The y=2x+k label is misplaced at the middle left, away from the top of its line. Q is placed above the intersection rather than below it. The font is sans-serif rather than the KICE serif/italic math style, and the line weights are thinner. The left curve endpoints and the proportions differ slightly. | j2: The two curve equation labels are garbled: their broken LaTeX renders as overlapping, unreadable text in the middle of the figure, and they are not placed next to their curves. The y=2x+k label sits mid-figure on the left of the line instead of near its top end. The Q label is above the intersection instead of below it. The font is sans-serif rather than KICE serif, and the curve labels are not typeset as math. Proportions are roughly right, but the plot is narrower and the top curve is less steep at the left."
+}
