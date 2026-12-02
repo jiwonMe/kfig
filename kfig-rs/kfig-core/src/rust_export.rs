@@ -1,11 +1,11 @@
 use std::cell::RefCell;
 use std::path::Path;
 use std::rc::Rc;
-use std::time::Instant;
+use std::time::{Duration, Instant};
 
 use crate::build;
 use crate::model::panel::solve_score::hard_cost;
-use crate::model::Panel;
+use crate::model::{set_solve_deadline, Panel};
 use crate::render::render_from_panels;
 use serde::{Deserialize, Serialize};
 
@@ -49,6 +49,7 @@ pub fn solve_render_export(
         }
     };
     let t0 = Instant::now();
+    set_solve_deadline(Some(t0 + Duration::from_secs(52)));
     for p in &panels {
         let mut panel = p.borrow_mut();
         let mut solved = false;
@@ -63,6 +64,7 @@ pub fn solve_render_export(
             return st;
         }
     }
+    set_solve_deadline(None);
     let res = residual_of(&panels);
     st.solve_ms = t0.elapsed().as_millis() as u64;
     st.residual = Some(res);

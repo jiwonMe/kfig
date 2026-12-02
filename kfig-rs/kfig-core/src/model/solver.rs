@@ -1,3 +1,8 @@
+use std::sync::Mutex;
+use std::time::Instant;
+
+static SOLVE_DEADLINE: Mutex<Option<Instant>> = Mutex::new(None);
+
 #[derive(Clone, Copy)]
 pub struct SolveOpts {
     pub max_iter: usize,
@@ -17,7 +22,20 @@ impl Default for SolveOpts {
     }
 }
 
-pub fn set_solve_deadline(_deadline: Option<std::time::Instant>) {}
+pub fn set_solve_deadline(deadline: Option<Instant>) {
+    if let Ok(mut g) = SOLVE_DEADLINE.lock() {
+        *g = deadline;
+    }
+}
+
+pub(crate) fn past_solve_deadline() -> bool {
+    SOLVE_DEADLINE
+        .lock()
+        .ok()
+        .and_then(|g| *g)
+        .map(|d| Instant::now() >= d)
+        .unwrap_or(false)
+}
 
 /// Dense LM aligned with Python `least_squares` nfev budgets (homotopy passes use `max_iter` as cap).
 pub fn lm_solve(
@@ -38,6 +56,9 @@ pub fn lm_solve(
     nfev += 1;
     let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
     while nfev < budget {
+        if past_solve_deadline() {
+            return Ok(x);
+        }
         let m = r0.len();
         let mut j = vec![vec![0.0; n]; m];
         for jcol in 0..n {

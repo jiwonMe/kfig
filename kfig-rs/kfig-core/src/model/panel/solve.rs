@@ -5,7 +5,7 @@ use rand_pcg::Pcg64;
 use crate::ast::{Call, Expr};
 use crate::error::KFigError;
 
-use super::super::solver::{lm_solve, SolveOpts};
+use super::super::solver::{lm_solve, past_solve_deadline, SolveOpts};
 use super::solve_score::{degenerate, hard_cost, rank_key, rank_lt, soft_scores};
 use super::super::util::{split_seq, BIG, K};
 use super::Panel;
@@ -74,7 +74,7 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
     let nv = p.nvars();
     let mut rng = Pcg64::seed_from_u64(md5_seed(p, seed));
     let mut probe = None;
-    for trial in 0..800 {
+    for trial in 0..200 {
         let sig = if trial % 5 == 0 {
             1.0
         } else if trial % 3 == 2 {
@@ -115,6 +115,9 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
         gtol: t,
     };
     for k in 0..starts {
+        if past_solve_deadline() {
+            break;
+        }
         let x0k = if k == 0 { probe.clone() } else if k % 3 == 2 { sample_x(&mut rng, nv, 6.0) } else { sample_x(&mut rng, nv, 2.5) };
         let r0 = if k > 0 { p.residuals(&x0k) } else { vec![] };
         if k > 0 && r0.iter().any(|r| r.abs() >= BIG) {
@@ -134,9 +137,13 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
     }
     let (_, best_x) = best.ok_or_else(|| KFigError::new(0, "solver failed: every start hit an impossible construction"))?;
     p.hard_w = 1e4;
-    p.x = match lm_solve(|x| p.residuals(x), &best_x, lim(40, 1e-13)) {
+    p.x = if past_solve_deadline() {
+        best_x
+    } else {
+        match lm_solve(|x| p.residuals(x), &best_x, lim(40, 1e-13)) {
         Ok(pol) if hard_cost(p, &pol) <= hard_cost(p, &best_x) + 1e-12 => pol,
         _ => best_x,
+    }
     };
     p.hard_w = 10.0;
     p.finish().map(|_| ())
