@@ -36,42 +36,17 @@ async function loadExampleSource(path) {
   throw new Error(`Could not load ${path}`);
 }
 
-function parseTranslate(transform) {
-  if (!transform) return { x: 0, y: 0 };
-  const m = transform.match(/translate\(\s*([-\d.]+)\s*,\s*([-\d.]+)\s*\)/);
-  if (!m) return { x: 0, y: 0 };
-  return { x: parseFloat(m[1]), y: parseFloat(m[2]) };
-}
-
 function renderKaTeX(root) {
   if (!window.katex) return;
-  const svg = root.querySelector("svg");
-  if (!svg) return;
-  root.querySelectorAll("text[data-katex]").forEach((textEl) => {
-    const tex = textEl.getAttribute("data-katex");
-    if (!tex) return;
-    const wrap = textEl.parentElement;
-    if (!wrap || wrap.namespaceURI !== "http://www.w3.org/2000/svg") return;
-    const fs = parseFloat(textEl.getAttribute("font-size") || "16");
-    const { x, y } = parseTranslate(wrap.getAttribute("transform") || "");
-    const fo = document.createElementNS("http://www.w3.org/2000/svg", "foreignObject");
-    const w = Math.max(120, tex.length * fs * 0.55);
-    const h = Math.max(28, fs * 1.6);
-    fo.setAttribute("x", String(x - w / 2));
-    fo.setAttribute("y", String(-y - h / 2));
-    fo.setAttribute("width", String(w));
-    fo.setAttribute("height", String(h));
-    const div = document.createElement("div");
-    div.setAttribute("xmlns", "http://www.w3.org/1999/xhtml");
-    div.className = "kfig-katex";
-    div.style.cssText = `width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:${fs}px;color:#000`;
+  root.querySelectorAll(".kfig-katex[data-katex], [data-katex].kfig-katex").forEach((el) => {
+    const tex = el.getAttribute("data-katex");
+    if (!tex || el.dataset.katexDone) return;
     try {
-      window.katex.render(tex, div, { throwOnError: false, displayMode: false });
+      window.katex.render(tex, el, { throwOnError: false, displayMode: false });
+      el.dataset.katexDone = "1";
     } catch {
-      div.textContent = tex;
+      el.textContent = tex;
     }
-    fo.appendChild(div);
-    wrap.replaceChild(fo, textEl);
   });
 }
 

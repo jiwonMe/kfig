@@ -98,13 +98,25 @@ pub fn render_svg(panels: &[PanelPx]) -> String {
             ));
             out.push('\n');
         }
+    }
+    out.push_str("</g>\n");
+    let ox = w / 2.0 - cx;
+    let oy = h / 2.0 + cy;
+    for pan in panels {
+        let sh = &pan.offset;
         for l in &pan.labels {
             if let Some(ref c) = l.center {
-                emit_label(&mut out, l, v2(c[0] + sh[0], c[1] + sh[1]));
+                let px = c[0] + sh[0];
+                let py = c[1] + sh[1];
+                emit_label(
+                    &mut out,
+                    l,
+                    v2(ox + px, oy - py),
+                );
             }
         }
     }
-    out.push_str("</g>\n</svg>\n");
+    out.push_str("</svg>\n");
     out
 }
 
@@ -166,21 +178,23 @@ fn emit_prim(out: &mut String, p: &Prim, sh: &Point) {
 }
 
 fn emit_label(out: &mut String, l: &Label, c: Point) {
+    let w = l.w.max(l.fs);
+    let h = l.h.max(l.fs * 1.2);
     if is_plain(&l.tex) {
         let esc = xml_escape(&l.tex);
         out.push_str(&format!(
-            r#"<text x="{:.3}" y="{:.3}" font-family="serif" font-size="{:.1}" fill="{}" text-anchor="middle" dominant-baseline="middle">{esc}</text>"#,
-            c[0],
-            c[1],
-            l.fs,
-            l.color
+            r#"<text x="{:.3}" y="{:.3}" font-family="'Noto Serif KR',serif" font-size="{:.1}" fill="{}" text-anchor="middle" dominant-baseline="middle">{esc}</text>"#,
+            c[0], c[1], l.fs, l.color
         ));
     } else {
         let tex = escape_attr(&l.tex);
+        let x = c[0] - w / 2.0;
+        let y = c[1] - h / 2.0;
         out.push_str(&format!(
-            r#"<g transform="translate({:.3},{:.3})"><text data-katex="{tex}" font-size="{:.1}" fill="{}" text-anchor="middle" dominant-baseline="middle"> </text></g>"#,
-            c[0],
-            c[1],
+            r#"<foreignObject x="{x:.3}" y="{y:.3}" width="{w:.1}" height="{h:.1}" overflow="visible">"#,
+        ));
+        out.push_str(&format!(
+            r#"<div xmlns="http://www.w3.org/1999/xhtml" class="kfig-katex" data-katex="{tex}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:{:.1}px;color:{}"></div></foreignObject>"#,
             l.fs,
             l.color
         ));
