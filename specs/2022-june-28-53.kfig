@@ -1,0 +1,25 @@
+# 2022 6월 모평 28번 — 길이 2인 AB를 지름으로 하는 반원, ∠OAP = θ, f(θ) = [OAP], g(θ) = [PQR]
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+semicircle(A, B)
+segment(A, B)
+on(P, semicircle(A, B))
+param t in (0.25, pi/4)
+angle(O, A, P) = t
+m = perpline(line(A, B), B) hidden
+Q = meet(line(O, P), m)
+R = meet(bisector(O, Q, B), line(A, P))
+s = meet(line(A, P), m)
+segment(A, s)
+segment(B, Q)
+segment(O, Q)
+segment(Q, R)
+polygon(O, A, P) fill
+polygon(P, Q, R) fill
+label(polygon(O, A, P), "f(\theta)")
+label(polygon(P, Q, R), "g(\theta)")
+label(angle(O, A, P), "\theta")
+angle(O, Q, R)
+angle(R, Q, B)
+rightangle(A, B, Q)

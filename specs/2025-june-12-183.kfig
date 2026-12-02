@@ -1,0 +1,15 @@
+# 2025 6월 모평 12번 — 곡선 y = 1 - 2^{-x} 위의 제1사분면의 점 A, AB = 2CD
+axes(x=[-1.6, 2.6], y=[-1.8, 4.6])
+f(x) = 2^x
+g(x) = 1 - 2^(-x)
+graph(f)
+graph(g)
+param a in (0.1, 3)
+A = (a, g(a))
+B = meet(line(A, A + (0, 1)), graph(f))       # A를 지나고 y축에 평행한 직선
+C = meet(line(A, A + (1, 0)), graph(f))       # A를 지나고 x축에 평행한 직선
+D = meet(line(C, C + (0, 1)), graph(g))
+|AB| = 2|CD|
+polygon(A, B, C, D) fill
+label(graph(f), "y=2^x")
+label(graph(g), "y=1-2^{-x}")

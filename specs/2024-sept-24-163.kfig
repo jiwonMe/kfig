@@ -1,0 +1,7 @@
+# 2024 9월 모평 24번(확통) — 직사각형 모양으로 연결된 도로망, A → P → B 최단 경로
+g = grid(4, 2)
+A = node(g, 0, 0)
+B = node(g, 4, 2)
+P = node(g, 3, 1)
+dot(A, B, P)
+label(P, "\mathrm{P}", dir=bottom)

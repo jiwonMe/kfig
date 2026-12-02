@@ -1,0 +1,18 @@
+# 2025 6월 모평 13번 — 곡선 y = x^3/4 + x/2, 직선 y = mx + 2 (m < -1), 직선 x = 2
+param m in (-5, -1)
+axes(x=[-1.6, 3.0], y=[-1.4, 4.4])
+f(x) = x^3/4 + x/2
+l(x) = m x + 2
+graph(f)
+graph(l)
+line((2, 0), (2, 1))
+P = meet(graph(f), graph(l))
+hide(P)
+rA = between(l, f, 0, x(P))
+rB = between(f, l, x(P), 2)
+area(rB) - area(rA) = 2/3
+label(rA, "A")
+label(rB, "B")
+label(graph(f), "y=\frac{1}{4}x^3+\frac{1}{2}x")
+label(graph(l), "y=mx+2")
+label(line((2, 0), (2, 1)), "x=2")

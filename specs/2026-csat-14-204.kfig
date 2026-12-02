@@ -1,0 +1,23 @@
+# 2026 수능 14번 — AB = 3, BC = 4, ∠B = π/2 인 직각삼각형 ABC
+polygon(A, B, C)
+horizontal(A, B)
+|AB| = 3
+|BC| = 4
+angle(A, B, C) = 90deg
+ccw(A, B, C)
+rightangle(A, B, C)
+D = divide(A, B, 2, 1)                 # AB를 2:1로 내분
+k1 = circle(A, D)                      # 중심 A, 반지름 AD
+E = meet(segment(A, C), k1)
+F = meet(line(A, B), k1, other=D)
+on(G, arc(A, E, F))                    # 호 EF 위의 점 G
+|CG| = 2sqrt(6)
+k2 = circle(C, E, G)
+on(H, k2)
+angle(H, C, G) = angle(B, A, C)
+opposite(H, E, line(C, G))
+segment(F, B)
+segment(G, C)
+segment(G, H)
+segment(H, C)
+angle(B, A, C)

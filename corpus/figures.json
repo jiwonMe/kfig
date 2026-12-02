@@ -1,0 +1,3597 @@
+[
+ {
+  "id": "2021-csat-가형-p3-q9-f0",
+  "members": [
+   0
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [],
+  "page": 3,
+  "item": 9,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   99.0,
+   704.0,
+   394.0,
+   781.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p3-q9-f0.png",
+  "item_img": "corpus/items/2021-csat-가형-p3-q9-f0.png"
+ },
+ {
+  "id": "2021-csat-가형-p3-q10-f1",
+  "members": [
+   1
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [
+   "2021_csat_math_na_q.pdf"
+  ],
+  "page": 3,
+  "item": 10,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   503.0,
+   285.0,
+   687.0,
+   461.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p3-q10-f1.png",
+  "item_img": "corpus/items/2021-csat-가형-p3-q10-f1.png"
+ },
+ {
+  "id": "2021-csat-가형-p5-q14-f2",
+  "members": [
+   2
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [],
+  "page": 5,
+  "item": 14,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   448.0,
+   467.0,
+   743.0,
+   799.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p5-q14-f2.png",
+  "item_img": "corpus/items/2021-csat-가형-p5-q14-f2.png"
+ },
+ {
+  "id": "2021-csat-가형-p6-q16-f3",
+  "members": [
+   3
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [],
+  "page": 6,
+  "item": 16,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   633.0,
+   304.0,
+   762.0,
+   468.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p6-q16-f3.png",
+  "item_img": "corpus/items/2021-csat-가형-p6-q16-f3.png"
+ },
+ {
+  "id": "2021-csat-가형-p8-q19-f4",
+  "members": [
+   4
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [],
+  "page": 8,
+  "item": 19,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   141.0,
+   442.0,
+   352.0,
+   579.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p8-q19-f4.png",
+  "item_img": "corpus/items/2021-csat-가형-p8-q19-f4.png"
+ },
+ {
+  "id": "2021-csat-가형-p10-q24-f5",
+  "members": [
+   5
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 24,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   123.0,
+   364.0,
+   370.0,
+   553.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p10-q24-f5.png",
+  "item_img": "corpus/items/2021-csat-가형-p10-q24-f5.png"
+ },
+ {
+  "id": "2021-csat-가형-p10-q26-f6",
+  "members": [
+   6
+  ],
+  "pdf": "2021_csat_math_ga_q.pdf",
+  "also": [
+   "2021_csat_math_na_q.pdf"
+  ],
+  "page": 10,
+  "item": 26,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "가형",
+  "clip": [
+   530.0,
+   337.0,
+   672.0,
+   496.0
+  ],
+  "crop": "corpus/crops/2021-csat-가형-p10-q26-f6.png",
+  "item_img": "corpus/items/2021-csat-가형-p10-q26-f6.png"
+ },
+ {
+  "id": "2021-csat-나형-p12-q29-f7",
+  "members": [
+   7
+  ],
+  "pdf": "2021_csat_math_na_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2021,
+  "exam": "csat",
+  "sub": "나형",
+  "clip": [
+   141.0,
+   431.0,
+   352.0,
+   568.0
+  ],
+  "crop": "corpus/crops/2021-csat-나형-p12-q29-f7.png",
+  "item_img": "corpus/items/2021-csat-나형-p12-q29-f7.png"
+ },
+ {
+  "id": "2021-june-가형-p3-q8-f8",
+  "members": [
+   8
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [
+   "2021_mock06_math_na_q.pdf"
+  ],
+  "page": 3,
+  "item": 8,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   176.0,
+   309.0,
+   318.0,
+   449.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p3-q8-f8.png",
+  "item_img": "corpus/items/2021-june-가형-p3-q8-f8.png"
+ },
+ {
+  "id": "2021-june-가형-p6-q16-f9",
+  "members": [
+   9,
+   10
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [],
+  "page": 6,
+  "item": 16,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   481.0,
+   403.0,
+   709.0,
+   613.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p6-q16-f9.png",
+  "item_img": "corpus/items/2021-june-가형-p6-q16-f9.png"
+ },
+ {
+  "id": "2021-june-가형-p7-q17-f10",
+  "members": [
+   11
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [],
+  "page": 7,
+  "item": 17,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   129.0,
+   393.0,
+   364.0,
+   469.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p7-q17-f10.png",
+  "item_img": "corpus/items/2021-june-가형-p7-q17-f10.png"
+ },
+ {
+  "id": "2021-june-가형-p8-q20-f11",
+  "members": [
+   12
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [],
+  "page": 8,
+  "item": 20,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   487.0,
+   515.0,
+   716.0,
+   852.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p8-q20-f11.png",
+  "item_img": "corpus/items/2021-june-가형-p8-q20-f11.png"
+ },
+ {
+  "id": "2021-june-가형-p11-q27-f12",
+  "members": [
+   13
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [
+   "2021_mock06_math_na_q.pdf"
+  ],
+  "page": 11,
+  "item": 27,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   184.0,
+   312.0,
+   310.0,
+   443.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p11-q27-f12.png",
+  "item_img": "corpus/items/2021-june-가형-p11-q27-f12.png"
+ },
+ {
+  "id": "2021-june-가형-p11-q28-f13",
+  "members": [
+   14
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   453.0,
+   368.0,
+   737.0,
+   523.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p11-q28-f13.png",
+  "item_img": "corpus/items/2021-june-가형-p11-q28-f13.png"
+ },
+ {
+  "id": "2021-june-가형-p12-q30-f14",
+  "members": [
+   15
+  ],
+  "pdf": "2021_mock06_math_ga_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2021,
+  "exam": "june",
+  "sub": "가형",
+  "clip": [
+   468.0,
+   397.0,
+   722.0,
+   536.0
+  ],
+  "crop": "corpus/crops/2021-june-가형-p12-q30-f14.png",
+  "item_img": "corpus/items/2021-june-가형-p12-q30-f14.png"
+ },
+ {
+  "id": "2021-june-나형-p2-q7-f15",
+  "members": [
+   16
+  ],
+  "pdf": "2021_mock06_math_na_q.pdf",
+  "also": [],
+  "page": 2,
+  "item": 7,
+  "year": 2021,
+  "exam": "june",
+  "sub": "나형",
+  "clip": [
+   497.0,
+   203.0,
+   693.0,
+   336.0
+  ],
+  "crop": "corpus/crops/2021-june-나형-p2-q7-f15.png",
+  "item_img": "corpus/items/2021-june-나형-p2-q7-f15.png"
+ },
+ {
+  "id": "2021-sept-가형-p3-q9-f16",
+  "members": [
+   17
+  ],
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "also": [
+   "2021_mock09_math_na_q.pdf"
+  ],
+  "page": 3,
+  "item": 9,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "가형",
+  "clip": [
+   179.0,
+   679.0,
+   315.0,
+   810.0
+  ],
+  "crop": "corpus/crops/2021-sept-가형-p3-q9-f16.png",
+  "item_img": "corpus/items/2021-sept-가형-p3-q9-f16.png"
+ },
+ {
+  "id": "2021-sept-가형-p4-q12-f17",
+  "members": [
+   18
+  ],
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "also": [
+   "2021_mock09_math_na_q.pdf"
+  ],
+  "page": 4,
+  "item": 12,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "가형",
+  "clip": [
+   541.0,
+   264.0,
+   649.0,
+   442.0
+  ],
+  "crop": "corpus/crops/2021-sept-가형-p4-q12-f17.png",
+  "item_img": "corpus/items/2021-sept-가형-p4-q12-f17.png"
+ },
+ {
+  "id": "2021-sept-가형-p5-q13-f18",
+  "members": [
+   19,
+   20
+  ],
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "also": [
+   "2021_mock09_math_na_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "가형",
+  "clip": [
+   144.0,
+   295.0,
+   349.0,
+   492.0
+  ],
+  "crop": "corpus/crops/2021-sept-가형-p5-q13-f18.png",
+  "item_img": "corpus/items/2021-sept-가형-p5-q13-f18.png"
+ },
+ {
+  "id": "2021-sept-가형-p6-q16-f19",
+  "members": [
+   21
+  ],
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "also": [
+   "2021_mock09_math_na_q.pdf"
+  ],
+  "page": 6,
+  "item": 16,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "가형",
+  "clip": [
+   473.0,
+   346.0,
+   729.0,
+   508.0
+  ],
+  "crop": "corpus/crops/2021-sept-가형-p6-q16-f19.png",
+  "item_img": "corpus/items/2021-sept-가형-p6-q16-f19.png"
+ },
+ {
+  "id": "2021-sept-가형-p11-q28-f20",
+  "members": [
+   22
+  ],
+  "pdf": "2021_mock09_math_ga_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "가형",
+  "clip": [
+   473.0,
+   369.0,
+   717.0,
+   503.0
+  ],
+  "crop": "corpus/crops/2021-sept-가형-p11-q28-f20.png",
+  "item_img": "corpus/items/2021-sept-가형-p11-q28-f20.png"
+ },
+ {
+  "id": "2021-sept-나형-p2-q6-f21",
+  "members": [
+   23
+  ],
+  "pdf": "2021_mock09_math_na_q.pdf",
+  "also": [],
+  "page": 2,
+  "item": 6,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "나형",
+  "clip": [
+   156.0,
+   599.0,
+   337.0,
+   750.0
+  ],
+  "crop": "corpus/crops/2021-sept-나형-p2-q6-f21.png",
+  "item_img": "corpus/items/2021-sept-나형-p2-q6-f21.png"
+ },
+ {
+  "id": "2021-sept-나형-p8-q19-f22",
+  "members": [
+   24
+  ],
+  "pdf": "2021_mock09_math_na_q.pdf",
+  "also": [],
+  "page": 8,
+  "item": 19,
+  "year": 2021,
+  "exam": "sept",
+  "sub": "나형",
+  "clip": [
+   187.0,
+   398.0,
+   318.0,
+   534.0
+  ],
+  "crop": "corpus/crops/2021-sept-나형-p8-q19-f22.png",
+  "item_img": "corpus/items/2021-sept-나형-p8-q19-f22.png"
+ },
+ {
+  "id": "2022-csat-기하-p1-q4-f23",
+  "members": [
+   25
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   488.0,
+   606.0,
+   702.0,
+   770.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p1-q4-f23.png",
+  "item_img": "corpus/items/2022-csat-기하-p1-q4-f23.png"
+ },
+ {
+  "id": "2022-csat-기하-p1-qNone-f24",
+  "members": [
+   26
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [
+   "2022_csat_math_giha_q.pdf",
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_mijeok_q.pdf",
+   "2022_csat_math_mijeok_q.pdf",
+   "2022_mock06_math_giha_q.pdf",
+   "2022_mock06_math_giha_q.pdf",
+   "2022_mock06_math_hwakton_q.pdf",
+   "2022_mock06_math_hwakton_q.pdf",
+   "2022_mock06_math_mijeok_q.pdf",
+   "2022_mock06_math_mijeok_q.pdf",
+   "2022_mock09_math_giha_q.pdf",
+   "2022_mock09_math_giha_q.pdf",
+   "2022_mock09_math_hwakton_q.pdf",
+   "2022_mock09_math_hwakton_q.pdf",
+   "2022_mock09_math_mijeok_q.pdf",
+   "2022_mock09_math_mijeok_q.pdf",
+   "2023_csat_math_giha_q.pdf",
+   "2023_csat_math_giha_q.pdf",
+   "2023_csat_math_hwakton_q.pdf",
+   "2023_csat_math_hwakton_q.pdf",
+   "2023_csat_math_mijeok_q.pdf",
+   "2023_csat_math_mijeok_q.pdf",
+   "2023_mock06_math_giha_q.pdf",
+   "2023_mock06_math_giha_q.pdf",
+   "2023_mock06_math_hwakton_q.pdf",
+   "2023_mock06_math_hwakton_q.pdf",
+   "2023_mock06_math_mijeok_q.pdf",
+   "2023_mock06_math_mijeok_q.pdf",
+   "2023_mock09_math_giha_q.pdf",
+   "2023_mock09_math_giha_q.pdf",
+   "2023_mock09_math_hwakton_q.pdf",
+   "2023_mock09_math_hwakton_q.pdf",
+   "2023_mock09_math_mijeok_q.pdf",
+   "2023_mock09_math_mijeok_q.pdf",
+   "2024_csat_math_giha_q.pdf",
+   "2024_csat_math_giha_q.pdf",
+   "2024_csat_math_hwakton_q.pdf",
+   "2024_csat_math_hwakton_q.pdf",
+   "2024_csat_math_mijeok_q.pdf",
+   "2024_csat_math_mijeok_q.pdf",
+   "2024_mock06_math_giha_q.pdf",
+   "2024_mock06_math_giha_q.pdf",
+   "2024_mock06_math_hwakton_q.pdf",
+   "2024_mock06_math_hwakton_q.pdf",
+   "2024_mock06_math_mijeok_q.pdf",
+   "2024_mock06_math_mijeok_q.pdf",
+   "2024_mock09_math_giha_q.pdf",
+   "2024_mock09_math_giha_q.pdf",
+   "2024_mock09_math_hwakton_q.pdf",
+   "2024_mock09_math_hwakton_q.pdf",
+   "2024_mock09_math_mijeok_q.pdf",
+   "2024_mock09_math_mijeok_q.pdf",
+   "2025_csat_math_giha_q.pdf",
+   "2025_csat_math_giha_q.pdf",
+   "2025_csat_math_hwakton_q.pdf",
+   "2025_csat_math_hwakton_q.pdf",
+   "2025_csat_math_mijeok_q.pdf",
+   "2025_csat_math_mijeok_q.pdf",
+   "2025_mock06_math_giha_q.pdf",
+   "2025_mock06_math_giha_q.pdf",
+   "2025_mock06_math_hwakton_q.pdf",
+   "2025_mock06_math_hwakton_q.pdf",
+   "2025_mock06_math_mijeok_q.pdf",
+   "2025_mock06_math_mijeok_q.pdf",
+   "2025_mock09_math_giha_q.pdf",
+   "2025_mock09_math_giha_q.pdf",
+   "2025_mock09_math_hwakton_q.pdf",
+   "2025_mock09_math_hwakton_q.pdf",
+   "2025_mock09_math_mijeok_q.pdf",
+   "2025_mock09_math_mijeok_q.pdf",
+   "2026_csat_math_giha_q.pdf",
+   "2026_csat_math_giha_q.pdf",
+   "2026_csat_math_hwakton_q.pdf",
+   "2026_csat_math_hwakton_q.pdf",
+   "2026_csat_math_mijeok_q.pdf",
+   "2026_csat_math_mijeok_q.pdf",
+   "2026_mock06_math_giha_q.pdf",
+   "2026_mock06_math_giha_q.pdf",
+   "2026_mock06_math_hwakton_q.pdf",
+   "2026_mock06_math_hwakton_q.pdf",
+   "2026_mock06_math_mijeok_q.pdf",
+   "2026_mock06_math_mijeok_q.pdf",
+   "2026_mock09_math_giha_q.pdf",
+   "2026_mock09_math_giha_q.pdf",
+   "2026_mock09_math_hwakton_q.pdf",
+   "2026_mock09_math_hwakton_q.pdf",
+   "2026_mock09_math_mijeok_q.pdf",
+   "2026_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": null,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   331.0,
+   146.0,
+   512.0,
+   203.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p1-qNone-f24.png",
+  "item_img": "corpus/items/2022-csat-기하-p1-qNone-f24.png"
+ },
+ {
+  "id": "2022-csat-기하-p3-q9-f25",
+  "members": [
+   27
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_mijeok_q.pdf"
+  ],
+  "page": 3,
+  "item": 9,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   146.0,
+   617.0,
+   348.0,
+   867.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p3-q9-f25.png",
+  "item_img": "corpus/items/2022-csat-기하-p3-q9-f25.png"
+ },
+ {
+  "id": "2022-csat-기하-p4-q11-f26",
+  "members": [
+   28
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 11,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   139.0,
+   366.0,
+   354.0,
+   573.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p4-q11-f26.png",
+  "item_img": "corpus/items/2022-csat-기하-p4-q11-f26.png"
+ },
+ {
+  "id": "2022-csat-기하-p6-q15-f27",
+  "members": [
+   29
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [
+   "2022_csat_math_hwakton_q.pdf",
+   "2022_csat_math_mijeok_q.pdf"
+  ],
+  "page": 6,
+  "item": 15,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   131.0,
+   271.0,
+   363.0,
+   450.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p6-q15-f27.png",
+  "item_img": "corpus/items/2022-csat-기하-p6-q15-f27.png"
+ },
+ {
+  "id": "2022-csat-기하-p10-q26-f28",
+  "members": [
+   30,
+   31
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   462.0,
+   327.0,
+   728.0,
+   577.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p10-q26-f28.png",
+  "item_img": "corpus/items/2022-csat-기하-p10-q26-f28.png"
+ },
+ {
+  "id": "2022-csat-기하-p11-q27-f29",
+  "members": [
+   32
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   162.0,
+   222.0,
+   331.0,
+   400.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p11-q27-f29.png",
+  "item_img": "corpus/items/2022-csat-기하-p11-q27-f29.png"
+ },
+ {
+  "id": "2022-csat-기하-p11-q28-f30",
+  "members": [
+   33,
+   34
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   477.0,
+   302.0,
+   714.0,
+   527.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p11-q28-f30.png",
+  "item_img": "corpus/items/2022-csat-기하-p11-q28-f30.png"
+ },
+ {
+  "id": "2022-csat-기하-p12-q29-f31",
+  "members": [
+   35
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   174.0,
+   457.0,
+   319.0,
+   626.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p12-q29-f31.png",
+  "item_img": "corpus/items/2022-csat-기하-p12-q29-f31.png"
+ },
+ {
+  "id": "2022-csat-기하-p12-q30-f32",
+  "members": [
+   36
+  ],
+  "pdf": "2022_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   475.0,
+   430.0,
+   715.0,
+   671.0
+  ],
+  "crop": "corpus/crops/2022-csat-기하-p12-q30-f32.png",
+  "item_img": "corpus/items/2022-csat-기하-p12-q30-f32.png"
+ },
+ {
+  "id": "2022-csat-확률과통계-p10-q26-f33",
+  "members": [
+   37
+  ],
+  "pdf": "2022_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   527.0,
+   293.0,
+   664.0,
+   422.0
+  ],
+  "crop": "corpus/crops/2022-csat-확률과통계-p10-q26-f33.png",
+  "item_img": "corpus/items/2022-csat-확률과통계-p10-q26-f33.png"
+ },
+ {
+  "id": "2022-csat-확률과통계-p12-q29-f34",
+  "members": [
+   38
+  ],
+  "pdf": "2022_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   120.0,
+   267.0,
+   373.0,
+   387.0
+  ],
+  "crop": "corpus/crops/2022-csat-확률과통계-p12-q29-f34.png",
+  "item_img": "corpus/items/2022-csat-확률과통계-p12-q29-f34.png"
+ },
+ {
+  "id": "2022-csat-미적분-p12-q29-f35",
+  "members": [
+   39,
+   40
+  ],
+  "pdf": "2022_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   97.0,
+   419.0,
+   396.0,
+   591.0
+  ],
+  "crop": "corpus/crops/2022-csat-미적분-p12-q29-f35.png",
+  "item_img": "corpus/items/2022-csat-미적분-p12-q29-f35.png"
+ },
+ {
+  "id": "2022-june-기하-p1-q4-f36",
+  "members": [
+   41,
+   42
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [
+   "2022_mock06_math_hwakton_q.pdf",
+   "2022_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   475.0,
+   595.0,
+   715.0,
+   763.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p1-q4-f36.png",
+  "item_img": "corpus/items/2022-june-기하-p1-q4-f36.png"
+ },
+ {
+  "id": "2022-june-기하-p4-q12-f37",
+  "members": [
+   43
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [
+   "2022_mock06_math_hwakton_q.pdf",
+   "2022_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 12,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   476.0,
+   295.0,
+   715.0,
+   452.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p4-q12-f37.png",
+  "item_img": "corpus/items/2022-june-기하-p4-q12-f37.png"
+ },
+ {
+  "id": "2022-june-기하-p10-q26-f38",
+  "members": [
+   44
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   511.0,
+   205.0,
+   679.0,
+   360.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p10-q26-f38.png",
+  "item_img": "corpus/items/2022-june-기하-p10-q26-f38.png"
+ },
+ {
+  "id": "2022-june-기하-p11-q27-f39",
+  "members": [
+   45
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   123.0,
+   280.0,
+   371.0,
+   476.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p11-q27-f39.png",
+  "item_img": "corpus/items/2022-june-기하-p11-q27-f39.png"
+ },
+ {
+  "id": "2022-june-기하-p11-q28-f40",
+  "members": [
+   46
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   497.0,
+   329.0,
+   694.0,
+   494.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p11-q28-f40.png",
+  "item_img": "corpus/items/2022-june-기하-p11-q28-f40.png"
+ },
+ {
+  "id": "2022-june-기하-p12-q29-f41",
+  "members": [
+   47,
+   48
+  ],
+  "pdf": "2022_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   128.0,
+   337.0,
+   365.0,
+   552.0
+  ],
+  "crop": "corpus/crops/2022-june-기하-p12-q29-f41.png",
+  "item_img": "corpus/items/2022-june-기하-p12-q29-f41.png"
+ },
+ {
+  "id": "2022-june-확률과통계-p12-q29-f42",
+  "members": [
+   49,
+   50
+  ],
+  "pdf": "2022_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   139.0,
+   305.0,
+   354.0,
+   498.0
+  ],
+  "crop": "corpus/crops/2022-june-확률과통계-p12-q29-f42.png",
+  "item_img": "corpus/items/2022-june-확률과통계-p12-q29-f42.png"
+ },
+ {
+  "id": "2022-june-확률과통계-p12-q30-f43",
+  "members": [
+   51
+  ],
+  "pdf": "2022_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2022,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   528.0,
+   293.0,
+   663.0,
+   434.0
+  ],
+  "crop": "corpus/crops/2022-june-확률과통계-p12-q30-f43.png",
+  "item_img": "corpus/items/2022-june-확률과통계-p12-q30-f43.png"
+ },
+ {
+  "id": "2022-june-미적분-p10-q26-f44",
+  "members": [
+   52
+  ],
+  "pdf": "2022_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   436.0,
+   468.0,
+   755.0,
+   707.0
+  ],
+  "crop": "corpus/crops/2022-june-미적분-p10-q26-f44.png",
+  "item_img": "corpus/items/2022-june-미적분-p10-q26-f44.png"
+ },
+ {
+  "id": "2022-june-미적분-p11-q28-f45",
+  "members": [
+   53
+  ],
+  "pdf": "2022_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2022,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   493.0,
+   314.0,
+   698.0,
+   487.0
+  ],
+  "crop": "corpus/crops/2022-june-미적분-p11-q28-f45.png",
+  "item_img": "corpus/items/2022-june-미적분-p11-q28-f45.png"
+ },
+ {
+  "id": "2022-sept-기하-p3-q10-f46",
+  "members": [
+   54
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [
+   "2022_mock09_math_hwakton_q.pdf",
+   "2022_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 3,
+  "item": 10,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   468.0,
+   324.0,
+   722.0,
+   517.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p3-q10-f46.png",
+  "item_img": "corpus/items/2022-sept-기하-p3-q10-f46.png"
+ },
+ {
+  "id": "2022-sept-기하-p4-q12-f47",
+  "members": [
+   55
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [
+   "2022_mock09_math_hwakton_q.pdf",
+   "2022_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 12,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   490.0,
+   302.0,
+   700.0,
+   513.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p4-q12-f47.png",
+  "item_img": "corpus/items/2022-sept-기하-p4-q12-f47.png"
+ },
+ {
+  "id": "2022-sept-기하-p8-q21-f48",
+  "members": [
+   56,
+   57
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [
+   "2022_mock09_math_hwakton_q.pdf",
+   "2022_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 8,
+  "item": 21,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   117.0,
+   307.0,
+   376.0,
+   523.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p8-q21-f48.png",
+  "item_img": "corpus/items/2022-sept-기하-p8-q21-f48.png"
+ },
+ {
+  "id": "2022-sept-기하-p10-q26-f49",
+  "members": [
+   58
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   486.0,
+   295.0,
+   705.0,
+   484.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p10-q26-f49.png",
+  "item_img": "corpus/items/2022-sept-기하-p10-q26-f49.png"
+ },
+ {
+  "id": "2022-sept-기하-p11-q27-f50",
+  "members": [
+   59
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   164.0,
+   258.0,
+   329.0,
+   412.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p11-q27-f50.png",
+  "item_img": "corpus/items/2022-sept-기하-p11-q27-f50.png"
+ },
+ {
+  "id": "2022-sept-기하-p11-q28-f51",
+  "members": [
+   60
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   471.0,
+   295.0,
+   719.0,
+   520.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p11-q28-f51.png",
+  "item_img": "corpus/items/2022-sept-기하-p11-q28-f51.png"
+ },
+ {
+  "id": "2022-sept-기하-p12-q29-f52",
+  "members": [
+   61
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   145.0,
+   423.0,
+   348.0,
+   553.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p12-q29-f52.png",
+  "item_img": "corpus/items/2022-sept-기하-p12-q29-f52.png"
+ },
+ {
+  "id": "2022-sept-기하-p12-q29-f53",
+  "members": [
+   62
+  ],
+  "pdf": "2022_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   136.0,
+   556.0,
+   357.0,
+   716.0
+  ],
+  "crop": "corpus/crops/2022-sept-기하-p12-q29-f53.png",
+  "item_img": "corpus/items/2022-sept-기하-p12-q29-f53.png"
+ },
+ {
+  "id": "2022-sept-확률과통계-p10-q26-f54",
+  "members": [
+   63
+  ],
+  "pdf": "2022_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   453.0,
+   457.0,
+   738.0,
+   583.0
+  ],
+  "crop": "corpus/crops/2022-sept-확률과통계-p10-q26-f54.png",
+  "item_img": "corpus/items/2022-sept-확률과통계-p10-q26-f54.png"
+ },
+ {
+  "id": "2022-sept-미적분-p10-q26-f55",
+  "members": [
+   64,
+   65
+  ],
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   460.0,
+   257.0,
+   730.0,
+   446.0
+  ],
+  "crop": "corpus/crops/2022-sept-미적분-p10-q26-f55.png",
+  "item_img": "corpus/items/2022-sept-미적분-p10-q26-f55.png"
+ },
+ {
+  "id": "2022-sept-미적분-p11-q27-f56",
+  "members": [
+   66
+  ],
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   117.0,
+   500.0,
+   388.0,
+   841.0
+  ],
+  "crop": "corpus/crops/2022-sept-미적분-p11-q27-f56.png",
+  "item_img": "corpus/items/2022-sept-미적분-p11-q27-f56.png"
+ },
+ {
+  "id": "2022-sept-미적분-p11-q28-f57",
+  "members": [
+   67
+  ],
+  "pdf": "2022_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2022,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   486.0,
+   394.0,
+   705.0,
+   608.0
+  ],
+  "crop": "corpus/crops/2022-sept-미적분-p11-q28-f57.png",
+  "item_img": "corpus/items/2022-sept-미적분-p11-q28-f57.png"
+ },
+ {
+  "id": "2023-csat-기하-p3-q10-f58",
+  "members": [
+   68,
+   69
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [
+   "2023_csat_math_hwakton_q.pdf",
+   "2023_csat_math_mijeok_q.pdf"
+  ],
+  "page": 3,
+  "item": 10,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   487.0,
+   294.0,
+   704.0,
+   565.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p3-q10-f58.png",
+  "item_img": "corpus/items/2023-csat-기하-p3-q10-f58.png"
+ },
+ {
+  "id": "2023-csat-기하-p4-q11-f59",
+  "members": [
+   70
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [
+   "2023_csat_math_hwakton_q.pdf",
+   "2023_csat_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 11,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   160.0,
+   246.0,
+   334.0,
+   434.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p4-q11-f59.png",
+  "item_img": "corpus/items/2023-csat-기하-p4-q11-f59.png"
+ },
+ {
+  "id": "2023-csat-기하-p11-q27-f60",
+  "members": [
+   71,
+   72
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   111.0,
+   344.0,
+   383.0,
+   499.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p11-q27-f60.png",
+  "item_img": "corpus/items/2023-csat-기하-p11-q27-f60.png"
+ },
+ {
+  "id": "2023-csat-기하-p11-q28-f61",
+  "members": [
+   73
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   472.0,
+   355.0,
+   719.0,
+   560.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p11-q28-f61.png",
+  "item_img": "corpus/items/2023-csat-기하-p11-q28-f61.png"
+ },
+ {
+  "id": "2023-csat-기하-p12-q29-f62",
+  "members": [
+   74
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   145.0,
+   405.0,
+   348.0,
+   513.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p12-q29-f62.png",
+  "item_img": "corpus/items/2023-csat-기하-p12-q29-f62.png"
+ },
+ {
+  "id": "2023-csat-기하-p12-q30-f63",
+  "members": [
+   75
+  ],
+  "pdf": "2023_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   493.0,
+   336.0,
+   698.0,
+   574.0
+  ],
+  "crop": "corpus/crops/2023-csat-기하-p12-q30-f63.png",
+  "item_img": "corpus/items/2023-csat-기하-p12-q30-f63.png"
+ },
+ {
+  "id": "2023-csat-확률과통계-p10-q26-f64",
+  "members": [
+   76
+  ],
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   523.0,
+   331.0,
+   668.0,
+   481.0
+  ],
+  "crop": "corpus/crops/2023-csat-확률과통계-p10-q26-f64.png",
+  "item_img": "corpus/items/2023-csat-확률과통계-p10-q26-f64.png"
+ },
+ {
+  "id": "2023-csat-확률과통계-p11-q28-f65",
+  "members": [
+   77
+  ],
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   463.0,
+   202.0,
+   727.0,
+   308.0
+  ],
+  "crop": "corpus/crops/2023-csat-확률과통계-p11-q28-f65.png",
+  "item_img": "corpus/items/2023-csat-확률과통계-p11-q28-f65.png"
+ },
+ {
+  "id": "2023-csat-확률과통계-p12-q29-f66",
+  "members": [
+   78
+  ],
+  "pdf": "2023_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   131.0,
+   285.0,
+   363.0,
+   370.0
+  ],
+  "crop": "corpus/crops/2023-csat-확률과통계-p12-q29-f66.png",
+  "item_img": "corpus/items/2023-csat-확률과통계-p12-q29-f66.png"
+ },
+ {
+  "id": "2023-csat-미적분-p10-q26-f67",
+  "members": [
+   79,
+   80
+  ],
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   460.0,
+   270.0,
+   730.0,
+   461.0
+  ],
+  "crop": "corpus/crops/2023-csat-미적분-p10-q26-f67.png",
+  "item_img": "corpus/items/2023-csat-미적분-p10-q26-f67.png"
+ },
+ {
+  "id": "2023-csat-미적분-p11-q27-f68",
+  "members": [
+   81
+  ],
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   142.0,
+   505.0,
+   351.0,
+   864.0
+  ],
+  "crop": "corpus/crops/2023-csat-미적분-p11-q27-f68.png",
+  "item_img": "corpus/items/2023-csat-미적분-p11-q27-f68.png"
+ },
+ {
+  "id": "2023-csat-미적분-p11-q28-f69",
+  "members": [
+   82
+  ],
+  "pdf": "2023_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2023,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   448.0,
+   343.0,
+   742.0,
+   528.0
+  ],
+  "crop": "corpus/crops/2023-csat-미적분-p11-q28-f69.png",
+  "item_img": "corpus/items/2023-csat-미적분-p11-q28-f69.png"
+ },
+ {
+  "id": "2023-june-기하-p1-q4-f70",
+  "members": [
+   83
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [
+   "2023_mock06_math_hwakton_q.pdf",
+   "2023_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   503.0,
+   592.0,
+   688.0,
+   765.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p1-q4-f70.png",
+  "item_img": "corpus/items/2023-june-기하-p1-q4-f70.png"
+ },
+ {
+  "id": "2023-june-기하-p3-q10-f71",
+  "members": [
+   84
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [
+   "2023_mock06_math_hwakton_q.pdf",
+   "2023_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 3,
+  "item": 10,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   510.0,
+   256.0,
+   680.0,
+   418.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p3-q10-f71.png",
+  "item_img": "corpus/items/2023-june-기하-p3-q10-f71.png"
+ },
+ {
+  "id": "2023-june-기하-p5-q13-f72",
+  "members": [
+   85
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [
+   "2023_mock06_math_hwakton_q.pdf",
+   "2023_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   108.0,
+   440.0,
+   385.0,
+   651.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p5-q13-f72.png",
+  "item_img": "corpus/items/2023-june-기하-p5-q13-f72.png"
+ },
+ {
+  "id": "2023-june-기하-p10-q26-f73",
+  "members": [
+   86
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   457.0,
+   308.0,
+   733.0,
+   509.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p10-q26-f73.png",
+  "item_img": "corpus/items/2023-june-기하-p10-q26-f73.png"
+ },
+ {
+  "id": "2023-june-기하-p11-q27-f74",
+  "members": [
+   87
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   94.0,
+   295.0,
+   400.0,
+   407.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p11-q27-f74.png",
+  "item_img": "corpus/items/2023-june-기하-p11-q27-f74.png"
+ },
+ {
+  "id": "2023-june-기하-p12-q29-f75",
+  "members": [
+   88
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   133.0,
+   361.0,
+   361.0,
+   629.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p12-q29-f75.png",
+  "item_img": "corpus/items/2023-june-기하-p12-q29-f75.png"
+ },
+ {
+  "id": "2023-june-기하-p12-q30-f76",
+  "members": [
+   89
+  ],
+  "pdf": "2023_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2023,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   485.0,
+   424.0,
+   705.0,
+   619.0
+  ],
+  "crop": "corpus/crops/2023-june-기하-p12-q30-f76.png",
+  "item_img": "corpus/items/2023-june-기하-p12-q30-f76.png"
+ },
+ {
+  "id": "2023-june-확률과통계-p9-q24-f77",
+  "members": [
+   90
+  ],
+  "pdf": "2023_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 9,
+  "item": 24,
+  "year": 2023,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   471.0,
+   395.0,
+   719.0,
+   530.0
+  ],
+  "crop": "corpus/crops/2023-june-확률과통계-p9-q24-f77.png",
+  "item_img": "corpus/items/2023-june-확률과통계-p9-q24-f77.png"
+ },
+ {
+  "id": "2023-june-미적분-p10-q26-f78",
+  "members": [
+   91
+  ],
+  "pdf": "2023_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   455.0,
+   459.0,
+   736.0,
+   806.0
+  ],
+  "crop": "corpus/crops/2023-june-미적분-p10-q26-f78.png",
+  "item_img": "corpus/items/2023-june-미적분-p10-q26-f78.png"
+ },
+ {
+  "id": "2023-june-미적분-p12-q29-f79",
+  "members": [
+   92
+  ],
+  "pdf": "2023_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   144.0,
+   392.0,
+   349.0,
+   596.0
+  ],
+  "crop": "corpus/crops/2023-june-미적분-p12-q29-f79.png",
+  "item_img": "corpus/items/2023-june-미적분-p12-q29-f79.png"
+ },
+ {
+  "id": "2023-sept-기하-p4-q12-f80",
+  "members": [
+   93,
+   94,
+   95,
+   96
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [
+   "2023_mock09_math_hwakton_q.pdf",
+   "2023_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 12,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   468.0,
+   318.0,
+   723.0,
+   533.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p4-q12-f80.png",
+  "item_img": "corpus/items/2023-sept-기하-p4-q12-f80.png"
+ },
+ {
+  "id": "2023-sept-기하-p5-q13-f81",
+  "members": [
+   97,
+   98,
+   99
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [
+   "2023_mock09_math_hwakton_q.pdf",
+   "2023_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   109.0,
+   299.0,
+   385.0,
+   454.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p5-q13-f81.png",
+  "item_img": "corpus/items/2023-sept-기하-p5-q13-f81.png"
+ },
+ {
+  "id": "2023-sept-기하-p8-q21-f82",
+  "members": [
+   100,
+   101,
+   102,
+   103
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [
+   "2023_mock09_math_hwakton_q.pdf",
+   "2023_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 8,
+  "item": 21,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   117.0,
+   330.0,
+   377.0,
+   561.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p8-q21-f82.png",
+  "item_img": "corpus/items/2023-sept-기하-p8-q21-f82.png"
+ },
+ {
+  "id": "2023-sept-기하-p10-q25-f83",
+  "members": [
+   104,
+   105,
+   106,
+   107
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 25,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   120.0,
+   332.0,
+   373.0,
+   565.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p10-q25-f83.png",
+  "item_img": "corpus/items/2023-sept-기하-p10-q25-f83.png"
+ },
+ {
+  "id": "2023-sept-기하-p11-q27-f84",
+  "members": [
+   108,
+   109
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   144.0,
+   336.0,
+   349.0,
+   488.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p11-q27-f84.png",
+  "item_img": "corpus/items/2023-sept-기하-p11-q27-f84.png"
+ },
+ {
+  "id": "2023-sept-기하-p11-q28-f85",
+  "members": [
+   110,
+   111,
+   112
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   509.0,
+   345.0,
+   682.0,
+   612.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p11-q28-f85.png",
+  "item_img": "corpus/items/2023-sept-기하-p11-q28-f85.png"
+ },
+ {
+  "id": "2023-sept-기하-p12-q29-f86",
+  "members": [
+   113,
+   114,
+   115,
+   116
+  ],
+  "pdf": "2023_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   131.0,
+   437.0,
+   362.0,
+   671.0
+  ],
+  "crop": "corpus/crops/2023-sept-기하-p12-q29-f86.png",
+  "item_img": "corpus/items/2023-sept-기하-p12-q29-f86.png"
+ },
+ {
+  "id": "2023-sept-확률과통계-p10-q26-f87",
+  "members": [
+   117,
+   118
+  ],
+  "pdf": "2023_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   523.0,
+   274.0,
+   667.0,
+   415.0
+  ],
+  "crop": "corpus/crops/2023-sept-확률과통계-p10-q26-f87.png",
+  "item_img": "corpus/items/2023-sept-확률과통계-p10-q26-f87.png"
+ },
+ {
+  "id": "2023-sept-확률과통계-p12-q29-f88",
+  "members": [
+   119
+  ],
+  "pdf": "2023_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   180.0,
+   348.0,
+   314.0,
+   487.0
+  ],
+  "crop": "corpus/crops/2023-sept-확률과통계-p12-q29-f88.png",
+  "item_img": "corpus/items/2023-sept-확률과통계-p12-q29-f88.png"
+ },
+ {
+  "id": "2023-sept-미적분-p10-q26-f89",
+  "members": [
+   120,
+   121,
+   122,
+   123
+  ],
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   442.0,
+   258.0,
+   748.0,
+   435.0
+  ],
+  "crop": "corpus/crops/2023-sept-미적분-p10-q26-f89.png",
+  "item_img": "corpus/items/2023-sept-미적분-p10-q26-f89.png"
+ },
+ {
+  "id": "2023-sept-미적분-p11-q27-f90",
+  "members": [
+   124,
+   125,
+   126,
+   127
+  ],
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   84.0,
+   498.0,
+   409.0,
+   703.0
+  ],
+  "crop": "corpus/crops/2023-sept-미적분-p11-q27-f90.png",
+  "item_img": "corpus/items/2023-sept-미적분-p11-q27-f90.png"
+ },
+ {
+  "id": "2023-sept-미적분-p11-q28-f91",
+  "members": [
+   128,
+   129,
+   130
+  ],
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   495.0,
+   329.0,
+   695.0,
+   538.0
+  ],
+  "crop": "corpus/crops/2023-sept-미적분-p11-q28-f91.png",
+  "item_img": "corpus/items/2023-sept-미적분-p11-q28-f91.png"
+ },
+ {
+  "id": "2023-sept-미적분-p12-q29-f92",
+  "members": [
+   131,
+   132,
+   133
+  ],
+  "pdf": "2023_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2023,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   150.0,
+   294.0,
+   343.0,
+   491.0
+  ],
+  "crop": "corpus/crops/2023-sept-미적분-p12-q29-f92.png",
+  "item_img": "corpus/items/2023-sept-미적분-p12-q29-f92.png"
+ },
+ {
+  "id": "2024-csat-기하-p5-q13-f93",
+  "members": [
+   134
+  ],
+  "pdf": "2024_csat_math_giha_q.pdf",
+  "also": [
+   "2024_csat_math_hwakton_q.pdf",
+   "2024_csat_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2024,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   170.0,
+   337.0,
+   335.0,
+   492.0
+  ],
+  "crop": "corpus/crops/2024-csat-기하-p5-q13-f93.png",
+  "item_img": "corpus/items/2024-csat-기하-p5-q13-f93.png"
+ },
+ {
+  "id": "2024-csat-기하-p11-q28-f94",
+  "members": [
+   135
+  ],
+  "pdf": "2024_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2024,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   441.0,
+   399.0,
+   764.0,
+   651.0
+  ],
+  "crop": "corpus/crops/2024-csat-기하-p11-q28-f94.png",
+  "item_img": "corpus/items/2024-csat-기하-p11-q28-f94.png"
+ },
+ {
+  "id": "2024-csat-확률과통계-p10-q25-f95",
+  "members": [
+   136
+  ],
+  "pdf": "2024_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 25,
+  "year": 2024,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   145.0,
+   302.0,
+   359.0,
+   379.0
+  ],
+  "crop": "corpus/crops/2024-csat-확률과통계-p10-q25-f95.png",
+  "item_img": "corpus/items/2024-csat-확률과통계-p10-q25-f95.png"
+ },
+ {
+  "id": "2024-csat-확률과통계-p11-q28-f96",
+  "members": [
+   137
+  ],
+  "pdf": "2024_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2024,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   457.0,
+   573.0,
+   745.0,
+   701.0
+  ],
+  "crop": "corpus/crops/2024-csat-확률과통계-p11-q28-f96.png",
+  "item_img": "corpus/items/2024-csat-확률과통계-p11-q28-f96.png"
+ },
+ {
+  "id": "2024-csat-미적분-p10-q26-f97",
+  "members": [
+   138,
+   139
+  ],
+  "pdf": "2024_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2024,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   453.0,
+   276.0,
+   748.0,
+   481.0
+  ],
+  "crop": "corpus/crops/2024-csat-미적분-p10-q26-f97.png",
+  "item_img": "corpus/items/2024-csat-미적분-p10-q26-f97.png"
+ },
+ {
+  "id": "2024-june-기하-p3-q10-f98",
+  "members": [
+   140,
+   141,
+   142
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [
+   "2024_mock06_math_hwakton_q.pdf",
+   "2024_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 3,
+  "item": 10,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   483.0,
+   399.0,
+   719.0,
+   601.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p3-q10-f98.png",
+  "item_img": "corpus/items/2024-june-기하-p3-q10-f98.png"
+ },
+ {
+  "id": "2024-june-기하-p4-q11-f99",
+  "members": [
+   143,
+   144,
+   145,
+   146
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [
+   "2024_mock06_math_hwakton_q.pdf",
+   "2024_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 11,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   116.0,
+   260.0,
+   388.0,
+   462.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p4-q11-f99.png",
+  "item_img": "corpus/items/2024-june-기하-p4-q11-f99.png"
+ },
+ {
+  "id": "2024-june-기하-p5-q13-f100",
+  "members": [
+   147,
+   148,
+   149
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [
+   "2024_mock06_math_hwakton_q.pdf",
+   "2024_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   125.0,
+   403.0,
+   380.0,
+   572.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p5-q13-f100.png",
+  "item_img": "corpus/items/2024-june-기하-p5-q13-f100.png"
+ },
+ {
+  "id": "2024-june-기하-p10-q25-f101",
+  "members": [
+   150
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 25,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   191.0,
+   248.0,
+   314.0,
+   374.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p10-q25-f101.png",
+  "item_img": "corpus/items/2024-june-기하-p10-q25-f101.png"
+ },
+ {
+  "id": "2024-june-기하-p12-q29-f102",
+  "members": [
+   151,
+   152,
+   153
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   130.0,
+   389.0,
+   374.0,
+   585.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p12-q29-f102.png",
+  "item_img": "corpus/items/2024-june-기하-p12-q29-f102.png"
+ },
+ {
+  "id": "2024-june-기하-p12-q30-f103",
+  "members": [
+   154,
+   155,
+   156
+  ],
+  "pdf": "2024_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2024,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   495.0,
+   328.0,
+   707.0,
+   545.0
+  ],
+  "crop": "corpus/crops/2024-june-기하-p12-q30-f103.png",
+  "item_img": "corpus/items/2024-june-기하-p12-q30-f103.png"
+ },
+ {
+  "id": "2024-june-확률과통계-p12-q30-f104",
+  "members": [
+   157
+  ],
+  "pdf": "2024_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2024,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   535.0,
+   439.0,
+   666.0,
+   575.0
+  ],
+  "crop": "corpus/crops/2024-june-확률과통계-p12-q30-f104.png",
+  "item_img": "corpus/items/2024-june-확률과통계-p12-q30-f104.png"
+ },
+ {
+  "id": "2024-sept-기하-p1-q4-f105",
+  "members": [
+   158,
+   159
+  ],
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "also": [
+   "2024_mock09_math_hwakton_q.pdf",
+   "2024_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   492.0,
+   593.0,
+   710.0,
+   768.0
+  ],
+  "crop": "corpus/crops/2024-sept-기하-p1-q4-f105.png",
+  "item_img": "corpus/items/2024-sept-기하-p1-q4-f105.png"
+ },
+ {
+  "id": "2024-sept-기하-p7-q20-f106",
+  "members": [
+   160
+  ],
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "also": [
+   "2024_mock09_math_hwakton_q.pdf",
+   "2024_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 7,
+  "item": 20,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   462.0,
+   282.0,
+   740.0,
+   479.0
+  ],
+  "crop": "corpus/crops/2024-sept-기하-p7-q20-f106.png",
+  "item_img": "corpus/items/2024-sept-기하-p7-q20-f106.png"
+ },
+ {
+  "id": "2024-sept-기하-p10-q26-f107",
+  "members": [
+   161
+  ],
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   531.0,
+   225.0,
+   670.0,
+   436.0
+  ],
+  "crop": "corpus/crops/2024-sept-기하-p10-q26-f107.png",
+  "item_img": "corpus/items/2024-sept-기하-p10-q26-f107.png"
+ },
+ {
+  "id": "2024-sept-기하-p11-q28-f108",
+  "members": [
+   162
+  ],
+  "pdf": "2024_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   491.0,
+   332.0,
+   711.0,
+   532.0
+  ],
+  "crop": "corpus/crops/2024-sept-기하-p11-q28-f108.png",
+  "item_img": "corpus/items/2024-sept-기하-p11-q28-f108.png"
+ },
+ {
+  "id": "2024-sept-확률과통계-p9-q24-f109",
+  "members": [
+   163
+  ],
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 9,
+  "item": 24,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   491.0,
+   296.0,
+   711.0,
+   401.0
+  ],
+  "crop": "corpus/crops/2024-sept-확률과통계-p9-q24-f109.png",
+  "item_img": "corpus/items/2024-sept-확률과통계-p9-q24-f109.png"
+ },
+ {
+  "id": "2024-sept-확률과통계-p11-q28-f110",
+  "members": [
+   164,
+   165
+  ],
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   449.0,
+   505.0,
+   753.0,
+   646.0
+  ],
+  "crop": "corpus/crops/2024-sept-확률과통계-p11-q28-f110.png",
+  "item_img": "corpus/items/2024-sept-확률과통계-p11-q28-f110.png"
+ },
+ {
+  "id": "2024-sept-확률과통계-p12-q29-f111",
+  "members": [
+   166
+  ],
+  "pdf": "2024_mock09_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "확률과통계",
+  "clip": [
+   188.0,
+   407.0,
+   317.0,
+   504.0
+  ],
+  "crop": "corpus/crops/2024-sept-확률과통계-p12-q29-f111.png",
+  "item_img": "corpus/items/2024-sept-확률과통계-p12-q29-f111.png"
+ },
+ {
+  "id": "2024-sept-미적분-p12-q30-f112",
+  "members": [
+   167,
+   168
+  ],
+  "pdf": "2024_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2024,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   494.0,
+   279.0,
+   708.0,
+   474.0
+  ],
+  "crop": "corpus/crops/2024-sept-미적분-p12-q30-f112.png",
+  "item_img": "corpus/items/2024-sept-미적분-p12-q30-f112.png"
+ },
+ {
+  "id": "2025-csat-기하-p5-q13-f113",
+  "members": [
+   169
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [
+   "2025_csat_math_hwakton_q.pdf",
+   "2025_csat_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   182.0,
+   381.0,
+   322.0,
+   632.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p5-q13-f113.png",
+  "item_img": "corpus/items/2025-csat-기하-p5-q13-f113.png"
+ },
+ {
+  "id": "2025-csat-기하-p5-q14-f114",
+  "members": [
+   170
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [
+   "2025_csat_math_hwakton_q.pdf",
+   "2025_csat_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 14,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   500.0,
+   309.0,
+   702.0,
+   483.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p5-q14-f114.png",
+  "item_img": "corpus/items/2025-csat-기하-p5-q14-f114.png"
+ },
+ {
+  "id": "2025-csat-기하-p11-q27-f115",
+  "members": [
+   171
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   134.0,
+   255.0,
+   370.0,
+   484.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p11-q27-f115.png",
+  "item_img": "corpus/items/2025-csat-기하-p11-q27-f115.png"
+ },
+ {
+  "id": "2025-csat-기하-p11-q28-f116",
+  "members": [
+   172,
+   173
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   502.0,
+   339.0,
+   700.0,
+   536.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p11-q28-f116.png",
+  "item_img": "corpus/items/2025-csat-기하-p11-q28-f116.png"
+ },
+ {
+  "id": "2025-csat-기하-p12-q29-f117",
+  "members": [
+   174,
+   175
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   133.0,
+   365.0,
+   371.0,
+   581.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p12-q29-f117.png",
+  "item_img": "corpus/items/2025-csat-기하-p12-q29-f117.png"
+ },
+ {
+  "id": "2025-csat-기하-p12-q30-f118",
+  "members": [
+   176
+  ],
+  "pdf": "2025_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   509.0,
+   357.0,
+   693.0,
+   547.0
+  ],
+  "crop": "corpus/crops/2025-csat-기하-p12-q30-f118.png",
+  "item_img": "corpus/items/2025-csat-기하-p12-q30-f118.png"
+ },
+ {
+  "id": "2025-csat-확률과통계-p11-q27-f119",
+  "members": [
+   177
+  ],
+  "pdf": "2025_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   187.0,
+   327.0,
+   318.0,
+   463.0
+  ],
+  "crop": "corpus/crops/2025-csat-확률과통계-p11-q27-f119.png",
+  "item_img": "corpus/items/2025-csat-확률과통계-p11-q27-f119.png"
+ },
+ {
+  "id": "2025-csat-확률과통계-p12-q30-f120",
+  "members": [
+   178
+  ],
+  "pdf": "2025_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   464.0,
+   420.0,
+   738.0,
+   532.0
+  ],
+  "crop": "corpus/crops/2025-csat-확률과통계-p12-q30-f120.png",
+  "item_img": "corpus/items/2025-csat-확률과통계-p12-q30-f120.png"
+ },
+ {
+  "id": "2025-csat-미적분-p10-q26-f121",
+  "members": [
+   179,
+   180
+  ],
+  "pdf": "2025_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2025,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   452.0,
+   264.0,
+   750.0,
+   459.0
+  ],
+  "crop": "corpus/crops/2025-csat-미적분-p10-q26-f121.png",
+  "item_img": "corpus/items/2025-csat-미적분-p10-q26-f121.png"
+ },
+ {
+  "id": "2025-june-기하-p1-q4-f122",
+  "members": [
+   181,
+   182
+  ],
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "also": [
+   "2025_mock06_math_hwakton_q.pdf",
+   "2025_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2025,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   480.0,
+   577.0,
+   722.0,
+   751.0
+  ],
+  "crop": "corpus/crops/2025-june-기하-p1-q4-f122.png",
+  "item_img": "corpus/items/2025-june-기하-p1-q4-f122.png"
+ },
+ {
+  "id": "2025-june-기하-p4-q12-f123",
+  "members": [
+   183,
+   184
+  ],
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "also": [
+   "2025_mock06_math_hwakton_q.pdf",
+   "2025_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 4,
+  "item": 12,
+  "year": 2025,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   479.0,
+   287.0,
+   723.0,
+   527.0
+  ],
+  "crop": "corpus/crops/2025-june-기하-p4-q12-f123.png",
+  "item_img": "corpus/items/2025-june-기하-p4-q12-f123.png"
+ },
+ {
+  "id": "2025-june-기하-p5-q13-f124",
+  "members": [
+   185,
+   186
+  ],
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "also": [
+   "2025_mock06_math_hwakton_q.pdf",
+   "2025_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2025,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   122.0,
+   331.0,
+   383.0,
+   571.0
+  ],
+  "crop": "corpus/crops/2025-june-기하-p5-q13-f124.png",
+  "item_img": "corpus/items/2025-june-기하-p5-q13-f124.png"
+ },
+ {
+  "id": "2025-june-기하-p11-q27-f125",
+  "members": [
+   187,
+   188
+  ],
+  "pdf": "2025_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2025,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   170.0,
+   275.0,
+   334.0,
+   517.0
+  ],
+  "crop": "corpus/crops/2025-june-기하-p11-q27-f125.png",
+  "item_img": "corpus/items/2025-june-기하-p11-q27-f125.png"
+ },
+ {
+  "id": "2025-june-확률과통계-p11-q27-f126",
+  "members": [
+   189
+  ],
+  "pdf": "2025_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2025,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   143.0,
+   292.0,
+   361.0,
+   489.0
+  ],
+  "crop": "corpus/crops/2025-june-확률과통계-p11-q27-f126.png",
+  "item_img": "corpus/items/2025-june-확률과통계-p11-q27-f126.png"
+ },
+ {
+  "id": "2025-june-확률과통계-p11-q28-f127",
+  "members": [
+   190
+  ],
+  "pdf": "2025_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2025,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   491.0,
+   369.0,
+   711.0,
+   442.0
+  ],
+  "crop": "corpus/crops/2025-june-확률과통계-p11-q28-f127.png",
+  "item_img": "corpus/items/2025-june-확률과통계-p11-q28-f127.png"
+ },
+ {
+  "id": "2025-june-미적분-p10-q26-f128",
+  "members": [
+   191,
+   192
+  ],
+  "pdf": "2025_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2025,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   483.0,
+   341.0,
+   719.0,
+   580.0
+  ],
+  "crop": "corpus/crops/2025-june-미적분-p10-q26-f128.png",
+  "item_img": "corpus/items/2025-june-미적분-p10-q26-f128.png"
+ },
+ {
+  "id": "2025-sept-기하-p1-q4-f129",
+  "members": [
+   193,
+   194
+  ],
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "also": [
+   "2025_mock09_math_hwakton_q.pdf",
+   "2025_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   480.0,
+   572.0,
+   722.0,
+   802.0
+  ],
+  "crop": "corpus/crops/2025-sept-기하-p1-q4-f129.png",
+  "item_img": "corpus/items/2025-sept-기하-p1-q4-f129.png"
+ },
+ {
+  "id": "2025-sept-기하-p11-q27-f130",
+  "members": [
+   195,
+   196
+  ],
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   137.0,
+   308.0,
+   367.0,
+   506.0
+  ],
+  "crop": "corpus/crops/2025-sept-기하-p11-q27-f130.png",
+  "item_img": "corpus/items/2025-sept-기하-p11-q27-f130.png"
+ },
+ {
+  "id": "2025-sept-기하-p11-q28-f131",
+  "members": [
+   197
+  ],
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   470.0,
+   393.0,
+   732.0,
+   664.0
+  ],
+  "crop": "corpus/crops/2025-sept-기하-p11-q28-f131.png",
+  "item_img": "corpus/items/2025-sept-기하-p11-q28-f131.png"
+ },
+ {
+  "id": "2025-sept-기하-p12-q29-f132",
+  "members": [
+   198,
+   199
+  ],
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   94.0,
+   347.0,
+   410.0,
+   554.0
+  ],
+  "crop": "corpus/crops/2025-sept-기하-p12-q29-f132.png",
+  "item_img": "corpus/items/2025-sept-기하-p12-q29-f132.png"
+ },
+ {
+  "id": "2025-sept-기하-p12-q30-f133",
+  "members": [
+   200
+  ],
+  "pdf": "2025_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   443.0,
+   307.0,
+   759.0,
+   553.0
+  ],
+  "crop": "corpus/crops/2025-sept-기하-p12-q30-f133.png",
+  "item_img": "corpus/items/2025-sept-기하-p12-q30-f133.png"
+ },
+ {
+  "id": "2025-sept-미적분-p10-q26-f134",
+  "members": [
+   201
+  ],
+  "pdf": "2025_mock09_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2025,
+  "exam": "sept",
+  "sub": "미적분",
+  "clip": [
+   464.0,
+   262.0,
+   738.0,
+   469.0
+  ],
+  "crop": "corpus/crops/2025-sept-미적분-p10-q26-f134.png",
+  "item_img": "corpus/items/2025-sept-미적분-p10-q26-f134.png"
+ },
+ {
+  "id": "2026-csat-기하-p2-q7-f135",
+  "members": [
+   202,
+   203
+  ],
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "also": [
+   "2026_csat_math_hwakton_q.pdf",
+   "2026_csat_math_mijeok_q.pdf"
+  ],
+  "page": 2,
+  "item": 7,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   471.0,
+   269.0,
+   731.0,
+   523.0
+  ],
+  "crop": "corpus/crops/2026-csat-기하-p2-q7-f135.png",
+  "item_img": "corpus/items/2026-csat-기하-p2-q7-f135.png"
+ },
+ {
+  "id": "2026-csat-기하-p5-q14-f136",
+  "members": [
+   204
+  ],
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "also": [
+   "2026_csat_math_hwakton_q.pdf",
+   "2026_csat_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 14,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   513.0,
+   317.0,
+   689.0,
+   564.0
+  ],
+  "crop": "corpus/crops/2026-csat-기하-p5-q14-f136.png",
+  "item_img": "corpus/items/2026-csat-기하-p5-q14-f136.png"
+ },
+ {
+  "id": "2026-csat-기하-p11-q27-f137",
+  "members": [
+   205
+  ],
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   170.0,
+   288.0,
+   334.0,
+   506.0
+  ],
+  "crop": "corpus/crops/2026-csat-기하-p11-q27-f137.png",
+  "item_img": "corpus/items/2026-csat-기하-p11-q27-f137.png"
+ },
+ {
+  "id": "2026-csat-기하-p11-q28-f138",
+  "members": [
+   206
+  ],
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   483.0,
+   317.0,
+   719.0,
+   554.0
+  ],
+  "crop": "corpus/crops/2026-csat-기하-p11-q28-f138.png",
+  "item_img": "corpus/items/2026-csat-기하-p11-q28-f138.png"
+ },
+ {
+  "id": "2026-csat-기하-p12-q29-f139",
+  "members": [
+   207
+  ],
+  "pdf": "2026_csat_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "기하",
+  "clip": [
+   106.0,
+   341.0,
+   399.0,
+   569.0
+  ],
+  "crop": "corpus/crops/2026-csat-기하-p12-q29-f139.png",
+  "item_img": "corpus/items/2026-csat-기하-p12-q29-f139.png"
+ },
+ {
+  "id": "2026-csat-확률과통계-p10-q25-f140",
+  "members": [
+   208
+  ],
+  "pdf": "2026_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 25,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   193.0,
+   313.0,
+   312.0,
+   440.0
+  ],
+  "crop": "corpus/crops/2026-csat-확률과통계-p10-q25-f140.png",
+  "item_img": "corpus/items/2026-csat-확률과통계-p10-q25-f140.png"
+ },
+ {
+  "id": "2026-csat-확률과통계-p11-q28-f141",
+  "members": [
+   209
+  ],
+  "pdf": "2026_csat_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "확률과통계",
+  "clip": [
+   441.0,
+   488.0,
+   762.0,
+   561.0
+  ],
+  "crop": "corpus/crops/2026-csat-확률과통계-p11-q28-f141.png",
+  "item_img": "corpus/items/2026-csat-확률과통계-p11-q28-f141.png"
+ },
+ {
+  "id": "2026-csat-미적분-p10-q26-f142",
+  "members": [
+   210,
+   211
+  ],
+  "pdf": "2026_csat_math_mijeok_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2026,
+  "exam": "csat",
+  "sub": "미적분",
+  "clip": [
+   454.0,
+   244.0,
+   748.0,
+   420.0
+  ],
+  "crop": "corpus/crops/2026-csat-미적분-p10-q26-f142.png",
+  "item_img": "corpus/items/2026-csat-미적분-p10-q26-f142.png"
+ },
+ {
+  "id": "2026-june-기하-p5-q13-f143",
+  "members": [
+   212,
+   213,
+   214,
+   215,
+   216
+  ],
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "also": [
+   "2026_mock06_math_hwakton_q.pdf",
+   "2026_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 13,
+  "year": 2026,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   130.0,
+   366.0,
+   375.0,
+   655.0
+  ],
+  "crop": "corpus/crops/2026-june-기하-p5-q13-f143.png",
+  "item_img": "corpus/items/2026-june-기하-p5-q13-f143.png"
+ },
+ {
+  "id": "2026-june-기하-p5-q14-f144",
+  "members": [
+   217,
+   218,
+   219
+  ],
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "also": [
+   "2026_mock06_math_hwakton_q.pdf",
+   "2026_mock06_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 14,
+  "year": 2026,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   481.0,
+   313.0,
+   720.0,
+   491.0
+  ],
+  "crop": "corpus/crops/2026-june-기하-p5-q14-f144.png",
+  "item_img": "corpus/items/2026-june-기하-p5-q14-f144.png"
+ },
+ {
+  "id": "2026-june-기하-p11-q28-f145",
+  "members": [
+   220,
+   221,
+   222,
+   223
+  ],
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2026,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   490.0,
+   327.0,
+   712.0,
+   581.0
+  ],
+  "crop": "corpus/crops/2026-june-기하-p11-q28-f145.png",
+  "item_img": "corpus/items/2026-june-기하-p11-q28-f145.png"
+ },
+ {
+  "id": "2026-june-기하-p12-q29-f146",
+  "members": [
+   224,
+   225,
+   226,
+   227
+  ],
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2026,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   95.0,
+   370.0,
+   409.0,
+   585.0
+  ],
+  "crop": "corpus/crops/2026-june-기하-p12-q29-f146.png",
+  "item_img": "corpus/items/2026-june-기하-p12-q29-f146.png"
+ },
+ {
+  "id": "2026-june-기하-p12-q30-f147",
+  "members": [
+   228
+  ],
+  "pdf": "2026_mock06_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 30,
+  "year": 2026,
+  "exam": "june",
+  "sub": "기하",
+  "clip": [
+   524.0,
+   292.0,
+   678.0,
+   409.0
+  ],
+  "crop": "corpus/crops/2026-june-기하-p12-q30-f147.png",
+  "item_img": "corpus/items/2026-june-기하-p12-q30-f147.png"
+ },
+ {
+  "id": "2026-june-확률과통계-p11-q27-f148",
+  "members": [
+   229
+  ],
+  "pdf": "2026_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2026,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   183.0,
+   296.0,
+   321.0,
+   429.0
+  ],
+  "crop": "corpus/crops/2026-june-확률과통계-p11-q27-f148.png",
+  "item_img": "corpus/items/2026-june-확률과통계-p11-q27-f148.png"
+ },
+ {
+  "id": "2026-june-확률과통계-p11-q28-f149",
+  "members": [
+   230,
+   231
+  ],
+  "pdf": "2026_mock06_math_hwakton_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2026,
+  "exam": "june",
+  "sub": "확률과통계",
+  "clip": [
+   442.0,
+   465.0,
+   760.0,
+   571.0
+  ],
+  "crop": "corpus/crops/2026-june-확률과통계-p11-q28-f149.png",
+  "item_img": "corpus/items/2026-june-확률과통계-p11-q28-f149.png"
+ },
+ {
+  "id": "2026-june-미적분-p11-q27-f150",
+  "members": [
+   232,
+   233
+  ],
+  "pdf": "2026_mock06_math_mijeok_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 27,
+  "year": 2026,
+  "exam": "june",
+  "sub": "미적분",
+  "clip": [
+   136.0,
+   298.0,
+   369.0,
+   434.0
+  ],
+  "crop": "corpus/crops/2026-june-미적분-p11-q27-f150.png",
+  "item_img": "corpus/items/2026-june-미적분-p11-q27-f150.png"
+ },
+ {
+  "id": "2026-sept-기하-p1-q4-f151",
+  "members": [
+   234
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [
+   "2026_mock09_math_hwakton_q.pdf",
+   "2026_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 1,
+  "item": 4,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   484.0,
+   697.0,
+   718.0,
+   912.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p1-q4-f151.png",
+  "item_img": "corpus/items/2026-sept-기하-p1-q4-f151.png"
+ },
+ {
+  "id": "2026-sept-기하-p5-q14-f152",
+  "members": [
+   235,
+   236
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [
+   "2026_mock09_math_hwakton_q.pdf",
+   "2026_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 5,
+  "item": 14,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   462.0,
+   425.0,
+   739.0,
+   671.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p5-q14-f152.png",
+  "item_img": "corpus/items/2026-sept-기하-p5-q14-f152.png"
+ },
+ {
+  "id": "2026-sept-기하-p7-q20-f153",
+  "members": [
+   237
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [
+   "2026_mock09_math_hwakton_q.pdf",
+   "2026_mock09_math_mijeok_q.pdf"
+  ],
+  "page": 7,
+  "item": 20,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   478.0,
+   227.0,
+   724.0,
+   392.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p7-q20-f153.png",
+  "item_img": "corpus/items/2026-sept-기하-p7-q20-f153.png"
+ },
+ {
+  "id": "2026-sept-기하-p10-q26-f154",
+  "members": [
+   238
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 10,
+  "item": 26,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   503.0,
+   206.0,
+   699.0,
+   357.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p10-q26-f154.png",
+  "item_img": "corpus/items/2026-sept-기하-p10-q26-f154.png"
+ },
+ {
+  "id": "2026-sept-기하-p11-q28-f155",
+  "members": [
+   239
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 11,
+  "item": 28,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   501.0,
+   448.0,
+   701.0,
+   648.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p11-q28-f155.png",
+  "item_img": "corpus/items/2026-sept-기하-p11-q28-f155.png"
+ },
+ {
+  "id": "2026-sept-기하-p12-q29-f156",
+  "members": [
+   240
+  ],
+  "pdf": "2026_mock09_math_giha_q.pdf",
+  "also": [],
+  "page": 12,
+  "item": 29,
+  "year": 2026,
+  "exam": "sept",
+  "sub": "기하",
+  "clip": [
+   115.0,
+   370.0,
+   389.0,
+   625.0
+  ],
+  "crop": "corpus/crops/2026-sept-기하-p12-q29-f156.png",
+  "item_img": "corpus/items/2026-sept-기하-p12-q29-f156.png"
+ }
+]

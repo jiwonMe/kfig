@@ -1,0 +1,10 @@
+renders/
+corpus/crops/
+corpus/items/
+llm/**/r*/
+gen/**/r*/
+__pycache__/
+*.pyc
+.pytest_cache/
+scratch/**/o/
+scratch/v2/*/

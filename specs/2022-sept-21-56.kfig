@@ -1,0 +1,17 @@
+# 2022 9월 모평 21번 — a > 1, 직선 y = -x + 4가 두 곡선 y = a^{x-1}, y = log_a(x-1)과 만나는 점 A, B
+param a in (1.2, 30)
+axes(x=[-0.8, 6.2], y=[-1.6, 5.2])
+f(x) = a^(x - 1)
+g(x) = log(a, x - 1)
+h(x) = -x + 4
+graph(f)
+graph(g, 1.0001, 7)
+graph(h)
+A = meet(graph(f), graph(h))
+B = meet(graph(g, 1.0001, 7), graph(h))
+C = (0, f(0))
+|AB| = 2sqrt(2)
+polygon(A, B, C) fill
+label(graph(f), "y=a^{x-1}")
+label(graph(g, 1.0001, 7), "y=\log_a(x-1)")
+label(graph(h), "y=-x+4")

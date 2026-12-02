@@ -1,0 +1,18 @@
+# 2023 수능 26번(미적분) — 곡선 y = √(sec²x + tan x) (0 ≤ x ≤ π/3)와 x축, y축 및 직선 x = π/3으로 둘러싸인 부분을
+# 밑면으로 하고, x축에 수직인 평면으로 자른 단면이 모두 정사각형인 입체도형
+figure space angle=50 depth=0.8
+axes(x=[-0.7, 2], y=[-0.4, 4])
+f(x) = sqrt(sec(x)^2 + tan(x))
+pcurve(t, (t, f(t), 0), -0.5, 0) dashed
+pcurve(t, (t, f(t), 0), 0, pi/3)
+base = pcurve(t, (t, f(t), 0), pi/3, 1.2) dashed
+label(base, "y=\sqrt{\sec^2 x+\tan x}")
+xl = line((pi/3, 0, 0), (pi/3, 1, 0)) bold
+label(xl, "x=\frac{\pi}{3}", dir=bottom)
+# 밑면 위의 옆면(y = f(x) 쪽 벽)과 정사각형 단면들
+region(pcurve(t, (t, f(t), 0), 0, pi/3), pcurve(t, (t, f(t), f(t)), pi/3, 0)) fill
+for k in 0..2:
+    polygon((k pi/6, 0, 0), (k pi/6, f(k pi/6), 0), (k pi/6, f(k pi/6), f(k pi/6)), (k pi/6, 0, f(k pi/6))) fill
+polygon((pi/6, 0, 0), (pi/6, f(pi/6), 0), (pi/6, f(pi/6), f(pi/6)), (pi/6, 0, f(pi/6))) dark bold
+pcurve(t, (t, 0, f(t)), 0, pi/3)
+pcurve(t, (t, f(t), f(t)), 0, pi/3)

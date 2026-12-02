@@ -1,0 +1,28 @@
+# 2026 수능 27번(기하) — 지름의 길이가 5인 두 원 C1, C2를 밑면으로 하는 원기둥.
+# 원 C1 위의 AB = 5인 두 점 A, B, 원 C2 위의 CD = 3인 두 점 C, D (AB ∥ CD),
+# D에서 C1을 포함하는 평면에 내린 수선의 발 H, 사각형 ABCD의 넓이 = 삼각형 ABH의 넓이의 4배일 때 높이를 구하는 문제.
+figure space angle=90 depth=0.35
+param h in (2, 12)
+cyl = cylinder((0, 0, 0), (0, 0, h), 5/2)
+c1 = bottom(cyl) hidden
+c2 = top(cyl) hidden
+on(A, c1)
+on(B, c1)
+on(C, c2)
+on(D, c2)
+|AB| = 5
+|CD| = 3
+parallel(line(A, B), line(C, D))
+H = foot(D, plane(c1))
+area(polygon(A, B, C, D)) = 4 area(polygon(A, B, H))
+polygon(A, B, C, D)
+segment(A, H)
+segment(H, B)
+segment(D, H) dashed
+# 그림의 배치: A 왼쪽, B 오른쪽 앞, D 뒤쪽 위, C 오른쪽
+prefer x(A) < -1.5
+prefer y(A) > 1
+prefer y(D) > 1
+prefer x(C) > x(D)
+label(c1, "C_1", dir=bottom)
+label(c2, "C_2", dir=left)

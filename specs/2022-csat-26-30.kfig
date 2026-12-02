@@ -1,0 +1,22 @@
+# 2022 수능 26번(기하) — 타원 x²/64 + y²/16 = 1, 두 초점 F, F', 제1사분면 위의 점 A,
+# 두 직선 AF, AF'에 동시에 접하고 중심이 y축 위에 있는 원 C (중심 B의 y좌표 < 0), 사각형 AFBF'의 넓이 72
+axes()
+E = curve(x^2/64 + y^2/16 = 1)
+F = (sqrt(48), 0)
+F' = (-sqrt(48), 0)
+on(A, E)
+x(A) > 0
+y(A) > 0
+B = (0, b)
+param b in (-40, 0)
+param r in (0.1, 40)
+c = circle(B, r)
+touches(line(A, F), c)
+touches(line(A, F'), c)
+area(A, F, B, F') = 72
+line(A, F)
+line(A, F')
+segment(B, F)
+segment(B, F')
+label(E, "\frac{x^2}{64}+\frac{y^2}{16}=1")
+label(c, "C")

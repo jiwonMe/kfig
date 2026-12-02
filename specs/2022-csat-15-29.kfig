@@ -1,0 +1,26 @@
+# 2022 수능 15번 — 두 점 O1, O2를 중심으로 하고 반지름의 길이가 O1O2인 두 원 C1, C2
+c1 = circle(O_1, O_2)
+c2 = circle(O_2, O_1)
+horizontal(O_1, O_2)
+A = meet(line(O_2, O_1), c1, other=O_2)        # A, O1, O2 한 직선 위
+on(B, c1)
+on(C, c1)
+above(B, line(A, O_2))
+above(C, line(A, O_2))
+D = meet(ray(C, O_2), c2, which=bottom)        # C, O2, D 한 직선 위
+angle(O_1, O_2, D) = angle(B, O_1, A) + angle(O_2, O_1, C)   # θ3 = θ1 + θ2
+2sqrt(2) |AB| = |O_1 D|                         # AB : O1D = 1 : 2√2
+segment(A, O_2)
+segment(A, B)
+segment(B, O_1)
+segment(O_1, C)
+segment(C, D)
+segment(O_1, D)
+segment(B, C) dashed
+segment(B, O_2) dashed
+label(angle(B, O_1, A), "\theta_1")
+label(angle(O_2, O_1, C), "\theta_2")
+label(angle(O_1, O_2, D), "\theta_3")
+label(c1, "C_1")
+label(c2, "C_2")
+dot(O_1, O_2)

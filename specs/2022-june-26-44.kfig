@@ -1,0 +1,6 @@
+# 2022 6월 모평 26번(기하) — 한 변의 길이가 1인 정육각형 ABCDEF, 두 벡터 AE, BC
+regular(A, B, C, D, E, F)
+horizontal(A, F)
+|AF| = 1
+vector(A, E) bold
+vector(B, C) bold

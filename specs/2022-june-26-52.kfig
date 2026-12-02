@@ -1,0 +1,27 @@
+# 2022 6월 모평 26번 — 반지름 1, 중심각 5π/12인 부채꼴 O1A1O2, ∠A1O1B1 = π/4인 부채꼴 O1A1B1 색칠 (R1, R2)
+figure caption="R_1"
+O_1 = (0, 0)
+A_1 = (1, 0)
+O_2 = rotate(A_1, O_1, 5pi/12)
+B_1 = rotate(A_1, O_1, pi/4)
+arc(O_1, A_1, O_2)
+segment(O_1, A_1)
+segment(O_1, O_2)
+sector(O_1, A_1, B_1) fill
+segment(O_1, B_1)
+label(angle(B_1, O_1, O_2), "\frac{\pi}{6}")
+label(angle(A_1, O_1, B_1), "\frac{\pi}{4}")
+
+figure caption="R_2"
+O_1 = (0, 0)
+A_1 = (1, 0)
+A_2 = meet(line(O_1, B_1), parline(line(O_1, A_1), O_2))
+for k in 1..2:
+    O_{k+1} = rotate(A_{k}, O_{k}, 5pi/12)
+    B_{k} = rotate(A_{k}, O_{k}, pi/4)
+    arc(O_{k}, A_{k}, O_{k+1})
+    segment(O_{k}, A_{k})
+    segment(O_{k}, O_{k+1})
+    sector(O_{k}, A_{k}, B_{k}) fill
+    segment(O_{k}, B_{k})
+segment(B_1, A_2)

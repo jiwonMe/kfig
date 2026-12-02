@@ -1,0 +1,14 @@
+# 2022학년도 9월 모의평가 12번 — 반지름 2√7인 원에 내접, ∠A = π/3인 삼각형 ABC, 호 BC 위의 점 D
+w = circle(O, 2sqrt(7))
+on(A, w)
+on(B, w)
+on(C, w)
+on(D, w)
+polygon(A, B, C)
+segment(B, D)
+segment(C, D)
+angle(B, A, C) = pi/3
+sin(angle(B, C, D)) = 2sqrt(7)/7
+opposite(D, A, line(B, C))
+label(angle(B, A, C), "\frac{\pi}{3}")
+hide(O)

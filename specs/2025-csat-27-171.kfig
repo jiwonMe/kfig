@@ -1,0 +1,17 @@
+# 2025 수능 27번(기하) — AB = 6, BC = 4√5인 사면체 ABCD, BC의 중점 M, 삼각형 AMD는 정삼각형,
+# 직선 BC는 평면 AMD와 수직, 삼각형 ACD에 내접하는 원
+figure space
+solid(A, B, C, D)
+M = mid(B, C)
+|AB| = 6
+|BC| = 4sqrt(5)
+|AM| = |MD|
+|AM| = |AD|
+perpendicular(line(B, C), plane(A, M, D))
+ground(B, C, D)
+horizontal(B, D)
+y(C) < y(B)
+z(A) > 0
+segment(A, M)
+segment(M, D)
+incircle(A, C, D) fill
