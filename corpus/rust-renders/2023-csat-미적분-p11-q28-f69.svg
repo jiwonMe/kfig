@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="411" height="274" viewBox="0 0 411 274">
 <g transform="translate(40.044,137.000) scale(1,-1)">
-<path d="M 312.506 -45.402 L 165.456 -75.000 L 315.456 -74.998 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
-<path d="M 165.503 75.000 L 135.936 72.067 L 149.201 -61.675 L 165.460 -60.055 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
-<path d="M 315.456 -74.998 L 315.403 -71.038 L 315.246 -67.081 L 314.985 -63.130 L 314.620 -59.187 L 314.150 -55.255 L 313.577 -51.337 L 312.901 -47.435 L 312.122 -43.553 L 311.241 -39.692 L 310.258 -35.856 L 309.174 -32.048 L 307.990 -28.269 L 306.707 -24.523 L 305.326 -20.812 L 303.846 -17.138 L 302.271 -13.505 L 300.600 -9.915 L 298.835 -6.371 L 296.977 -2.874 L 295.027 0.573 L 292.987 3.967 L 290.858 7.306 L 288.642 10.587 L 286.339 13.809 L 283.953 16.969 L 281.484 20.065 L 278.934 23.095 L 276.305 26.056 L 273.599 28.947 L 270.818 31.765 L 267.963 34.509 L 265.036 37.177 L 262.040 39.767 L 258.977 42.276 L 255.849 44.704 L 252.658 47.048 L 249.405 49.308 L 246.095 51.480 L 242.728 53.565 L 239.307 55.560 L 235.835 57.464 L 232.314 59.276 L 228.746 60.994 L 225.135 62.617 L 221.481 64.144 L 217.789 65.575 L 214.060 66.907 L 210.297 68.141 L 206.503 69.274 L 202.680 70.308 L 198.831 71.240 L 194.960 72.070 L 191.067 72.797 L 187.157 73.422 L 183.231 73.943 L 179.293 74.360 L 175.346 74.674 L 171.392 74.882 L 167.433 74.987 L 163.473 74.987 L 159.515 74.882 L 155.560 74.673 L 151.613 74.360 L 147.675 73.942 L 143.750 73.421 L 139.839 72.797 L 135.947 72.069 L 132.075 71.239 L 128.227 70.307 L 124.404 69.273 L 120.610 68.139 L 116.847 66.906 L 113.118 65.573 L 109.426 64.143 L 105.772 62.615 L 102.160 60.992 L 98.593 59.273 L 95.072 57.462 L 91.600 55.558 L 88.179 53.563 L 84.812 51.478 L 81.502 49.305 L 78.250 47.046 L 75.058 44.701 L 71.930 42.273 L 68.867 39.764 L 65.871 37.174 L 62.945 34.506 L 60.090 31.762 L 57.309 28.944 L 54.603 26.053 L 51.974 23.091 L 49.424 20.062 L 46.955 16.966 L 44.569 13.805 L 42.267 10.583 L 40.051 7.302 L 37.922 3.963 L 35.882 0.569 L 33.932 -2.878 L 32.074 -6.375 L 30.309 -9.920 L 28.638 -13.510 L 27.063 -17.143 L 25.584 -20.816 L 24.202 -24.527 L 22.919 -28.273 L 21.735 -32.052 L 20.652 -35.861 L 19.669 -39.697 L 18.788 -43.557 L 18.009 -47.440 L 17.333 -51.342 L 16.760 -55.260 L 16.291 -59.192 L 15.926 -63.135 L 15.664 -67.086 L 15.508 -71.043 L 15.456 -75.002" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 15.456 -75.002 L 315.456 -74.998" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 15.456 -75.002 L 312.506 -45.402" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 165.503 75.000 L 165.456 -75.000" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 165.456 -75.000 L 312.506 -45.402" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 312.506 -45.402 L 315.456 -74.998" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 135.936 72.067 L 165.503 75.000" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 135.936 72.067 L 149.201 -61.675" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 312.506 -45.402 L 165.456 -75.000 L 315.456 -74.998 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 165.503 75.000 L 135.936 72.067 L 149.201 -61.675 L 165.460 -60.055 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
-<path d="M 143.897 72.856 L 144.686 64.896 L 136.726 64.106" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
-<path d="M 157.456 -75.000 L 157.458 -67.000 L 165.458 -67.000" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
-<path d="M 25.406 -74.011 L 25.410 -74.045 L 25.413 -74.079 L 25.416 -74.113 L 25.419 -74.147 L 25.422 -74.181 L 25.425 -74.215 L 25.427 -74.250 L 25.430 -74.284 L 25.432 -74.318 L 25.434 -74.352 L 25.437 -74.386 L 25.439 -74.420 L 25.441 -74.455 L 25.442 -74.489 L 25.444 -74.523 L 25.446 -74.557 L 25.447 -74.591 L 25.448 -74.626 L 25.450 -74.660 L 25.451 -74.694 L 25.452 -74.728 L 25.453 -74.762 L 25.453 -74.797 L 25.454 -74.831 L 25.455 -74.865 L 25.455 -74.899 L 25.455 -74.934 L 25.455 -74.968 L 25.456 -75.002" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 311.805 -42.110 L 165.456 -75.000 L 315.456 -75.103 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
+<path d="M 165.358 75.000 L 179.897 74.303 L 174.861 -57.261 L 165.445 -58.303 Z" fill="#dcdcdc" stroke="none" stroke-width="0.000"/>
+<path d="M 315.456 -75.103 L 315.406 -71.143 L 315.252 -67.186 L 314.993 -63.235 L 314.631 -59.291 L 314.164 -55.359 L 313.594 -51.441 L 312.920 -47.538 L 312.144 -43.655 L 311.266 -39.794 L 310.285 -35.958 L 309.204 -32.148 L 308.023 -28.368 L 306.743 -24.621 L 305.363 -20.909 L 303.887 -17.235 L 302.314 -13.601 L 300.645 -10.010 L 298.883 -6.464 L 297.027 -2.966 L 295.080 0.482 L 293.042 3.878 L 290.916 7.218 L 288.702 10.501 L 286.402 13.725 L 284.017 16.886 L 281.551 19.984 L 279.003 23.015 L 276.376 25.979 L 273.672 28.871 L 270.892 31.692 L 268.039 34.438 L 265.115 37.107 L 262.121 39.699 L 259.059 42.211 L 255.933 44.641 L 252.743 46.987 L 249.492 49.249 L 246.183 51.424 L 242.818 53.511 L 239.399 55.508 L 235.928 57.415 L 232.408 59.229 L 228.842 60.949 L 225.231 62.575 L 221.578 64.105 L 217.887 65.538 L 214.159 66.873 L 210.397 68.109 L 206.604 69.246 L 202.782 70.282 L 198.934 71.216 L 195.062 72.049 L 191.170 72.779 L 187.261 73.407 L 183.335 73.931 L 179.398 74.351 L 175.451 74.667 L 171.496 74.878 L 167.538 74.986 L 163.578 74.988 L 159.620 74.886 L 155.665 74.680 L 151.717 74.370 L 147.779 73.955 L 143.854 73.436 L 139.943 72.814 L 136.050 72.089 L 132.177 71.262 L 128.328 70.333 L 124.505 69.302 L 120.710 68.171 L 116.946 66.940 L 113.216 65.610 L 109.523 64.182 L 105.868 62.657 L 102.256 61.036 L 98.687 59.320 L 95.164 57.511 L 91.691 55.609 L 88.269 53.617 L 84.901 51.534 L 81.589 49.364 L 78.335 47.107 L 75.142 44.764 L 72.012 42.339 L 68.947 39.831 L 65.950 37.244 L 63.022 34.578 L 60.165 31.836 L 57.381 29.019 L 54.673 26.130 L 52.042 23.171 L 49.491 20.143 L 47.019 17.048 L 44.631 13.890 L 42.327 10.670 L 40.108 7.390 L 37.977 4.052 L 35.935 0.659 L 33.983 -2.786 L 32.122 -6.281 L 30.355 -9.825 L 28.681 -13.414 L 27.103 -17.046 L 25.622 -20.718 L 24.238 -24.428 L 22.952 -28.173 L 21.765 -31.951 L 20.679 -35.759 L 19.694 -39.595 L 18.810 -43.455 L 18.028 -47.337 L 17.350 -51.238 L 16.774 -55.156 L 16.302 -59.087 L 15.934 -63.030 L 15.670 -66.981 L 15.511 -70.938 L 15.456 -74.897" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -74.897 L 315.456 -75.103" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 15.456 -74.897 L 311.805 -42.110" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 165.358 75.000 L 165.456 -75.000" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 165.456 -75.000 L 311.805 -42.110" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 311.805 -42.110 L 315.456 -75.103" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 179.897 74.303 L 165.358 75.000" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 179.897 74.303 L 174.861 -57.261" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 311.805 -42.110 L 165.456 -75.000 L 315.456 -75.103 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 165.358 75.000 L 179.897 74.303 L 174.861 -57.261 L 165.445 -58.303 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
+<path d="M 171.906 74.686 L 171.600 66.692 L 179.591 66.309" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 157.456 -74.995 L 157.450 -66.995 L 165.450 -67.000" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
+<path d="M 25.395 -73.798 L 25.399 -73.836 L 25.403 -73.874 L 25.407 -73.912 L 25.411 -73.950 L 25.414 -73.988 L 25.417 -74.026 L 25.421 -74.064 L 25.424 -74.102 L 25.427 -74.140 L 25.430 -74.178 L 25.432 -74.217 L 25.435 -74.255 L 25.437 -74.293 L 25.439 -74.331 L 25.442 -74.369 L 25.444 -74.407 L 25.445 -74.446 L 25.447 -74.484 L 25.448 -74.522 L 25.450 -74.560 L 25.451 -74.598 L 25.452 -74.637 L 25.453 -74.675 L 25.454 -74.713 L 25.454 -74.751 L 25.455 -74.790 L 25.455 -74.828 L 25.455 -74.866 L 25.456 -74.904" fill="none" stroke="#000000" stroke-width="0.990" stroke-linecap="round"/>
 </g>
-<text x="236.859" y="224.400" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">f</tspan>(θ)</text>
+<text x="238.748" y="224.423" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">f</tspan>(θ)</text>
 
-<text x="153.677" y="92.772" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">g</tspan>(θ)</text>
+<text x="243.953" y="85.200" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">g</tspan>(θ)</text>
+
+<text x="197.099" y="182.746" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">S</tspan></text>
+
+<text x="46.004" y="221.393" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
+
+<text x="364.996" y="221.598" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
+
+<text x="362.714" y="176.949" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
+
+<text x="205.402" y="48.600" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
+
+<text x="222.588" y="49.393" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
 
 <text x="205.500" y="225.400" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">O</tspan></text>
 
-<text x="364.996" y="221.493" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
+<text x="223.296" y="181.704" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">R</tspan></text>
 
-<text x="46.004" y="221.498" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
-
-<text x="176.921" y="186.351" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">R</tspan></text>
-
-<text x="205.547" y="48.600" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
-
-<text x="213.895" y="184.497" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">S</tspan></text>
-
-<text x="363.415" y="180.241" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
-
-<text x="173.334" y="51.629" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
-
-<text x="73.945" y="211.085" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle">θ</text>
+<text x="73.941" y="210.887" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle">θ</text>
 
 </svg>
