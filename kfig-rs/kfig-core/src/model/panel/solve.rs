@@ -101,7 +101,12 @@ pub fn run(p: &mut Panel, starts: usize, seed: u64) -> Result<(), KFigError> {
     if nv == 0 { p.x = vec![]; return p.finish().map(|_| ()); }
     let mut best: Option<((f64, usize, f64, f64), Vec<f64>)> = None;
     let mut good = 0usize;
-    let lim = |n: usize, t: f64| SolveOpts { max_iter: n * (nv + 1), ftol: t, xtol: t, gtol: t };
+    let lim = |n: usize, t: f64| SolveOpts {
+        max_iter: n * (nv + 1),
+        ftol: t,
+        xtol: t,
+        gtol: t,
+    };
     for k in 0..starts {
         let x0k = if k == 0 { probe.clone() } else if k % 3 == 2 { sample_x(&mut rng, nv, 6.0) } else { sample_x(&mut rng, nv, 2.5) };
         if k > 0 && p.residuals(&x0k).iter().any(|r| r.abs() >= BIG) { continue; }

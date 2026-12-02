@@ -1,3 +1,4 @@
+pub mod coverage_metric;
 pub mod ast;
 pub mod constants;
 pub mod error;

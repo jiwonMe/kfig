@@ -17,6 +17,9 @@ jobs:
           cargo test -p kfig-core --release --test spec_compile --test spec_parity --test spec_examples
       - name: Build render tools
         run: cargo build -p kfig-core --release --bins
+      - name: Corpus coverage (fast)
+        run: cargo run -p kfig-core --release --bin kfig-coverage -- --fast --no-sheets
+        timeout-minutes: 15
       - name: Parity sheet deps
         run: pip install cairosvg pillow
       - name: Parity contact sheet

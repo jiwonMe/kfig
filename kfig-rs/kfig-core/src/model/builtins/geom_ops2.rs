@@ -2,9 +2,9 @@ use std::collections::HashMap;
 
 use crate::error::KFigError;
 use crate::geom::{
-    self, add, circle_circle, generic_meet, line_circle, line_line, line_plane, mid, norm,
-    on_object_residual, perp2, rotate2, scale, select_candidates, sub, unit, v2, Arc, Circle,
-    GeoObject, Line, LineKind, Plane, Point, MeetSelect, Which,
+    self, add, circle_circle, generic_meet, line_circle, line_line, line_plane, meet_graph_graph,
+    mid, norm, on_object_residual, perp2, rotate2, scale, select_candidates, sub, unit, v2, Arc,
+    Circle, GeoObject, Graph, Line, LineKind, Plane, Point, MeetSelect, Which,
 };
 
 use crate::model::eval::Evaluator;
@@ -77,6 +77,9 @@ pub fn meet(ev: &Evaluator, env: &Env, args: &[Value], kw: &HashMap<String, KwAr
         }
         (Value::Line(l), Value::Plane(p)) => {
             line_plane(l, &p.p, &p.n).map_err(|e| gerr(e.to_string()))?
+        }
+        (Value::Graph(g1), Value::Graph(g2)) => {
+            meet_graph_graph(g1, g2, view).map_err(|e| gerr(e.to_string()))?
         }
         _ => {
             let (mut ca, mut cb) = (a, b);

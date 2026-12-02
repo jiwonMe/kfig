@@ -27,6 +27,12 @@ cargo test -p kfig-core --test spec_solve --release   # all 25 specs, ~3 min
 python3 tools/parity_sheet.py                        # needs release kfig-render + sheets/*.png
 ```
 
+## 156-figure corpus visual parity
+
+See **`docs/RUST_COVERAGE.md`** for the full harness, IoU definition, and per-`fid` table (`corpus/coverage-rust.json`).
+
+Automatic pass requires parse + solve + render + stroke IoU ≥ 0.55 **and** a human sign-off on the side-by-side sheet (`sheets/rust/<fid>_iou*.png`). Do not merge on IoU alone.
+
 ## Known gaps
 
 - One heavy example exceeds default CI time without `--release` or reduced starts.

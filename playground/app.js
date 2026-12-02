@@ -175,7 +175,7 @@ async function loadManifest() {
 }
 
 async function loadExampleSource(path) {
-  const bases = ["", "../"];
+  const bases = ["", "../", "../../"];
   for (const base of bases) {
     try {
       const res = await fetch(`${base}${path}`);

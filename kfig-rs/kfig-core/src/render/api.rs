@@ -14,7 +14,7 @@ use super::svg::{render_svg, PanelPx};
 pub fn render_source(text: &str, seed: u32) -> Result<String, KFigError> {
     let panels = build(text)?;
     for p in &panels {
-        p.borrow_mut().solve(30, seed as u64)?;
+        p.borrow_mut().solve(20, seed as u64)?;
     }
     render_panels(&panels)
 }

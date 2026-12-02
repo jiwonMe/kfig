@@ -1,0 +1,18 @@
+{
+  "pass_visual": 0,
+  "rows": [
+    {
+      "error": null,
+      "fid": "2021-csat-가형-p3-q9-f0",
+      "iou": 0.10178095951784946,
+      "parse_ok": true,
+      "render_ms": 1,
+      "render_ok": true,
+      "residual": null,
+      "solve_ms": 0,
+      "solve_ok": true,
+      "visual_pass": false
+    }
+  ],
+  "total": 1
+}

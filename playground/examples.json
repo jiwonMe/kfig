@@ -173,6 +173,942 @@
       "title": "2026-june-기하-p11-q28-f145.kfig",
       "path": "examples/2026-june-기하-p11-q28-f145.kfig",
       "thumbnail": null
+    },
+    {
+      "id": "corpus/2021-csat-가형-p3-q9-f0",
+      "title": "2021-csat-가형-p3-q9-f0",
+      "path": "corpus/figures/2021-csat-가형-p3-q9-f0/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p3-q9-f0/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p3-q10-f1",
+      "title": "2021-csat-가형-p3-q10-f1",
+      "path": "corpus/figures/2021-csat-가형-p3-q10-f1/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p3-q10-f1/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p5-q14-f2",
+      "title": "2021-csat-가형-p5-q14-f2",
+      "path": "corpus/figures/2021-csat-가형-p5-q14-f2/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p5-q14-f2/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p6-q16-f3",
+      "title": "2021-csat-가형-p6-q16-f3",
+      "path": "corpus/figures/2021-csat-가형-p6-q16-f3/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p6-q16-f3/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p8-q19-f4",
+      "title": "2021-csat-가형-p8-q19-f4",
+      "path": "corpus/figures/2021-csat-가형-p8-q19-f4/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p8-q19-f4/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p10-q24-f5",
+      "title": "2021-csat-가형-p10-q24-f5",
+      "path": "corpus/figures/2021-csat-가형-p10-q24-f5/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p10-q24-f5/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-가형-p10-q26-f6",
+      "title": "2021-csat-가형-p10-q26-f6",
+      "path": "corpus/figures/2021-csat-가형-p10-q26-f6/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-가형-p10-q26-f6/python.png"
+    },
+    {
+      "id": "corpus/2021-csat-나형-p12-q29-f7",
+      "title": "2021-csat-나형-p12-q29-f7",
+      "path": "corpus/figures/2021-csat-나형-p12-q29-f7/spec.kfig",
+      "thumbnail": "corpus/figures/2021-csat-나형-p12-q29-f7/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p3-q8-f8",
+      "title": "2021-june-가형-p3-q8-f8",
+      "path": "corpus/figures/2021-june-가형-p3-q8-f8/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p3-q8-f8/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p6-q16-f9",
+      "title": "2021-june-가형-p6-q16-f9",
+      "path": "corpus/figures/2021-june-가형-p6-q16-f9/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p6-q16-f9/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p7-q17-f10",
+      "title": "2021-june-가형-p7-q17-f10",
+      "path": "corpus/figures/2021-june-가형-p7-q17-f10/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p7-q17-f10/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p8-q20-f11",
+      "title": "2021-june-가형-p8-q20-f11",
+      "path": "corpus/figures/2021-june-가형-p8-q20-f11/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p8-q20-f11/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p11-q27-f12",
+      "title": "2021-june-가형-p11-q27-f12",
+      "path": "corpus/figures/2021-june-가형-p11-q27-f12/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p11-q27-f12/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p11-q28-f13",
+      "title": "2021-june-가형-p11-q28-f13",
+      "path": "corpus/figures/2021-june-가형-p11-q28-f13/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p11-q28-f13/python.png"
+    },
+    {
+      "id": "corpus/2021-june-가형-p12-q30-f14",
+      "title": "2021-june-가형-p12-q30-f14",
+      "path": "corpus/figures/2021-june-가형-p12-q30-f14/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-가형-p12-q30-f14/python.png"
+    },
+    {
+      "id": "corpus/2021-june-나형-p2-q7-f15",
+      "title": "2021-june-나형-p2-q7-f15",
+      "path": "corpus/figures/2021-june-나형-p2-q7-f15/spec.kfig",
+      "thumbnail": "corpus/figures/2021-june-나형-p2-q7-f15/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-가형-p3-q9-f16",
+      "title": "2021-sept-가형-p3-q9-f16",
+      "path": "corpus/figures/2021-sept-가형-p3-q9-f16/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-가형-p3-q9-f16/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-가형-p4-q12-f17",
+      "title": "2021-sept-가형-p4-q12-f17",
+      "path": "corpus/figures/2021-sept-가형-p4-q12-f17/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-가형-p4-q12-f17/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-가형-p5-q13-f18",
+      "title": "2021-sept-가형-p5-q13-f18",
+      "path": "corpus/figures/2021-sept-가형-p5-q13-f18/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-가형-p5-q13-f18/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-가형-p6-q16-f19",
+      "title": "2021-sept-가형-p6-q16-f19",
+      "path": "corpus/figures/2021-sept-가형-p6-q16-f19/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-가형-p6-q16-f19/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-가형-p11-q28-f20",
+      "title": "2021-sept-가형-p11-q28-f20",
+      "path": "corpus/figures/2021-sept-가형-p11-q28-f20/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-가형-p11-q28-f20/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-나형-p2-q6-f21",
+      "title": "2021-sept-나형-p2-q6-f21",
+      "path": "corpus/figures/2021-sept-나형-p2-q6-f21/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-나형-p2-q6-f21/python.png"
+    },
+    {
+      "id": "corpus/2021-sept-나형-p8-q19-f22",
+      "title": "2021-sept-나형-p8-q19-f22",
+      "path": "corpus/figures/2021-sept-나형-p8-q19-f22/spec.kfig",
+      "thumbnail": "corpus/figures/2021-sept-나형-p8-q19-f22/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p1-q4-f23",
+      "title": "2022-csat-기하-p1-q4-f23",
+      "path": "corpus/figures/2022-csat-기하-p1-q4-f23/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p1-q4-f23/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p3-q9-f25",
+      "title": "2022-csat-기하-p3-q9-f25",
+      "path": "corpus/figures/2022-csat-기하-p3-q9-f25/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p3-q9-f25/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p4-q11-f26",
+      "title": "2022-csat-기하-p4-q11-f26",
+      "path": "corpus/figures/2022-csat-기하-p4-q11-f26/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p4-q11-f26/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p6-q15-f27",
+      "title": "2022-csat-기하-p6-q15-f27",
+      "path": "corpus/figures/2022-csat-기하-p6-q15-f27/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p6-q15-f27/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p10-q26-f28",
+      "title": "2022-csat-기하-p10-q26-f28",
+      "path": "corpus/figures/2022-csat-기하-p10-q26-f28/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p10-q26-f28/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p11-q27-f29",
+      "title": "2022-csat-기하-p11-q27-f29",
+      "path": "corpus/figures/2022-csat-기하-p11-q27-f29/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p11-q27-f29/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p11-q28-f30",
+      "title": "2022-csat-기하-p11-q28-f30",
+      "path": "corpus/figures/2022-csat-기하-p11-q28-f30/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p11-q28-f30/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p12-q29-f31",
+      "title": "2022-csat-기하-p12-q29-f31",
+      "path": "corpus/figures/2022-csat-기하-p12-q29-f31/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p12-q29-f31/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-기하-p12-q30-f32",
+      "title": "2022-csat-기하-p12-q30-f32",
+      "path": "corpus/figures/2022-csat-기하-p12-q30-f32/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-기하-p12-q30-f32/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-확률과통계-p10-q26-f33",
+      "title": "2022-csat-확률과통계-p10-q26-f33",
+      "path": "corpus/figures/2022-csat-확률과통계-p10-q26-f33/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-확률과통계-p10-q26-f33/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-확률과통계-p12-q29-f34",
+      "title": "2022-csat-확률과통계-p12-q29-f34",
+      "path": "corpus/figures/2022-csat-확률과통계-p12-q29-f34/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-확률과통계-p12-q29-f34/python.png"
+    },
+    {
+      "id": "corpus/2022-csat-미적분-p12-q29-f35",
+      "title": "2022-csat-미적분-p12-q29-f35",
+      "path": "corpus/figures/2022-csat-미적분-p12-q29-f35/spec.kfig",
+      "thumbnail": "corpus/figures/2022-csat-미적분-p12-q29-f35/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p1-q4-f36",
+      "title": "2022-june-기하-p1-q4-f36",
+      "path": "corpus/figures/2022-june-기하-p1-q4-f36/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p1-q4-f36/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p4-q12-f37",
+      "title": "2022-june-기하-p4-q12-f37",
+      "path": "corpus/figures/2022-june-기하-p4-q12-f37/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p4-q12-f37/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p10-q26-f38",
+      "title": "2022-june-기하-p10-q26-f38",
+      "path": "corpus/figures/2022-june-기하-p10-q26-f38/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p10-q26-f38/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p11-q27-f39",
+      "title": "2022-june-기하-p11-q27-f39",
+      "path": "corpus/figures/2022-june-기하-p11-q27-f39/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p11-q27-f39/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p11-q28-f40",
+      "title": "2022-june-기하-p11-q28-f40",
+      "path": "corpus/figures/2022-june-기하-p11-q28-f40/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p11-q28-f40/python.png"
+    },
+    {
+      "id": "corpus/2022-june-기하-p12-q29-f41",
+      "title": "2022-june-기하-p12-q29-f41",
+      "path": "corpus/figures/2022-june-기하-p12-q29-f41/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-기하-p12-q29-f41/python.png"
+    },
+    {
+      "id": "corpus/2022-june-확률과통계-p12-q29-f42",
+      "title": "2022-june-확률과통계-p12-q29-f42",
+      "path": "corpus/figures/2022-june-확률과통계-p12-q29-f42/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-확률과통계-p12-q29-f42/python.png"
+    },
+    {
+      "id": "corpus/2022-june-확률과통계-p12-q30-f43",
+      "title": "2022-june-확률과통계-p12-q30-f43",
+      "path": "corpus/figures/2022-june-확률과통계-p12-q30-f43/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-확률과통계-p12-q30-f43/python.png"
+    },
+    {
+      "id": "corpus/2022-june-미적분-p10-q26-f44",
+      "title": "2022-june-미적분-p10-q26-f44",
+      "path": "corpus/figures/2022-june-미적분-p10-q26-f44/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-미적분-p10-q26-f44/python.png"
+    },
+    {
+      "id": "corpus/2022-june-미적분-p11-q28-f45",
+      "title": "2022-june-미적분-p11-q28-f45",
+      "path": "corpus/figures/2022-june-미적분-p11-q28-f45/spec.kfig",
+      "thumbnail": "corpus/figures/2022-june-미적분-p11-q28-f45/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p3-q10-f46",
+      "title": "2022-sept-기하-p3-q10-f46",
+      "path": "corpus/figures/2022-sept-기하-p3-q10-f46/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p3-q10-f46/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p4-q12-f47",
+      "title": "2022-sept-기하-p4-q12-f47",
+      "path": "corpus/figures/2022-sept-기하-p4-q12-f47/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p4-q12-f47/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p8-q21-f48",
+      "title": "2022-sept-기하-p8-q21-f48",
+      "path": "corpus/figures/2022-sept-기하-p8-q21-f48/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p8-q21-f48/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p10-q26-f49",
+      "title": "2022-sept-기하-p10-q26-f49",
+      "path": "corpus/figures/2022-sept-기하-p10-q26-f49/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p10-q26-f49/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p11-q27-f50",
+      "title": "2022-sept-기하-p11-q27-f50",
+      "path": "corpus/figures/2022-sept-기하-p11-q27-f50/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p11-q27-f50/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p11-q28-f51",
+      "title": "2022-sept-기하-p11-q28-f51",
+      "path": "corpus/figures/2022-sept-기하-p11-q28-f51/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p11-q28-f51/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p12-q29-f52",
+      "title": "2022-sept-기하-p12-q29-f52",
+      "path": "corpus/figures/2022-sept-기하-p12-q29-f52/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p12-q29-f52/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-기하-p12-q29-f53",
+      "title": "2022-sept-기하-p12-q29-f53",
+      "path": "corpus/figures/2022-sept-기하-p12-q29-f53/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-기하-p12-q29-f53/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-확률과통계-p10-q26-f54",
+      "title": "2022-sept-확률과통계-p10-q26-f54",
+      "path": "corpus/figures/2022-sept-확률과통계-p10-q26-f54/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-확률과통계-p10-q26-f54/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-미적분-p10-q26-f55",
+      "title": "2022-sept-미적분-p10-q26-f55",
+      "path": "corpus/figures/2022-sept-미적분-p10-q26-f55/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-미적분-p10-q26-f55/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-미적분-p11-q27-f56",
+      "title": "2022-sept-미적분-p11-q27-f56",
+      "path": "corpus/figures/2022-sept-미적분-p11-q27-f56/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-미적분-p11-q27-f56/python.png"
+    },
+    {
+      "id": "corpus/2022-sept-미적분-p11-q28-f57",
+      "title": "2022-sept-미적분-p11-q28-f57",
+      "path": "corpus/figures/2022-sept-미적분-p11-q28-f57/spec.kfig",
+      "thumbnail": "corpus/figures/2022-sept-미적분-p11-q28-f57/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p3-q10-f58",
+      "title": "2023-csat-기하-p3-q10-f58",
+      "path": "corpus/figures/2023-csat-기하-p3-q10-f58/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p3-q10-f58/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p4-q11-f59",
+      "title": "2023-csat-기하-p4-q11-f59",
+      "path": "corpus/figures/2023-csat-기하-p4-q11-f59/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p4-q11-f59/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p11-q27-f60",
+      "title": "2023-csat-기하-p11-q27-f60",
+      "path": "corpus/figures/2023-csat-기하-p11-q27-f60/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p11-q27-f60/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p11-q28-f61",
+      "title": "2023-csat-기하-p11-q28-f61",
+      "path": "corpus/figures/2023-csat-기하-p11-q28-f61/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p11-q28-f61/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p12-q29-f62",
+      "title": "2023-csat-기하-p12-q29-f62",
+      "path": "corpus/figures/2023-csat-기하-p12-q29-f62/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p12-q29-f62/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-기하-p12-q30-f63",
+      "title": "2023-csat-기하-p12-q30-f63",
+      "path": "corpus/figures/2023-csat-기하-p12-q30-f63/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-기하-p12-q30-f63/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-확률과통계-p10-q26-f64",
+      "title": "2023-csat-확률과통계-p10-q26-f64",
+      "path": "corpus/figures/2023-csat-확률과통계-p10-q26-f64/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-확률과통계-p10-q26-f64/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-확률과통계-p11-q28-f65",
+      "title": "2023-csat-확률과통계-p11-q28-f65",
+      "path": "corpus/figures/2023-csat-확률과통계-p11-q28-f65/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-확률과통계-p11-q28-f65/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-확률과통계-p12-q29-f66",
+      "title": "2023-csat-확률과통계-p12-q29-f66",
+      "path": "corpus/figures/2023-csat-확률과통계-p12-q29-f66/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-확률과통계-p12-q29-f66/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-미적분-p10-q26-f67",
+      "title": "2023-csat-미적분-p10-q26-f67",
+      "path": "corpus/figures/2023-csat-미적분-p10-q26-f67/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-미적분-p10-q26-f67/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-미적분-p11-q27-f68",
+      "title": "2023-csat-미적분-p11-q27-f68",
+      "path": "corpus/figures/2023-csat-미적분-p11-q27-f68/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-미적분-p11-q27-f68/python.png"
+    },
+    {
+      "id": "corpus/2023-csat-미적분-p11-q28-f69",
+      "title": "2023-csat-미적분-p11-q28-f69",
+      "path": "corpus/figures/2023-csat-미적분-p11-q28-f69/spec.kfig",
+      "thumbnail": "corpus/figures/2023-csat-미적분-p11-q28-f69/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p1-q4-f70",
+      "title": "2023-june-기하-p1-q4-f70",
+      "path": "corpus/figures/2023-june-기하-p1-q4-f70/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p1-q4-f70/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p3-q10-f71",
+      "title": "2023-june-기하-p3-q10-f71",
+      "path": "corpus/figures/2023-june-기하-p3-q10-f71/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p3-q10-f71/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p5-q13-f72",
+      "title": "2023-june-기하-p5-q13-f72",
+      "path": "corpus/figures/2023-june-기하-p5-q13-f72/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p5-q13-f72/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p10-q26-f73",
+      "title": "2023-june-기하-p10-q26-f73",
+      "path": "corpus/figures/2023-june-기하-p10-q26-f73/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p10-q26-f73/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p11-q27-f74",
+      "title": "2023-june-기하-p11-q27-f74",
+      "path": "corpus/figures/2023-june-기하-p11-q27-f74/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p11-q27-f74/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p12-q29-f75",
+      "title": "2023-june-기하-p12-q29-f75",
+      "path": "corpus/figures/2023-june-기하-p12-q29-f75/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p12-q29-f75/python.png"
+    },
+    {
+      "id": "corpus/2023-june-기하-p12-q30-f76",
+      "title": "2023-june-기하-p12-q30-f76",
+      "path": "corpus/figures/2023-june-기하-p12-q30-f76/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-기하-p12-q30-f76/python.png"
+    },
+    {
+      "id": "corpus/2023-june-확률과통계-p9-q24-f77",
+      "title": "2023-june-확률과통계-p9-q24-f77",
+      "path": "corpus/figures/2023-june-확률과통계-p9-q24-f77/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-확률과통계-p9-q24-f77/python.png"
+    },
+    {
+      "id": "corpus/2023-june-미적분-p10-q26-f78",
+      "title": "2023-june-미적분-p10-q26-f78",
+      "path": "corpus/figures/2023-june-미적분-p10-q26-f78/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-미적분-p10-q26-f78/python.png"
+    },
+    {
+      "id": "corpus/2023-june-미적분-p12-q29-f79",
+      "title": "2023-june-미적분-p12-q29-f79",
+      "path": "corpus/figures/2023-june-미적분-p12-q29-f79/spec.kfig",
+      "thumbnail": "corpus/figures/2023-june-미적분-p12-q29-f79/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p4-q12-f80",
+      "title": "2023-sept-기하-p4-q12-f80",
+      "path": "corpus/figures/2023-sept-기하-p4-q12-f80/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p4-q12-f80/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p5-q13-f81",
+      "title": "2023-sept-기하-p5-q13-f81",
+      "path": "corpus/figures/2023-sept-기하-p5-q13-f81/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p5-q13-f81/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p8-q21-f82",
+      "title": "2023-sept-기하-p8-q21-f82",
+      "path": "corpus/figures/2023-sept-기하-p8-q21-f82/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p8-q21-f82/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p10-q25-f83",
+      "title": "2023-sept-기하-p10-q25-f83",
+      "path": "corpus/figures/2023-sept-기하-p10-q25-f83/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p10-q25-f83/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p11-q27-f84",
+      "title": "2023-sept-기하-p11-q27-f84",
+      "path": "corpus/figures/2023-sept-기하-p11-q27-f84/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p11-q27-f84/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p11-q28-f85",
+      "title": "2023-sept-기하-p11-q28-f85",
+      "path": "corpus/figures/2023-sept-기하-p11-q28-f85/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p11-q28-f85/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-기하-p12-q29-f86",
+      "title": "2023-sept-기하-p12-q29-f86",
+      "path": "corpus/figures/2023-sept-기하-p12-q29-f86/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-기하-p12-q29-f86/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-확률과통계-p10-q26-f87",
+      "title": "2023-sept-확률과통계-p10-q26-f87",
+      "path": "corpus/figures/2023-sept-확률과통계-p10-q26-f87/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-확률과통계-p10-q26-f87/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-확률과통계-p12-q29-f88",
+      "title": "2023-sept-확률과통계-p12-q29-f88",
+      "path": "corpus/figures/2023-sept-확률과통계-p12-q29-f88/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-확률과통계-p12-q29-f88/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-미적분-p10-q26-f89",
+      "title": "2023-sept-미적분-p10-q26-f89",
+      "path": "corpus/figures/2023-sept-미적분-p10-q26-f89/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-미적분-p10-q26-f89/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-미적분-p11-q27-f90",
+      "title": "2023-sept-미적분-p11-q27-f90",
+      "path": "corpus/figures/2023-sept-미적분-p11-q27-f90/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-미적분-p11-q27-f90/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-미적분-p11-q28-f91",
+      "title": "2023-sept-미적분-p11-q28-f91",
+      "path": "corpus/figures/2023-sept-미적분-p11-q28-f91/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-미적분-p11-q28-f91/python.png"
+    },
+    {
+      "id": "corpus/2023-sept-미적분-p12-q29-f92",
+      "title": "2023-sept-미적분-p12-q29-f92",
+      "path": "corpus/figures/2023-sept-미적분-p12-q29-f92/spec.kfig",
+      "thumbnail": "corpus/figures/2023-sept-미적분-p12-q29-f92/python.png"
+    },
+    {
+      "id": "corpus/2024-csat-기하-p5-q13-f93",
+      "title": "2024-csat-기하-p5-q13-f93",
+      "path": "corpus/figures/2024-csat-기하-p5-q13-f93/spec.kfig",
+      "thumbnail": "corpus/figures/2024-csat-기하-p5-q13-f93/python.png"
+    },
+    {
+      "id": "corpus/2024-csat-기하-p11-q28-f94",
+      "title": "2024-csat-기하-p11-q28-f94",
+      "path": "corpus/figures/2024-csat-기하-p11-q28-f94/spec.kfig",
+      "thumbnail": "corpus/figures/2024-csat-기하-p11-q28-f94/python.png"
+    },
+    {
+      "id": "corpus/2024-csat-확률과통계-p10-q25-f95",
+      "title": "2024-csat-확률과통계-p10-q25-f95",
+      "path": "corpus/figures/2024-csat-확률과통계-p10-q25-f95/spec.kfig",
+      "thumbnail": "corpus/figures/2024-csat-확률과통계-p10-q25-f95/python.png"
+    },
+    {
+      "id": "corpus/2024-csat-확률과통계-p11-q28-f96",
+      "title": "2024-csat-확률과통계-p11-q28-f96",
+      "path": "corpus/figures/2024-csat-확률과통계-p11-q28-f96/spec.kfig",
+      "thumbnail": "corpus/figures/2024-csat-확률과통계-p11-q28-f96/python.png"
+    },
+    {
+      "id": "corpus/2024-csat-미적분-p10-q26-f97",
+      "title": "2024-csat-미적분-p10-q26-f97",
+      "path": "corpus/figures/2024-csat-미적분-p10-q26-f97/spec.kfig",
+      "thumbnail": "corpus/figures/2024-csat-미적분-p10-q26-f97/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p3-q10-f98",
+      "title": "2024-june-기하-p3-q10-f98",
+      "path": "corpus/figures/2024-june-기하-p3-q10-f98/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p3-q10-f98/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p4-q11-f99",
+      "title": "2024-june-기하-p4-q11-f99",
+      "path": "corpus/figures/2024-june-기하-p4-q11-f99/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p4-q11-f99/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p5-q13-f100",
+      "title": "2024-june-기하-p5-q13-f100",
+      "path": "corpus/figures/2024-june-기하-p5-q13-f100/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p5-q13-f100/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p10-q25-f101",
+      "title": "2024-june-기하-p10-q25-f101",
+      "path": "corpus/figures/2024-june-기하-p10-q25-f101/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p10-q25-f101/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p12-q29-f102",
+      "title": "2024-june-기하-p12-q29-f102",
+      "path": "corpus/figures/2024-june-기하-p12-q29-f102/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p12-q29-f102/python.png"
+    },
+    {
+      "id": "corpus/2024-june-기하-p12-q30-f103",
+      "title": "2024-june-기하-p12-q30-f103",
+      "path": "corpus/figures/2024-june-기하-p12-q30-f103/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-기하-p12-q30-f103/python.png"
+    },
+    {
+      "id": "corpus/2024-june-확률과통계-p12-q30-f104",
+      "title": "2024-june-확률과통계-p12-q30-f104",
+      "path": "corpus/figures/2024-june-확률과통계-p12-q30-f104/spec.kfig",
+      "thumbnail": "corpus/figures/2024-june-확률과통계-p12-q30-f104/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-기하-p1-q4-f105",
+      "title": "2024-sept-기하-p1-q4-f105",
+      "path": "corpus/figures/2024-sept-기하-p1-q4-f105/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-기하-p1-q4-f105/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-기하-p7-q20-f106",
+      "title": "2024-sept-기하-p7-q20-f106",
+      "path": "corpus/figures/2024-sept-기하-p7-q20-f106/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-기하-p7-q20-f106/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-기하-p10-q26-f107",
+      "title": "2024-sept-기하-p10-q26-f107",
+      "path": "corpus/figures/2024-sept-기하-p10-q26-f107/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-기하-p10-q26-f107/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-기하-p11-q28-f108",
+      "title": "2024-sept-기하-p11-q28-f108",
+      "path": "corpus/figures/2024-sept-기하-p11-q28-f108/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-기하-p11-q28-f108/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-확률과통계-p9-q24-f109",
+      "title": "2024-sept-확률과통계-p9-q24-f109",
+      "path": "corpus/figures/2024-sept-확률과통계-p9-q24-f109/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-확률과통계-p9-q24-f109/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-확률과통계-p11-q28-f110",
+      "title": "2024-sept-확률과통계-p11-q28-f110",
+      "path": "corpus/figures/2024-sept-확률과통계-p11-q28-f110/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-확률과통계-p11-q28-f110/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-확률과통계-p12-q29-f111",
+      "title": "2024-sept-확률과통계-p12-q29-f111",
+      "path": "corpus/figures/2024-sept-확률과통계-p12-q29-f111/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-확률과통계-p12-q29-f111/python.png"
+    },
+    {
+      "id": "corpus/2024-sept-미적분-p12-q30-f112",
+      "title": "2024-sept-미적분-p12-q30-f112",
+      "path": "corpus/figures/2024-sept-미적분-p12-q30-f112/spec.kfig",
+      "thumbnail": "corpus/figures/2024-sept-미적분-p12-q30-f112/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p5-q13-f113",
+      "title": "2025-csat-기하-p5-q13-f113",
+      "path": "corpus/figures/2025-csat-기하-p5-q13-f113/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p5-q13-f113/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p5-q14-f114",
+      "title": "2025-csat-기하-p5-q14-f114",
+      "path": "corpus/figures/2025-csat-기하-p5-q14-f114/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p5-q14-f114/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p11-q27-f115",
+      "title": "2025-csat-기하-p11-q27-f115",
+      "path": "corpus/figures/2025-csat-기하-p11-q27-f115/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p11-q27-f115/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p11-q28-f116",
+      "title": "2025-csat-기하-p11-q28-f116",
+      "path": "corpus/figures/2025-csat-기하-p11-q28-f116/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p11-q28-f116/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p12-q29-f117",
+      "title": "2025-csat-기하-p12-q29-f117",
+      "path": "corpus/figures/2025-csat-기하-p12-q29-f117/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p12-q29-f117/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-기하-p12-q30-f118",
+      "title": "2025-csat-기하-p12-q30-f118",
+      "path": "corpus/figures/2025-csat-기하-p12-q30-f118/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-기하-p12-q30-f118/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-확률과통계-p11-q27-f119",
+      "title": "2025-csat-확률과통계-p11-q27-f119",
+      "path": "corpus/figures/2025-csat-확률과통계-p11-q27-f119/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-확률과통계-p11-q27-f119/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-확률과통계-p12-q30-f120",
+      "title": "2025-csat-확률과통계-p12-q30-f120",
+      "path": "corpus/figures/2025-csat-확률과통계-p12-q30-f120/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-확률과통계-p12-q30-f120/python.png"
+    },
+    {
+      "id": "corpus/2025-csat-미적분-p10-q26-f121",
+      "title": "2025-csat-미적분-p10-q26-f121",
+      "path": "corpus/figures/2025-csat-미적분-p10-q26-f121/spec.kfig",
+      "thumbnail": "corpus/figures/2025-csat-미적분-p10-q26-f121/python.png"
+    },
+    {
+      "id": "corpus/2025-june-기하-p1-q4-f122",
+      "title": "2025-june-기하-p1-q4-f122",
+      "path": "corpus/figures/2025-june-기하-p1-q4-f122/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-기하-p1-q4-f122/python.png"
+    },
+    {
+      "id": "corpus/2025-june-기하-p4-q12-f123",
+      "title": "2025-june-기하-p4-q12-f123",
+      "path": "corpus/figures/2025-june-기하-p4-q12-f123/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-기하-p4-q12-f123/python.png"
+    },
+    {
+      "id": "corpus/2025-june-기하-p5-q13-f124",
+      "title": "2025-june-기하-p5-q13-f124",
+      "path": "corpus/figures/2025-june-기하-p5-q13-f124/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-기하-p5-q13-f124/python.png"
+    },
+    {
+      "id": "corpus/2025-june-기하-p11-q27-f125",
+      "title": "2025-june-기하-p11-q27-f125",
+      "path": "corpus/figures/2025-june-기하-p11-q27-f125/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-기하-p11-q27-f125/python.png"
+    },
+    {
+      "id": "corpus/2025-june-확률과통계-p11-q27-f126",
+      "title": "2025-june-확률과통계-p11-q27-f126",
+      "path": "corpus/figures/2025-june-확률과통계-p11-q27-f126/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-확률과통계-p11-q27-f126/python.png"
+    },
+    {
+      "id": "corpus/2025-june-확률과통계-p11-q28-f127",
+      "title": "2025-june-확률과통계-p11-q28-f127",
+      "path": "corpus/figures/2025-june-확률과통계-p11-q28-f127/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-확률과통계-p11-q28-f127/python.png"
+    },
+    {
+      "id": "corpus/2025-june-미적분-p10-q26-f128",
+      "title": "2025-june-미적분-p10-q26-f128",
+      "path": "corpus/figures/2025-june-미적분-p10-q26-f128/spec.kfig",
+      "thumbnail": "corpus/figures/2025-june-미적분-p10-q26-f128/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-기하-p1-q4-f129",
+      "title": "2025-sept-기하-p1-q4-f129",
+      "path": "corpus/figures/2025-sept-기하-p1-q4-f129/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-기하-p1-q4-f129/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-기하-p11-q27-f130",
+      "title": "2025-sept-기하-p11-q27-f130",
+      "path": "corpus/figures/2025-sept-기하-p11-q27-f130/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-기하-p11-q27-f130/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-기하-p11-q28-f131",
+      "title": "2025-sept-기하-p11-q28-f131",
+      "path": "corpus/figures/2025-sept-기하-p11-q28-f131/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-기하-p11-q28-f131/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-기하-p12-q29-f132",
+      "title": "2025-sept-기하-p12-q29-f132",
+      "path": "corpus/figures/2025-sept-기하-p12-q29-f132/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-기하-p12-q29-f132/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-기하-p12-q30-f133",
+      "title": "2025-sept-기하-p12-q30-f133",
+      "path": "corpus/figures/2025-sept-기하-p12-q30-f133/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-기하-p12-q30-f133/python.png"
+    },
+    {
+      "id": "corpus/2025-sept-미적분-p10-q26-f134",
+      "title": "2025-sept-미적분-p10-q26-f134",
+      "path": "corpus/figures/2025-sept-미적분-p10-q26-f134/spec.kfig",
+      "thumbnail": "corpus/figures/2025-sept-미적분-p10-q26-f134/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-기하-p2-q7-f135",
+      "title": "2026-csat-기하-p2-q7-f135",
+      "path": "corpus/figures/2026-csat-기하-p2-q7-f135/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-기하-p2-q7-f135/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-기하-p5-q14-f136",
+      "title": "2026-csat-기하-p5-q14-f136",
+      "path": "corpus/figures/2026-csat-기하-p5-q14-f136/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-기하-p5-q14-f136/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-기하-p11-q27-f137",
+      "title": "2026-csat-기하-p11-q27-f137",
+      "path": "corpus/figures/2026-csat-기하-p11-q27-f137/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-기하-p11-q27-f137/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-기하-p11-q28-f138",
+      "title": "2026-csat-기하-p11-q28-f138",
+      "path": "corpus/figures/2026-csat-기하-p11-q28-f138/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-기하-p11-q28-f138/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-기하-p12-q29-f139",
+      "title": "2026-csat-기하-p12-q29-f139",
+      "path": "corpus/figures/2026-csat-기하-p12-q29-f139/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-기하-p12-q29-f139/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-확률과통계-p10-q25-f140",
+      "title": "2026-csat-확률과통계-p10-q25-f140",
+      "path": "corpus/figures/2026-csat-확률과통계-p10-q25-f140/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-확률과통계-p10-q25-f140/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-확률과통계-p11-q28-f141",
+      "title": "2026-csat-확률과통계-p11-q28-f141",
+      "path": "corpus/figures/2026-csat-확률과통계-p11-q28-f141/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-확률과통계-p11-q28-f141/python.png"
+    },
+    {
+      "id": "corpus/2026-csat-미적분-p10-q26-f142",
+      "title": "2026-csat-미적분-p10-q26-f142",
+      "path": "corpus/figures/2026-csat-미적분-p10-q26-f142/spec.kfig",
+      "thumbnail": "corpus/figures/2026-csat-미적분-p10-q26-f142/python.png"
+    },
+    {
+      "id": "corpus/2026-june-기하-p5-q13-f143",
+      "title": "2026-june-기하-p5-q13-f143",
+      "path": "corpus/figures/2026-june-기하-p5-q13-f143/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-기하-p5-q13-f143/python.png"
+    },
+    {
+      "id": "corpus/2026-june-기하-p5-q14-f144",
+      "title": "2026-june-기하-p5-q14-f144",
+      "path": "corpus/figures/2026-june-기하-p5-q14-f144/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-기하-p5-q14-f144/python.png"
+    },
+    {
+      "id": "corpus/2026-june-기하-p11-q28-f145",
+      "title": "2026-june-기하-p11-q28-f145",
+      "path": "corpus/figures/2026-june-기하-p11-q28-f145/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-기하-p11-q28-f145/python.png"
+    },
+    {
+      "id": "corpus/2026-june-기하-p12-q29-f146",
+      "title": "2026-june-기하-p12-q29-f146",
+      "path": "corpus/figures/2026-june-기하-p12-q29-f146/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-기하-p12-q29-f146/python.png"
+    },
+    {
+      "id": "corpus/2026-june-기하-p12-q30-f147",
+      "title": "2026-june-기하-p12-q30-f147",
+      "path": "corpus/figures/2026-june-기하-p12-q30-f147/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-기하-p12-q30-f147/python.png"
+    },
+    {
+      "id": "corpus/2026-june-확률과통계-p11-q27-f148",
+      "title": "2026-june-확률과통계-p11-q27-f148",
+      "path": "corpus/figures/2026-june-확률과통계-p11-q27-f148/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-확률과통계-p11-q27-f148/python.png"
+    },
+    {
+      "id": "corpus/2026-june-확률과통계-p11-q28-f149",
+      "title": "2026-june-확률과통계-p11-q28-f149",
+      "path": "corpus/figures/2026-june-확률과통계-p11-q28-f149/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-확률과통계-p11-q28-f149/python.png"
+    },
+    {
+      "id": "corpus/2026-june-미적분-p11-q27-f150",
+      "title": "2026-june-미적분-p11-q27-f150",
+      "path": "corpus/figures/2026-june-미적분-p11-q27-f150/spec.kfig",
+      "thumbnail": "corpus/figures/2026-june-미적분-p11-q27-f150/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p1-q4-f151",
+      "title": "2026-sept-기하-p1-q4-f151",
+      "path": "corpus/figures/2026-sept-기하-p1-q4-f151/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p1-q4-f151/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p5-q14-f152",
+      "title": "2026-sept-기하-p5-q14-f152",
+      "path": "corpus/figures/2026-sept-기하-p5-q14-f152/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p5-q14-f152/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p7-q20-f153",
+      "title": "2026-sept-기하-p7-q20-f153",
+      "path": "corpus/figures/2026-sept-기하-p7-q20-f153/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p7-q20-f153/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p10-q26-f154",
+      "title": "2026-sept-기하-p10-q26-f154",
+      "path": "corpus/figures/2026-sept-기하-p10-q26-f154/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p10-q26-f154/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p11-q28-f155",
+      "title": "2026-sept-기하-p11-q28-f155",
+      "path": "corpus/figures/2026-sept-기하-p11-q28-f155/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p11-q28-f155/python.png"
+    },
+    {
+      "id": "corpus/2026-sept-기하-p12-q29-f156",
+      "title": "2026-sept-기하-p12-q29-f156",
+      "path": "corpus/figures/2026-sept-기하-p12-q29-f156/spec.kfig",
+      "thumbnail": "corpus/figures/2026-sept-기하-p12-q29-f156/python.png"
     }
   ]
 }

@@ -15,7 +15,7 @@ pub use construct::{
 };
 pub use error::{GeoFail, GeoResult};
 pub use implicit::{implicit_of, implicit_vec, on_object_residual, ImplicitScalar};
-pub use meet::{generic_meet, select_candidates, MeetSelect, Which};
+pub use meet::{generic_meet, meet_graph_graph, select_candidates, MeetSelect, Which};
 pub use sample::{polyline_curve, split_finite, View};
 pub use types::*;
 /// Python `Arc` (avoid naming clash with `std::sync::Arc`).

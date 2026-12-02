@@ -29,17 +29,26 @@ pub fn lm_solve(
     }
     let mut lambda = 1e-3;
     let eps = 1e-6;
+    let budget = opts.max_iter.max(n + 2);
+    let mut nfev = 0usize;
     let mut r0 = resid(&x);
+    nfev += 1;
     let mut cost = r0.iter().map(|v| v * v).sum::<f64>();
-    // `max_iter` is a residual evaluation budget (Python `max_nfev`), not outer steps.
-    let outer = opts.max_iter.saturating_div(n + 1).max(1);
+    let outer = budget.saturating_div((n + 1) * 2).max(1);
     for _ in 0..outer {
+        if nfev >= budget {
+            break;
+        }
         let m = r0.len();
         let mut j = vec![vec![0.0; n]; m];
         for jcol in 0..n {
+            if nfev >= budget {
+                return Ok(x);
+            }
             let mut xp = x.clone();
             xp[jcol] += eps;
             let rp = resid(&xp);
+            nfev += 1;
             for i in 0..m {
                 j[i][jcol] = (rp[i] - r0[i]) / eps;
             }
@@ -67,11 +76,15 @@ pub fn lm_solve(
         if dx_norm < opts.xtol && cost.sqrt() < opts.ftol {
             return Ok(x);
         }
-        let mut xnew = x.iter().zip(&dx).map(|(a, d)| a + d).collect::<Vec<_>>();
+        let xnew: Vec<f64> = x.iter().zip(&dx).map(|(a, d)| a + d).collect();
+        if nfev >= budget {
+            return Ok(x);
+        }
         let rnew = resid(&xnew);
+        nfev += 1;
         let cnew = rnew.iter().map(|v| v * v).sum::<f64>();
         if cnew < cost {
-            x = std::mem::take(&mut xnew);
+            x = xnew;
             r0 = rnew;
             cost = cnew;
             lambda *= 0.5;
