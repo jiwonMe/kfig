@@ -10,6 +10,9 @@ from .render import build_scene_package
 def compile_and_solve(text: str, seed: int = 0) -> dict:
     import os
 
+    from . import runtime
+
+    runtime.PYODIDE = True
     os.environ["KFIG_PYODIDE"] = "1"
     try:
         panels = build(text)

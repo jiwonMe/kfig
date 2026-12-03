@@ -13,6 +13,7 @@ const PY_MODULES = [
   "render.py",
   "scene.py",
   "shapely_robust.py",
+  "runtime.py",
 ];
 
 type PyodideInterface = {

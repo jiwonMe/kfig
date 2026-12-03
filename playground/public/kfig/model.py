@@ -7,6 +7,7 @@ from .lang import (Num, Str, Name, Call, BinOp, Neg, Tuple_, List_, Abs, Cmp, St
                    BUILTIN_FACTS, ANNOTS)
 from .errors import KFigError
 from . import geom as G
+from . import runtime
 from .geom import GeoFail, V, norm, unit
 
 POINT_RE = re.compile(r"^[A-Z](?:[0-9]+|_[A-Za-z0-9]+)?'*$")
@@ -510,7 +511,8 @@ def _touch_line_curve(panel, l, c, env):
     (x0, x1), (y0, y1) = panel.view_for(env)
     span = max(x1 - x0, y1 - y0) * 1.5
     d = unit(l.d); P0 = l.p
-    ts = np.linspace(-span, span, 801)
+    n_ts = 81 if runtime.PYODIDE else 401
+    ts = np.linspace(-span, span, n_ts)
     with np.errstate(all="ignore"):
         g = np.array([float(F(P0 + t * d)) for t in ts])
     ok = np.isfinite(g)
@@ -522,7 +524,8 @@ def _touch_line_curve(panel, l, c, env):
             a, b = ts[i - 1], ts[i + 1]
             s = 1.0 if g[i] <= g[i - 1] else -1.0          # minimum: minimise g; maximum: minimise -g
             h = lambda t: s * float(F(P0 + t * d))
-            for _ in range(30):
+            polish_iters = 22 if runtime.PYODIDE else 30
+            for _ in range(polish_iters):
                 m1, m2 = a + (b - a) * 0.382, a + (b - a) * 0.618
                 if h(m1) < h(m2): b = m2
                 else: a = m1
@@ -1005,7 +1008,19 @@ class Panel:
         return out
 
     # ---------------------------------------------------- solve
+    def _pyodide_fast_solve(self) -> bool:
+        if not runtime.PYODIDE:
+            return False
+        for st in self.facts:
+            e = st.expr
+            if isinstance(e, Call) and e.fn == "touches":
+                return True
+        return False
+
     def solve(self, starts=30, seed=0):
+        fast = self._pyodide_fast_solve()
+        if fast:
+            starts = min(starts, 22)
         self.polys = []
         self.base = None
         for st in self.draws:
@@ -1066,9 +1081,11 @@ class Panel:
             try:
                 # homotopy: shape conventions first (facts weak), then facts dominate
                 self.hard_w = 1.0
-                s0 = least_squares(self.residuals, x0, method="trf", max_nfev=15 * (nv + 1), xtol=1e-6, ftol=1e-6, gtol=1e-6)
+                cap_a = 13 if fast else 15
+                cap_b = 26 if fast else 30
+                s0 = least_squares(self.residuals, x0, method="trf", max_nfev=cap_a * (nv + 1), xtol=1e-6, ftol=1e-6, gtol=1e-6)
                 self.hard_w = 10.0
-                sol = least_squares(self.residuals, s0.x, method="trf", max_nfev=30 * (nv + 1), xtol=1e-9, ftol=1e-9, gtol=1e-9)
+                sol = least_squares(self.residuals, s0.x, method="trf", max_nfev=cap_b * (nv + 1), xtol=1e-9, ftol=1e-9, gtol=1e-9)
             except Exception:
                 self.hard_w = 10.0
                 continue

@@ -2,6 +2,8 @@
 from __future__ import annotations
 import math, os, re
 import numpy as np
+from . import runtime
+from .shapely_robust import is_pyodide
 from . import geom as G
 from .geom import GeoFail, V, norm, unit
 from .lang import Call, Name, Str, Num
@@ -279,7 +281,11 @@ class Scene:
                     np.linalg.norm(np.asarray(p, float) - self.P(np.zeros(3))) < 1e-6:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
-        if os.environ.get("KFIG_PYODIDE") != "1" and getattr(self, "xsec_shadow", None) is not None:
+        if is_pyodide():
+            pass  # Pyodide GEOS: skip floor-line clipping (would TopologyException)
+        elif getattr(self, "_xsec_footprint", None) and getattr(self, "xsec_shadow", None) is None:
+            self._hide_floor_lines_py()
+        elif getattr(self, "xsec_shadow", None) is not None:
             try:
                 self._hide_floor_lines()
             except Exception:
@@ -341,6 +347,25 @@ class Scene:
         if (len(P3) == 2 and P3.shape[1] == 3 and np.all(np.abs(P3[:, 2]) < 1e-3) and "dashed" not in mods
                 and "bold" not in mods):
             for pr in self.prims[k0:]: pr.floor = True
+
+    def _hide_floor_lines_py(self):
+        from .shapely_robust import clip_line_footprint
+
+        ring = getattr(self, "_xsec_footprint", None)
+        if not ring or len(ring) < 3:
+            return
+        out = []
+        for pr in self.prims:
+            if not getattr(pr, "floor", False) or len(pr.pts) < 2:
+                out.append(pr)
+                continue
+            for seg in clip_line_footprint(pr.pts, ring):
+                if len(seg) < 2:
+                    continue
+                q = Prim([np.array(c) for c in seg], width=pr.width, dash=pr.dash, layer=getattr(pr, "layer", 1))
+                q.floor = True
+                out.append(q)
+        self.prims[:] = out
 
     def _hide_floor_lines(self):
         """KICE 부피 figures: the floor lines x = k disappear where the solid stands in front of them."""
@@ -424,8 +449,13 @@ class Scene:
             want_arrow = val.kind == "vector" or "arrow" in mods
             if want_arrow and is3 and self.axes is not None and val.kind == "segment" and "arrow" in mods:
                 o3, e3 = np.asarray(a, float), np.asarray(b, float)
-                if abs(o3[0]) < 1e-6 and abs(o3[2]) < 1e-3 and abs(e3[0]) < 1e-6 and abs(e3[2]) < 1e-3:
-                    want_arrow = False
+                ax = self.axes.data if hasattr(self.axes, "data") else {}
+                yr = ax.get("y")
+                if yr and abs(o3[0]) < 1e-6 and abs(e3[0]) < 1e-6 and abs(o3[2]) < 1e-3 and abs(e3[2]) < 1e-3:
+                    ymn, ymx = float(yr[0]), float(yr[1])
+                    seg_lo, seg_hi = sorted((float(o3[1]), float(e3[1])))
+                    if seg_lo >= ymn - 0.05 and seg_hi <= ymx + 0.05:
+                        want_arrow = False
             if want_arrow:
                 self.math_items.append(("arrow", (self.P(a), self.P(b)), w))
             return
@@ -662,6 +692,14 @@ class Scene:
         if not self.points and self.axes is None and all(isinstance(v, G.Misc) for _, v in self._draw_vals):
             self.unit_scale = 40.0   # illustrations: fixed size per unit (a ball is ~40 px), not fit-to-300px
 
+    def _pyodide_xsec_footprint(self, S):
+        from .shapely_robust import convex_hull_ring
+
+        pts = [self.P(p) for Sk in S for p in Sk]
+        ring = convex_hull_ring(pts)
+        self._xsec_footprint = ring if len(ring) >= 3 else None
+        return self._xsec_footprint
+
     def misc_xsec(self, d, mods):
         """Solid with known cross-sections (미적분 부피): base region 0 <= y <= f(x), a <= x <= b in the floor z = 0,
         sections perpendicular to the x-axis of the given shape. Drawn KICE style: light-gray surfaces, the end
@@ -679,7 +717,7 @@ class Scene:
             if shape == "semicircle":
                 return [V(x, y / 2 + y / 2 * math.cos(t), y / 2 * math.sin(t)) for t in np.linspace(0, math.pi, n)]
             raise KFigError(None, f"crosssection(shape={shape}): use square, rectangle (height=), triangle, righttriangle, semicircle")
-        xs = np.linspace(a, b, 48)
+        xs = np.linspace(a, b, 56)
         w3 = np.asarray(self.proj.w, float)                    # away from the viewer
         S = [sec(x) for x in xs]
         m = len(S[0]); closed_sec = True
@@ -707,11 +745,14 @@ class Scene:
                 band = [S[k][q % m] for q in range(i, j + 2)] + [S[k + 1][q % m] for q in range(j + 1, i - 1, -1)]
                 self.prims.append(Prim([self.P(p) for p in band], closed=True, width=0.35, fill=light, stroke=light, layer=0))
                 i = j + 1
-        from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
+        shadow = None
+        if is_pyodide():
+            self.xsec_shadow = None
+            self._pyodide_xsec_footprint(S)
+        else:
+            from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
 
-        pyodide = os.environ.get("KFIG_PYODIDE") == "1"
-        polys = []
-        if not pyodide:
+            polys = []
             for k in range(len(xs) - 1):
                 for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
                     quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
@@ -722,7 +763,6 @@ class Scene:
                 pg = robust_polygon([self.P(p) for p in sec(x0)])
                 if pg is not None:
                     polys.append(pg)
-            shadow = None
             try:
                 shadow = safe_unary_union(polys)
                 if shadow is not None:
@@ -733,10 +773,7 @@ class Scene:
                     except Exception:
                         self.xsec_shadow = shadow
             except Exception:
-                caps = [robust_polygon([self.P(p) for p in sec(x0)]) for x0 in (a, b)]
-                self.xsec_shadow = safe_unary_union([c for c in caps if c is not None])
-        else:
-            shadow = None
+                pass
         cap_front = {a: float(np.dot(V(-1, 0, 0), w3)) < 0, b: float(np.dot(V(1, 0, 0), w3)) < 0}
         for x0 in (a, b):                                       # end sections
             if cap_front[x0]:
@@ -773,7 +810,11 @@ class Scene:
             top = []                                            # silhouette of the tube: highest points on the page
             # the tube's outline on the page = boundary of the union of the projected surface (the envelope of the
             # sections), drawn solid
-            if shadow is not None and not shadow.is_empty:
+            if (
+                shadow is not None
+                and not shadow.is_empty
+                and not is_pyodide()
+            ):
                 for g in getattr(shadow, "geoms", [shadow]):
                     ext = np.array(g.exterior.coords)
                     self.prims.append(Prim(ext, closed=True, width=STYLE["w"], layer=2))
