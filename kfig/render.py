@@ -440,18 +440,23 @@ def emit_penrose(panels_px, captions, etc=None):
 
 def inject_text(svg, plain, W, H):
     """Add plain-text labels (Hangul) to the Penrose SVG. Penrose canvas: origin at the centre, y up."""
-    from xml.sax.saxutils import escape
     s = open(svg, encoding="utf-8").read()
+    open(svg, "w", encoding="utf-8").write(inject_text_string(s, plain, W, H))
+
+def inject_text_string(svg: str, plain, W, H) -> str:
+    from xml.sax.saxutils import escape
     els = []
     for tex, x, y, fs, color in plain:
         els.append(f'<text x="{W / 2 + x:.2f}" y="{H / 2 - y + fs * 0.36:.2f}" font-family="SM3SSMyungJo, SM SMyungJo Std, NanumMyeongjo, Noto Serif CJK KR, serif" '
                    f'font-size="{fs:.1f}" fill="{color}" text-anchor="middle">{escape(tex)}</text>')
-    i = s.rfind("</svg>")
-    open(svg, "w", encoding="utf-8").write(s[:i] + "\n".join(els) + s[i:])
+    i = svg.rfind("</svg>")
+    if i < 0:
+        return svg
+    return svg[:i] + "\n".join(els) + svg[i:]
 
-def render(panels, outdir, name="fig", png=True):
+def build_scene_package(panels, name="fig"):
+    """Compile solved panels to a Penrose trio (+ plain Hangul labels). No subprocess."""
     from .scene import Scene
-    os.makedirs(outdir, exist_ok=True)
     panels_px, captions = [], []
     xoff = 0.0; ybase = 0.0; prev = None
     scenes = [Scene(p) for p in panels]
@@ -500,6 +505,23 @@ def render(panels, outdir, name="fig", png=True):
     etc = [bool(getattr(p.args.get("etc"), "id", "") in ("true", "True")) for p in panels]
     if captions is None and any(etc): captions = [("", "bottom")] * len(panels)
     style, plain, (CW, CH) = emit_penrose(panels_px, captions, etc)
+    return {
+        "domain": "type Fig\n",
+        "substance": "Fig fig\n",
+        "style": style,
+        "variation": "kfig",
+        "plain": [{"tex": t, "x": float(x), "y": float(y), "fs": float(fs), "color": c} for t, x, y, fs, c in plain],
+        "canvasWidth": float(CW),
+        "canvasHeight": float(CH),
+        "name": name,
+    }
+
+def render(panels, outdir, name="fig", png=True):
+    os.makedirs(outdir, exist_ok=True)
+    pkg = build_scene_package(panels, name=name)
+    style, plain = pkg["style"], pkg["plain"]
+    CW, CH = pkg["canvasWidth"], pkg["canvasHeight"]
+    plain_tuples = [(p["tex"], p["x"], p["y"], p["fs"], p["color"]) for p in plain]
     open(os.path.join(outdir, f"{name}.domain"), "w").write("type Fig\n")
     open(os.path.join(outdir, f"{name}.substance"), "w").write("Fig fig\n")
     open(os.path.join(outdir, f"{name}.style"), "w").write(style)
@@ -510,7 +532,8 @@ def render(panels, outdir, name="fig", png=True):
                        cwd=outdir, capture_output=True, text=True, timeout=240)
     if r.returncode != 0:
         raise RuntimeError("Penrose (roger) failed:\n" + (r.stderr or r.stdout)[-2000:])
-    if plain: inject_text(svg, plain, CW, CH)
+    if plain_tuples:
+        inject_text(svg, plain_tuples, CW, CH)
     if png:
         pngp = os.path.join(outdir, f"{name}.png")
         r = subprocess.run(["node", f"{TOOLS}/svg2png.mjs", svg, pngp], capture_output=True, text=True, timeout=120)

@@ -1,0 +1,11 @@
+# 중심 C(2, √5, 5), 점 P(0,0,1)을 지나는 구 S, 좌표축
+figure space view=orth azim=-60 elev=17
+axes(x=[-6, 7], y=[-4, 10.5], z=[-3, 11])
+C = (2, sqrt(5), 5)
+P = (0, 0, 1)
+s = sphere(C, P) bold
+p = plane((2, sqrt(5), 5), (3, sqrt(5), 5), (2, sqrt(5) + 1, 5)) hidden
+c = section(p, s)
+dot(P)
+label(P, "\mathrm{P}", dir=right)
+hide(C)

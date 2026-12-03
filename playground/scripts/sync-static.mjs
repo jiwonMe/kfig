@@ -23,6 +23,22 @@ fs.mkdirSync(pub, { recursive: true });
 for (const name of ["specs", "examples", "sheets"]) {
   copyTree(name);
 }
+const kfigSrc = path.join(repo, "kfig");
+const kfigDest = path.join(pub, "kfig");
+if (fs.existsSync(kfigSrc)) {
+  rimraf(kfigDest);
+  fs.mkdirSync(kfigDest, { recursive: true });
+  for (const f of fs.readdirSync(kfigSrc)) {
+    if (f.endsWith(".py")) {
+      fs.copyFileSync(path.join(kfigSrc, f), path.join(kfigDest, f));
+    }
+  }
+}
+const figRoot = path.join(repo, "corpus", "figures");
+if (fs.existsSync(figRoot)) {
+  rimraf(path.join(pub, "corpus", "figures"));
+  fs.cpSync(figRoot, path.join(pub, "corpus", "figures"), { recursive: true });
+}
 const crops = path.join(repo, "corpus", "crops");
 if (fs.existsSync(crops)) {
   rimraf(path.join(pub, "corpus"));

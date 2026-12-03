@@ -1,0 +1,23 @@
+# 타원 x^2/64 + y^2/16 = 1, 초점 F, F', 제1사분면 위의 점 A, 직선 AF, AF'에 접하고 중심 B가 y축 음의 부분인 원 C, 사각형 AFBF'의 넓이 72
+axes(x=[-13, 15.5], y=[-20, 8])
+E = curve(x^2/64 + y^2/16 = 1)
+F = (sqrt(48), 0)
+F' = (-sqrt(48), 0)
+on(A, E)
+x(A) > 0
+y(A) > 0
+prefer x(A) > 5
+param b in (-40, -1) ~ -8
+param r in (0.1, 40) ~ 9
+B = (0, b)
+c = circle(B, r)
+touches(line(A, F), c)
+touches(line(A, F'), c)
+area(A, F, B, F') = 72
+line(A, F)
+line(A, F')
+segment(B, F)
+segment(B, F')
+label(E, "\frac{x^2}{64}+\frac{y^2}{16}=1", dir=left)
+label(F, "\mathrm{F}", dir=left)
+label(c, "C", dir=left)

@@ -1,0 +1,33 @@
+# 사각뿔대 ABCD-EFGH: 윗면 정사각형 ABCD(한 변 4), 밑면 정사각형 EFGH(한 변 6), AE=BF=CG=DH, 높이 √14
+figure space xangle=-15 angle=45 depth=0.6
+ground(E, F, G, H)
+|EF| = 6
+|FG| = 6
+|GH| = 6
+|HE| = 6
+perpendicular(line(E, F), line(F, G))
+|AB| = 4
+|BC| = 4
+|CD| = 4
+|DA| = 4
+perpendicular(line(A, B), line(B, C))
+z(A) = sqrt(14)
+z(B) = sqrt(14)
+z(C) = sqrt(14)
+z(D) = sqrt(14)
+|AE| = |BF|
+|BF| = |CG|
+|CG| = |DH|
+parallel(line(A, B), line(E, F))
+parallel(line(B, C), line(F, G))
+|AE| < |AF|
+|AE| < |AH|
+|BF| < |BE|
+|BF| < |BG|
+|CG| < |CF|
+|CG| < |CH|
+|DH| < |DE|
+|DH| < |DG|
+horizontal(E, F)
+prefer y(H) > y(E)
+solid(A, B, C, D, E, F, G, H) thin

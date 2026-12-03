@@ -1,0 +1,68 @@
+# 중심 O_1, 반지름 1, 중심각 5π/12인 부채꼴 O_1A_1O_2. ∠A_1O_1B_1 = π/4, 부채꼴 O_1A_1B_1 색칠 → R_1
+# O_2를 지나고 O_1A_1에 평행한 직선과 직선 O_1B_1의 교점 A_2, 부채꼴 O_2A_2O_3 (중심각 5π/12), ∠A_2O_2B_2 = π/4 → R_2
+# 한 패널에 두 그림을 같은 축척으로 그린다 (R_2의 점은 별도 이름 + 라벨)
+
+# ---------- R_1 ----------
+O_1 = (0, 0)
+A_1 = (1, 0)
+horizontal(O_1, A_1)
+O_2 = rotate(A_1, O_1, 5pi/12)
+B_1 = rotate(A_1, O_1, pi/4)
+sector(O_1, A_1, O_2) thick
+sector(O_1, A_1, B_1) fill thick
+
+# angle marks: single arc for π/4, double arc for π/6
+arc(O_1, polar(O_1, 0.1, 0), polar(O_1, 0.1, pi/4)) thin
+arc(O_1, polar(O_1, 0.1, pi/4), polar(O_1, 0.1, 5pi/12)) thin
+arc(O_1, polar(O_1, 0.12, pi/4), polar(O_1, 0.12, 5pi/12)) thin
+
+# π/6 label outside with leader curve + arrowhead into the double arc
+text((-0.12, 0.43), "\frac{\pi}{6}")
+pcurve(t, (-0.06*(1-t)^2 + 0.14*t*(1-t) + 0.05*t^2, 0.38*(1-t)^2 + 0.72*t*(1-t) + 0.12*t^2), 0, 0.85) thin
+vector((0.053, 0.187), (0.05, 0.12)) thin
+
+# π/4 label below with leader curve + arrowhead into the single arc
+text((0.28, -0.22), "\frac{\pi}{4}")
+pcurve(t, (0.25*(1-t)^2 + 0.5*t*(1-t) + 0.11*t^2, -0.12*(1-t)^2 + 0.1*t*(1-t) + 0.04*t^2), 0, 0.85) thin
+vector((0.149, 0.039), (0.11, 0.04)) thin
+
+text((0.5, -0.4), "R_1")
+
+# ---------- R_2 (same scale, shifted right) ----------
+P_1 = (1.4, 0)
+C_1 = (2.4, 0)
+P_2 = rotate(C_1, P_1, 5pi/12)
+D_1 = rotate(C_1, P_1, pi/4)
+sector(P_1, C_1, P_2) thick
+sector(P_1, C_1, D_1) fill thick
+m = parline(line(P_1, C_1), P_2) hidden
+C_2 = meet(m, line(P_1, D_1))
+P_3 = rotate(C_2, P_2, 5pi/12)
+D_2 = rotate(C_2, P_2, pi/4)
+sector(P_2, C_2, P_3) thick
+sector(P_2, C_2, D_2) fill thick
+segment(D_1, C_2) thick
+
+label(P_1, "\mathrm{O}_1")
+label(C_1, "\mathrm{A}_1")
+label(D_1, "\mathrm{B}_1", dir=right)
+label(P_2, "\mathrm{O}_2")
+label(C_2, "\mathrm{A}_2")
+label(D_2, "\mathrm{B}_2")
+label(P_3, "\mathrm{O}_3")
+
+# angle marks at O_1 (R_2)
+arc(P_1, polar(P_1, 0.1, 0), polar(P_1, 0.1, pi/4)) thin
+arc(P_1, polar(P_1, 0.1, pi/4), polar(P_1, 0.1, 5pi/12)) thin
+arc(P_1, polar(P_1, 0.12, pi/4), polar(P_1, 0.12, 5pi/12)) thin
+
+# angle marks at O_2 (R_2)
+arc(P_2, polar(P_2, 0.1, 0), polar(P_2, 0.1, pi/4)) thin
+arc(P_2, polar(P_2, 0.1, pi/4), polar(P_2, 0.1, 5pi/12)) thin
+arc(P_2, polar(P_2, 0.12, pi/4), polar(P_2, 0.12, 5pi/12)) thin
+
+text((1.9, -0.4), "R_2")
+
+# ellipses
+text((2.75, 0.95), "\cdots")
+text((2.75, -0.4), "\cdots")

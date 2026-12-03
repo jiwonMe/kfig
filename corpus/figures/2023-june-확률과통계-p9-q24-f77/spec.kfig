@@ -1,0 +1,3 @@
+# 주머니 A: 1~3 카드, 주머니 B: 1~5 카드 (B는 3장 위, 2장 아래)
+bag(cards=[1, 2, 3], rows=[3, 0], caption="A")
+bag(cards=[1, 2, 3, 4, 5], rows=[3, 2], caption="B")

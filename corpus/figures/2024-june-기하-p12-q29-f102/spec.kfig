@@ -1,0 +1,22 @@
+# 두 쌍곡선 C1: x^2 - y^2/24 = 1, C2: x^2/4 - y^2/21 = 1, 초점 F(c,0), F'(-c,0)
+# P는 C1 위 제2사분면, 선분 PF'과 C2의 교점 Q
+# PQ+QF, 2PF', PF+PF' 가 이 순서대로 등차수열
+axes(x=[-7, 8.5], y=[-2.7, 9.3])
+c1 = curve(x^2 - y^2/24 = 1) hidden
+c2 = curve(x^2/4 - y^2/21 = 1) hidden
+c1l = pcurve(t, (-sqrt(1 + t^2/24), t), -2.6, 9)
+c1r = pcurve(t, (sqrt(1 + t^2/24), t), -2.6, 9)
+c2l = pcurve(t, (-2sqrt(1 + t^2/21), t), -2.6, 9)
+c2r = pcurve(t, (2sqrt(1 + t^2/21), t), -2.6, 9)
+F = (5, 0)
+F' = (-5, 0)
+on(P, c1)
+x(P) < 0
+y(P) > 0
+Q = meet(segment(P, F'), c2, near=P)
+4|PF'| = |PQ| + |QF| + |PF| + |PF'|
+segment(P, F')
+segment(P, F)
+segment(Q, F)
+label(c1l, "C_1")
+label(c2l, "C_2")

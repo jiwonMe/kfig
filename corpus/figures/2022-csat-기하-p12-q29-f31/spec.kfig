@@ -1,0 +1,8 @@
+# 평행사변형 OACB: |OA| = √2, |OB| = 2√2, cos∠AOB = 1/4
+horizontal(O, A)
+|OA| = sqrt(2)
+|OB| = 2sqrt(2)
+cos(angle(A, O, B)) = 1/4
+y(B) > y(O)
+C = A + B - O
+polygon(O, A, C, B)

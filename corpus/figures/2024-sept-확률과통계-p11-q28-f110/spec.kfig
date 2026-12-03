@@ -1,0 +1,4 @@
+# 28번 — 주사위 하나, 주머니 A(1, 2, 3), 주머니 B(1, 2, 3, 4)
+dice(top=1, left=4, right=5)
+bag(gray=[1, 3, 2], rows=[1, 2], caption="A")
+bag(gray=[1, 2, 3, 4], rows=[2, 2], caption="B")

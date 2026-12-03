@@ -1,0 +1,18 @@
+# 초점 F인 포물선 y^2 = 4px 위의 점 A에서 준선에 내린 수선의 발 B, 선분 BF와 포물선의 교점 C
+# |AB| = |BF|, |BC| + 3|CF| = 6
+param p in (0.3, 3) ~ 0.89
+axes(x=[-1.5, 5.2], y=[-0.9, 4.8])
+c = curve(y^2 = 4p x) bold
+F = (p, 0)
+O = (0, 0)
+d = line((-p, 0), (-p, 1)) bold
+on(A, c)
+y(A) > 0
+B = foot(A, d)
+|AB| = |BF|
+C = meet(segment(B, F), c)
+|BC| + 3|CF| = 6
+segment(A, B) bold
+segment(B, F) bold
+rightangle(A, B, (-p, 5))
+label(c, "y^2=4px")

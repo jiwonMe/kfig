@@ -1,0 +1,23 @@
+# 곡선 y=2^x 위의 두 점 P_n(a_n, 2^{a_n}), P_{n+1}(a_{n+1}, 2^{a_{n+1}}), 이를 지나는 직선, Q_n
+axes(x=[-0.9, 3.1], y=[-0.6, 6.4])
+f(x) = 2^x
+graph(f, -0.9, 2.66)
+param a in (0.7, 1.2) ~ 0.9
+param b in (2.2, 2.7) ~ 2.5
+P = (a, 2^a)
+R = (b, 2^b)
+Q = (b, 2^a)
+line(P, R)
+X = meet(line(P, R), line((0, 0), (1, 0))) hidden
+x(X) > 0
+prefer x(X) < 0.15
+hide(X)
+guide(P, x)
+guide(R)
+guide(Q, y)
+xtick(a, "a_n")
+xtick(b, "a_{n+1}")
+label(graph(f, -0.9, 2.66), "y=2^x")
+label(P, "\mathrm{P}_n", dir=bottom)
+label(R, "\mathrm{P}_{n+1}", dir=right)
+label(Q, "\mathrm{Q}_n", dir=right)

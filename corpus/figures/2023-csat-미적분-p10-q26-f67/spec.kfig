@@ -1,0 +1,12 @@
+# 곡선 y = sqrt(sec^2 x + tan x) (0 ≤ x ≤ π/3), x축, y축, x = π/3 로 둘러싸인 밑면, x축에 수직인 단면이 정사각형
+figure space angle=50 depth=0.55 xscale=1.4 zscale=0.8 xangle=-3
+axes(x=[-0.5, 2.1], y=[-0.6, 4.4])
+f(x) = sqrt(sec(x)^2 + tan(x))
+crosssection(f, 0, pi/3, shape="square", lines=false, at=[0.47])
+base = pcurve(t, (t, f(t), 0), 0, pi/3)
+pcurve(t, (t, f(t), 0), -0.3, 0) dashed
+ext = pcurve(t, (t, f(t), 0), pi/3, 1.2) dashed
+segment((0, -0.6, 0.001), (0, 4.4, 0.001)) thin solid arrow
+xl = segment((pi/3, -0.5, 0), (pi/3, 3.4, 0)) bold solid
+text((pi/3 - 0.2, -1.15, 0), "x=\frac{\pi}{3}")
+text((pi/3 + 0.95, 2.2, 0), "y=\sqrt{\sec^2 x+\tan x}")

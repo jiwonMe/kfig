@@ -1,0 +1,33 @@
+# 직선 AB를 포함하는 평면 α, α 위에 있지 않은 점 C, sinθ1 = 4/5 (AB와 AC의 각), AC와 α의 각 = π/2 − θ1
+figure space angle=55 depth=0.75
+P1 = (-3, -2, 0)
+P2 = (5, -2, 0)
+P3 = (5, 4, 0)
+P4 = (-3, 4, 0)
+polygon(P1, P2, P3, P4) nolabel thick
+hide(P1, P2, P3, P4)
+al = plane(P1, P2, P3) hidden
+on(A, al)
+on(B, al)
+inside(A, polygon(P1, P2, P3, P4))
+inside(B, polygon(P1, P2, P3, P4))
+z(C) > 0
+sin(angle(B, A, C)) = 4/5
+angle(B, A, C) < pi/2
+H = foot(C, al)
+hide(H)
+angle(H, A, C) = pi/2 - angle(B, A, C)
+prefer x(A) = -0.8
+prefer y(A) = 1.2
+prefer x(B) = 3.6
+prefer y(B) = -0.9
+prefer x(C) > x(B)
+prefer |AC| = 0.95|AB|
+segment(along(B, A, |AB| + 1.1), along(A, B, |AB| + 0.5)) thick
+segment(A, along(A, C, 1.2|AC|)) thick
+segment(A, along(C, A, 1.35|AC|)) dashed
+dot(A, B, C)
+label(A, "\mathrm{A}", dir=top)
+label(B, "\mathrm{B}", dir=top)
+label(C, "\mathrm{C}", dir=top)
+text(P1 + (0.5, 0.6, 0), "\alpha")

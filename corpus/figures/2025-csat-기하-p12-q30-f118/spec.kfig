@@ -1,0 +1,4 @@
+# 한 변의 길이가 4인 정사각형 ABCD (A 왼쪽 위, B 왼쪽 아래, C 오른쪽 아래, D 오른쪽 위)
+square(A, B, C, D)
+vertical(B, A)
+|AB| = 4

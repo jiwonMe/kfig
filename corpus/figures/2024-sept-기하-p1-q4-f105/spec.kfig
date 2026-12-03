@@ -1,0 +1,17 @@
+axes(x=[-3.4, 3.0], y=[-2.9, 2.9])
+f(x) = piecewise(x < -2: 1, x <= -1: 2x + 2, x <= 0: -2x - 2, x < 1: 1 - x, else: 2)
+graph(f, -3.3, 2.8) thick
+dot((-2, -2), (0, -2), (1, 2))
+hollow((-2, 1), (0, 1), (1, 0))
+segment((-2, 1), (0, 1)) dashed thin
+segment((-2, 1), (-2, -2)) dashed thin
+segment((-2, -2), (0, -2)) dashed thin
+segment((1, 0), (1, 2)) dashed thin
+segment((0, 2), (1, 2)) dashed thin
+xtick(-2)
+xtick(1)
+text((-0.15, 0.75), "1")
+ytick(2)
+text((-0.18, -2.25), "-2")
+text((-1, 0.18), "-1")
+text((1.9, 2.55), "y=f(x)")

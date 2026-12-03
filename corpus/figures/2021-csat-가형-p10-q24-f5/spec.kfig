@@ -1,0 +1,22 @@
+# AB = 2, ∠B = π/2 직각삼각형 ABC, 중심 A 반지름 1인 원이 AB, AC와 만나는 점 D, E
+# 호 DE의 삼등분점 중 D에 가까운 점 F, 직선 AF와 BC의 교점 G, ∠BAG = θ
+horizontal(A, B)
+|AB| = 2
+angle(A, B, C) = pi/2
+above(C, line(A, B))
+polygon(A, B, C)
+param t in (0.1, pi/6) ~ 0.24
+angle(B, A, G) = t
+on(G, segment(B, C))
+D = along(A, B, 1)
+E = along(A, C, 1)
+F = rotate(D, A, t)
+angle(B, A, C) = 3t
+arc(A, D, E)
+segment(A, G)
+region(segment(D, B), B, segment(B, G), G, segment(G, F), F, piece(arc(A, D, E), F, D)) fill
+sector(A, F, E) fill
+label(sector(A, F, E), "g(\theta)")
+label(region(segment(D, B), B, segment(B, G), G, segment(G, F), F, piece(arc(A, D, E), F, D)), "f(\theta)")
+label(angle(B, A, G), "\theta")
+rightangle(A, B, C)

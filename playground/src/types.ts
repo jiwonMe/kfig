@@ -1,3 +1,5 @@
+export type RenderEngine = "python" | "rust";
+
 export type ExampleEntry = {
   id: string;
   title: string;
@@ -20,7 +22,7 @@ export type WorkerOut =
   | { type: "error"; error: string; requestId: number };
 
 export type WorkerIn =
-  | { type: "render"; source: string; requestId: number }
+  | { type: "render"; source: string; requestId: number; seed?: number }
   | { type: "cancel"; requestId: number };
 
 export type PreviewState =

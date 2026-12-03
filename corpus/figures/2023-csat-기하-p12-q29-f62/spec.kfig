@@ -1,0 +1,9 @@
+# 2023 29번 — 평면 α 위에 AB = CD = AD = 2, ∠ABC = ∠BCD = π/3 인 사다리꼴 ABCD
+polygon(A, B, C, D)
+|AB| = 2
+|CD| = 2
+|AD| = 2
+angle(A, B, C) = pi/3
+angle(B, C, D) = pi/3
+horizontal(B, C)
+prefer above(A, line(B, C))

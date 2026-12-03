@@ -9,6 +9,12 @@ import "./index.css";
 import App from "./App";
 import { ThemeProvider } from "./lib/theme";
 
+if (typeof window !== "undefined" && new URLSearchParams(window.location.search).get("harness") === "1") {
+  window.__KFIG_BOOT = import("./lib/harnessApi").then((m) => {
+    m.installHarnessApi();
+  });
+}
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <ThemeProvider>

@@ -1,0 +1,10 @@
+# AB=6, AC=10인 삼각형 ABC, 선분 AC 위의 점 D (AB=AD), BD=√15
+polygon(A, B, C)
+on(D, segment(A, C))
+|AB| = 6
+|AC| = 10
+|AD| = |AB|
+|BD| = sqrt(15)
+segment(B, D)
+horizontal(B, D)
+above(A, line(B, D))

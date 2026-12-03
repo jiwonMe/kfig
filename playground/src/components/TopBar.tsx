@@ -1,14 +1,17 @@
 import { Github, Moon, Sun } from "lucide-react";
 import { cn } from "../lib/cn";
 import { useTheme } from "../lib/theme";
+import type { RenderEngine } from "../types";
 
 type Props = {
   status: string;
   statusError: boolean;
+  engine: RenderEngine;
+  onEngineChange: (e: RenderEngine) => void;
   onOpenCommand: () => void;
 };
 
-export function TopBar({ status, statusError, onOpenCommand }: Props) {
+export function TopBar({ status, statusError, engine, onEngineChange, onOpenCommand }: Props) {
   const { theme, toggle } = useTheme();
   return (
     <header
@@ -48,6 +51,18 @@ export function TopBar({ status, statusError, onOpenCommand }: Props) {
           </p>
         </div>
       </div>
+      <select
+        value={engine}
+        onChange={(e) => onEngineChange(e.target.value as RenderEngine)}
+        aria-label="렌더 엔진"
+        className={cn(
+          "max-w-[9.5rem] truncate rounded-md border px-2 py-1.5 text-[11px] font-medium",
+          "border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg)]",
+        )}
+      >
+        <option value="python">Python+Penrose</option>
+        <option value="rust">Rust WASM</option>
+      </select>
       <button
         type="button"
         onClick={onOpenCommand}

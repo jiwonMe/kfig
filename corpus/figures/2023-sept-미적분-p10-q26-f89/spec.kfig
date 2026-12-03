@@ -1,0 +1,12 @@
+# 곡선 y = sqrt(kx/(2x^2+1)), x축, x=1, x=2 로 둘러싸인 밑면, 단면이 정사각형인 입체 (부피 2ln3)
+figure space xangle=-17 angle=40 depth=0.85 xscale=1.1 zscale=0.8
+param k in (1, 20) ~ 8
+axes(x=[-0.8, 3.6], y=[-1.2, 4.6])
+O = (0, 0, 0)
+label(O, "O", dir=bottom)
+f(x) = sqrt(k x/(2x^2 + 1))
+crosssection(f, 1, 2, shape="square", at=[1.5])
+pcurve(t, (t, f(t), 0), 0, 3.3)
+label(line((1, 0, 0), (1, 1, 0)), "x=1", dir=bottomleft)
+label(line((2, 0, 0), (2, 1, 0)), "x=2", dir=bottomleft)
+label(pcurve(t, (t, f(t), 0), 0, 3.3), "y=\sqrt{\frac{kx}{2x^2+1}}", dir=right)

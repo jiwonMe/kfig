@@ -1,0 +1,15 @@
+# 곡선 y=x^2 위의 점 중 직선 y=2tx-1과의 거리가 최소인 점 P, 직선 OP와 y=2tx-1의 교점 Q
+param t in (0.2, 0.95) ~ 0.68
+axes(x=[-2.7, 4.2], y=[-1.6, 3.7])
+f(x) = x^2
+l(x) = 2t x - 1
+graph(f)
+graph(l)
+O = (0, 0)
+on(P, graph(f))
+x(P) > 0
+touches(parline(line((0, -1), (1, 2t - 1)), P), graph(f))
+Q = meet(line(O, P), graph(l))
+line(O, Q)
+label(graph(f), "y=x^2")
+label(graph(l), "y=2tx-1")

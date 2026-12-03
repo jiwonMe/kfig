@@ -1,0 +1,24 @@
+# 사면체 ABCD: AB = CD = 4, BC = BD = 2√5, A에서 직선 CD에 내린 수선의 발 H,
+# 평면 ABH ⟂ 평면 BCD, AH = 4, G는 삼각형 ABH의 무게중심, 구 S는 중심 G이고 평면 ACD에 접함
+figure space angle=117 depth=0.5 xangle=6
+solid(A, B, C, D) thick
+ground(B, C, D)
+horizontal(B, D)
+y(C) < y(B)
+z(A) > 0
+|AB| = 4
+|CD| = 4
+|BC| = 2sqrt(5)
+|BD| = 2sqrt(5)
+H = foot(A, line(C, D))
+perpendicular(plane(A, B, H), plane(B, C, D))
+|AH| = 4
+G = centroid(A, B, H)
+s = sphere(G, dist(G, plane(A, C, D))) fill
+segment(A, H) thin
+segment(B, H) dashed
+rightangle(A, H, D)
+dot(G)
+label(G, "G", dir=right)
+prefer x(B) < x(C)
+prefer x(C) < x(D)

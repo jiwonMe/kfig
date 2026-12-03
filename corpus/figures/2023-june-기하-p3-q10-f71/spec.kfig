@@ -1,0 +1,15 @@
+# 2023 10번 — AB=3, BC=2, AC>3, cos∠BAC=7/8, M = AC의 중점, 외접원과 직선 BM의 교점 D
+horizontal(A, B)
+|AB| = 3
+|BC| = 2
+|AC| > 3
+cos(angle(B, A, C)) = 7/8
+above(C, line(A, B))
+w = circle(A, B, C)
+M = mid(A, C)
+D = meet(line(B, M), w, other=B)
+segment(A, B)
+segment(B, C)
+segment(A, C)
+segment(B, D)
+ticks(segment(A, M), segment(M, C), n=2)

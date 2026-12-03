@@ -1,0 +1,7 @@
+figure space angle=40 depth=0.5
+cuboid(A, B, C, D, E, F, G, H, size=(3, 3, 6)) thick
+polygon(B, E, G) solid thick
+P = centroid(B, E, G)
+segment(D, P) solid thick
+dot(P)
+label(B, "\mathrm{B}", dir=top)

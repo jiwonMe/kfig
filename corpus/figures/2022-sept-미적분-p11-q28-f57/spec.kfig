@@ -1,0 +1,16 @@
+# 원점 중심 반지름 2인 원 C, A(2,0), B(0,-2), 원 위 x좌표 음수인 점 P, ∠PAB = θ
+axes(x=[-3.0, 2.4], y=[-2.6, 2.6])
+O = (0, 0)
+c = circle(O, 2) thick
+A = (2, 0)
+B = (0, -2)
+on(P, c)
+x(P) < 0
+param t in (0.9, 1.15) ~ 1.04
+angle(P, A, B) = t
+prefer y(P) < 0.6
+prefer y(P) > 0.4
+segment(P, A) thick
+segment(A, B) thick
+line(B, P) thick
+label(c, "C")

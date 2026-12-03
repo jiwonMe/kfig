@@ -1,0 +1,10 @@
+# AB = 2√7인 삼각형 ABC, P = BC의 중점, Q = BC를 5:1로 내분하는 점
+# AQ = 3√2, sin(∠QAP) : sin(∠APQ) = √2 : 3
+polygon(A, B, C)
+P = mid(B, C)
+Q = divide(B, C, 5, 1)
+segment(A, P)
+segment(A, Q)
+|AB| = 2sqrt(7)
+|AQ| = 3sqrt(2)
+3 sin(angle(Q, A, P)) = sqrt(2) sin(angle(A, P, Q))

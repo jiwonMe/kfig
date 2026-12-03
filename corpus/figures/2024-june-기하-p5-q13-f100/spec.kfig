@@ -1,0 +1,29 @@
+# 사각형 ABCD: BC=3, CD=2, cos∠BCD=-1/3, ∠DAB>π/2; E는 AC를 1:2로 내분
+polygon(A, B, C, D)
+horizontal(B, C)
+above(A, line(B, C))
+above(D, line(B, C))
+prefer x(D) > x(C)
+|BC| = 3
+|CD| = 2
+cos(angle(B, C, D)) = -1/3
+angle(D, A, B) > pi/2
+angle(A, B, C) < pi/2
+angle(B, C, A) < pi/2
+angle(B, A, C) < pi/2
+angle(A, C, D) < pi/2
+angle(C, D, A) < pi/2
+angle(C, A, D) < pi/2
+E = divide(A, C, 1, 2)
+segment(A, C)
+c1 = circle(mid(A, E), A)
+c2 = circle(mid(C, E), C)
+P_1 = foot(E, line(A, B))
+P_2 = foot(E, line(A, D))
+Q_1 = foot(E, line(B, C))
+Q_2 = foot(E, line(C, D))
+segment(P_1, P_2)
+segment(Q_1, Q_2)
+5sqrt(2) |P_1 P_2| = 3 |Q_1 Q_2|
+area(A, B, D) = 2
+|AB| > |AD|

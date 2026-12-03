@@ -1,0 +1,12 @@
+# 사각형 ABCD: AB=3, BC=√13, AD×CD=9, ∠BAC=π/3, S2 = 5/6 S1, 삼각형 ACD의 외접원
+polygon(A, B, C, D)
+segment(A, C)
+w = circle(A, C, D)
+horizontal(B, C)
+|AB| = 3
+|BC| = sqrt(13)
+|AD| * |CD| = 9
+angle(B, A, C) = pi/3
+area(A, C, D) = 5/6 area(A, B, C)
+opposite(D, B, line(A, C))
+label(angle(B, A, C), "\frac{\pi}{3}")

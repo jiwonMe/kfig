@@ -1,0 +1,18 @@
+# 포물선 y^2=8x, 초점 F, 제1사분면 위의 점 P, 준선 x=-2 위의 F', F'을 초점·P를 꼭짓점으로 하는 포물선과의 교점 Q
+param a in (0.05, 2) ~ 1
+param b in (0.5, 4) ~ 2.8
+axes(x=[-2.6, 4.8], y=[-3.0, 5.2])
+F = (2, 0)
+c1 = curve(y^2 = 8x) hidden
+P = (a, b)
+on(P, c1)
+F' = (-2, b)
+c2 = curve((y - b)^2 = -4(a + 2)(x - a)) hidden
+Q = meet(c1, c2, other=P)
+|PF'| + |F'Q| + |QF| + |FP| = 12
+k1 = pcurve(t, (t^2/8, t), -2.8, 4.9)
+k2 = pcurve(t, (a - (t - b)^2/(4(a + 2)), t), -2.8, 5.0)
+segment((-2, -2.8), (-2, 5.0))
+polygon(P, F', Q) fill
+polygon(P, F', Q, F)
+label(k1, "y^2=8x", dir=right)

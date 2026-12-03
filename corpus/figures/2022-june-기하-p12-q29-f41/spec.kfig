@@ -1,0 +1,20 @@
+axes(x=[-4, 26], y=[-10, 22])
+O = (0, 0)
+param a in (3, 6) ~ 4.5
+p1 = curve(y^2 = 8x)
+p2 = curve((y - 2a)^2 = 8(x - a))
+l = line((0, -4), (2, 0)) hidden
+A = meet(p1, l, which=right)
+on(A, p2)
+B = meet(p2, l, other=A)
+x(B) > x(A)
+segment((-2, -8), (11.5, 19))
+m = segment((-2, -9), (-2, 21))
+C = foot(A, m)
+D = foot(B, m)
+segment(A, C) dashed thin
+segment(B, D) dashed thin
+rightangle(A, C, (-2, 21))
+rightangle(B, D, (-2, 21))
+label(A, "\mathrm{A}", dir=right)
+label(B, "\mathrm{B}", dir=right)

@@ -1,0 +1,20 @@
+# 타원 x^2/3 + y^2 = 1과 직선 y = x - 1의 교점 A, C; 타원 위의 B, D로 사각형 ABCD
+axes(x=[-2.2, 2.5], y=[-1.6, 1.9])
+E = curve(x^2/3 + y^2 = 1)
+l(x) = x - 1
+graph(l, -0.55, 2.45)
+A = meet(E, graph(l), which=right)
+C = meet(E, graph(l), which=left)
+on(B, E)
+on(D, E)
+x(B) < 0
+y(B) > 0
+x(D) > 0
+y(D) < 0
+opposite(B, D, line(A, C))
+prefer x(B) = -1.17
+prefer y(B) > y(A)
+prefer x(D) = 1.15
+polygon(A, B, C, D) fill
+O = (0, 0)
+label(A, "\mathrm{A}", dir=right)

@@ -1,0 +1,47 @@
+figure caption="R_1" caption_at=left
+rectangle(A, B_1, C_1, D_1)
+vertical(B_1, A)
+|AB_1| = 1
+|B_1C_1| = 2
+on(E_1, segment(B_1, C_1))
+on(F_1, segment(B_1, C_1))
+angle(C_1, D_1, E_1) = pi/3
+angle(C_1, D_1, F_1) = pi/6
+between(E_1, B_1, F_1)
+between(F_1, E_1, C_1)
+G_1 = rotate(E_1, F_1, -90deg)
+H_1 = meet(segment(E_1, D_1), segment(F_1, G_1))
+polygon(G_1, E_1, H_1) fill
+polygon(H_1, F_1, D_1) fill
+segment(F_1, H_1)
+rightangle(E_1, F_1, G_1)
+angle(A, D_1, E_1)
+angle(E_1, D_1, F_1)
+angle(F_1, D_1, C_1)
+
+figure caption="R_2" caption_at=left next=down
+rectangle(A, B_1, C_1, D_1)
+vertical(B_1, A)
+|AB_1| = 1
+|B_1C_1| = 2
+rectangle(A, B_2, C_2, D_2)
+on(B_2, segment(A, B_1))
+on(C_2, segment(E_1, G_1))
+|B_2C_2| = 2|AB_2|
+for k in 1..2:
+    on(E_{k}, segment(B_{k}, C_{k}))
+    on(F_{k}, segment(B_{k}, C_{k}))
+    angle(C_{k}, D_{k}, E_{k}) = pi/3
+    angle(C_{k}, D_{k}, F_{k}) = pi/6
+    between(E_{k}, B_{k}, F_{k})
+    between(F_{k}, E_{k}, C_{k})
+    G_{k} = rotate(E_{k}, F_{k}, -90deg)
+    H_{k} = meet(segment(E_{k}, D_{k}), segment(F_{k}, G_{k}))
+    polygon(G_{k}, E_{k}, H_{k}) fill
+    polygon(H_{k}, F_{k}, D_{k}) fill
+    segment(F_{k}, H_{k})
+    rightangle(E_{k}, F_{k}, G_{k})
+    angle(A, D_{k}, E_{k})
+    angle(E_{k}, D_{k}, F_{k})
+    angle(F_{k}, D_{k}, C_{k})
+hide(E_2, F_2, G_2, H_2)

@@ -1,0 +1,21 @@
+# 2020 수능 27번 — 사면체 ABCD, |AB| = 6, |BC| = 4√5, BC의 중점 M, 삼각형 AMD 정삼각형, BC ⟂ 평면 AMD
+figure space angle=131 depth=0.3 xangle=4
+M = mid(B, C)
+|AB| = 6
+|BC| = 4sqrt(5)
+|AM| = |MD|
+|AM| = |AD|
+perpendicular(line(B, C), plane(A, M, D))
+ground(B, C, D)
+horizontal(M, D)
+y(C) < y(B)
+z(A) > 0
+segment(A, B) solid
+segment(A, C) solid
+segment(A, D) solid
+segment(B, C) solid
+segment(C, D) solid
+segment(A, M) solid
+segment(B, D) dashed
+segment(M, D) dashed
+incircle(A, C, D) fill solid

@@ -1,0 +1,18 @@
+# 직선 y=-x+4가 y=a^(x-1), y=log_a(x-1)과 만나는 점 A, B; y=a^(x-1)이 y축과 만나는 점 C; AB=2√2
+param a in (1.05, 20) ~ 4
+axes(x=[-0.5, 4.6], y=[-0.6, 4.4])
+f(x) = a^(x - 1)
+g(x) = log(a, x - 1)
+l(x) = -x + 4
+graph(f, -0.5, 2.15)
+graph(g, 1.05, 4.6)
+graph(l, -0.4, 4.5)
+O = (0, 0)
+A = meet(graph(f, -0.5, 2.15), graph(l, -0.4, 4.5))
+B = meet(graph(g, 1.05, 4.6), graph(l, -0.4, 4.5))
+C = meet(graph(f, -0.5, 2.15), line((0, 0), (0, 1)))
+|AB| = 2sqrt(2)
+polygon(A, B, C) fill
+label(graph(f, -0.5, 2.15), "y=a^{x-1}")
+label(graph(g, 1.05, 4.6), "y=\log_a(x-1)")
+label(graph(l, -0.4, 4.5), "y=-x+4")

@@ -1,0 +1,18 @@
+# 2021 수능 28번 — 포물선 (y-a)^2 = 4px 의 초점 F_1, 포물선 y^2 = -4x 의 초점 F_2, |F_1F_2| = 3, |PQ| = 1
+param a in (0.1, 5) ~ 2
+param p in (0.1, 5) ~ 0.6
+axes(x=[-2.9, 2.8], y=[-0.45, 4.6])
+c1 = curve((y - a)^2 = 4p x) hidden
+c2 = curve(y^2 = -4x) hidden
+k1 = pcurve(t, (t^2/(4p), t + a), 0.4 - a, 4.45 - a)
+k2 = pcurve(t, (-t^2/4, t), -0.45, 3.6)
+F_1 = (p, a)
+F_2 = (-1, 0)
+O = (0, 0)
+segment(F_2, F_1)
+P = meet(segment(F_2, F_1), c1, which=left)
+Q = meet(segment(F_2, F_1), c2, which=top)
+|F_1 F_2| = 3
+|PQ| = 1
+label(k1, "(y-a)^2=4px", dir=right)
+label(k2, "y^2=-4x", dir=left)

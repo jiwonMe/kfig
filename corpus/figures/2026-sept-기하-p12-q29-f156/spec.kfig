@@ -1,0 +1,28 @@
+# 2022 29번 — 타원 C1 (초점 F(0,6), F'(0,-6)), 점 P, Q, 타원 C2 (초점 P, F, 꼭짓점 Q), 교점 R
+param b in (1, 30) ~ 11.5
+param px in (0.5, 30) ~ 10
+param a2 in (0.5, 40) ~ 7.5
+axes(x=[-21, 20], y=[-19, 19])
+F = (0, 6)
+F' = (0, -6)
+c1 = curve(x^2/b^2 + y^2/(b^2 + 36) = 1)
+P = (px, 6)
+on(P, c1)
+Q = meet(segment(P, F'), line((0, 0), (1, 0)))
+|QP| + |QF| = 2 a2
+c2 = curve((x - px/2)^2/a2^2 + (y - 6)^2/(a2^2 - px^2/4) = 1)
+on(R, c1)
+on(R, c2)
+x(R) > 0
+y(R) > 0
+y(R) < 6
+|F'R| - |PR| = 7sqrt(2)
+segment(P, F')
+dot(F, F', P)
+label(F, "\mathrm{F}", dir=left)
+label(F', "\mathrm{F}'", dir=left)
+label(P, "\mathrm{P}", dir=right)
+label(R, "\mathrm{R}")
+label(Q, "\mathrm{Q}", dir=bottom)
+label(c1, "C_1", dir=left)
+label(c2, "C_2", dir=right)

@@ -1,0 +1,34 @@
+# 반지름 1, 중심각 π/2인 부채꼴 OAB, 호 AB 위의 점 P, H는 P에서 OA에 내린 수선의 발
+# ∠OAP의 이등분선과 HP, OP, OB의 교점 Q, R, S, ∠APH = θ
+O = (0, 0)
+B = (1, 0)
+A = (0, 1)
+arc(O, B, A) bold
+segment(O, A) bold
+segment(O, B) bold
+on(P, arc(O, B, A))
+param t in (0.15, pi/4) ~ 0.45
+H = foot(P, line(O, A))
+angle(A, P, H) = t
+bl = bisector(O, A, P) hidden
+Q = meet(bl, segment(H, P))
+R = meet(bl, segment(O, P))
+S = meet(bl, segment(O, B))
+segment(A, P)
+segment(H, P)
+segment(O, P)
+segment(A, S)
+segment(P, S)
+polygon(A, Q, H) fill
+polygon(P, S, R) fill
+label(polygon(A, Q, H), "f(\theta)")
+label(polygon(P, S, R), "g(\theta)")
+label(angle(A, P, H), "\theta")
+D1 = A + (0.015, -0.06)
+D2 = A + (0.05, -0.045)
+hide(D1, D2)
+text(D1, "\bullet")
+text(D2, "\bullet")
+label(Q, "\mathrm{Q}", dir=bottom)
+rightangle(A, H, Q)
+rightangle(B, O, A)

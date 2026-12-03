@@ -1,0 +1,18 @@
+# 선분 AB를 지름으로 하는 반원의 호 위의 두 점 C, D; O = AB의 중점; AD와 CO의 교점 E
+# CE = 4, ED = 3√2, ∠CEA = 3π/4
+horizontal(A, B)
+O = mid(A, B)
+semicircle(A, B)
+segment(A, B)
+on(C, semicircle(A, B))
+on(D, semicircle(A, B))
+E = meet(segment(A, D), segment(C, O))
+|CE| = 4
+|ED| = 3sqrt(2)
+angle(C, E, A) = 3pi/4
+prefer x(C) < x(D)
+segment(A, C)
+segment(A, D)
+segment(C, O)
+segment(C, D)
+label(angle(C, E, A), "\frac{3}{4}\pi", dir=top)

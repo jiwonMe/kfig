@@ -1,0 +1,27 @@
+# 길이 2인 선분 AB를 지름으로 하는 반원, ∠POA = θ, ∠QOB = 2θ, R = PB ∩ OQ, H = R에서 PQ에 내린 수선의 발
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+sc = semicircle(A, B)
+segment(A, B)
+on(P, sc)
+on(Q, sc)
+param t in (0.1, pi/3) ~ 0.5
+angle(P, O, A) = t
+angle(Q, O, B) = 2t
+R = meet(segment(P, B), segment(O, Q))
+H = foot(R, line(P, Q))
+segment(P, Q)
+segment(P, B)
+segment(O, Q)
+segment(P, O)
+segment(R, H)
+rightangle(R, H, P)
+polygon(P, O, R) fill
+aqb = arc(O, B, Q) hidden
+gr = region(segment(R, B), B, piece(aqb, B, Q), Q, segment(Q, R)) fill
+label(polygon(P, O, R), "f(\theta)")
+label(gr, "g(\theta)")
+label(angle(P, O, A), "\theta")
+label(angle(B, O, Q), "2\theta")
+label(H, "\mathrm{H}", dir=top)

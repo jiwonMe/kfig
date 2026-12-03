@@ -1,0 +1,4 @@
+# 직육면체 ABCD-EFGH, AB = 10, AD = 5, AE = 1; 선분 FH (굵게)
+figure space view=coord angle=54 depth=0.5
+cuboid(A, B, C, D, E, F, G, H, size=(10, 5, 1))
+segment(F, H) bold
