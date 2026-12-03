@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p12-q29-f156.png",
+ "residual": 1.138072762717758e-09,
+ "solve_ms": 7768,
+ "render_ms": 2649,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label moved to the lower left of the ellipse and C2 label placed below the x-axis near Q, both far from their original upper positions (upper-left of C1, upper-right of C2); P label sits on the left (inside) of the point instead of the right; labels in upright serif instead of italic (x, y, C1, C2), and F' uses a straight apostrophe; axes are thinner and lack the extensions seen in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "C1 label moved to the lower left, below the ellipse, instead of the upper left. C2 label placed below the x-axis near Q instead of the upper right of the small ellipse. P label sits to the left of the point, inside the curves, instead of to the right. Labels use upright serif text rather than italic math (x, y, C1, C2), and F' uses a straight apostrophe. Line weights are thin. Axes are shortened relative to the figure.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label moved to the lower left of the ellipse and C2 label placed below the x-axis near Q, both far from their original upper positions (upper-left of C1, upper-right of C2); P label sits on the left (inside) of the point instead of the right; labels in upright serif instead of italic (x, y, C1, C2), and F' uses a straight apostrophe; axes are thinner and lack the extensions seen in the original. | j2: C1 label moved to the lower left, below the ellipse, instead of the upper left. C2 label placed below the x-axis near Q instead of the upper right of the small ellipse. P label sits to the left of the point, inside the curves, instead of to the right. Labels use upright serif text rather than italic math (x, y, C1, C2), and F' uses a straight apostrophe. Line weights are thin. Axes are shortened relative to the figure."
+}

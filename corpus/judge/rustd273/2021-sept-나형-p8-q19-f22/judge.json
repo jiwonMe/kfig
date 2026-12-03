@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p8-q19-f22.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "card numbering swapped: top row 4,5,6 and bottom row 1,2,3 instead of 1,2,3 over 4,5,6; rope tassel overlaps the card area near card 4; bag shape differs (narrower neck, flared ruffle top, wide flat bottom); cards lack the inner double-border frame",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card arrangement is swapped: the original has 1 2 3 on top and 4 5 6 on the bottom, but the redraw has 4 5 6 on top and 1 2 3 on the bottom. The cord tassels run down to the left edge of card 4 and nearly collide with it. The bag shape differs: the neck is lower and narrower, and the body is flatter and wider. The cards lack the original's grey double-frame style. The rope tie is drawn differently: a continuous band instead of separate knotted segments.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: card numbering swapped: top row 4,5,6 and bottom row 1,2,3 instead of 1,2,3 over 4,5,6; rope tassel overlaps the card area near card 4; bag shape differs (narrower neck, flared ruffle top, wide flat bottom); cards lack the inner double-border frame | j2: Card arrangement is swapped: the original has 1 2 3 on top and 4 5 6 on the bottom, but the redraw has 4 5 6 on top and 1 2 3 on the bottom. The cord tassels run down to the left edge of card 4 and nearly collide with it. The bag shape differs: the neck is lower and narrower, and the body is flatter and wider. The cards lack the original's grey double-frame style. The rope tie is drawn differently: a continuous band instead of separate knotted segments."
+}

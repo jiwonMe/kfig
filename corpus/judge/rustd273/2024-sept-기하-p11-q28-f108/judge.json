@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p11-q28-f108.png",
+ "residual": 4.958741079872774e-07,
+ "solve_ms": 396,
+ "render_ms": 7,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Hidden parts of spheres S and T are drawn as full solid circles; the original shows them as dashed inside the union outline, giving a different silhouette. The dashed back circle of T inside S is missing or wrong. The intersection ellipse has wrong dashed/solid portions. The ellipse is positioned differently relative to the spheres. Label C sits below the ellipse with no arrow, unlike the original's leader arrow to the right. Labels S and T are upright rather than italic. S is detached far from its circle. T is far from its circle.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Sphere T is drawn as a full solid circle, so its hidden part (which should be dashed inside S) shows as solid. S is also drawn as a full solid circle instead of having its hidden portions dashed. The dashed great circle of S inside T is missing. The ellipse and intersection-curve arrangement differs from the original. Label C has no leader arrow and sits loosely below the ellipse near Q. Label A is placed left of its point instead of above it. S and T are upright rather than italic. Labels S and T float far from their spheres. The front-arc dashed/solid conventions do not match the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Hidden parts of spheres S and T are drawn as full solid circles; the original shows them as dashed inside the union outline, giving a different silhouette. The dashed back circle of T inside S is missing or wrong. The intersection ellipse has wrong dashed/solid portions. The ellipse is positioned differently relative to the spheres. Label C sits below the ellipse with no arrow, unlike the original's leader arrow to the right. Labels S and T are upright rather than italic. S is detached far from its circle. T is far from its circle. | j2: Sphere T is drawn as a full solid circle, so its hidden part (which should be dashed inside S) shows as solid. S is also drawn as a full solid circle instead of having its hidden portions dashed. The dashed great circle of S inside T is missing. The ellipse and intersection-curve arrangement differs from the original. Label C has no leader arrow and sits loosely below the ellipse near Q. Label A is placed left of its point instead of above it. S and T are upright rather than italic. Labels S and T float far from their spheres. The front-arc dashed/solid conventions do not match the original."
+}

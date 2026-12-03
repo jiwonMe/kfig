@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Bag is much wider and squatter than the original rounded sack, and the neck/ruffle is tiny. The balls sit in a regular 3-row grid instead of the original scattered layout, and individual ball positions differ, though the same numbers appear (black 2,3,4,5,6; white 1,2,3,4,5). The drawstring rope is a thin flat strap without the twisted rope look. The flat sides and bottom make it look less like the KICE sack illustration.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball sets match (white 1,2,3,4,5; black 2,3,4,5,6). The balls sit in a rigid grid instead of the original's scattered arrangement, and their positions differ. The bag is much wider and squatter with a tiny neck, unlike the original's rounded sack. The rope and tie are drawn oddly as thin stiff lines with a sharp diagonal cut across the bag shoulder. The bag outline has an awkward asymmetric bulge on the left.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Bag is much wider and squatter than the original rounded sack, and the neck/ruffle is tiny. The balls sit in a regular 3-row grid instead of the original scattered layout, and individual ball positions differ, though the same numbers appear (black 2,3,4,5,6; white 1,2,3,4,5). The drawstring rope is a thin flat strap without the twisted rope look. The flat sides and bottom make it look less like the KICE sack illustration. | j2: Ball sets match (white 1,2,3,4,5; black 2,3,4,5,6). The balls sit in a rigid grid instead of the original's scattered arrangement, and their positions differ. The bag is much wider and squatter with a tiny neck, unlike the original's rounded sack. The rope and tie are drawn oddly as thin stiff lines with a sharp diagonal cut across the bag shoulder. The bag outline has an awkward asymmetric bulge on the left."
+}

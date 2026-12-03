@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-확률과통계-p12-q29-f66",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p12-q29-f66.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "Missing all position labels ('1번째 자리' through '6번째 자리') under the arrows; cards are smaller and more tightly spaced than in the original; large empty whitespace remains where the labels should be.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "All position labels (1번째 자리 … 6번째 자리) under the arrows are missing; cards are smaller and more tightly spaced than in the original, leaving a large empty area",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing all position labels ('1번째 자리' through '6번째 자리') under the arrows; cards are smaller and more tightly spaced than in the original; large empty whitespace remains where the labels should be. | j2: All position labels (1번째 자리 … 6번째 자리) under the arrows are missing; cards are smaller and more tightly spaced than in the original, leaving a large empty area"
+}

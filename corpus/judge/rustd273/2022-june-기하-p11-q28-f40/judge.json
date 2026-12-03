@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p11-q28-f40",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p11-q28-f40.png",
+ "residual": 1.371884812181989e-09,
+ "solve_ms": 22,
+ "render_ms": 337,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The ellipse is drawn as a jagged, irregular polygon instead of a smooth curve, so the figure looks broken. The polygon's leftmost vertex does not pass cleanly through the left marked point. The ellipse is shifted and distorted, with its center not at F' relative to the vertices. The F' label sits above-right of its point instead of below it. The prime mark is rendered as a straight apostrophe. Line weights are thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The second shape (circle or ellipse) is drawn as a jagged, irregular polygon instead of a smooth curve, so the figure looks broken. The polygon's left vertex does not sit exactly on the left point. Labels F' and F are placed above-right of their points rather than below-right as in the original. Line weight is thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The ellipse is drawn as a jagged, irregular polygon instead of a smooth curve, so the figure looks broken. The polygon's leftmost vertex does not pass cleanly through the left marked point. The ellipse is shifted and distorted, with its center not at F' relative to the vertices. The F' label sits above-right of its point instead of below it. The prime mark is rendered as a straight apostrophe. Line weights are thinner than the original. | j2: The second shape (circle or ellipse) is drawn as a jagged, irregular polygon instead of a smooth curve, so the figure looks broken. The polygon's left vertex does not sit exactly on the left point. Labels F' and F are placed above-right of their points rather than below-right as in the original. Line weight is thinner than the original."
+}

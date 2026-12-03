@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-미적분-p11-q28-f45",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-미적분-p11-q28-f45.png",
+ "residual": 3.482642119811009e-07,
+ "solve_ms": 290,
+ "render_ms": 43,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Q is placed far too high, which distorts the proportions: the triangle PQR becomes very elongated and the figure is much taller than the original. The labels show raw LaTeX text ('\\scriptstyle\\bullet'), and this text collides with the g(θ) label. The two equal-angle dot marks at Q are missing. The g(θ) arrow is a thin stray curve with no arrowhead. The P label sits on the wrong side of the point (upper-left instead of lower-right). Line weights are thinner than the KICE style. The figure is off-centre with a large blank margin.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Q is placed far too high, so triangle PQR is greatly elongated and the overall proportions are distorted; the angle-bisector bullet marks at Q are missing; the literal text '\\scriptstyle\\bullet' is rendered and overlaps the g(θ) label, making it unreadable; the g(θ) arrow is mispositioned; the P label is on the wrong side of the point; the figure sits off-centre with thin lines and the 'f(θ)' / 'θ' text is in a non-KICE font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Q is placed far too high, which distorts the proportions: the triangle PQR becomes very elongated and the figure is much taller than the original. The labels show raw LaTeX text ('\\scriptstyle\\bullet'), and this text collides with the g(θ) label. The two equal-angle dot marks at Q are missing. The g(θ) arrow is a thin stray curve with no arrowhead. The P label sits on the wrong side of the point (upper-left instead of lower-right). Line weights are thinner than the KICE style. The figure is off-centre with a large blank margin. | j2: Q is placed far too high, so triangle PQR is greatly elongated and the overall proportions are distorted; the angle-bisector bullet marks at Q are missing; the literal text '\\scriptstyle\\bullet' is rendered and overlaps the g(θ) label, making it unreadable; the g(θ) arrow is mispositioned; the P label is on the wrong side of the point; the figure sits off-centre with thin lines and the 'f(θ)' / 'θ' text is in a non-KICE font."
+}

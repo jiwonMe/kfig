@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p5-q13-f81.png",
+ "residual": 9.444957750498988e-05,
+ "solve_ms": 223,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The 3/4π angle label is misplaced below the diameter near O–B, far from angle E, and it renders as a garbled overlapping fraction. The angle arc at E is drawn as a nearly full circle instead of the small arc marking the angle between EA and EC. The E label sits above-left of the intersection instead of below-right. Lines are thinner than the original's and the semicircle is thin rather than bold.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The 3/4π angle label is misplaced: it sits below segment AB near B instead of next to the angle at E, and it renders garbled (fraction collapsed, overlapping glyphs). Label E is placed above-left of the intersection instead of below-right as in the original. The angle arc at E looks like a near-full circle rather than an arc marking the specific angle. Lines are thinner and the base line is lighter than the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 3/4π angle label is misplaced below the diameter near O–B, far from angle E, and it renders as a garbled overlapping fraction. The angle arc at E is drawn as a nearly full circle instead of the small arc marking the angle between EA and EC. The E label sits above-left of the intersection instead of below-right. Lines are thinner than the original's and the semicircle is thin rather than bold. | j2: The 3/4π angle label is misplaced: it sits below segment AB near B instead of next to the angle at E, and it renders garbled (fraction collapsed, overlapping glyphs). Label E is placed above-left of the intersection instead of below-right as in the original. The angle arc at E looks like a near-full circle rather than an arc marking the specific angle. Lines are thinner and the base line is lighter than the KICE style."
+}

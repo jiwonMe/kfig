@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Ball arrangement differs: original has 3 upper-left, 2 upper-right and 1 at bottom centre (inverted triangle); the redraw has 1 at top centre with 3 and 2 below (upright triangle). Balls are smaller relative to the bag. The bag neck and rope are drawn differently (wider ruffled opening, rope runs straight down the left side).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Ball arrangement differs: the original has 3 upper-left, 2 upper-right and 1 at the bottom center, while the redraw has 1 at the top center, 3 lower-left and 2 lower-right (an inverted triangle layout). The balls are smaller relative to the bag. The rope/neck rendering is simplified and the bag shape is slightly more angular, but these differences are minor.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ball arrangement differs: original has 3 upper-left, 2 upper-right and 1 at bottom centre (inverted triangle); the redraw has 1 at top centre with 3 and 2 below (upright triangle). Balls are smaller relative to the bag. The bag neck and rope are drawn differently (wider ruffled opening, rope runs straight down the left side). | j2: Ball arrangement differs: the original has 3 upper-left, 2 upper-right and 1 at the bottom center, while the redraw has 1 at the top center, 3 lower-left and 2 lower-right (an inverted triangle layout). The balls are smaller relative to the bag. The rope/neck rendering is simplified and the bag shape is slightly more angular, but these differences are minor."
+}

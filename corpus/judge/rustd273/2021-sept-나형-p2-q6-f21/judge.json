@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-나형-p2-q6-f21.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 27,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Missing dashed guide lines: x=-2 vertical down to the axis, horizontal and vertical dashes at (1,1), horizontal and vertical dashes at (1,-1). Labels are upright serif text instead of math italic (x, y, f(x)), and the minus signs are hyphens. Graph lines are thinner than in the original. Filled dots are small.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "All four dashed guide lines are missing: x=-2 down to the axis, the y=1 line from x=0 to x=1, x=1 down to y=-1, and y=-1 back to the y-axis. Labels are upright rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs (-2, -1). Graph lines are thinner than the original. The dots are smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines: x=-2 vertical down to the axis, horizontal and vertical dashes at (1,1), horizontal and vertical dashes at (1,-1). Labels are upright serif text instead of math italic (x, y, f(x)), and the minus signs are hyphens. Graph lines are thinner than in the original. Filled dots are small. | j2: All four dashed guide lines are missing: x=-2 down to the axis, the y=1 line from x=0 to x=1, x=1 down to y=-1, and y=-1 back to the y-axis. Labels are upright rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs (-2, -1). Graph lines are thinner than the original. The dots are smaller."
+}

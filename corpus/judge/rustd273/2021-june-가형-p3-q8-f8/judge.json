@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p3-q8-f8",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p3-q8-f8.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weight slightly thinner than the original; small circles sit marginally closer to the central circle. No labels in either figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none; line weight slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weight slightly thinner than the original; small circles sit marginally closer to the central circle. No labels in either figure. | j2: none; line weight slightly thinner than the original"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p3-q10-f58.png",
+ "residual": 7.533733544709309e-17,
+ "solve_ms": 1876,
+ "render_ms": 77,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The figure is squeezed horizontally, so the proportions are clearly off. The cubic meets x=2 only at the top edge of the frame instead of crossing it well inside the frame, so region B runs to the top. Label B sits on the cubic's boundary near the parabola peak height, not inside region B. The labels use an upright sans-style font with plain-text exponents instead of italic math, unlike the KICE look. The x-axis is short on the left.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "The cubic meets x=2 at the very top edge of the figure instead of crossing below the top and continuing past it. The horizontal scale is compressed, so the figure is narrow and the curves look steep, distorting proportions. The x=2 line does not extend above the intersection as in the original. The B label sits on the curve boundary rather than clearly inside the shaded region. Labels use upright non-italic serif text instead of KICE italic math. The y-axis line also passes through the shaded region near x=0, leaving a slight visual gap.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The figure is squeezed horizontally, so the proportions are clearly off. The cubic meets x=2 only at the top edge of the frame instead of crossing it well inside the frame, so region B runs to the top. Label B sits on the cubic's boundary near the parabola peak height, not inside region B. The labels use an upright sans-style font with plain-text exponents instead of italic math, unlike the KICE look. The x-axis is short on the left. | j2: The cubic meets x=2 at the very top edge of the figure instead of crossing below the top and continuing past it. The horizontal scale is compressed, so the figure is narrow and the curves look steep, distorting proportions. The x=2 line does not extend above the intersection as in the original. The B label sits on the curve boundary rather than clearly inside the shaded region. Labels use upright non-italic serif text instead of KICE italic math. The y-axis line also passes through the shaded region near x=0, leaving a slight visual gap."
+}

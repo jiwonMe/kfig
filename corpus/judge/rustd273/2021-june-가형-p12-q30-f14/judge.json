@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p12-q30-f14",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p12-q30-f14.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 61,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "'y' axis label collides with the '3' tick label; labels use an upright serif font instead of italic math (x, y, f(x)); '-1' is drawn with a hyphen instead of a minus sign; the dashed line from the peak at x=0 is redundant with the y-axis; heavy whitespace margins; the figure is slightly smaller in proportion",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' collides with tick label '3' near the top of the axis; labels are in upright font rather than KICE italic math (x, y, f(x)), and the minus sign is rendered as a hyphen in '-1'; the dashed horizontal line at y=1 extends left past x=-1 to the curve start; aspect is somewhat compressed horizontally with extra whitespace",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: 'y' axis label collides with the '3' tick label; labels use an upright serif font instead of italic math (x, y, f(x)); '-1' is drawn with a hyphen instead of a minus sign; the dashed line from the peak at x=0 is redundant with the y-axis; heavy whitespace margins; the figure is slightly smaller in proportion | j2: y-axis label 'y' collides with tick label '3' near the top of the axis; labels are in upright font rather than KICE italic math (x, y, f(x)), and the minus sign is rendered as a hyphen in '-1'; the dashed horizontal line at y=1 extends left past x=-1 to the curve start; aspect is somewhat compressed horizontally with extra whitespace"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-june-가형-p6-q16-f9.png",
+ "residual": 7.182314742948391e-10,
+ "solve_ms": 14653,
+ "render_ms": 160,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Curve labels are garbled: the exponent fractions in 'y=e^(x/2+3t)' and 'y=e^(x/2)' are rendered as overlapping text, so they are unreadable. These labels are also placed at the top right of the curves instead of at their left ends. The labels are upright roman rather than italic math. The vertical line x=k sits much farther right of the y-axis than in the original, which changes the proportions. The vertical line does not extend above the plot as in the original. R is placed below the intersection instead of above-left of it. P is placed right of the line instead of left. The original's thicker curve weight is not matched.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The curve labels are broken. The fraction exponents are rendered as overlapping garbled text ('y=x/2e+3t', 'y/2=e'). They are also placed at the top right instead of at the left ends of the curves. The x=k line is placed too far right relative to the original, making the proportions wider. R and P are labelled on different sides than in the original. The axis labels are not italic. The text is in a sans/serif mix, not the KICE math font.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve labels are garbled: the exponent fractions in 'y=e^(x/2+3t)' and 'y=e^(x/2)' are rendered as overlapping text, so they are unreadable. These labels are also placed at the top right of the curves instead of at their left ends. The labels are upright roman rather than italic math. The vertical line x=k sits much farther right of the y-axis than in the original, which changes the proportions. The vertical line does not extend above the plot as in the original. R is placed below the intersection instead of above-left of it. P is placed right of the line instead of left. The original's thicker curve weight is not matched. | j2: The curve labels are broken. The fraction exponents are rendered as overlapping garbled text ('y=x/2e+3t', 'y/2=e'). They are also placed at the top right instead of at the left ends of the curves. The x=k line is placed too far right relative to the original, making the proportions wider. R and P are labelled on different sides than in the original. The axis labels are not italic. The text is in a sans/serif mix, not the KICE math font."
+}

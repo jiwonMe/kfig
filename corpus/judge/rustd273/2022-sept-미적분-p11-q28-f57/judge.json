@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-미적분-p11-q28-f57",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-미적분-p11-q28-f57.png",
+ "residual": 1.333229970867933e-09,
+ "solve_ms": 46,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label C sits low on the circle, near A at about 15°, instead of the upper right at about 45–60°, so C and A crowd together. Label A is placed above the x-axis instead of below-right of the point. The x, y and C labels are upright rather than italic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label C sits low on the circle, just above A, instead of at the upper right (about 60°), so it crowds A. A is placed above the x-axis rather than below-right of the point. Labels x, y and C are upright instead of italic.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label C sits low on the circle, near A at about 15°, instead of the upper right at about 45–60°, so C and A crowd together. Label A is placed above the x-axis instead of below-right of the point. The x, y and C labels are upright rather than italic. | j2: Label C sits low on the circle, just above A, instead of at the upper right (about 60°), so it crowds A. A is placed above the x-axis rather than below-right of the point. Labels x, y and C are upright instead of italic."
+}

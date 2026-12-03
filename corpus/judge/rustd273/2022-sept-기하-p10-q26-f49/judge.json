@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p10-q26-f49",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p10-q26-f49.png",
+ "residual": 0.0008307808926346075,
+ "solve_ms": 70253,
+ "render_ms": 718,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The curve label y²=4px is placed inside the plot, below the curve near C, instead of at the upper-right end of the curve. The labels are set in an upright sans/serif font rather than italic math (x, y, p). The right-angle mark at B sits slightly to the right of the directrix line. Proportions are slightly different: the figure is more compact and A sits a bit lower relative to the curve.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The curve label y²=4px sits inside the region near the curve's middle, beneath segment AB, instead of at the upper-right end of the curve. Labels use an upright sans/serif font rather than italic math (x, y, p are not italic). The curve's lower portion near O differs slightly in shape. The figure has a somewhat smaller scale and more whitespace.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The curve label y²=4px is placed inside the plot, below the curve near C, instead of at the upper-right end of the curve. The labels are set in an upright sans/serif font rather than italic math (x, y, p). The right-angle mark at B sits slightly to the right of the directrix line. Proportions are slightly different: the figure is more compact and A sits a bit lower relative to the curve. | j2: The curve label y²=4px sits inside the region near the curve's middle, beneath segment AB, instead of at the upper-right end of the curve. Labels use an upright sans/serif font rather than italic math (x, y, p are not italic). The curve's lower portion near O differs slightly in shape. The figure has a somewhat smaller scale and more whitespace."
+}

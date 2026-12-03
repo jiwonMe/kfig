@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts and colours match (A: 2 white, 4 black; B: 3 white, 3 black), but they sit in neat 3+3 rows instead of the original scattered layout. Bags are flatter and wider than the rounded originals. Black balls are drawn as grey gradient spheres instead of flat solid black. Rope is drawn as straight strips rather than a twisted cord. Die is smaller, with a flat-style pip rendering.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball positions inside both bags are rearranged into two rows instead of the original scattered layout (counts are correct: A has 2 white and 4 black, B has 3 white and 3 black); black balls are gradient-shaded dark gray instead of flat solid black; bag shape is wider and flatter; die is drawn smaller relative to the bags; rope/drawstring styling is simplified.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball counts and colours match (A: 2 white, 4 black; B: 3 white, 3 black), but they sit in neat 3+3 rows instead of the original scattered layout. Bags are flatter and wider than the rounded originals. Black balls are drawn as grey gradient spheres instead of flat solid black. Rope is drawn as straight strips rather than a twisted cord. Die is smaller, with a flat-style pip rendering. | j2: Ball positions inside both bags are rearranged into two rows instead of the original scattered layout (counts are correct: A has 2 white and 4 black, B has 3 white and 3 black); black balls are gradient-shaded dark gray instead of flat solid black; bag shape is wider and flatter; die is drawn smaller relative to the bags; rope/drawstring styling is simplified."
+}

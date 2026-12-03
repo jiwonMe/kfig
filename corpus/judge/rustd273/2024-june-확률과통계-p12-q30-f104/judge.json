@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball contents match: white balls 1, 2, 3, 4 and dark balls 4, 5, 6, 7, eight in total. The arrangement differs from the original, which has scattered positions; the redraw uses a 3-3-2 grid-like layout with different ball positions. The bag shape is boxier, with a narrow neck and a flatter, wider bottom. The rope tassel overlaps or crowds ball 3 at the left. The bag mouth ruffle is less detailed than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball contents match (white 1,2,3,4; dark 4,5,6,7), but the arrangement is a rigid grid instead of the original's scattered layout, and each ball sits in a different position. The bag shape differs: the neck is very narrow and the body is a flat-topped trapezoid rather than the original's rounded pouch. The rope tassels overlap and touch the ball labeled 3. The rope and tie styling is simplified.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ball contents match: white balls 1, 2, 3, 4 and dark balls 4, 5, 6, 7, eight in total. The arrangement differs from the original, which has scattered positions; the redraw uses a 3-3-2 grid-like layout with different ball positions. The bag shape is boxier, with a narrow neck and a flatter, wider bottom. The rope tassel overlaps or crowds ball 3 at the left. The bag mouth ruffle is less detailed than the original. | j2: Ball contents match (white 1,2,3,4; dark 4,5,6,7), but the arrangement is a rigid grid instead of the original's scattered layout, and each ball sits in a different position. The bag shape differs: the neck is very narrow and the body is a flat-topped trapezoid rather than the original's rounded pouch. The rope tassels overlap and touch the ball labeled 3. The rope and tie styling is simplified."
+}

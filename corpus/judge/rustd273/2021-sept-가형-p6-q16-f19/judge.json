@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p6-q16-f19.png",
+ "residual": 0.0,
+ "solve_ms": 36,
+ "render_ms": 95,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "Curve label is malformed: it reads 'y=√3x)' with a stray closing parenthesis and no radical overbar, so it is ambiguous. Labels use upright sans-serif text instead of KICE math italics, and the subscripts are not properly formatted. The P_{n+2} label sits very close to the x-axis label 'x', nearly colliding. The curve stroke is thin rather than bold as in the original. The figure is slightly compressed vertically. Otherwise all objects are present: O, P_n, P_{n+1}, P_{n+2}, Q_n, Q_{n+1}, the segments, and the right-angle marks.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The curve label reads 'y=√3x)': it has a stray closing parenthesis and no radical bar over 3x, so it looks like √3·x. The labels use a sans-serif font instead of KICE math italic. The P_{n+2} label sits too close to the x-axis label 'x'. The curve is drawn thinner than the original's bold curve. The axes are shorter and the x-axis ends just past P_{n+2}.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve label is malformed: it reads 'y=√3x)' with a stray closing parenthesis and no radical overbar, so it is ambiguous. Labels use upright sans-serif text instead of KICE math italics, and the subscripts are not properly formatted. The P_{n+2} label sits very close to the x-axis label 'x', nearly colliding. The curve stroke is thin rather than bold as in the original. The figure is slightly compressed vertically. Otherwise all objects are present: O, P_n, P_{n+1}, P_{n+2}, Q_n, Q_{n+1}, the segments, and the right-angle marks. | j2: The curve label reads 'y=√3x)': it has a stray closing parenthesis and no radical bar over 3x, so it looks like √3·x. The labels use a sans-serif font instead of KICE math italic. The P_{n+2} label sits too close to the x-axis label 'x'. The curve is drawn thinner than the original's bold curve. The axes are shorter and the x-axis ends just past P_{n+2}."
+}

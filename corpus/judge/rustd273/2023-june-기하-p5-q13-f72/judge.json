@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p5-q13-f72.png",
+ "residual": -0.0,
+ "solve_ms": 2011,
+ "render_ms": 271,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Curves extend above the top of the y-axis arrow, so the y-axis looks too short; curve labels sit above the plot instead of beside the curves; labels use an upright sans font rather than italic math (y=16x, y=2x, x, y); the exponent x looks like a subscript or regular-size character rather than a proper superscript; curve line weight is thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Curves extend above the y-axis arrow, and the curve labels sit at the top outside the plot instead of beside the curves. Labels use an upright sans-serif font rather than KICE italic serif math; subscripts and superscripts appear inline-small. Curve lines are thinner than in the original. Minor proportion differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curves extend above the top of the y-axis arrow, so the y-axis looks too short; curve labels sit above the plot instead of beside the curves; labels use an upright sans font rather than italic math (y=16x, y=2x, x, y); the exponent x looks like a subscript or regular-size character rather than a proper superscript; curve line weight is thinner than the original | j2: Curves extend above the y-axis arrow, and the curve labels sit at the top outside the plot instead of beside the curves. Labels use an upright sans-serif font rather than KICE italic serif math; subscripts and superscripts appear inline-small. Curve lines are thinner than in the original. Minor proportion differences."
+}

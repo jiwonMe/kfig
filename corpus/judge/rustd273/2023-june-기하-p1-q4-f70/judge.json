@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p1-q4-f70",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p1-q4-f70.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 30,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Labels are set in upright serif rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs in -2. The x-axis label '1' is overlapped by the vertical dashed line at x=1. The '-2' label on the y-axis sits close to the end of the line segment.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "labels use upright serif font instead of italic math (x, y, y=f(x)); hyphen instead of proper minus sign in -2; '-2' x-label slightly overlaps the line; dashed line at x=1 passes through the '1' label",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are set in upright serif rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs in -2. The x-axis label '1' is overlapped by the vertical dashed line at x=1. The '-2' label on the y-axis sits close to the end of the line segment. | j2: labels use upright serif font instead of italic math (x, y, y=f(x)); hyphen instead of proper minus sign in -2; '-2' x-label slightly overlaps the line; dashed line at x=1 passes through the '1' label"
+}

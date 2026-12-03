@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are drawn as generic folding chairs with no armrests, not the original's armchair-style lawn chairs; chair proportions and legs look awkward and less coherent; front two chairs face inward but with unclear perspective; number font is a plain serif rather than the original's bold KICE style, and labels are smaller; shaded ellipse floor is larger and more prominent than the original's soft shadow; overall the arrangement of six chairs in a circle with 4, 2, 6, 5 and two unlabeled front chairs is preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Chairs are generic folding chairs with no armrests, not the original's lawn chairs with armrests and tubular frames. Chair frames look awkward: legs splay oddly and the bottom chairs' perspective is off. The arrangement is roughly the same, with six chairs in a circle facing inward, the bottom two facing away and unlabeled, and labels 4, 2, 6, 5 in matching positions. The 5 and 6 labels are upright rather than rotated with the chair backs as in the original. The shaded floor ellipse is larger and more prominent than the original's soft shadow.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Chairs are drawn as generic folding chairs with no armrests, not the original's armchair-style lawn chairs; chair proportions and legs look awkward and less coherent; front two chairs face inward but with unclear perspective; number font is a plain serif rather than the original's bold KICE style, and labels are smaller; shaded ellipse floor is larger and more prominent than the original's soft shadow; overall the arrangement of six chairs in a circle with 4, 2, 6, 5 and two unlabeled front chairs is preserved. | j2: Chairs are generic folding chairs with no armrests, not the original's lawn chairs with armrests and tubular frames. Chair frames look awkward: legs splay oddly and the bottom chairs' perspective is off. The arrangement is roughly the same, with six chairs in a circle facing inward, the bottom two facing away and unlabeled, and labels 4, 2, 6, 5 in matching positions. The 5 and 6 labels are upright rather than rotated with the chair backs as in the original. The shaded floor ellipse is larger and more prominent than the original's soft shadow."
+}

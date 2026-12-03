@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p10-q26-f89.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 30,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is not drawn: the original shows a shaded solid between x=1 and x=2 with square cross-sections standing on the base region, while image 2 shows three separate thin square plates. The top curved edges and the dashed hidden edge are missing. The curve is in the wrong place: its peak sits at the x=1.5 plate instead of before x=1. Proportions differ from the original. The label y=√(kx/(2x²+1)) is garbled and collides with itself, and it sits at the upper left instead of next to the curve at the right. The labels x=1 and x=2 are placed in the middle of the drawing instead of at the ends of their lines. Labels use a non-italic sans font rather than KICE math italics. The base region and the side faces are not shaded.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is missing. The original shows a shaded solid with square cross-sections, including top edges, a curved top surface, and a dashed hidden edge. The redraw shows only three separate square plates standing at x=1, 1.5 and 2. The plate positions do not match the solid's extent. The curve and lines on the x=1 and x=2 boundaries are positioned differently. The curve label y=√(kx/(2x²+1)) is garbled and overlapping, and it is placed at the left near O instead of at the right end of the curve. The x=1 and x=2 labels sit inside the figure instead of at the ends of their lines. The labels use a non-italic font. The shading and depth of the 3D solid are missing.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is not drawn: the original shows a shaded solid between x=1 and x=2 with square cross-sections standing on the base region, while image 2 shows three separate thin square plates. The top curved edges and the dashed hidden edge are missing. The curve is in the wrong place: its peak sits at the x=1.5 plate instead of before x=1. Proportions differ from the original. The label y=√(kx/(2x²+1)) is garbled and collides with itself, and it sits at the upper left instead of next to the curve at the right. The labels x=1 and x=2 are placed in the middle of the drawing instead of at the ends of their lines. Labels use a non-italic sans font rather than KICE math italics. The base region and the side faces are not shaded. | j2: The solid is missing. The original shows a shaded solid with square cross-sections, including top edges, a curved top surface, and a dashed hidden edge. The redraw shows only three separate square plates standing at x=1, 1.5 and 2. The plate positions do not match the solid's extent. The curve and lines on the x=1 and x=2 boundaries are positioned differently. The curve label y=√(kx/(2x²+1)) is garbled and overlapping, and it is placed at the left near O instead of at the right end of the curve. The x=1 and x=2 labels sit inside the figure instead of at the ends of their lines. The labels use a non-italic font. The shading and depth of the 3D solid are missing."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-미적분-p11-q27-f150.png",
+ "residual": 2.2516070219584887e-10,
+ "solve_ms": 297,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The trapezoid proportions are wrong. P and Q sit almost at the top of the semicircle, so PQ is very short and the shape reads as a near-triangle, whereas the original has a wide PQ about 80% of AB. The semicircle also looks squashed and the shape is drawn much smaller. The label f(θ) is placed outside the figure below A instead of inside the dark region. The label 2 sits near B instead of at the middle of the dashed arc. P and Q are crowded together. The dark shading is lighter grey than the original's dark grey.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The trapezoid's proportions are badly wrong. P and Q sit almost at the top of the semicircle, nearly coincident, so the shape reads as a triangle instead of a wide trapezoid with PQ close to the length of AB. The shaded split between the light and dark regions is placed differently from the original. The label f(θ) sits outside the figure below A instead of inside the dark region. The label 2 is placed near B instead of at the middle of the dashed arc. The θ label is placed somewhat away from the angle arc. The dark shading is lighter grey than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The trapezoid proportions are wrong. P and Q sit almost at the top of the semicircle, so PQ is very short and the shape reads as a near-triangle, whereas the original has a wide PQ about 80% of AB. The semicircle also looks squashed and the shape is drawn much smaller. The label f(θ) is placed outside the figure below A instead of inside the dark region. The label 2 sits near B instead of at the middle of the dashed arc. P and Q are crowded together. The dark shading is lighter grey than the original's dark grey. | j2: The trapezoid's proportions are badly wrong. P and Q sit almost at the top of the semicircle, nearly coincident, so the shape reads as a triangle instead of a wide trapezoid with PQ close to the length of AB. The shaded split between the light and dark regions is placed differently from the original. The label f(θ) sits outside the figure below A instead of inside the dark region. The label 2 is placed near B instead of at the middle of the dashed arc. The θ label is placed somewhat away from the angle arc. The dark shading is lighter grey than in the original."
+}

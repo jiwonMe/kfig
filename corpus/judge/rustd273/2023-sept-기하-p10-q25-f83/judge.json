@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p10-q25-f83",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p10-q25-f83.png",
+ "residual": 0.0,
+ "solve_ms": 34053,
+ "render_ms": 354,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "axis labels x, y set upright rather than italic; F' drawn with a straight apostrophe instead of a prime; ellipse line weight thinner than the original; overall figure smaller with more whitespace; ellipse proportions slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Axis labels x, y are upright rather than italic; F′ is drawn as a straight apostrophe; the ellipse stroke is thinner than in the original; the ellipse is slightly smaller relative to the axes, with extra whitespace around the figure; F′ label sits slightly right of its point",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: axis labels x, y set upright rather than italic; F' drawn with a straight apostrophe instead of a prime; ellipse line weight thinner than the original; overall figure smaller with more whitespace; ellipse proportions slightly different | j2: Axis labels x, y are upright rather than italic; F′ is drawn as a straight apostrophe; the ellipse stroke is thinner than in the original; the ellipse is slightly smaller relative to the axes, with extra whitespace around the figure; F′ label sits slightly right of its point"
+}

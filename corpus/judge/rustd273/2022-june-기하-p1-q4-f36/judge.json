@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p1-q4-f36.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 168,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Tick labels '1' and '2' on the x-axis sit directly on the vertical dashed lines and the graph segment, so they collide. Minus signs are rendered as hyphens ('-2', '-1'). Axis labels x, y and 'y=f(x)' are upright rather than italic. Lines are slightly thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Tick labels '1' and '2' sit directly on the dashed vertical lines and the open-circle points, causing collisions. Negative numbers use hyphens instead of proper minus signs. Variables x, y and f(x) are upright rather than italic. Lines are thinner and lighter than KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Tick labels '1' and '2' on the x-axis sit directly on the vertical dashed lines and the graph segment, so they collide. Minus signs are rendered as hyphens ('-2', '-1'). Axis labels x, y and 'y=f(x)' are upright rather than italic. Lines are slightly thinner than KICE style. | j2: Tick labels '1' and '2' sit directly on the dashed vertical lines and the open-circle points, causing collisions. Negative numbers use hyphens instead of proper minus signs. Variables x, y and f(x) are upright rather than italic. Lines are thinner and lighter than KICE style."
+}

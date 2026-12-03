@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-미적분-p10-q26-f67.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 58,
+ "calls": [
+  {
+   "geometry": 2.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "Solid is not drawn: the top curved edge and the connecting surfaces are missing, so only three separate rectangles appear. The cross-section rectangles have the wrong shape and orientation. The darker shaded cross-section is missing. The hidden dashed edge is missing. An extra bold line segment appears near x=π/3. The label 'y=√\\sec^2 x+tan x)' is garbled with raw LaTeX and stray characters. The 'x=π/3' label is broken into overlapping glyphs. The 'y' axis label collides with the plane. Labels are in a non-italic font, and the proportions differ from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "Solid is not drawn as a continuous curved-top surface; it appears as three separate disconnected parallelogram cross-sections with no top curve or edges joining them. The back dashed hidden edges are missing. The shaded inner cross-section is missing. An extra thick line segment appears along the x=π/3 line. The label x=π/3 is garbled into overlapping text. The curve label shows raw LaTeX 'y=√\\sec^2 x+tan x)'. The y label overlaps the y-axis and the plane. Labels and axes use the wrong font style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Solid is not drawn: the top curved edge and the connecting surfaces are missing, so only three separate rectangles appear. The cross-section rectangles have the wrong shape and orientation. The darker shaded cross-section is missing. The hidden dashed edge is missing. An extra bold line segment appears near x=π/3. The label 'y=√\\sec^2 x+tan x)' is garbled with raw LaTeX and stray characters. The 'x=π/3' label is broken into overlapping glyphs. The 'y' axis label collides with the plane. Labels are in a non-italic font, and the proportions differ from the original. | j2: Solid is not drawn as a continuous curved-top surface; it appears as three separate disconnected parallelogram cross-sections with no top curve or edges joining them. The back dashed hidden edges are missing. The shaded inner cross-section is missing. An extra thick line segment appears along the x=π/3 line. The label x=π/3 is garbled into overlapping text. The curve label shows raw LaTeX 'y=√\\sec^2 x+tan x)'. The y label overlaps the y-axis and the plane. Labels and axes use the wrong font style."
+}

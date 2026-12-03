@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p12-q29-f146",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p12-q29-f146.png",
+ "residual": 0.0005287629086167111,
+ "solve_ms": 70728,
+ "render_ms": 463,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x and y axis labels are upright instead of italic; the figure is slightly more compressed and the hyperbola extends less far above P than in the original; the y-axis is shorter below the x-axis; F′ uses a plain apostrophe; line weights are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "x and y axis labels are upright rather than italic; F′ uses a plain apostrophe instead of a prime; the figure is slightly more compressed vertically and the branches extend less above P; line weights are lighter than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: x and y axis labels are upright instead of italic; the figure is slightly more compressed and the hyperbola extends less far above P than in the original; the y-axis is shorter below the x-axis; F′ uses a plain apostrophe; line weights are thinner than in the original | j2: x and y axis labels are upright rather than italic; F′ uses a plain apostrophe instead of a prime; the figure is slightly more compressed vertically and the branches extend less above P; line weights are lighter than in the original"
+}

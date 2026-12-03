@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-나형-p12-q29-f7.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original (2 on top and 3 below, versus 3 on top and 2 below), though the counts of 3s and 4s match. The bag is wider and flatter, with a cruder neck, drawstring and tassels. The die is drawn smaller and placed higher. Pips are solid black ellipses with a slightly different layout.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original (neat 3-over-2 rows instead of a scattered layout, with the 3s and 4s in different positions), though the counts are preserved (two 3s, three 4s). The bag is wider and flatter, with a smaller neck and a simplified drawstring and gathered top. The die is drawn smaller and uses simplified pips. There is extra empty whitespace around the figure.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs from the original (2 on top and 3 below, versus 3 on top and 2 below), though the counts of 3s and 4s match. The bag is wider and flatter, with a cruder neck, drawstring and tassels. The die is drawn smaller and placed higher. Pips are solid black ellipses with a slightly different layout. | j2: Ball arrangement differs from the original (neat 3-over-2 rows instead of a scattered layout, with the 3s and 4s in different positions), though the counts are preserved (two 3s, three 4s). The bag is wider and flatter, with a smaller neck and a simplified drawstring and gathered top. The die is drawn smaller and uses simplified pips. There is extra empty whitespace around the figure."
+}

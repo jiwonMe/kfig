@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p3-q10-f71",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p3-q10-f71.png",
+ "residual": 1.3378651168018616e-10,
+ "solve_ms": 34,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original. Label font is smaller. Otherwise the configuration matches the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines are slightly thinner than in the original; label font is smaller. Otherwise the configuration matches: circle, chords AB, BC, AC, and BD, with tick marks on AM and MC.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weights are slightly thinner than the original. Label font is smaller. Otherwise the configuration matches the original. | j2: Lines are slightly thinner than in the original; label font is smaller. Otherwise the configuration matches: circle, chords AB, BC, AC, and BD, with tick marks on AM and MC."
+}

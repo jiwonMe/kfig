@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p10-q26-f6",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p10-q26-f6.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "small circles placed slightly farther from the large circle than in the original; lines slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small chairs are spaced slightly farther from the central table than in the original, and the line weight is slightly thinner; otherwise the same layout with one table and six chairs.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: small circles placed slightly farther from the large circle than in the original; lines slightly thinner | j2: Small chairs are spaced slightly farther from the central table than in the original, and the line weight is slightly thinner; otherwise the same layout with one table and six chairs."
+}

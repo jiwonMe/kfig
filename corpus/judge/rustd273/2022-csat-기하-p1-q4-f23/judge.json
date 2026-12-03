@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p1-q4-f23.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 112,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' collides with tick label '3' near the top of the axis; tick labels 1, 2, 3 sit on or very close to the y-axis line; labels use upright non-italic font (x, y, y=f(x)) instead of KICE italic math style; '-1' is a hyphen rather than a proper minus sign; dashed lines are heavier than in the original; right horizontal ray is shorter than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The y-axis label 'y' collides with the tick label '3' near the top of the axis. The tick labels 1, 2 and 3 touch or overlap the y-axis line. Labels use an upright sans/serif font instead of italic math (x, y, f(x)). A hyphen is used instead of a minus sign in '-1'. The right horizontal segment beyond x=2 is noticeably shorter than in the original. Line weights and axis proportions are slightly different.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: y-axis label 'y' collides with tick label '3' near the top of the axis; tick labels 1, 2, 3 sit on or very close to the y-axis line; labels use upright non-italic font (x, y, y=f(x)) instead of KICE italic math style; '-1' is a hyphen rather than a proper minus sign; dashed lines are heavier than in the original; right horizontal ray is shorter than in the original | j2: The y-axis label 'y' collides with the tick label '3' near the top of the axis. The tick labels 1, 2 and 3 touch or overlap the y-axis line. Labels use an upright sans/serif font instead of italic math (x, y, f(x)). A hyphen is used instead of a minus sign in '-1'. The right horizontal segment beyond x=2 is noticeably shorter than in the original. Line weights and axis proportions are slightly different."
+}

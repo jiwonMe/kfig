@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": 1.594436429147036e-16,
+ "solve_ms": 5,
+ "render_ms": 41,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines from the peak to c on the y-axis and to b on the x-axis are missing. Labels x, y, a, b, c are upright roman instead of italic. The c and y labels nearly collide. The c label is not aligned with the peak height. The peak is relatively lower than in the original and the whole figure is small.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 4.0,
+   "overall": 4.0,
+   "problems": "Dashed guide lines from the peak to c on the y-axis and down to b on the x-axis are missing. The label c sits too high, crowding y, and is not level with the peak. Labels use upright roman type instead of italic math (x, y, a, b, c). The figure is small, with a lot of empty margin. Proportions are roughly similar, but the peak height and the y-axis extent are compressed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Dashed guide lines from the peak to c on the y-axis and to b on the x-axis are missing. Labels x, y, a, b, c are upright roman instead of italic. The c and y labels nearly collide. The c label is not aligned with the peak height. The peak is relatively lower than in the original and the whole figure is small. | j2: Dashed guide lines from the peak to c on the y-axis and down to b on the x-axis are missing. The label c sits too high, crowding y, and is not level with the peak. Labels use upright roman type instead of italic math (x, y, a, b, c). The figure is small, with a lot of empty margin. Proportions are roughly similar, but the peak height and the y-axis extent are compressed."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p5-q14-f144",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q14-f144.png",
+ "residual": 1.1506932202003369e-08,
+ "solve_ms": 27,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Triangle collapsed into a single horizontal line: A sits on line BC instead of at an apex above it, so sides AB, AC and cevians AP, AQ are degenerate and invisible; the label A collides with the line near P; the figure is unusable",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Figure is degenerate: point A was placed on line BC, so the triangle collapses to a single horizontal segment. Sides AB and AC and cevians AP and AQ are missing as visible lines because they overlap BC. Label A sits on the baseline, nearly colliding with P. The re-drawing is broken and cannot replace the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Triangle collapsed into a single horizontal line: A sits on line BC instead of at an apex above it, so sides AB, AC and cevians AP, AQ are degenerate and invisible; the label A collides with the line near P; the figure is unusable | j2: Figure is degenerate: point A was placed on line BC, so the triangle collapses to a single horizontal segment. Sides AB and AC and cevians AP and AQ are missing as visible lines because they overlap BC. Label A sits on the baseline, nearly colliding with P. The re-drawing is broken and cannot replace the original."
+}

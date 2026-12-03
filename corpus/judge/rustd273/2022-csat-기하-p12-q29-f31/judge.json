@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p12-q29-f31",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p12-q29-f31.png",
+ "residual": 1.317696733954022e-11,
+ "solve_ms": 24,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label B sits above-left of its vertex rather than directly left, and C and A labels are slightly offset compared with the original; strokes are thinner than the original KICE line weight",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines slightly thinner than the original; B and C labels sit a bit higher above the vertices rather than level beside them, and A sits slightly lower. These are minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label B sits above-left of its vertex rather than directly left, and C and A labels are slightly offset compared with the original; strokes are thinner than the original KICE line weight | j2: Lines slightly thinner than the original; B and C labels sit a bit higher above the vertices rather than level beside them, and A sits slightly lower. These are minor cosmetic differences."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p12-q29-f92",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p12-q29-f92.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 23,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "labels set in an upright sans-serif font instead of italic math (x, y, f(x)=e^x+x not italic); superscript x in e^x is tiny and hard to read; function label sits slightly away from the curve, higher than in the original; curve is slightly steeper and the overall proportions differ a little",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "labels use upright sans/serif font instead of italic math (x, y, f(x)=e^x+x not italic); superscript x in e^x is small and looks like a plain 'x' character; function label placed higher and farther from the curve than in the original; overall proportions are close",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels set in an upright sans-serif font instead of italic math (x, y, f(x)=e^x+x not italic); superscript x in e^x is tiny and hard to read; function label sits slightly away from the curve, higher than in the original; curve is slightly steeper and the overall proportions differ a little | j2: labels use upright sans/serif font instead of italic math (x, y, f(x)=e^x+x not italic); superscript x in e^x is small and looks like a plain 'x' character; function label placed higher and farther from the curve than in the original; overall proportions are close"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-기하-p12-q29-f139",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p12-q29-f139.png",
+ "residual": 1.1076205562175998e-06,
+ "solve_ms": 7574,
+ "render_ms": 1354,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "F label placed above the x-axis rather than below it beside B as in the original; labels are in upright serif type instead of italic math (x=-p uses hyphen, no math spacing); lines are thinner than KICE weight; the ellipse is slightly less elongated",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "F label placed above the x-axis instead of below it beside B; labels use upright serif text ('x=-p', 'x', 'y') rather than italic math, and '=-' spacing is off; curve lines are thinner than in the KICE original; the ellipse is slightly less elongated; the H-A segment appears close to or touching the ellipse top",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: F label placed above the x-axis rather than below it beside B as in the original; labels are in upright serif type instead of italic math (x=-p uses hyphen, no math spacing); lines are thinner than KICE weight; the ellipse is slightly less elongated | j2: F label placed above the x-axis instead of below it beside B; labels use upright serif text ('x=-p', 'x', 'y') rather than italic math, and '=-' spacing is off; curve lines are thinner than in the KICE original; the ellipse is slightly less elongated; the H-A segment appears close to or touching the ellipse top"
+}

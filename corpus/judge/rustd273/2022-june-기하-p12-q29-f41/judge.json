@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p12-q29-f41",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p12-q29-f41.png",
+ "residual": 0.00011549292971706956,
+ "solve_ms": 71232,
+ "render_ms": 894,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The line through A and B ends at the directrix line (around x=-1, y≈-1.2), but in the original it continues slightly past it. The y-axis label 'y' sits to the left of the axis, between the directrix and the axis, instead of to the right of the arrow. Labels 'x' and 'y' are upright roman rather than italic. Label A is placed below the point instead of to the right. The dashed lines are heavier and longer-dashed than in the original. The parabola lines are thinner than KICE weight. The overall proportions are somewhat narrower and taller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The line through A and B ends exactly on the vertical line (directrix) at the bottom; in the original it crosses past the directrix. The y label is placed to the left of the y-axis, close to the directrix, instead of to the right of the arrow. The axis labels x and y are upright roman rather than italic. Label A sits below the point rather than to its right. Line weights are thinner than the original's. Proportions are slightly compressed horizontally.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The line through A and B ends at the directrix line (around x=-1, y≈-1.2), but in the original it continues slightly past it. The y-axis label 'y' sits to the left of the axis, between the directrix and the axis, instead of to the right of the arrow. Labels 'x' and 'y' are upright roman rather than italic. Label A is placed below the point instead of to the right. The dashed lines are heavier and longer-dashed than in the original. The parabola lines are thinner than KICE weight. The overall proportions are somewhat narrower and taller. | j2: The line through A and B ends exactly on the vertical line (directrix) at the bottom; in the original it crosses past the directrix. The y label is placed to the left of the y-axis, close to the directrix, instead of to the right of the arrow. The axis labels x and y are upright roman rather than italic. Label A sits below the point rather than to its right. Line weights are thinner than the original's. Proportions are slightly compressed horizontally."
+}

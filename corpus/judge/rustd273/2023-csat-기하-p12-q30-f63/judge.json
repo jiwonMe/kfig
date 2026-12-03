@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q30-f63.png",
+ "residual": 0.000386081493605033,
+ "solve_ms": 782,
+ "render_ms": 0,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Viewpoint changed to a perfectly symmetric front view: base triangle is no longer asymmetric/rotated, and the apex sits directly above the front vertex, so the front lateral edge becomes a single vertical line that hides the 3D shape. Proportions differ: the pyramid is shorter relative to the sphere and the base vertices are placed differently on the equator. All lines share one weight, whereas the original draws the polyhedron edges thicker than the front equator arc. No labels in either figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Viewpoint changed to perfectly symmetric front view: apex sits directly above the front base vertex, so the front lateral edge is a vertical line, unlike the original's oblique, asymmetric view; base triangle shape and proportions differ (left/right vertices symmetric rather than offset); upper cross-section triangle is flatter and smaller; line weights thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Viewpoint changed to a perfectly symmetric front view: base triangle is no longer asymmetric/rotated, and the apex sits directly above the front vertex, so the front lateral edge becomes a single vertical line that hides the 3D shape. Proportions differ: the pyramid is shorter relative to the sphere and the base vertices are placed differently on the equator. All lines share one weight, whereas the original draws the polyhedron edges thicker than the front equator arc. No labels in either figure. | j2: Viewpoint changed to perfectly symmetric front view: apex sits directly above the front base vertex, so the front lateral edge is a vertical line, unlike the original's oblique, asymmetric view; base triangle shape and proportions differ (left/right vertices symmetric rather than offset); upper cross-section triangle is flatter and smaller; line weights thinner than the original"
+}

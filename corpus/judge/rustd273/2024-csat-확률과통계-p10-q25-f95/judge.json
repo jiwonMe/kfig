@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card arrangement differs: the original has an irregular scattered layout (1 low-left, 2 high, 3 low, 4 high, 5 low, 6 mid-high), while the re-drawing uses a tight regular zigzag (1 high, 2 low, 3 high, 4 low, 5 high, 6 low), so the vertical pattern is inverted for several cards. Cards are noticeably smaller and closer together, and the figure spans less of the width. Rotation angles differ from the original. Numerals are in a smaller, lighter font than the bold large Computer Modern digits.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card arrangement differs: the original has cards spread widely in a scattered zig-zag (1 low, 2 high, 3 low, 4 high, 5 low, 6 high), with large spacing and varied rotations. The redraw packs the cards tightly in a nearly regular alternating row with the opposite pattern (1 high, 2 low, ...) and similar tilts. The cards are much smaller relative to the canvas, leaving a lot of empty whitespace. The numerals use a different, lighter font that is smaller relative to the card.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card arrangement differs: the original has an irregular scattered layout (1 low-left, 2 high, 3 low, 4 high, 5 low, 6 mid-high), while the re-drawing uses a tight regular zigzag (1 high, 2 low, 3 high, 4 low, 5 high, 6 low), so the vertical pattern is inverted for several cards. Cards are noticeably smaller and closer together, and the figure spans less of the width. Rotation angles differ from the original. Numerals are in a smaller, lighter font than the bold large Computer Modern digits. | j2: Card arrangement differs: the original has cards spread widely in a scattered zig-zag (1 low, 2 high, 3 low, 4 high, 5 low, 6 high), with large spacing and varied rotations. The redraw packs the cards tightly in a nearly regular alternating row with the opposite pattern (1 high, 2 low, ...) and similar tilts. The cards are much smaller relative to the canvas, leaving a lot of empty whitespace. The numerals use a different, lighter font that is smaller relative to the card."
+}

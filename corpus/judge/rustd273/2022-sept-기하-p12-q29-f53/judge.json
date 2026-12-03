@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f53",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p12-q29-f53.png",
+ "residual": 6.573804664306801e-07,
+ "solve_ms": 116,
+ "render_ms": 88,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Q label sits to the right of the point instead of above-left as in the original; line weights are somewhat thinner than the KICE original; otherwise the configuration matches closely",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Q label sits to the right of the point instead of above-left; slight proportion differences in the arcs and in the rhombus shape; right-angle marks are slightly smaller",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Q label sits to the right of the point instead of above-left as in the original; line weights are somewhat thinner than the KICE original; otherwise the configuration matches closely | j2: Q label sits to the right of the point instead of above-left; slight proportion differences in the arcs and in the rhombus shape; right-angle marks are slightly smaller"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p1-q4-f129.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 220,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels are set in upright plain text rather than italic math (y=f(x), x, y), and the minus signs are hyphens instead of proper minus signs. The axis-tick dots are slightly smaller than in the original. The left axis stub extends only slightly past x=-2. Otherwise the geometry matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Labels are set in upright serif type rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs in -2. Dots and line weights differ slightly, with smaller filled dots. Geometry matches the original closely.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are set in upright plain text rather than italic math (y=f(x), x, y), and the minus signs are hyphens instead of proper minus signs. The axis-tick dots are slightly smaller than in the original. The left axis stub extends only slightly past x=-2. Otherwise the geometry matches. | j2: Labels are set in upright serif type rather than italic math (x, y, y=f(x)). Hyphens are used instead of proper minus signs in -2. Dots and line weights differ slightly, with smaller filled dots. Geometry matches the original closely."
+}

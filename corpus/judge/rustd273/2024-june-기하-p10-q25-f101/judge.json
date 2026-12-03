@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-기하-p10-q25-f101",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p10-q25-f101.png",
+ "residual": 4.6245896002084105e-11,
+ "solve_ms": 73,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weight slightly thinner than the original; labels are slightly smaller relative to the square.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Labels are slightly smaller relative to the square than in the original; line weight is slightly thinner; otherwise none",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weight slightly thinner than the original; labels are slightly smaller relative to the square. | j2: Labels are slightly smaller relative to the square than in the original; line weight is slightly thinner; otherwise none"
+}

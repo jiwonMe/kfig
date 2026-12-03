@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p11-q28-f20.png",
+ "residual": 9.132321317109248e-09,
+ "solve_ms": 719,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label R collides with 2θ (overlapping, unreadable). The g(θ) label is missing from the shaded region. The f(θ) label sits outside the shaded triangle, near the arc by P. The H label is on the right of the segment rather than above it. Labels use a non-KICE upright font (θ not italic). Line weights are thinner than the original, and the semicircle arc is not bold.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "The label g(θ) is missing from the shaded sector region. The R label collides with the 2θ label (they overlap as '2R'), and R is placed below the intersection point instead of above-left. The f(θ) label sits outside the shaded triangle near the arc instead of inside the triangle. The H label is on the right of the foot instead of above-left. The θ arc at O is barely visible. The labels use upright non-italic font. Line weights are thinner than the KICE original, the semicircle is not bold, and the shading is lighter.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label R collides with 2θ (overlapping, unreadable). The g(θ) label is missing from the shaded region. The f(θ) label sits outside the shaded triangle, near the arc by P. The H label is on the right of the segment rather than above it. Labels use a non-KICE upright font (θ not italic). Line weights are thinner than the original, and the semicircle arc is not bold. | j2: The label g(θ) is missing from the shaded sector region. The R label collides with the 2θ label (they overlap as '2R'), and R is placed below the intersection point instead of above-left. The f(θ) label sits outside the shaded triangle near the arc instead of inside the triangle. The H label is on the right of the foot instead of above-left. The θ arc at O is barely visible. The labels use upright non-italic font. Line weights are thinner than the KICE original, the semicircle is not bold, and the shading is lighter."
+}

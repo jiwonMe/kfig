@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p8-q21-f82.png",
+ "residual": 5.949312128332203e-07,
+ "solve_ms": 167,
+ "render_ms": 300,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Q label placed left of the point instead of right; axis labels x, y and y=2^x are upright rather than italic, and the superscript x is very small; lines are thinner than the original; the left line starts lower at the top-left; minor proportion differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Q label placed left of the intersection instead of right; C label on the left of the line rather than the right; labels use upright font instead of italic/KICE style (y=2^x superscript small and plain); lines thinner than the original; left line starts lower and the frame is slightly cropped, but the configuration is otherwise faithful",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Q label placed left of the point instead of right; axis labels x, y and y=2^x are upright rather than italic, and the superscript x is very small; lines are thinner than the original; the left line starts lower at the top-left; minor proportion differences | j2: Q label placed left of the intersection instead of right; C label on the left of the line rather than the right; labels use upright font instead of italic/KICE style (y=2^x superscript small and plain); lines thinner than the original; left line starts lower and the frame is slightly cropped, but the configuration is otherwise faithful"
+}

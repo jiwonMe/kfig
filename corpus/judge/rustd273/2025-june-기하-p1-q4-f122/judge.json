@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-기하-p1-q4-f122",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-june-기하-p1-q4-f122.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 125,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The 'y' axis label nearly collides with the '3' label at the top of the y-axis. Labels are upright serif text, not italic math (x, y, y=f(x)). The '-1' uses a hyphen rather than a proper minus sign. The left curve is shorter and the overall proportions are slightly different. The point at (0,3) sits close to the axis arrow.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "y-axis label 'y' collides with the tick label '3'; labels are upright rather than italic (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; left curve is shorter and starts closer to x=-1 than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The 'y' axis label nearly collides with the '3' label at the top of the y-axis. Labels are upright serif text, not italic math (x, y, y=f(x)). The '-1' uses a hyphen rather than a proper minus sign. The left curve is shorter and the overall proportions are slightly different. The point at (0,3) sits close to the axis arrow. | j2: y-axis label 'y' collides with the tick label '3'; labels are upright rather than italic (x, y, y=f(x)); '-1' uses a hyphen instead of a minus sign; left curve is shorter and starts closer to x=-1 than in the original"
+}

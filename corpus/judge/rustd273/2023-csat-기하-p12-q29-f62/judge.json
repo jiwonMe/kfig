@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p12-q29-f62",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-csat-기하-p12-q29-f62.png",
+ "residual": 1.2764820629040376e-11,
+ "solve_ms": 104,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "lines slightly thinner than the original; A/D labels sit slightly higher above the vertices rather than to their sides (cosmetic)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "lines slightly thinner than original; A and D labels sit directly above the vertices rather than to the upper-left/right (cosmetic only)",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: lines slightly thinner than the original; A/D labels sit slightly higher above the vertices rather than to their sides (cosmetic) | j2: lines slightly thinner than original; A and D labels sit directly above the vertices rather than to the upper-left/right (cosmetic only)"
+}

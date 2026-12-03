@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-june-기하-p5-q13-f143.png",
+ "residual": 2.8042266999105612e-09,
+ "solve_ms": 53112,
+ "render_ms": 104,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Line label y=1/3x-2/3 is garbled into overlapping unreadable glyphs; region labels B and C are missing; labels use upright non-math font instead of italic; y=f(x) label sits detached from the curve; curve and line strokes are thinner than the original; the y-axis segment bounding region A is drawn heavy; proportions are narrower and the line extends left with a different extent.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Line label y=(1/3)x-2/3 is garbled into an overlapping, unreadable fraction mess and sits detached from the line; region labels B and C are missing; labels use upright sans-serif font instead of KICE italic math; A arrow is a straight line rather than a curved arrow; the y-axis segment bounding region A is drawn heavier than in the original; the overall proportions are narrower and the left part of the x-axis is shorter; the parabola is drawn with a thinner line than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Line label y=1/3x-2/3 is garbled into overlapping unreadable glyphs; region labels B and C are missing; labels use upright non-math font instead of italic; y=f(x) label sits detached from the curve; curve and line strokes are thinner than the original; the y-axis segment bounding region A is drawn heavy; proportions are narrower and the line extends left with a different extent. | j2: Line label y=(1/3)x-2/3 is garbled into an overlapping, unreadable fraction mess and sits detached from the line; region labels B and C are missing; labels use upright sans-serif font instead of KICE italic math; A arrow is a straight line rather than a curved arrow; the y-axis segment bounding region A is drawn heavier than in the original; the overall proportions are narrower and the left part of the x-axis is shorter; the parabola is drawn with a thinner line than in the original."
+}

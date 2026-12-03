@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p4-q12-f80",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p4-q12-f80.png",
+ "residual": -0.0,
+ "solve_ms": 14052,
+ "render_ms": 191,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Variable labels x, y, t and the equations y=x², y=x+t are set in an upright sans-serif font instead of italic math. The right-angle mark at H sits on the right side of the vertical segment, where the original has it on the left. Line weights are slightly thinner than the original. Proportions are close, with the parabola marginally narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Axis labels and equations are set upright (y=x², y=x+t, x, y) instead of in italic math font, and the superscript 2 in y=x² is small. Line weights are thinner than the original, and the axes are lighter than the curves. Overall proportions are slightly narrower but match closely.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Variable labels x, y, t and the equations y=x², y=x+t are set in an upright sans-serif font instead of italic math. The right-angle mark at H sits on the right side of the vertical segment, where the original has it on the left. Line weights are slightly thinner than the original. Proportions are close, with the parabola marginally narrower. | j2: Axis labels and equations are set upright (y=x², y=x+t, x, y) instead of in italic math font, and the superscript 2 in y=x² is small. Line weights are thinner than the original, and the axes are lighter than the curves. Overall proportions are slightly narrower but match closely."
+}

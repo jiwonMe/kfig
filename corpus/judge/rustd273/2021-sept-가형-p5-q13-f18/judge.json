@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-sept-가형-p5-q13-f18.png",
+ "residual": 8.146690422084608e-09,
+ "solve_ms": 70311,
+ "render_ms": 158,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels use upright sans/serif text instead of italic math (x, y, y=2^{ax+b} not italic); the curve label is placed farther from the curve end; the exponential curve ends lower and closer to B than in the original; lines are thinner than KICE's bold curves; shading is lighter; the O label sits slightly left-below the origin, close to the line",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Labels are set in upright (non-italic) font instead of italic math, e.g. x, y, y=x, y=2^{ax+b}. Line weights are thinner than the KICE original. The exponential curve ends lower and shorter beyond B. Shading is lighter. The O label sits slightly left-below the origin, close to the line y=x. The curve and line labels are positioned slightly differently.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels use upright sans/serif text instead of italic math (x, y, y=2^{ax+b} not italic); the curve label is placed farther from the curve end; the exponential curve ends lower and closer to B than in the original; lines are thinner than KICE's bold curves; shading is lighter; the O label sits slightly left-below the origin, close to the line | j2: Labels are set in upright (non-italic) font instead of italic math, e.g. x, y, y=x, y=2^{ax+b}. Line weights are thinner than the KICE original. The exponential curve ends lower and shorter beyond B. Shading is lighter. The O label sits slightly left-below the origin, close to the line y=x. The curve and line labels are positioned slightly differently."
+}

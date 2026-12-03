@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-기하-p5-q13-f93",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-기하-p5-q13-f93.png",
+ "residual": 6.616576215103672e-12,
+ "solve_ms": 83,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The whole figure is flipped vertically: B and C sit at the top and D at the bottom, the reverse of the original. The proportions also differ: BC crosses the circle as a chord near its top, and A sits low on the circle. The π/3 label is tiny and illegible, with the fraction rendered as overlapping glyphs, and it is placed away from the angle arc. The angle arc at A is very small.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The whole figure is flipped vertically: B and C sit at the top and D at the bottom, the reverse of the original. Proportions also differ: the circle is placed differently relative to triangle ABC, and in the original BC is a chord near the bottom of the circle. The π/3 label is tiny, hard to read, and badly placed, floating away from the angle arc. The angle arc at A is very small.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The whole figure is flipped vertically: B and C sit at the top and D at the bottom, the reverse of the original. The proportions also differ: BC crosses the circle as a chord near its top, and A sits low on the circle. The π/3 label is tiny and illegible, with the fraction rendered as overlapping glyphs, and it is placed away from the angle arc. The angle arc at A is very small. | j2: The whole figure is flipped vertically: B and C sit at the top and D at the bottom, the reverse of the original. Proportions also differ: the circle is placed differently relative to triangle ABC, and in the original BC is a chord near the bottom of the circle. The π/3 label is tiny, hard to read, and badly placed, floating away from the angle arc. The angle arc at A is very small."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p3-q9-f0.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card heights do not follow the original pattern. The original runs low (A), high (B), low (C), high (D), low (E), high (1), low (2), high (3), low (4); the redraw starts high on A and alternates in the opposite phase. Cards are much smaller and tightly spaced, leaving lots of empty margin, whereas the original spreads them across the full width. The letter cards' tilts differ from the original. The redraw's font is a serif text face rather than the KICE Computer Modern style. Card proportions look slightly different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Up/down zigzag pattern differs from the original: original has A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low; redraw has A high, B low, C high, D low, E high, 1 low, 2 high, 3 low, 4 high. Cards are smaller relative to the canvas and placed more compactly, leaving large empty margins. Label font size is small relative to the cards. Tilt angles differ from the original. The font is a serif that differs from the original's Computer Modern look.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card heights do not follow the original pattern. The original runs low (A), high (B), low (C), high (D), low (E), high (1), low (2), high (3), low (4); the redraw starts high on A and alternates in the opposite phase. Cards are much smaller and tightly spaced, leaving lots of empty margin, whereas the original spreads them across the full width. The letter cards' tilts differ from the original. The redraw's font is a serif text face rather than the KICE Computer Modern style. Card proportions look slightly different. | j2: Up/down zigzag pattern differs from the original: original has A low, B high, C low, D high, E low, 1 high, 2 low, 3 high, 4 low; redraw has A high, B low, C high, D low, E high, 1 low, 2 high, 3 low, 4 high. Cards are smaller relative to the canvas and placed more compactly, leaving large empty margins. Label font size is small relative to the cards. Tilt angles differ from the original. The font is a serif that differs from the original's Computer Modern look."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p5-q13-f113.png",
+ "residual": 2.9913849175500218e-12,
+ "solve_ms": 9522,
+ "render_ms": 102,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Missing dashed guide lines from P to the y-axis and from P down to x=3; A pointer has no arrowhead; labels are upright serif rather than italic math (y=f(x), x, y, A, B); slightly different proportions, with the figure narrower and smaller in the canvas",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Missing the dashed guide lines from P to the y-axis and from P down to x=3. The arrow from label A has no arrowhead. Labels use an upright serif font instead of KICE italic math (x, y, f(x), A, B). The figure is slightly narrower, and the curve proportions differ a little.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing dashed guide lines from P to the y-axis and from P down to x=3; A pointer has no arrowhead; labels are upright serif rather than italic math (y=f(x), x, y, A, B); slightly different proportions, with the figure narrower and smaller in the canvas | j2: Missing the dashed guide lines from P to the y-axis and from P down to x=3. The arrow from label A has no arrowhead. Labels use an upright serif font instead of KICE italic math (x, y, f(x), A, B). The figure is slightly narrower, and the curve proportions differ a little."
+}

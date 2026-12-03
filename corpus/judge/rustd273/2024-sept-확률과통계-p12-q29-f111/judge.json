@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 1,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Missing the labels '앞면' and '뒷면' under the cards. The cards are narrower and more widely spaced, leaving large empty space at the bottom. The flip arrow is drawn as a near-closed circle rather than the original's open curved arrow with an arrowhead. The card border is a darker, thicker gray than the original's light gray frame.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Labels '앞면' and '뒷면' under the cards are missing. The card borders are dark gray and thick instead of light gray. The flip arrow is drawn as a nearly closed circle and does not match the original's flat elliptical arc with an arrowhead. The cards sit smaller relative to the canvas, leaving a large empty area at the bottom.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the labels '앞면' and '뒷면' under the cards. The cards are narrower and more widely spaced, leaving large empty space at the bottom. The flip arrow is drawn as a near-closed circle rather than the original's open curved arrow with an arrowhead. The card border is a darker, thicker gray than the original's light gray frame. | j2: Labels '앞면' and '뒷면' under the cards are missing. The card borders are dark gray and thick instead of light gray. The flip arrow is drawn as a nearly closed circle and does not match the original's flat elliptical arc with an arrowhead. The cards sit smaller relative to the canvas, leaving a large empty area at the bottom."
+}

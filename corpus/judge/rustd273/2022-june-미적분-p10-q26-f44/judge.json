@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-미적분-p10-q26-f44.png",
+ "residual": 0.0,
+ "solve_ms": 0,
+ "render_ms": 123,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Shading is wrong: the whole sector O1A1O2 is shaded instead of only sector O1A1B1, and the whole upper sector is shaded instead of only O2A2B2. The ellipsis '…' is rendered as '·s'. The π/6 and π/4 fractions are tiny and garbled. In R2 the B1 label sits on top of the arc and line. The labels R1 and R2 are upright instead of italic. Subscripts are rendered as small digits rather than proper subscripts.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Shading is wrong: the whole sector O1A1O2 and the whole sector O2A2O3 are shaded, where the original shades only the A–B sectors (angle π/4) and leaves the O–B sectors white. The ellipsis '…' renders as '·s'. The fractions π/6 and π/4 are tiny and garbled, with the fraction bar overlapping the numerator. The B1 label in R2 sits inside the figure, left of the point, overlapping the region. R1 and R2 are in upright roman type instead of italic. The right figure's proportions are slightly off.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Shading is wrong: the whole sector O1A1O2 is shaded instead of only sector O1A1B1, and the whole upper sector is shaded instead of only O2A2B2. The ellipsis '…' is rendered as '·s'. The π/6 and π/4 fractions are tiny and garbled. In R2 the B1 label sits on top of the arc and line. The labels R1 and R2 are upright instead of italic. Subscripts are rendered as small digits rather than proper subscripts. | j2: Shading is wrong: the whole sector O1A1O2 and the whole sector O2A2O3 are shaded, where the original shades only the A–B sectors (angle π/4) and leaves the O–B sectors white. The ellipsis '…' renders as '·s'. The fractions π/6 and π/4 are tiny and garbled, with the fraction bar overlapping the numerator. The B1 label in R2 sits inside the figure, left of the point, overlapping the region. R1 and R2 are in upright roman type instead of italic. The right figure's proportions are slightly off."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p11-q28-f91",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-미적분-p11-q28-f91.png",
+ "residual": 3.1640639413732262e-09,
+ "solve_ms": 159,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "The entire quarter-circle sector is shaded instead of only triangles CDP and DAE, so the regions f(θ) and g(θ) cannot be identified. The g(θ) label sits below segment OA next to D, outside its triangle. Labels are upright rather than italic (f(θ), g(θ), θ). P is placed at a slightly different angle, and the proportions differ somewhat. The angle arc at O is barely visible.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 3.0,
+   "overall": 4.0,
+   "problems": "Shading is wrong: the entire quarter-disc sector is shaded instead of only triangle CDP and triangle DAE. The g(θ) label sits below segment OA next to D rather than inside triangle DAE. Labels use non-italic upright text instead of italic f(θ) and g(θ). The angle-θ arc is tiny. Overall line weight is heavier than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The entire quarter-circle sector is shaded instead of only triangles CDP and DAE, so the regions f(θ) and g(θ) cannot be identified. The g(θ) label sits below segment OA next to D, outside its triangle. Labels are upright rather than italic (f(θ), g(θ), θ). P is placed at a slightly different angle, and the proportions differ somewhat. The angle arc at O is barely visible. | j2: Shading is wrong: the entire quarter-disc sector is shaded instead of only triangle CDP and triangle DAE. The g(θ) label sits below segment OA next to D rather than inside triangle DAE. Labels use non-italic upright text instead of italic f(θ) and g(θ). The angle-θ arc is tiny. Overall line weight is heavier than the original."
+}

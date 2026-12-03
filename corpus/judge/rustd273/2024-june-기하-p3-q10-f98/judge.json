@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-june-기하-p3-q10-f98.png",
+ "residual": 1.7763568394002505e-15,
+ "solve_ms": 57,
+ "render_ms": 51,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Region labels A and B are missing. The right branch of the curve is cut off well below the original height; it ends around y≈0.65 of the maximum, while the original extends above the maximum. Axis labels x and y and the label y=f(x) are upright instead of italic. The y=f(x) label sits beside the truncated curve end rather than at the top. The local max is shifted slightly left and the proportions are narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Region labels A and B are missing. The right branch of the curve stops short at about 60% of the maximum height, while in the original it rises above the peak level. The label y=f(x) is placed beside the shortened curve end instead of at the top. Labels use upright font rather than italic math (x, y, f(x)). Proportions differ slightly: the original's peak is higher relative to the trough.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Region labels A and B are missing. The right branch of the curve is cut off well below the original height; it ends around y≈0.65 of the maximum, while the original extends above the maximum. Axis labels x and y and the label y=f(x) are upright instead of italic. The y=f(x) label sits beside the truncated curve end rather than at the top. The local max is shifted slightly left and the proportions are narrower. | j2: Region labels A and B are missing. The right branch of the curve stops short at about 60% of the maximum height, while in the original it rises above the peak level. The label y=f(x) is placed beside the shortened curve end instead of at the top. Labels use upright font rather than italic math (x, y, f(x)). Proportions differ slightly: the original's peak is higher relative to the trough."
+}

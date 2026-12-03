@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-기하-p12-q29-f86.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 4,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "no gray gradient shading on either sphere (original shades both); axis labels x, y, z set upright in roman type instead of italic; O label placed to the right of the axis instead of left; small sphere's equator ellipse sits slightly off; the x-axis line visibly crosses the small sphere region differently; the whole figure is drawn a bit smaller with sparser proportions",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "No gray shading on either sphere (the original shades both). Axis labels x, y, z are in upright roman type instead of italic math font. The O label sits right of the z-axis instead of left. The small sphere is proportionally smaller than in the original, and the axes inside the small sphere's lower region are drawn somewhat differently. Overall the figure is somewhat smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: no gray gradient shading on either sphere (original shades both); axis labels x, y, z set upright in roman type instead of italic; O label placed to the right of the axis instead of left; small sphere's equator ellipse sits slightly off; the x-axis line visibly crosses the small sphere region differently; the whole figure is drawn a bit smaller with sparser proportions | j2: No gray shading on either sphere (the original shades both). Axis labels x, y, z are in upright roman type instead of italic math font. The O label sits right of the z-axis instead of left. The small sphere is proportionally smaller than in the original, and the axes inside the small sphere's lower region are drawn somewhat differently. Overall the figure is somewhat smaller."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p11-q28-f131.png",
+ "residual": 0.0,
+ "solve_ms": 16,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "no sphere shading (original has light gray gradient fill); axis labels x, y, z are upright roman instead of italic; P and Q labels sit left of their points instead of above; A label below its point instead of above; sphere is relatively smaller compared to the axes; z-axis extends less far below the sphere",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "No sphere shading (original has light gray gradient fill); sphere smaller relative to the axes; axis labels x, y, z are upright roman instead of italic; label A sits below its point instead of above; P and Q labels are placed left of their points instead of above; label B is right of its point instead of above",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: no sphere shading (original has light gray gradient fill); axis labels x, y, z are upright roman instead of italic; P and Q labels sit left of their points instead of above; A label below its point instead of above; sphere is relatively smaller compared to the axes; z-axis extends less far below the sphere | j2: No sphere shading (original has light gray gradient fill); sphere smaller relative to the axes; axis labels x, y, z are upright roman instead of italic; label A sits below its point instead of above; P and Q labels are placed left of their points instead of above; label B is right of its point instead of above"
+}

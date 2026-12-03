@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-csat-기하-p2-q7-f135.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 53,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label for y=-(1/5)x^2+3 is garbled: the fraction 1/5 collapses into overlapping tiny glyphs and the minus sign collides with it, so it is unreadable. Labels use plain upright serif text (y=x²+3) rather than KICE italic math typesetting. Curves are slightly thinner than the original. Geometry is otherwise close, with the same curves, shaded region and line x=2.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Label y=-(1/5)x^2+3 is broken: the fraction 1/5 collapses into overlapping tiny glyphs with the minus sign, making it unreadable. Labels are set in upright plain font rather than math italics (y=x²+3, x=2, axis letters). The upper parabola's x-scale differs slightly (narrower). Otherwise the curves, the line x=2 and the shading match the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Label for y=-(1/5)x^2+3 is garbled: the fraction 1/5 collapses into overlapping tiny glyphs and the minus sign collides with it, so it is unreadable. Labels use plain upright serif text (y=x²+3) rather than KICE italic math typesetting. Curves are slightly thinner than the original. Geometry is otherwise close, with the same curves, shaded region and line x=2. | j2: Label y=-(1/5)x^2+3 is broken: the fraction 1/5 collapses into overlapping tiny glyphs with the minus sign, making it unreadable. Labels are set in upright plain font rather than math italics (y=x²+3, x=2, axis letters). The upper parabola's x-scale differs slightly (narrower). Otherwise the curves, the line x=2 and the shading match the original."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p12-q29-f132",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-기하-p12-q29-f132.png",
+ "residual": 1.0340912835418922e-15,
+ "solve_ms": 4047,
+ "render_ms": 1334,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "y-axis barely extends above H, so H sits almost at the top of the axis; H label is placed to the right of/above the axis instead of left of H and crowds the y label; C label is at the bottom of the left branch instead of the top-left; the right-angle mark is on the wrong side of H (below the segment rather than above); x and y labels are upright rather than italic; prime on F' is rendered as an apostrophe; axis lines are thinner and the overall proportions are compressed vertically.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "H is nearly at the top of the y-axis, so the axis barely extends above H, unlike the original where the y-axis continues well above H. H is placed above-right of the point instead of to the left, and it is cramped against the y label. C is labeled at the bottom of the left branch instead of at its upper end. The right-angle mark is drawn inside the triangle on the wrong side. x and y are upright rather than italic, and F' uses a straight apostrophe. Overall proportions are squashed vertically. Line weights are thinner than KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: y-axis barely extends above H, so H sits almost at the top of the axis; H label is placed to the right of/above the axis instead of left of H and crowds the y label; C label is at the bottom of the left branch instead of the top-left; the right-angle mark is on the wrong side of H (below the segment rather than above); x and y labels are upright rather than italic; prime on F' is rendered as an apostrophe; axis lines are thinner and the overall proportions are compressed vertically. | j2: H is nearly at the top of the y-axis, so the axis barely extends above H, unlike the original where the y-axis continues well above H. H is placed above-right of the point instead of to the left, and it is cramped against the y label. C is labeled at the bottom of the left branch instead of at its upper end. The right-angle mark is drawn inside the triangle on the wrong side. x and y are upright rather than italic, and F' uses a straight apostrophe. Overall proportions are squashed vertically. Line weights are thinner than KICE style."
+}

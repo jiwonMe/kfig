@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-기하-p11-q28-f94.png",
+ "residual": 1.8167265102286845e-07,
+ "solve_ms": 305,
+ "render_ms": 200,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 4.0,
+   "problems": "Ellipse configuration is cramped and distorted: C1 is much narrower and the ellipses are small relative to the planes. The lower dashed part of C1 is not drawn as a smooth ellipse. The hidden-line treatment differs from the original: the dashed line runs to the plane corner, and the lower-front edge of plane alpha is drawn solid. C2 label sits far from its ellipse, near the dashed back edge of beta. B label overlaps the dashed line PH. F' and F labels are crowded. C1 and C2 subscripts are rendered in a different style. Fonts are not KICE-style (non-italic Greek letters).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Plane α's lower-right edge is drawn as a dashed polyline, unlike the original where it is solid and only the hidden part of β is dashed. The dashed hidden edge of β behind α is placed differently. The intersection line and the planes are proportioned differently, so the ellipses look crowded and small relative to the planes. The C1 ellipse looks distorted: it is very narrow near P, and its lower dashed part merges with the dashed lines. Labels are crowded and misplaced: C2 sits inside the plane region far from its ellipse; B overlaps the dashed line PH and sits near P rather than at the intersection point; F' and F are offset from their points; H is below and to the right of its point. The θ angle mark is placed differently. Labels use an upright sans-serif font with non-italic Greek letters rather than the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Ellipse configuration is cramped and distorted: C1 is much narrower and the ellipses are small relative to the planes. The lower dashed part of C1 is not drawn as a smooth ellipse. The hidden-line treatment differs from the original: the dashed line runs to the plane corner, and the lower-front edge of plane alpha is drawn solid. C2 label sits far from its ellipse, near the dashed back edge of beta. B label overlaps the dashed line PH. F' and F labels are crowded. C1 and C2 subscripts are rendered in a different style. Fonts are not KICE-style (non-italic Greek letters). | j2: Plane α's lower-right edge is drawn as a dashed polyline, unlike the original where it is solid and only the hidden part of β is dashed. The dashed hidden edge of β behind α is placed differently. The intersection line and the planes are proportioned differently, so the ellipses look crowded and small relative to the planes. The C1 ellipse looks distorted: it is very narrow near P, and its lower dashed part merges with the dashed lines. Labels are crowded and misplaced: C2 sits inside the plane region far from its ellipse; B overlaps the dashed line PH and sits near P rather than at the intersection point; F' and F are offset from their points; H is below and to the right of its point. The θ angle mark is placed differently. Labels use an upright sans-serif font with non-italic Greek letters rather than the KICE style."
+}

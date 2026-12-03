@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-sept-미적분-p10-q26-f134.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 19,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 1.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is not drawn as a continuous shaded body. Only three separate semicircle cross-sections appear, with no connecting outline or surface between them. The middle cross-section has no dark shading. The y-axis is short and does not reach the original's extent. The label 'x=√(π/6)' is garbled ('x=√)') and placed in the wrong position. The label 'x=√(π/2)' is garbled and overlaps the curve label. The curve label 'y=2x√(x sin x²)' is written as plain text ('y=2x√xsin x^2)') rather than math formatting, and it collides with other text. The dashed hidden arc is missing. The fonts are not KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 1.0,
+   "style": 3.0,
+   "overall": 2.0,
+   "problems": "The solid is not drawn as a connected shaded body. The original's lateral shaded surface and the darker cross-section are missing; only three separate semi-ellipse arcs appear. The dashed hidden arc is missing. The y-axis is short and positioned differently. The proportions of the arcs differ from the original. The labels are broken: x=√(π/6) and x=√(π/2) render as garbled text ('x=√)', 'x≡√') and sit in the wrong places. The equation label is plain text 'y=2x√xsin x^2)' and overlaps the x=√(π/2) label. The axis labels are not in math italic. The overall look does not match KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The solid is not drawn as a continuous shaded body. Only three separate semicircle cross-sections appear, with no connecting outline or surface between them. The middle cross-section has no dark shading. The y-axis is short and does not reach the original's extent. The label 'x=√(π/6)' is garbled ('x=√)') and placed in the wrong position. The label 'x=√(π/2)' is garbled and overlaps the curve label. The curve label 'y=2x√(x sin x²)' is written as plain text ('y=2x√xsin x^2)') rather than math formatting, and it collides with other text. The dashed hidden arc is missing. The fonts are not KICE style. | j2: The solid is not drawn as a connected shaded body. The original's lateral shaded surface and the darker cross-section are missing; only three separate semi-ellipse arcs appear. The dashed hidden arc is missing. The y-axis is short and positioned differently. The proportions of the arcs differ from the original. The labels are broken: x=√(π/6) and x=√(π/2) render as garbled text ('x=√)', 'x≡√') and sit in the wrong places. The equation label is plain text 'y=2x√xsin x^2)' and overlaps the x=√(π/2) label. The axis labels are not in math italic. The overall look does not match KICE style."
+}

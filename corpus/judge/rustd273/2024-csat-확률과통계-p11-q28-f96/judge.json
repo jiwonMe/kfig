@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 6,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Card numbers in the bag are rearranged: the original has 4,1 on top and 3,2 below, but the redraw has 3,2 on top and 4,1 below. The boxes are narrower and taller than in the original. Box B's inner back edge is drawn differently. The bag shape and drawstring differ (a wider bag with a flat rope).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Card numbers are rearranged (original: 4,1 top / 3,2 bottom; redraw: 3,2 top / 4,1 bottom). White ball count/arrangement differs slightly from the original. Box B interior is drawn differently (missing the floor/slot detail; it shows an odd inner vertical edge instead). Boxes are taller and narrower than in the original. Bag drawstring and neck styling differ (cosmetic).",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card numbers in the bag are rearranged: the original has 4,1 on top and 3,2 below, but the redraw has 3,2 on top and 4,1 below. The boxes are narrower and taller than in the original. Box B's inner back edge is drawn differently. The bag shape and drawstring differ (a wider bag with a flat rope). | j2: Card numbers are rearranged (original: 4,1 top / 3,2 bottom; redraw: 3,2 top / 4,1 bottom). White ball count/arrangement differs slightly from the original. Box B interior is drawn differently (missing the floor/slot detail; it shows an odd inner vertical edge instead). Boxes are taller and narrower than in the original. Bag drawstring and neck styling differ (cosmetic)."
+}

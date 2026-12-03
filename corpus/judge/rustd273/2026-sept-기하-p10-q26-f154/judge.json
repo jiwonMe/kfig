@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2026-sept-기하-p10-q26-f154.png",
+ "residual": -0.0,
+ "solve_ms": 16,
+ "render_ms": 7,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "The original is a thin rectangular box (cuboid) ABCD-EFGH with the bold diagonal FH. The redraw is an unrelated, distorted polyhedron with a tetrahedral/pyramid shape. Vertex positions are scrambled, and the bold segment runs F–H in the wrong place. The hidden edges (dashed AE, EF, EH) are wrong. There is gray shading that the original does not have. The labels sit on the wrong points, and E floats inside a face.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 2.0,
+   "style": 2.0,
+   "overall": 1.0,
+   "problems": "Completely different figure: the original is a flat rectangular box (cuboid) with the diagonal FH drawn bold, while the re-drawing is a pyramid-like polyhedron. Vertex positions and labels are scrambled and E floats unattached. The redrawing adds gray shading that the original does not have. Its dashed hidden edges do not match the original's (AE, EH, EF dashed). Box proportions are lost.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The original is a thin rectangular box (cuboid) ABCD-EFGH with the bold diagonal FH. The redraw is an unrelated, distorted polyhedron with a tetrahedral/pyramid shape. Vertex positions are scrambled, and the bold segment runs F–H in the wrong place. The hidden edges (dashed AE, EF, EH) are wrong. There is gray shading that the original does not have. The labels sit on the wrong points, and E floats inside a face. | j2: Completely different figure: the original is a flat rectangular box (cuboid) with the diagonal FH drawn bold, while the re-drawing is a pyramid-like polyhedron. Vertex positions and labels are scrambled and E floats unattached. The redrawing adds gray shading that the original does not have. Its dashed hidden edges do not match the original's (AE, EH, EF dashed). Box proportions are lost."
+}

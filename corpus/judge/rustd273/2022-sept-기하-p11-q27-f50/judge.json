@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p11-q27-f50.png",
+ "residual": 7.071935134963157e-06,
+ "solve_ms": 171,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "BC is noticeably tilted upward toward C; in the original it is nearly horizontal with C slightly lower than B, so the base shape is distorted. Proportions differ: C sits higher and further right relative to A and D. Line weights are inconsistent: only AP and DP are thick, while AB, AC and BC are thin, whereas the original draws all solid edges with equal heavy weight. The right-angle cube mark at D is smaller and malformed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "BC is clearly tilted upward toward C, so C sits much higher than B. In the original, BC is nearly horizontal with C slightly lower than B. This changes the shape of the base triangle. Outer edges AB, AC and BC are thin, while in the original they are as thick as AP and DP. The right-angle (cube) mark at D is smaller and less clear than the original's hexagonal mark.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: BC is noticeably tilted upward toward C; in the original it is nearly horizontal with C slightly lower than B, so the base shape is distorted. Proportions differ: C sits higher and further right relative to A and D. Line weights are inconsistent: only AP and DP are thick, while AB, AC and BC are thin, whereas the original draws all solid edges with equal heavy weight. The right-angle cube mark at D is smaller and malformed. | j2: BC is clearly tilted upward toward C, so C sits much higher than B. In the original, BC is nearly horizontal with C slightly lower than B. This changes the shape of the base triangle. Outer edges AB, AC and BC are thin, while in the original they are as thick as AP and DP. The right-angle (cube) mark at D is smaller and less clear than the original's hexagonal mark."
+}

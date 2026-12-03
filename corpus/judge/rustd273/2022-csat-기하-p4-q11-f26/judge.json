@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p4-q11-f26",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p4-q11-f26.png",
+ "residual": 1.0953700004090124e-09,
+ "solve_ms": 19479,
+ "render_ms": 125,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "O label placed lower-right of origin instead of upper-left; B label on right side of point instead of left; labels are upright serif rather than italic math font (x, y, f(x)); y=f(x) label sits above the y-axis arrow rather than beside the curve; triangle is shorter relative to the axes (B lower, A/C closer to the x-axis); line weights are thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "O label placed lower-right of origin instead of upper-left; B label on right of point instead of left; labels in upright font (x, y, f(x) not italic as in KICE); y=f(x) label sits above the y-axis tip rather than beside the curve; lines thinner than original; slight proportion differences (triangle a bit smaller relative to frame)",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: O label placed lower-right of origin instead of upper-left; B label on right side of point instead of left; labels are upright serif rather than italic math font (x, y, f(x)); y=f(x) label sits above the y-axis arrow rather than beside the curve; triangle is shorter relative to the axes (B lower, A/C closer to the x-axis); line weights are thinner than the original | j2: O label placed lower-right of origin instead of upper-left; B label on right of point instead of left; labels in upright font (x, y, f(x) not italic as in KICE); y=f(x) label sits above the y-axis tip rather than beside the curve; lines thinner than original; slight proportion differences (triangle a bit smaller relative to frame)"
+}

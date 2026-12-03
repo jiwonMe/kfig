@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p12-q29-f75",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p12-q29-f75.png",
+ "residual": 0.0006701994576707352,
+ "solve_ms": 72796,
+ "render_ms": 76,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Q sits slightly higher (closer to O) than in the original; the O label crowds or touches segment F'Q near the origin; labels use upright plain text instead of italic math (x, y, y²=8x), and F' uses an apostrophe instead of a prime; the y²=8x label is moved to the top end of the curve rather than its right side",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Q sits closer to O than in the original (shallower below the x-axis); the O label is crowded against line F'Q and point Q; labels use upright non-math font (y²=8x, x, y) and a straight apostrophe in F'; the y²=8x label is placed above the curve end rather than beside it; overall proportions are slightly squatter",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Q sits slightly higher (closer to O) than in the original; the O label crowds or touches segment F'Q near the origin; labels use upright plain text instead of italic math (x, y, y²=8x), and F' uses an apostrophe instead of a prime; the y²=8x label is moved to the top end of the curve rather than its right side | j2: Q sits closer to O than in the original (shallower below the x-axis); the O label is crowded against line F'Q and point Q; labels use upright non-math font (y²=8x, x, y) and a straight apostrophe in F'; the y²=8x label is placed above the curve end rather than beside it; overall proportions are slightly squatter"
+}

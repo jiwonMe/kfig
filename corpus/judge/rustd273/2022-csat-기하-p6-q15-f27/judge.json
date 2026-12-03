@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p6-q15-f27",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p6-q15-f27.png",
+ "residual": 6.212538618432903e-16,
+ "solve_ms": 243,
+ "render_ms": 11,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "C1 label sits near the circles' upper intersection instead of below circle C1, making its circle ambiguous; C2 label is moved to the right side; θ3 is placed to the right of O2 instead of in the lower angle between O2O1 and O2D, so the marked angle is ambiguous; θ1 and θ2 labels sit far from their small arcs; angle arcs are very small; labels are upright rather than KICE italic; lines are thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The θ3 label and its arc sit on the right side of O2 instead of below-left, between O2O1 and O2D, so the angle being marked is ambiguous or wrong. The C1 and C2 labels are placed at the upper-right of circle 1 and the right of circle 2 instead of below each circle. The C1 label sits near the circle intersection, which could confuse it with a point label. The θ1 label is far from its vertex arc. The θ labels use upright rather than italic font. The angle arcs at O1 are small and cramped.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C1 label sits near the circles' upper intersection instead of below circle C1, making its circle ambiguous; C2 label is moved to the right side; θ3 is placed to the right of O2 instead of in the lower angle between O2O1 and O2D, so the marked angle is ambiguous; θ1 and θ2 labels sit far from their small arcs; angle arcs are very small; labels are upright rather than KICE italic; lines are thinner than the original | j2: The θ3 label and its arc sit on the right side of O2 instead of below-left, between O2O1 and O2D, so the angle being marked is ambiguous or wrong. The C1 and C2 labels are placed at the upper-right of circle 1 and the right of circle 2 instead of below each circle. The C1 label sits near the circle intersection, which could confuse it with a point label. The θ1 label is far from its vertex arc. The θ labels use upright rather than italic font. The angle arcs at O1 are small and cramped."
+}

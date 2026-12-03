@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p4-q12-f37",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-june-기하-p4-q12-f37.png",
+ "residual": 5.6298102614693055e-12,
+ "solve_ms": 192,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Missing the dashed arcs marking lengths AB and AC; missing the length labels 4 and 5; the triangle is slightly smaller, with somewhat thinner lines",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Dashed arcs marking lengths AB and AC are missing; the length labels 4 and 5 are missing; line weights are thinner than in the original; the overall triangle is slightly smaller with somewhat different proportions.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing the dashed arcs marking lengths AB and AC; missing the length labels 4 and 5; the triangle is slightly smaller, with somewhat thinner lines | j2: Dashed arcs marking lengths AB and AC are missing; the length labels 4 and 5 are missing; line weights are thinner than in the original; the overall triangle is slightly smaller with somewhat different proportions."
+}

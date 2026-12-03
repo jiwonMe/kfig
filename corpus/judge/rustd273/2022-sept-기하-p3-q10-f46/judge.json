@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p3-q10-f46",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-sept-기하-p3-q10-f46.png",
+ "residual": 1.3888675565118304e-10,
+ "solve_ms": 70550,
+ "render_ms": 163,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The curve label 'y=asin bπ x' is placed below the x-axis next to the 'x' axis label, nearly colliding with it, instead of to the right of the curve above the axis. All labels are in upright serif rather than italic math (y, x, a, b). The horizontal line y=a ends before the right edge and starts just left of the y-axis, so its extent differs from the original. Line weights are thinner than the original and the shading is lighter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 5.0,
+   "problems": "The curve label 'y=asin bπ x' sits below the x-axis next to the 'x' axis label, nearly colliding with it. In the original this label is placed to the right of the descending part of the curve, above the axis. Labels use an upright font rather than italic math, and the spacing is odd ('asin bπ x'). The horizontal line y=a does not extend left past the y-axis as far as in the original. Line weights are thinner than KICE style. The geometry otherwise matches well: the curve shape, the points O, A and B, and the shaded triangle are all correct.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The curve label 'y=asin bπ x' is placed below the x-axis next to the 'x' axis label, nearly colliding with it, instead of to the right of the curve above the axis. All labels are in upright serif rather than italic math (y, x, a, b). The horizontal line y=a ends before the right edge and starts just left of the y-axis, so its extent differs from the original. Line weights are thinner than the original and the shading is lighter. | j2: The curve label 'y=asin bπ x' sits below the x-axis next to the 'x' axis label, nearly colliding with it. In the original this label is placed to the right of the descending part of the curve, above the axis. Labels use an upright font rather than italic math, and the spacing is odd ('asin bπ x'). The horizontal line y=a does not extend left past the y-axis as far as in the original. Line weights are thinner than KICE style. The geometry otherwise matches well: the curve shape, the points O, A and B, and the shaded triangle are all correct."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card numbers are in the wrong rows: the redraw has 4,5,6 on top and 1,2,3 on the bottom, but the original has 1,2,3 on top and 4,5,6 on the bottom. The rope tassel overlaps the card labelled 4. The bag neck and body shape differ: the neck is narrower and less gathered, and the body is wider and squatter. The cards are plain rounded rectangles instead of the framed tiles with corner rivets and gradient shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card number arrangement is swapped: the original has 1,2,3 in the top row and 4,5,6 in the bottom row, while the redraw has 4,5,6 on top and 1,2,3 below. The cards are plain rounded rectangles without the original's framed tile look (corner dots, grey bottom band). The bag neck is much narrower and the tie sits higher, making the bag shape noticeably different. The rope rendering is simplified. Overall the bag proportions differ somewhat from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card numbers are in the wrong rows: the redraw has 4,5,6 on top and 1,2,3 on the bottom, but the original has 1,2,3 on top and 4,5,6 on the bottom. The rope tassel overlaps the card labelled 4. The bag neck and body shape differ: the neck is narrower and less gathered, and the body is wider and squatter. The cards are plain rounded rectangles instead of the framed tiles with corner rivets and gradient shading. | j2: Card number arrangement is swapped: the original has 1,2,3 in the top row and 4,5,6 in the bottom row, while the redraw has 4,5,6 on top and 1,2,3 below. The cards are plain rounded rectangles without the original's framed tile look (corner dots, grey bottom band). The bag neck is much narrower and the tie sits higher, making the bag shape noticeably different. The rope rendering is simplified. Overall the bag proportions differ somewhat from the original."
+}

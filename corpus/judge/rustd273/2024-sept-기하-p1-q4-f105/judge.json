@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-기하-p1-q4-f105.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 42,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "labels use upright non-math font (y=f(x), x, y not italic); minus signs rendered as short hyphens; '-2' on x-axis sits on the dashed vertical line; slightly thinner line weights than KICE original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "The x-axis label '-2' sits directly on the vertical dashed line at x=-2, so the two collide. Labels use upright serif text instead of italic math: hyphens instead of minus signs, and 'y=f(x)', 'x', 'y' are not italic. The arrowheads and fonts differ slightly from the KICE look. Geometry otherwise matches, including the open and filled points and the dashed guides.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: labels use upright non-math font (y=f(x), x, y not italic); minus signs rendered as short hyphens; '-2' on x-axis sits on the dashed vertical line; slightly thinner line weights than KICE original | j2: The x-axis label '-2' sits directly on the vertical dashed line at x=-2, so the two collide. Labels use upright serif text instead of italic math: hyphens instead of minus signs, and 'y=f(x)', 'x', 'y' are not italic. The arrowheads and fonts differ slightly from the KICE look. Geometry otherwise matches, including the open and filled points and the dashed guides."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p10-q26-f73",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-기하-p10-q26-f73.png",
+ "residual": 1.932292952350825e-10,
+ "solve_ms": 74125,
+ "render_ms": 390,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "ellipse and line drawn thinner than the original's bold strokes; axis labels x, y set upright rather than italic; A label placed above-left of the point instead of to the right; slightly larger margins and figure scaled smaller",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ellipse is slightly less elongated than the original. Label A sits above-left of the point instead of to its right. Axis labels x and y are upright rather than italic. The ellipse and quadrilateral outlines are thinner than KICE's bold curve. There is extra whitespace around the figure.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: ellipse and line drawn thinner than the original's bold strokes; axis labels x, y set upright rather than italic; A label placed above-left of the point instead of to the right; slightly larger margins and figure scaled smaller | j2: Ellipse is slightly less elongated than the original. Label A sits above-left of the point instead of to its right. Axis labels x and y are upright rather than italic. The ellipse and quadrilateral outlines are thinner than KICE's bold curve. There is extra whitespace around the figure."
+}

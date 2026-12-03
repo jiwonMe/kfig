@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Card arrangement is inverted: the original has 1 and 3 in the top row and 5, 7, 9 in the bottom row, while the redraw has 5, 7, 9 on top and 1, 3 below. The bag shape differs: it is narrower and more trapezoidal with a large plain neck rather than the original's round sack with a gathered neck. The rope tassels sit close to card 5. The cards lack the original's framed style (dark border, grey bottom band, corner rivets) and are plain rounded rectangles with shadows.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Card arrangement is inverted: the original has 1, 3 in the top row and 5, 7, 9 in the bottom row, while the redraw has 5, 7, 9 on top and 1, 3 below. Cards lack the original's dark bottom band and corner rivets. Rope tassel ends crowd the card 5. Bag neck and tie are drawn differently and the bag is wider and squatter.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Card arrangement is inverted: the original has 1 and 3 in the top row and 5, 7, 9 in the bottom row, while the redraw has 5, 7, 9 on top and 1, 3 below. The bag shape differs: it is narrower and more trapezoidal with a large plain neck rather than the original's round sack with a gathered neck. The rope tassels sit close to card 5. The cards lack the original's framed style (dark border, grey bottom band, corner rivets) and are plain rounded rectangles with shadows. | j2: Card arrangement is inverted: the original has 1, 3 in the top row and 5, 7, 9 in the bottom row, while the redraw has 5, 7, 9 on top and 1, 3 below. Cards lack the original's dark bottom band and corner rivets. Rope tassel ends crowd the card 5. Bag neck and tie are drawn differently and the bag is wider and squatter."
+}

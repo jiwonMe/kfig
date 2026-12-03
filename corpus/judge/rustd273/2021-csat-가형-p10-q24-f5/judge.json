@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p10-q24-f5",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p10-q24-f5.png",
+ "residual": 4.227546185988467e-07,
+ "solve_ms": 287,
+ "render_ms": 5,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "g(θ) and f(θ) region labels missing; θ label sits crowded right next to A on the baseline instead of below with an arrow pointing to the small angle mark; triangle proportions slightly steeper (angle at A larger); lines thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Labels g(θ) and f(θ) are missing from the shaded regions. The θ label is cramped at A, touching the angle mark and the side AD; the curved arrow pointing to the angle is missing. The triangle's proportions differ slightly: the CB side is steeper or taller relative to AB. Lines are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: g(θ) and f(θ) region labels missing; θ label sits crowded right next to A on the baseline instead of below with an arrow pointing to the small angle mark; triangle proportions slightly steeper (angle at A larger); lines thinner than the original | j2: Labels g(θ) and f(θ) are missing from the shaded regions. The θ label is cramped at A, touching the angle mark and the side AD; the curved arrow pointing to the angle is missing. The triangle's proportions differ slightly: the CB side is steeper or taller relative to AB. Lines are thinner than in the original."
+}

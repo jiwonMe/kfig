@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-미적분-p10-q26-f78",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2023-june-미적분-p10-q26-f78.png",
+ "residual": 5.43791262643631e-08,
+ "solve_ms": 409,
+ "render_ms": 19,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Missing R1 and R2 row labels on the left; the vertical ellipses (⋮) below are missing; O1/O2 labels are upright serif instead of italic and sit inside the circle, near B2; in R2 the C1 label is placed below the intersection instead of above-left as in the original; the C2 label is below the intersection; the A2 label in R2 nearly collides with the circle; the A1A2 chord lies lower in the circle, so the proportions differ slightly from the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Missing R1 and R2 row labels on the left; missing vertical ellipsis dots below the figures; O1/O2 labels are upright roman instead of italic; C1 in R2 is placed below the intersection instead of above-left; A2 label in R2 collides with the circle; C2 label sits low inside the lower shaded triangle; O1 and B2 labels in R2 are crowded together; the circles are relatively smaller compared with the chord figure; geometry otherwise matches",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Missing R1 and R2 row labels on the left; the vertical ellipses (⋮) below are missing; O1/O2 labels are upright serif instead of italic and sit inside the circle, near B2; in R2 the C1 label is placed below the intersection instead of above-left as in the original; the C2 label is below the intersection; the A2 label in R2 nearly collides with the circle; the A1A2 chord lies lower in the circle, so the proportions differ slightly from the original | j2: Missing R1 and R2 row labels on the left; missing vertical ellipsis dots below the figures; O1/O2 labels are upright roman instead of italic; C1 in R2 is placed below the intersection instead of above-left; A2 label in R2 collides with the circle; C2 label sits low inside the lower shaded triangle; O1 and B2 labels in R2 are crowded together; the circles are relatively smaller compared with the chord figure; geometry otherwise matches"
+}

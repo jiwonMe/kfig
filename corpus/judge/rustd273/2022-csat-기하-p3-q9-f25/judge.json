@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2022-csat-기하-p3-q9-f25.png",
+ "residual": 1.592976417441605e-08,
+ "solve_ms": 31337,
+ "render_ms": 211,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve equation labels are garbled: the fractions overlap into unreadable glyph collisions, and the 8/3 term is missing. Both equation labels sit far left, detached from their curves, in empty space. Q is placed above the line instead of below the intersection. The figure is compressed into a small region with large empty margins, so proportions differ (the upper curve starts lower and further right). Labels use upright non-math font, and line weights are thinner than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 2.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "Curve equation labels are garbled: the fractions 2/3 and 8/3 collapse into overlapping glyphs and are unreadable. Both curve labels sit far left of their curves and are detached from them. Q is placed above the intersection rather than below it as in the original. Labels use non-italic roman text instead of math typesetting. The figure is compressed into the right portion of the canvas, leaving large empty space. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Curve equation labels are garbled: the fractions overlap into unreadable glyph collisions, and the 8/3 term is missing. Both equation labels sit far left, detached from their curves, in empty space. Q is placed above the line instead of below the intersection. The figure is compressed into a small region with large empty margins, so proportions differ (the upper curve starts lower and further right). Labels use upright non-math font, and line weights are thinner than KICE style. | j2: Curve equation labels are garbled: the fractions 2/3 and 8/3 collapse into overlapping glyphs and are unreadable. Both curve labels sit far left of their curves and are detached from them. Q is placed above the intersection rather than below it as in the original. Labels use non-italic roman text instead of math typesetting. The figure is compressed into the right portion of the canvas, leaving large empty space. Line weights are thinner than in the original."
+}

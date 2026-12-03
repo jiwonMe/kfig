@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-기하-p11-q27-f115.png",
+ "residual": 2.4191004030876853e-11,
+ "solve_ms": 76,
+ "render_ms": 3,
+ "calls": [
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Completely wrong projection: tetrahedron collapsed into a flat sliver with D lying on segment BC, so the figure no longer reads as a 3D tetrahedron; vertex positions bear no resemblance to the original (A should be the top apex, B left, C bottom, D right); edges AC and CD are missing as distinct edges; dashed hidden edges BD and MD are absent; the ellipse is tiny and not inscribed tangent to the face ACD as in the original; the figure is very small and off-centre with large empty margins; labels are present but placed on the wrong configuration.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 1.0,
+   "labels": 3.0,
+   "style": 3.0,
+   "overall": 1.0,
+   "problems": "Completely wrong projection: the tetrahedron is collapsed into a flat sliver. D lies on segment BC instead of to the right. No dashed hidden edges (BD, MD missing). Edges AC/AD are wrong or missing. The ellipse is tiny and in the wrong place. The figure is small and off-center with excessive whitespace. Proportions are unrecognizable.",
+   "raw_ok": true
+  }
+ ],
+ "score": 1.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Completely wrong projection: tetrahedron collapsed into a flat sliver with D lying on segment BC, so the figure no longer reads as a 3D tetrahedron; vertex positions bear no resemblance to the original (A should be the top apex, B left, C bottom, D right); edges AC and CD are missing as distinct edges; dashed hidden edges BD and MD are absent; the ellipse is tiny and not inscribed tangent to the face ACD as in the original; the figure is very small and off-centre with large empty margins; labels are present but placed on the wrong configuration. | j2: Completely wrong projection: the tetrahedron is collapsed into a flat sliver. D lies on segment BC instead of to the right. No dashed hidden edges (BD, MD missing). Edges AC/AD are wrong or missing. The ellipse is tiny and in the wrong place. The figure is small and off-center with excessive whitespace. Proportions are unrecognizable."
+}

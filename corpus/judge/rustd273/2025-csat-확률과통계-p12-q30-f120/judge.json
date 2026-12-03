@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-확률과통계-p12-q30-f120",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2025-csat-확률과통계-p12-q30-f120.png",
+ "residual": -0.0,
+ "solve_ms": 0,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 1.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All Korean text labels are missing: 앞면/뒷면 under the coins and 1번째–5번째 자리 under the arrows. The '오백원' and '한국은행' text on the coins is also missing. The coins are far too small relative to the canvas, with large empty whitespace and wide spacing. The crane illustration is crude. The arrows point at nothing because the labels are absent.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 1.0,
+   "style": 4.0,
+   "overall": 2.0,
+   "problems": "All Korean text labels are missing ('앞면', '뒷면', '1번째 자리'…'5번째 자리'), so the figure no longer conveys which position each coin is in; coins are drawn much smaller relative to the canvas and spaced far too widely, leaving large empty margins; '오백원' and '한국은행' text on the coins is missing; the crane illustration is a crude approximation; the arrow is not placed between a label and the position text as in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 2.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All Korean text labels are missing: 앞면/뒷면 under the coins and 1번째–5번째 자리 under the arrows. The '오백원' and '한국은행' text on the coins is also missing. The coins are far too small relative to the canvas, with large empty whitespace and wide spacing. The crane illustration is crude. The arrows point at nothing because the labels are absent. | j2: All Korean text labels are missing ('앞면', '뒷면', '1번째 자리'…'5번째 자리'), so the figure no longer conveys which position each coin is in; coins are drawn much smaller relative to the canvas and spaced far too widely, leaving large empty margins; '오백원' and '한국은행' text on the coins is missing; the crane illustration is a crude approximation; the arrow is not placed between a label and the position text as in the original."
+}

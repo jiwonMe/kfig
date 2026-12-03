@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p6-q16-f3",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2021-csat-가형-p6-q16-f3.png",
+ "residual": 0.0,
+ "solve_ms": 6,
+ "render_ms": 71,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "All dashed lines are missing: the vertical lines from a_n and a_{n+1} and the horizontal lines through P_n, Q_n and P_{n+1}. Without them Q_n is not marked as a point and its label floats in empty space. The label a_{n+1} collides with the x-axis label. Labels are not italic (upright y, x, a_n, P_n), unlike the KICE style. The figure is elongated with extra whitespace, so its proportions differ from the original. The y=2^x label is placed above the curve endpoints and is less clearly attached to the curve.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 4.0,
+   "labels": 3.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "The dashed guide lines are missing entirely: no verticals from a_n and a_{n+1}, and no horizontals to the y-axis, so Q_n is a floating label with no point or lines. The label 'a_{n+1}' collides with 'x'. Labels use upright non-italic serif font with tiny subscripts instead of KICE math italic. The y=2^x label is placed oddly at the top. The figure is stretched and tall. The line's x-intercept sits near O but is roughly correct. The curve passes through P_{n+1} near the top edge, with proportions differing from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: All dashed lines are missing: the vertical lines from a_n and a_{n+1} and the horizontal lines through P_n, Q_n and P_{n+1}. Without them Q_n is not marked as a point and its label floats in empty space. The label a_{n+1} collides with the x-axis label. Labels are not italic (upright y, x, a_n, P_n), unlike the KICE style. The figure is elongated with extra whitespace, so its proportions differ from the original. The y=2^x label is placed above the curve endpoints and is less clearly attached to the curve. | j2: The dashed guide lines are missing entirely: no verticals from a_n and a_{n+1}, and no horizontals to the y-axis, so Q_n is a floating label with no point or lines. The label 'a_{n+1}' collides with 'x'. Labels use upright non-italic serif font with tiny subscripts instead of KICE math italic. The y=2^x label is placed oddly at the top. The figure is stretched and tall. The line's x-intercept sits near O but is roughly correct. The curve passes through P_{n+1} near the top edge, with proportions differing from the original."
+}

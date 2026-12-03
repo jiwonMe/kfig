@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kfig-cov/corpus/rust-renders/2024-sept-미적분-p12-q30-f112.png",
+ "residual": 2.3156971253042293e-08,
+ "solve_ms": 231,
+ "render_ms": 2,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "C is placed much closer to the circle's centre (about 0.2r left vs about 0.34r in the original). This makes angle θ noticeably larger (about 47° vs about 38°), so the triangle CPQ is too steep and the chord PQ shifts. The θ label is upright and sits farther from the arc. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "C sits much closer to the circle's centre (about 0.2r off-centre instead of about 0.34r). Angle θ is noticeably larger (about 47° vs about 38°), so the triangle CPQ has different proportions and PQ sits closer to the centre. The θ label is upright rather than italic and is placed somewhat far from its small arc. Lines are thinner than the KICE original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: C is placed much closer to the circle's centre (about 0.2r left vs about 0.34r in the original). This makes angle θ noticeably larger (about 47° vs about 38°), so the triangle CPQ is too steep and the chord PQ shifts. The θ label is upright and sits farther from the arc. Line weights are thinner than in the original. | j2: C sits much closer to the circle's centre (about 0.2r off-centre instead of about 0.34r). Angle θ is noticeably larger (about 47° vs about 38°), so the triangle CPQ has different proportions and PQ sits closer to the centre. The θ label is upright rather than italic and is placed somewhat far from its small arc. Lines are thinner than the KICE original."
+}
