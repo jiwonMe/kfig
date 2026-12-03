@@ -1008,8 +1008,18 @@ class Panel:
         return out
 
     # ---------------------------------------------------- solve
+    def _pyodide_fast_solve(self) -> bool:
+        if not runtime.PYODIDE:
+            return False
+        for st in self.facts:
+            e = st.expr
+            if isinstance(e, Call) and e.fn == "touches":
+                return True
+        return False
+
     def solve(self, starts=30, seed=0):
-        if runtime.PYODIDE:
+        fast = self._pyodide_fast_solve()
+        if fast:
             starts = min(starts, 22)
         self.polys = []
         self.base = None
@@ -1071,8 +1081,8 @@ class Panel:
             try:
                 # homotopy: shape conventions first (facts weak), then facts dominate
                 self.hard_w = 1.0
-                cap_a = 13 if runtime.PYODIDE else 15
-                cap_b = 26 if runtime.PYODIDE else 30
+                cap_a = 13 if fast else 15
+                cap_b = 26 if fast else 30
                 s0 = least_squares(self.residuals, x0, method="trf", max_nfev=cap_a * (nv + 1), xtol=1e-6, ftol=1e-6, gtol=1e-6)
                 self.hard_w = 10.0
                 sol = least_squares(self.residuals, s0.x, method="trf", max_nfev=cap_b * (nv + 1), xtol=1e-9, ftol=1e-9, gtol=1e-9)

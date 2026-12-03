@@ -4,7 +4,7 @@ the scene lays several assets out left-to-right, each with an optional caption u
 from __future__ import annotations
 import math
 import numpy as np
-from .geom import V
+from .geom import V, unit
 HANGUL = lambda s: any("\uac00" <= ch <= "\ud7a3" for ch in str(s))
 
 def circ(c, r, n=72):
@@ -301,7 +301,7 @@ def _chairs(A, numbers, start=None):
         def tube(pts, layer):                               # steel tube: dark outline, light core
             A.path(pts, width=g * 2.6, stroke="#3a3a3a", layer=layer)
             A.path(pts, width=g * 1.3, stroke="#c8c8c8", layer=layer)
-        def rounded(u0, u1, z0, z1, r, vz, nseg=5):         # rounded panel in the chair's (u, z) plane, v = vz(z)
+        def rounded(u0, u1, z0, z1, r, vz, nseg=7):         # rounded panel in the chair's (u, z) plane, v = vz(z)
             pts = []
             for (cu, cz, a0) in ((u1 - r, z1 - r, 0), (u0 + r, z1 - r, 90), (u0 + r, z0 + r, 180), (u1 - r, z0 + r, 270)):
                 for a in np.linspace(a0, a0 + 90, nseg):
@@ -311,7 +311,7 @@ def _chairs(A, numbers, start=None):
         def seatpoly(z, shrink=0.0):
             r = 0.07; pts = []
             for (cu, cv, a0) in ((hw - r, sd / 2 - r, 0), (-hw + r, sd / 2 - r, 90), (-hw + r, -sd / 2 + r, 180), (hw - r, -sd / 2 + r, 270)):
-                for a in np.linspace(a0, a0 + 90, 4):
+                for a in np.linspace(a0, a0 + 90, 6):
                     pts.append(L(cu + r * math.cos(math.radians(a)) - shrink, cv + r * math.sin(math.radians(a)), z))
             return pts
         tilt = lambda z: -sd / 2 - 0.12 * (z - sh) / (bh1 - sh)      # backrest leans back a little
@@ -390,10 +390,11 @@ def flipcard(A, front, back, captions=("앞면", "뒷면")):
         A.path(rrect(x - 0.72, -1.0, x + 0.72, 1.0, 0.05), closed=True, fill="#ffffff", width=A.S["w"] * 0.6)
         A.text(t, V(x, 0), 1.6)
         if captions: A.text(captions[i], V(x, -1.65), 1.2)
-    arc = [V(1.5 + 0.38 * math.cos(t), 0.1 + 0.3 * math.sin(t)) for t in np.linspace(-2.05, 2.05, 28)]
-    A.path(arc, width=A.S["w"] * 2.2)
-    e = arc[0]
-    A.path([V(e[0] - 0.05, e[1] + 0.22), e, V(e[0] + 0.22, e[1] + 0.02)], width=A.S["w"] * 2.2)
+    arc = [V(1.5 + 0.38 * math.cos(t), 0.1 + 0.3 * math.sin(t)) for t in np.linspace(-2.05, 2.05, 32)]
+    A.path(arc, width=A.S["w"] * 2.0)
+    e, p = arc[-1], arc[-5]
+    d = unit(e - p)
+    A.path([e - d * 0.2 + V(-d[1], d[0]) * 0.04, e, e + d * 0.12 + V(-d[1], d[0]) * 0.16], width=A.S["w"] * 2.0)
 
 def roundtable(A, n, seats=True, shape="circle"):
     r = 2.0
