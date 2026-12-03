@@ -14,9 +14,11 @@ import { spawnSync } from "node:child_process";
 const playgroundDir = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const repo = path.resolve(playgroundDir, "..");
 const outDir = path.join(repo, "corpus", "browser-renders");
-const figures = JSON.parse(fs.readFileSync(path.join(repo, "corpus", "figures.json"), "utf8")).filter(
+let figures = JSON.parse(fs.readFileSync(path.join(repo, "corpus", "figures.json"), "utf8")).filter(
   (f) => f.id && !String(f.id).includes("qNone"),
 );
+const onlyIds = process.env.PARITY_ONLY?.split(",").map((s) => s.trim()).filter(Boolean);
+if (onlyIds?.length) figures = figures.filter((f) => onlyIds.includes(f.id));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

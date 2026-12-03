@@ -1,6 +1,6 @@
 """Turn a solved panel into px primitives + placed labels (KICE house style)."""
 from __future__ import annotations
-import math, re
+import math, os, re
 import numpy as np
 from . import geom as G
 from .geom import GeoFail, V, norm, unit
@@ -279,8 +279,11 @@ class Scene:
                     np.linalg.norm(np.asarray(p, float) - self.P(np.zeros(3))) < 1e-6:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
-        if getattr(self, "xsec_shadow", None) is not None:
-            self._hide_floor_lines()
+        if os.environ.get("KFIG_PYODIDE") != "1" and getattr(self, "xsec_shadow", None) is not None:
+            try:
+                self._hide_floor_lines()
+            except Exception:
+                pass
 
     def _value(self, st):
         e = st.expr
@@ -706,30 +709,34 @@ class Scene:
                 i = j + 1
         from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
 
+        pyodide = os.environ.get("KFIG_PYODIDE") == "1"
         polys = []
-        for k in range(len(xs) - 1):
-            for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
-                quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
-                pg = robust_polygon(quad)
+        if not pyodide:
+            for k in range(len(xs) - 1):
+                for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
+                    quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
+                    pg = robust_polygon(quad)
+                    if pg is not None:
+                        polys.append(pg)
+            for x0 in (a, b):
+                pg = robust_polygon([self.P(p) for p in sec(x0)])
                 if pg is not None:
                     polys.append(pg)
-        for x0 in (a, b):
-            pg = robust_polygon([self.P(p) for p in sec(x0)])
-            if pg is not None:
-                polys.append(pg)
-        shadow = None
-        try:
-            shadow = safe_unary_union(polys)
-            if shadow is not None:
-                shadow = prep_shadow(shadow)
-                old = getattr(self, "xsec_shadow", None)
-                try:
-                    self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
-                except Exception:
-                    self.xsec_shadow = shadow
-        except Exception:
-            caps = [robust_polygon([self.P(p) for p in sec(x0)]) for x0 in (a, b)]
-            self.xsec_shadow = safe_unary_union([c for c in caps if c is not None])
+            shadow = None
+            try:
+                shadow = safe_unary_union(polys)
+                if shadow is not None:
+                    shadow = prep_shadow(shadow)
+                    old = getattr(self, "xsec_shadow", None)
+                    try:
+                        self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
+                    except Exception:
+                        self.xsec_shadow = shadow
+            except Exception:
+                caps = [robust_polygon([self.P(p) for p in sec(x0)]) for x0 in (a, b)]
+                self.xsec_shadow = safe_unary_union([c for c in caps if c is not None])
+        else:
+            shadow = None
         cap_front = {a: float(np.dot(V(-1, 0, 0), w3)) < 0, b: float(np.dot(V(1, 0, 0), w3)) < 0}
         for x0 in (a, b):                                       # end sections
             if cap_front[x0]:
