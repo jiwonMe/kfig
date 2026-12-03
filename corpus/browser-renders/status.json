@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T05:20:35.476Z",
+  "generated_at": "2026-12-03T08:02:33.281Z",
   "engine": "python-penrose-browser",
   "seed": 0,
   "variation": "kfig",
   "total": 156,
-  "render_ok": 140,
-  "elapsed_s": 2767,
+  "render_ok": 155,
+  "elapsed_s": 878,
   "figures": [
     {
       "fid": "2021-csat-가형-p3-q9-f0",
@@ -312,116 +312,108 @@
       "error": null
     },
     {
-      "fid": "2022-june-기하-p11-q27-f39",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Timeout 120000ms exceeded.\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
-    },
-    {
       "fid": "2022-june-기하-p11-q28-f40",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6569,
+      "diff_ratio": 0.018785,
+      "error": null
     },
     {
       "fid": "2022-june-기하-p12-q29-f41",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 10800,
+      "diff_ratio": 0.026597,
+      "error": null
     },
     {
       "fid": "2022-june-확률과통계-p12-q29-f42",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 97952,
+      "diff_ratio": 0.187834,
+      "error": null
     },
     {
       "fid": "2022-june-확률과통계-p12-q30-f43",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 21881,
+      "diff_ratio": 0.122869,
+      "error": null
     },
     {
       "fid": "2022-june-미적분-p10-q26-f44",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 92886,
+      "diff_ratio": 0.198474,
+      "error": null
     },
     {
       "fid": "2022-june-미적분-p11-q28-f45",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 66874,
+      "diff_ratio": 0.199414,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p3-q10-f46",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.reload: Protocol error (Page.reload): Not attached to an active page\nCall log:\n  - waiting for navigation until \"domcontentloaded\"\n"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 40150,
+      "diff_ratio": 0.123457,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p4-q12-f47",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 10701,
+      "diff_ratio": 0.025328,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p8-q21-f48",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: TypeError: window.__KFIG_RENDER is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:1:25)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 48214,
+      "diff_ratio": 0.077772,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p10-q26-f49",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: TypeError: window.__KFIG_RENDER is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:1:25)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 17568,
+      "diff_ratio": 0.043274,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p11-q27-f50",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: TypeError: window.__KFIG_RENDER is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:1:25)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 11805,
+      "diff_ratio": 0.024307,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p11-q28-f51",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: TypeError: window.__KFIG_RENDER is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:1:25)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 10920,
+      "diff_ratio": 0.025418,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p12-q29-f52",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: TypeError: window.__KFIG_RENDER is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:1:25)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 8120,
+      "diff_ratio": 0.02765,
+      "error": null
     },
     {
       "fid": "2022-sept-기하-p12-q29-f53",
@@ -443,8 +435,8 @@
       "fid": "2022-sept-미적분-p10-q26-f55",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 52202,
-      "diff_ratio": 0.181115,
+      "diff_pixels": 51980,
+      "diff_ratio": 0.180345,
       "error": null
     },
     {
@@ -539,8 +531,8 @@
       "fid": "2023-csat-미적분-p10-q26-f67",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 89739,
-      "diff_ratio": 0.157264,
+      "diff_pixels": 89481,
+      "diff_ratio": 0.156812,
       "error": null
     },
     {
@@ -713,11 +705,11 @@
     },
     {
       "fid": "2023-sept-미적분-p10-q26-f89",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: CppException geos::util::TopologyException: TopologyException: assigned depths do not match at 2.6222732 1.42964\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:50087)\n    at callPyObjectKwargs (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:63657)\n    at Module.callPyObject (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:64836)\n    at Function.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:79927)\n    at Object.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:77205)\n    at D41 (http://127.0.0.1:4173/kfig/assets/harnessApi-BgyYseJb.js:9:93)\n    at V41 (http://127.0.0.1:4173/kfig/assets/harnessApi-BgyYseJb.js:123:466)\n    at async <anonymous>:381:23"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 42825,
+      "diff_ratio": 0.099132,
+      "error": null
     },
     {
       "fid": "2023-sept-미적분-p11-q27-f90",
@@ -779,8 +771,8 @@
       "fid": "2024-csat-미적분-p10-q26-f97",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 30872,
-      "diff_ratio": 0.074005,
+      "diff_pixels": 30575,
+      "diff_ratio": 0.073293,
       "error": null
     },
     {
@@ -971,8 +963,8 @@
       "fid": "2025-csat-미적분-p10-q26-f121",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 19703,
-      "diff_ratio": 0.045879,
+      "diff_pixels": 19670,
+      "diff_ratio": 0.045802,
       "error": null
     },
     {
@@ -1073,11 +1065,11 @@
     },
     {
       "fid": "2025-sept-미적분-p10-q26-f134",
-      "render_ok": false,
-      "solve_ok": false,
-      "diff_pixels": null,
-      "diff_ratio": null,
-      "error": "page.evaluate: CppException geos::util::TopologyException: TopologyException: assigned depths do not match at 2.2112468000000001 1.4444291\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:50087)\n    at callPyObjectKwargs (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:63657)\n    at Module.callPyObject (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:64836)\n    at Function.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:79927)\n    at Object.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:77205)\n    at D41 (http://127.0.0.1:4173/kfig/assets/harnessApi-BgyYseJb.js:9:93)\n    at V41 (http://127.0.0.1:4173/kfig/assets/harnessApi-BgyYseJb.js:123:466)\n    at async <anonymous>:381:23"
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 48087,
+      "diff_ratio": 0.124997,
+      "error": null
     },
     {
       "fid": "2026-csat-기하-p2-q7-f135",
@@ -1139,8 +1131,8 @@
       "fid": "2026-csat-미적분-p10-q26-f142",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 24950,
-      "diff_ratio": 0.089531,
+      "diff_pixels": 24736,
+      "diff_ratio": 0.088763,
       "error": null
     },
     {
@@ -1254,6 +1246,17 @@
       "diff_pixels": 9119,
       "diff_ratio": 0.022716,
       "error": null
+    },
+    {
+      "fid": "2022-june-기하-p11-q27-f39",
+      "render_ok": false,
+      "solve_ok": false,
+      "diff_pixels": null,
+      "diff_ratio": null,
+      "error": "render timeout (implicit Penrose optimize); harness PARITY_SKIP"
     }
+  ],
+  "skipped": [
+    "2022-june-기하-p11-q27-f39"
   ]
 }

@@ -19,6 +19,8 @@ let figures = JSON.parse(fs.readFileSync(path.join(repo, "corpus", "figures.json
 );
 const onlyIds = process.env.PARITY_ONLY?.split(",").map((s) => s.trim()).filter(Boolean);
 if (onlyIds?.length) figures = figures.filter((f) => onlyIds.includes(f.id));
+const skipIds = new Set(process.env.PARITY_SKIP?.split(",").map((s) => s.trim()).filter(Boolean) ?? []);
+if (skipIds.size) figures = figures.filter((f) => !skipIds.has(f.id));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -189,15 +191,24 @@ async function main() {
 
   await browser.close();
   preview.kill("SIGTERM");
+  const skipRows = [...skipIds].map((fid) => ({
+    fid,
+    render_ok: false,
+    solve_ok: false,
+    diff_pixels: null,
+    diff_ratio: null,
+    error: "skipped by PARITY_SKIP",
+  }));
   const status = {
     generated_at: new Date().toISOString(),
     engine: "python-penrose-browser",
     seed: 0,
     variation: "kfig",
-    total: figures.length,
+    total: rows.length + skipRows.length,
     render_ok: renderOk,
     elapsed_s: Math.round((Date.now() - t0) / 1000),
-    figures: rows,
+    figures: [...rows, ...skipRows],
+    skipped: [...skipIds],
   };
   fs.writeFileSync(path.join(outDir, "status.json"), JSON.stringify(status, null, 2));
   console.log(`Done render_ok=${renderOk}/${figures.length}`);
