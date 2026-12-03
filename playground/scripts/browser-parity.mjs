@@ -120,7 +120,7 @@ async function main() {
     await bootPage();
   }
 
-  async function withReload(runOnce) {
+  async function withReload(runOnce, retriesLeft = 1) {
     try {
       return await Promise.race([
         runOnce(),
@@ -133,8 +133,9 @@ async function main() {
       if (!/fatally failed|Pyodide|timeout|TopologyException|CppException|__KFIG_RENDER|Execution context|Not attached/i.test(msg)) {
         throw e;
       }
+      if (retriesLeft <= 0) throw e;
       await resetPage();
-      return runOnce();
+      return withReload(runOnce, retriesLeft - 1);
     }
   }
 
