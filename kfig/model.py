@@ -510,7 +510,7 @@ def _touch_line_curve(panel, l, c, env):
     (x0, x1), (y0, y1) = panel.view_for(env)
     span = max(x1 - x0, y1 - y0) * 1.5
     d = unit(l.d); P0 = l.p
-    ts = np.linspace(-span, span, 801)
+    ts = np.linspace(-span, span, 401)
     with np.errstate(all="ignore"):
         g = np.array([float(F(P0 + t * d)) for t in ts])
     ok = np.isfinite(g)

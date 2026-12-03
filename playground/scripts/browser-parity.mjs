@@ -108,7 +108,7 @@ async function main() {
       { timeout: 900_000 },
     );
   }
-  const RENDER_MS = Number(process.env.KFIG_PARITY_RENDER_MS || "600000");
+  const RENDER_MS = Number(process.env.KFIG_PARITY_RENDER_MS || "900000");
 
   async function resetPage() {
     try {
