@@ -1,0 +1,4 @@
+# 주사위와 주머니 A(흰 공 2개, 검은 공 4개), B(흰 공 3개, 검은 공 3개)
+dice(top=1, left=4, right=5)
+bag(white=2, black=4, caption="A")
+bag(white=3, black=3, caption="B")

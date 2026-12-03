@@ -8,6 +8,9 @@ const playgroundDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   base: "/kfig/",
+  build: {
+    target: "es2022",
+  },
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

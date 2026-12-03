@@ -1,0 +1,7 @@
+# 함수 f(x) = e^x + x 의 그래프
+axes(x=[-2.8, 5.5], y=[-1.9, 5.9])
+f(x) = exp(x) + x
+graph(f, -2.05, 1.53) thick
+g = graph(f, 1.18, 1.28) hidden
+ytick(1)
+label(g, "f(x)=e^x+x", dir=right)

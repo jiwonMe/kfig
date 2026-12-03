@@ -1,0 +1,15 @@
+# 직선 y=2x+k 가 두 함수 y=(2/3)^(x+3)+1, y=(2/3)^(x+1)+8/3 의 그래프와 만나는 점 P, Q, |PQ| = √5
+param k in (3, 8) ~ 5.5
+axes(x=[-4.8, 1.6], y=[-0.9, 6.8])
+f(x) = (2/3)^(x+3) + 1
+g(x) = (2/3)^(x+1) + 8/3
+l(x) = 2x + k
+graph(f, -4.8, 1.6)
+graph(g, -4.5, 1.6)
+graph(l, -3.3, 0.6)
+P = meet(graph(l, -3.3, 0.6), graph(f, -4.8, 1.6))
+Q = meet(graph(l, -3.3, 0.6), graph(g, -4.5, 1.6))
+|PQ| = sqrt(5)
+label(graph(f, -4.8, 1.6), "y=\left(\frac{2}{3}\right)^{x+3}+1")
+label(graph(g, -4.5, 1.6), "y=\left(\frac{2}{3}\right)^{x+1}+\frac{8}{3}")
+label(graph(l, -3.3, 0.6), "y=2x+k")

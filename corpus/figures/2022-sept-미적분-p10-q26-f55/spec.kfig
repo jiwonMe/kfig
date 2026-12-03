@@ -1,0 +1,21 @@
+# 곡선 y = sqrt((3x+1)/x^2) (x>0), x축, x=1, x=2로 둘러싸인 밑면, 단면이 정사각형인 입체도형
+figure space angle=32 depth=0.75 xangle=-15
+axes(x=[-0.9, 3.2], y=[-0.9, 4.6])
+f(x) = sqrt((3x + 1)/x^2)
+crosssection(f, 1, 2, shape="square", at=[1.6])
+pcurve(t, (t, f(t), 0), 0.45, 3.1) solid
+pcurve(t, (t, 0, f(t)), 1, 2)
+pcurve(t, (t, f(t), f(t)), 1, 2)
+segment((1, 0, 0), (1, 0, f(1)))
+segment((1, 0, f(1)), (1, f(1), f(1)))
+segment((2, 0, 0), (2, 0, f(2)))
+segment((2, 0, f(2)), (2, f(2), f(2)))
+segment((2, f(2), 0), (2, f(2), f(2)))
+segment((1, 0, 0), (2, 0, 0))
+segment((1, f(1), 0), (1, f(1), f(1))) dashed
+segment((0, -0.9, 0), (0, 4.6, 0)) thin solid
+line((1, -0.4, 0), (1, 4.4, 0))
+line((2, -0.4, 0), (2, 4.4, 0))
+label(pcurve(t, (t, f(t), 0), 0.45, 3.1), "y=\sqrt{\frac{3x+1}{x^2}}", dir=right)
+label(line((1, -0.4, 0), (1, 4.4, 0)), "x=1", dir=left)
+label(line((2, -0.4, 0), (2, 4.4, 0)), "x=2", dir=left)

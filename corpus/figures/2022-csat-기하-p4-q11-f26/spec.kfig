@@ -1,0 +1,21 @@
+# 2023 수능 11번 — f(x) = tan(πx/a), 직선 OAB, 정삼각형 ABC
+param a in (1, 5) ~ 2.3
+param s in (0.1, 2) ~ 0.58
+axes(x=[-1.5, 3.4], y=[-2.2, 2.6])
+f(x) = tan(pi x / a)
+graph(f, -0.37a, 0.38a)
+graph(f, 0.63a, a)
+O = (0, 0)
+A = (-s, f(-s))
+B = (s, f(s))
+h = line(A, A + (1, 0)) hidden
+C = meet(h, graph(f, 0.63a, a), which=right)
+|AB| = |AC|
+|AB| = |BC|
+line(A, B)
+polygon(A, B, C)
+label(O, "\mathrm{O}", dir=left)
+label(B, "\mathrm{B}", dir=left)
+label(C, "\mathrm{C}", dir=right)
+label(A, "\mathrm{A}", dir=left)
+label(graph(f, -0.37a, 0.38a), "y=f(x)")

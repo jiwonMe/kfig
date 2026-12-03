@@ -1,0 +1,18 @@
+# 함수 y=f(x)의 그래프
+axes(x=[-3.1, 3.0], y=[-0.6, 3.5])
+f(x) = piecewise(x <= -1: 2 - 0.22(x + 1)^2, x < 0: x + 2, x <= 1: 2 - x, else: 2 + 0.22(x - 1)^2)
+g(x) = 2 + 0.22(x - 1)^2
+graph(f, -2.7, 1) bold
+graph(g, 1, 2.9) bold
+dot((-1, 2), (0, 3), (1, 1))
+hollow((-1, 1), (0, 2), (1, 2))
+segment((-1, 0), (-1, 2)) dashed thin
+segment((1, 0), (1, 2)) dashed thin
+segment((-1, 2), (1, 2)) dashed thin
+segment((-1, 1), (1, 1)) dashed thin
+xtick(-1)
+xtick(1)
+ytick(3)
+text((-0.13, 0.8), "1")
+text((-0.15, 2.17), "2")
+label(graph(g, 1, 2.9), "y=f(x)", dir=top)

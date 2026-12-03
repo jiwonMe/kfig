@@ -10,7 +10,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b --noEmit",
-    "preview": "vite preview --port 4173"
+    "preview": "vite preview --port 4173",
+    "parity": "node scripts/browser-parity.mjs"
   },
   "dependencies": {
     "@codemirror/commands": "^6.8.1",
@@ -20,23 +21,29 @@
     "@fontsource/geist-mono": "^5.2.6",
     "@fontsource/geist-sans": "^5.2.5",
     "@lezer/highlight": "^1.2.1",
+    "@penrose/core": "3.3.1",
     "@uiw/react-codemirror": "^4.24.2",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
     "katex": "^0.16.22",
     "lucide-react": "^0.513.0",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-resizable-panels": "^3.0.4",
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.1.11",
     "@types/katex": "^0.16.7",
     "@types/node": "^26.6.11",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "^1.51.0",
+    "sharp": "^0.34.1",
     "tailwindcss": "^4.1.11",
     "typescript": "~5.8.3",
     "vite": "^6.3.5"

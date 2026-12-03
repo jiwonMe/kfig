@@ -7,16 +7,14 @@ import { CommandPalette } from "./components/CommandPalette";
 import { fetchManifest, loadExampleSource } from "./lib/examples";
 import { useRenderWorker } from "./hooks/useRenderWorker";
 import { cn } from "./lib/cn";
-import type { ExampleEntry } from "./types";
+import type { ExampleEntry, RenderEngine } from "./types";
 import "katex/dist/katex.min.css";
 
-const DEFAULT_SOURCE = `# WASM 로딩 전에도 편집할 수 있습니다
-scene {
-  A = (0, 0)
-  B = (2, 0)
-  C = (1, 1.5)
-  draw triangle A B C
-}
+const DEFAULT_SOURCE = `# Python 컴파일러 + Penrose (기본 엔진)
+figure
+segment(A, B)
+segment(B, C)
+segment(C, A)
 `;
 
 export default function App() {
@@ -24,7 +22,8 @@ export default function App() {
   const [examples, setExamples] = useState<ExampleEntry[]>([]);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [hydrated, setHydrated] = useState(false);
-  const { preview, status, renderNow } = useRenderWorker(source, hydrated);
+  const [engine, setEngine] = useState<RenderEngine>("python");
+  const { preview, status, renderNow } = useRenderWorker(source, hydrated, engine);
 
   const statusError =
     preview.kind === "error" ||
@@ -79,6 +78,8 @@ export default function App() {
       <TopBar
         status={status}
         statusError={statusError}
+        engine={engine}
+        onEngineChange={setEngine}
         onOpenCommand={() => setPaletteOpen(true)}
       />
       <div className={cn("min-h-0 flex-1 flex-col md:flex md:flex-row")}>

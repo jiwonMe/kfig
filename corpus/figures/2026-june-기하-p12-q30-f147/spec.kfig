@@ -1,0 +1,8 @@
+# 2020 수능 30번 — 직사각형 ABCD, AB = 6, AD = 8
+polygon(A, B, C, D)
+vertical(B, A)
+horizontal(B, C)
+horizontal(A, D)
+vertical(C, D)
+|AB| = 6
+|AD| = 8

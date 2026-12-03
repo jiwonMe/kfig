@@ -1,0 +1,34 @@
+# 길이 2인 선분 AB를 지름으로 하는 반원, ∠PAB = θ, ∠QBA = 2θ, R = AP ∩ BQ, 정삼각형 STU (UT ∥ AB)
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+hide(O)
+sc = semicircle(A, B) thick
+segment(A, B) thick
+param t in (0.2, 0.5) ~ 0.36
+on(P, sc)
+on(Q, sc)
+angle(P, A, B) = t
+angle(Q, B, A) = 2t
+R = meet(segment(A, P), segment(B, Q))
+segment(A, P) thick
+segment(B, Q) thick
+on(S, segment(A, B))
+on(T, segment(B, R))
+on(U, segment(A, R))
+parallel(line(U, T), line(A, B))
+|ST| = |TU|
+|TU| = |US|
+polygon(S, T, U) fill thick
+rf = region(segment(A, R), R, segment(R, Q), Q, piece(sc, Q, A), A)
+F = (A + Q + R)/3 + (-0.05, 0.05)
+hide(F)
+text(F, "f(\theta)")
+label(polygon(S, T, U), "g(\theta)")
+angle(P, A, B)
+angle(A, B, Q)
+K = polar(A, 0.2, t/2)
+L = polar(B, 0.2, pi - t)
+hide(K, L)
+text(K, "\theta")
+text(L, "2\theta")

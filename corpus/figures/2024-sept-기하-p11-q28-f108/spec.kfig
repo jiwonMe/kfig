@@ -1,0 +1,29 @@
+# 중심 A(0,0,1), 반지름 4인 구 S; xy평면과의 교원 C; C 위의 P, Q (A에서 PQ까지 거리 2); PQ를 지름으로 하는 구 T; S∩T 위의 점 B (z>0)
+figure space view=orth azim=-90 elev=10
+A = (0, 0, 1)
+s = sphere(A, 4)
+p = plane((0, 0, 0), (1, 0, 0), (0, 1, 0)) hidden
+c = section(p, s) fill
+on(P, c)
+on(Q, c)
+dist(A, line(P, Q)) = 2
+segment(P, Q) bold
+M = mid(P, Q)
+hide(M)
+t = sphere(M, P)
+on(B, s)
+on(B, t)
+z(B) > 0
+k = circle(P, Q, B) thick
+prefer y(P) < -3
+prefer x(P) < 0
+prefer x(Q) > 2.5
+prefer y(Q) > -1
+prefer y(M) < -1
+prefer z(B) > 3
+prefer y(B) < y(Q)
+prefer y(B) > y(P)
+dot(A, B)
+text(A + (0, 4.3, 3.0), "S")
+text(M + (0, -1.15|M P|, -0.6|M P|), "T")
+label(c, "C", dir=right)

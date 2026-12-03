@@ -1,0 +1,15 @@
+# 한 변의 길이가 8인 정사각형 ABCD에 AB, CD를 지름으로 하는 두 반원이 바깥쪽으로 붙어 있는 종이
+# P: 호 AB의 삼등분점 중 B에 가까운 점, Q: 호 CD의 중점
+square(A, B, C, D)
+vertical(B, A)
+|AB| = 8
+s1 = semicircle(B, A)
+s2 = semicircle(D, C)
+M = mid(A, B)
+N = mid(C, D)
+hide(M, N)
+P = rotate(B, M, -60deg)
+Q = rotate(C, N, 90deg)
+on(P, s1)
+on(Q, s2)
+dot(P, Q)

@@ -1,0 +1,32 @@
+# AB=1, BC=2, M = BC 중점, H = M에서 AB에 내린 수선의 발, 원(M, MH)과 AM의 교점 D, HC와 DM의 교점 E
+horizontal(B, C)
+|AB| = 1
+|BC| = 2
+param t in (0.3, 1.4) ~ 0.91
+angle(A, B, C) = t
+prefer above(A, line(B, C))
+M = mid(B, C)
+H = foot(M, line(A, B))
+w = circle(M, H) hidden
+D = meet(w, segment(A, M))
+E = meet(segment(H, C), segment(D, M))
+G = meet(w, segment(B, C), which=left)
+hide(G)
+arc(M, D, G)
+segment(A, B)
+segment(B, C)
+segment(A, M)
+segment(H, C)
+segment(H, M)
+segment(D, C)
+polygon(C, D, E) fill
+polygon(M, E, H) fill
+rightangle(B, H, M)
+label(angle(A, B, C), "\theta")
+label(polygon(C, D, E), "f(\theta)")
+Q = centroid(M, E, H)
+hide(Q)
+text(Q, "g(\theta)")
+label(M, "\mathrm{M}", dir=bottom)
+dimension(B, A, "1")
+dimension(B, C, "2", bulge=0.07)

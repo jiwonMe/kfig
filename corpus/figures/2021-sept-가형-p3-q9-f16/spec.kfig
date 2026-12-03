@@ -1,0 +1,2 @@
+# 다섯 명이 둘러앉을 수 있는 원 모양의 탁자 (좌석은 흰색 원)
+roundtable(5, seats=white)

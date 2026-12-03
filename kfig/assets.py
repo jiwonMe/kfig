@@ -390,9 +390,11 @@ def flipcard(A, front, back, captions=("앞면", "뒷면")):
         A.path(rrect(x - 0.72, -1.0, x + 0.72, 1.0, 0.05), closed=True, fill="#ffffff", width=A.S["w"] * 0.6)
         A.text(t, V(x, 0), 1.6)
         if captions: A.text(captions[i], V(x, -1.65), 1.2)
-    arc = [V(1.5 + 0.38 * math.cos(t), 0.1 + 0.3 * math.sin(t)) for t in np.linspace(-2.6, 2.6, 30)]
-    A.path(arc, width=A.S["w"] * 2.2)
-    e = arc[0]; A.path([V(e[0] - 0.05, e[1] + 0.22), e, V(e[0] + 0.22, e[1] + 0.02)], width=A.S["w"] * 2.2)
+    arc = [V(1.5 + 0.38 * math.cos(t), 0.1 + 0.3 * math.sin(t)) for t in np.linspace(-1.85, 1.85, 24)]
+    A.path(arc, width=A.S["w"] * 1.6, layer=2)
+    e = arc[0]
+    ah = V(e[0] - 0.12, e[1] + 0.08)
+    A.path([ah, e, V(e[0] + 0.14, e[1] - 0.06)], width=A.S["w"] * 1.6, layer=2)
 
 def roundtable(A, n, seats=True, shape="circle"):
     r = 2.0

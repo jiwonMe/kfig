@@ -1,0 +1,18 @@
+# 14번 — f(x) = tan(x/k), 0 ≤ x < 3kπ/2, x ≠ kπ/2; P(0,p), A, B on y=p; C on y=-p; AB = 3PA, area(OCB) = 5π/3
+param k in (0.5, 5) ~ 1
+param p in (0.2, 10) ~ 1.7
+axes(x=[-0.5, 4.9], y=[-2.6, 2.7])
+f(x) = tan(x/k)
+graph(f, 0, 1.2k)
+graph(f, (pi - 1.2)k, (pi + 1.2)k)
+O = (0, 0)
+P = (0, p)
+lp = line((-0.5, p), (4.8, p))
+lm = line((-0.5, -p), (4.8, -p))
+A = meet(graph(f, 0, 1.2k), lp)
+B = meet(graph(f, (pi - 1.2)k, (pi + 1.2)k), lp, which=right)
+C = meet(graph(f, (pi - 1.2)k, (pi + 1.2)k), lm, which=left)
+|AB| = 3|PA|
+area(O, C, B) = 5pi/3
+polygon(O, C, B) fill
+label(graph(f, (pi - 1.2)k, (pi + 1.2)k), "y=f(x)")

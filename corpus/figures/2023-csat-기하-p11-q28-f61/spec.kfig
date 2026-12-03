@@ -1,0 +1,20 @@
+# 두 초점 F(c,0), F'(-c,0)인 쌍곡선 C, y축 위의 점 A, AF는 점근선과 평행, AP:PP' = 5:6, PF = 1
+param a in (0.3, 3) ~ 1.15
+param b in (0.3, 4) ~ 1.5
+param c in (0.5, 5) ~ 1.9
+c^2 = a^2 + b^2
+axes(x=[-2.6, 2.6], y=[-0.8, 3.6])
+hyp = curve(x^2/a^2 - y^2/b^2 = 1)
+F = (c, 0)
+F' = (-c, 0)
+param t in (0.5, 10) ~ 2.5
+A = (0, t)
+slope(line(A, F)) = -b/a
+P = meet(segment(A, F), hyp)
+P' = meet(segment(A, F'), hyp)
+|AP| / |PP'| = 5/6
+|PF| = 1
+line(A, F)
+segment(A, F')
+segment(P, P')
+label(hyp, "C")

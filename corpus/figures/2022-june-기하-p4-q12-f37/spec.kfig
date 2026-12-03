@@ -1,0 +1,16 @@
+# 삼각형 ABC, AB=4, AC=5, cos∠BAC = 1/8, D on AC, E on BC, ∠BAC = ∠BDA = ∠BED
+polygon(A, B, C)
+|AB| = 4
+|AC| = 5
+cos(angle(B, A, C)) = 1/8
+on(D, segment(A, C))
+on(E, segment(B, C))
+angle(B, D, A) = angle(B, A, C)
+angle(B, E, D) = angle(B, A, C)
+segment(B, D)
+segment(D, E)
+angle(B, A, C)
+angle(B, D, A)
+angle(B, E, D)
+dimension(B, A, "4")
+dimension(A, C, "5")

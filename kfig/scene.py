@@ -1,6 +1,6 @@
 """Turn a solved panel into px primitives + placed labels (KICE house style)."""
 from __future__ import annotations
-import math, re
+import math, os, re
 import numpy as np
 from . import geom as G
 from .geom import GeoFail, V, norm, unit
@@ -279,6 +279,11 @@ class Scene:
                     np.linalg.norm(np.asarray(p, float) - self.P(np.zeros(3))) < 1e-6:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
+        if os.environ.get("KFIG_PYODIDE") != "1" and getattr(self, "xsec_shadow", None) is not None:
+            try:
+                self._hide_floor_lines()
+            except Exception:
+                pass
 
     def _value(self, st):
         e = st.expr
@@ -333,22 +338,27 @@ class Scene:
         k0 = len(self.prims)
         self._add_curve3(pts3, mods, closed, force, owner, full, width)
         P3 = np.array([np.asarray(p, float) for p in pts3])
-        if (len(P3) == 2 and P3.shape[1] == 3 and np.all(np.abs(P3[:, 2]) < 1e-9) and "dashed" not in mods
+        if (len(P3) == 2 and P3.shape[1] == 3 and np.all(np.abs(P3[:, 2]) < 1e-3) and "dashed" not in mods
                 and "bold" not in mods):
             for pr in self.prims[k0:]: pr.floor = True
 
     def _hide_floor_lines(self):
         """KICE 부피 figures: the floor lines x = k disappear where the solid stands in front of them."""
-        sh = getattr(self, "xsec_shadow", None)
-        if sh is None or sh.is_empty: return
-        from shapely.geometry import LineString
+        from .shapely_robust import line_coords_after_difference, prep_shadow
+
+        sh = prep_shadow(getattr(self, "xsec_shadow", None))
+        if sh is None or sh.is_empty:
+            return
         out = []
         for pr in self.prims:
-            if not getattr(pr, "floor", False) or len(pr.pts) < 2: out.append(pr); continue
-            g = LineString([tuple(map(float, q)) for q in pr.pts]).difference(sh)
-            for piece in getattr(g, "geoms", [g]):
-                if piece.is_empty or piece.length < 1e-9: continue
-                q = Prim([np.array(c) for c in piece.coords], width=pr.width, dash=pr.dash, layer=getattr(pr, "layer", 1))
+            if not getattr(pr, "floor", False) or len(pr.pts) < 2:
+                out.append(pr)
+                continue
+            for ring in line_coords_after_difference(pr.pts, sh):
+                if len(ring) < 2:
+                    continue
+                q = Prim([np.array(c) for c in ring], width=pr.width, dash=pr.dash, layer=getattr(pr, "layer", 1))
+                q.floor = True
                 out.append(q)
         self.prims[:] = out
 
@@ -411,7 +421,12 @@ class Scene:
                 pl = self._clip_to_view([a, b]); a, b = pl[0], pl[-1]
             if is3: self.add_curve3([a, b], mods)
             else: self.prims.append(Prim([a, b], width=w, dash=dash))
-            if val.kind == "vector" or "arrow" in mods:
+            want_arrow = val.kind == "vector" or "arrow" in mods
+            if want_arrow and is3 and self.axes is not None and val.kind == "segment" and "arrow" in mods:
+                o3, e3 = np.asarray(a, float), np.asarray(b, float)
+                if abs(o3[0]) < 1e-6 and abs(o3[2]) < 1e-3 and abs(e3[0]) < 1e-6 and abs(e3[2]) < 1e-3:
+                    want_arrow = False
+            if want_arrow:
                 self.math_items.append(("arrow", (self.P(a), self.P(b)), w))
             return
         if isinstance(val, G.Circle):
@@ -664,7 +679,7 @@ class Scene:
             if shape == "semicircle":
                 return [V(x, y / 2 + y / 2 * math.cos(t), y / 2 * math.sin(t)) for t in np.linspace(0, math.pi, n)]
             raise KFigError(None, f"crosssection(shape={shape}): use square, rectangle (height=), triangle, righttriangle, semicircle")
-        xs = np.linspace(a, b, 56)
+        xs = np.linspace(a, b, 48)
         w3 = np.asarray(self.proj.w, float)                    # away from the viewer
         S = [sec(x) for x in xs]
         m = len(S[0]); closed_sec = True
@@ -692,23 +707,36 @@ class Scene:
                 band = [S[k][q % m] for q in range(i, j + 2)] + [S[k + 1][q % m] for q in range(j + 1, i - 1, -1)]
                 self.prims.append(Prim([self.P(p) for p in band], closed=True, width=0.35, fill=light, stroke=light, layer=0))
                 i = j + 1
-        from shapely.geometry import Polygon as _Poly
-        from shapely.ops import unary_union
+        from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
+
+        pyodide = os.environ.get("KFIG_PYODIDE") == "1"
         polys = []
-        for k in range(len(xs) - 1):
-            for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
-                quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
-                pg = _Poly([tuple(map(float, q)) for q in quad]).buffer(0)
-                if pg.area > 0: polys.append(pg)
-        for x0 in (a, b):
-            pg = _Poly([tuple(map(float, self.P(p))) for p in sec(x0)]).buffer(0)
-            if pg.area > 0: polys.append(pg)
-        shadow = unary_union(polys) if polys else None
-        if shadow is not None:
-            # shrink a hair so lines touching the solid's outline (its base edges) are kept
-            shadow = shadow.buffer(-1e-3 * max(1e-9, (shadow.bounds[2] - shadow.bounds[0])))
-            old = getattr(self, "xsec_shadow", None)
-            self.xsec_shadow = shadow if old is None else old.union(shadow)
+        if not pyodide:
+            for k in range(len(xs) - 1):
+                for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
+                    quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
+                    pg = robust_polygon(quad)
+                    if pg is not None:
+                        polys.append(pg)
+            for x0 in (a, b):
+                pg = robust_polygon([self.P(p) for p in sec(x0)])
+                if pg is not None:
+                    polys.append(pg)
+            shadow = None
+            try:
+                shadow = safe_unary_union(polys)
+                if shadow is not None:
+                    shadow = prep_shadow(shadow)
+                    old = getattr(self, "xsec_shadow", None)
+                    try:
+                        self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
+                    except Exception:
+                        self.xsec_shadow = shadow
+            except Exception:
+                caps = [robust_polygon([self.P(p) for p in sec(x0)]) for x0 in (a, b)]
+                self.xsec_shadow = safe_unary_union([c for c in caps if c is not None])
+        else:
+            shadow = None
         cap_front = {a: float(np.dot(V(-1, 0, 0), w3)) < 0, b: float(np.dot(V(1, 0, 0), w3)) < 0}
         for x0 in (a, b):                                       # end sections
             if cap_front[x0]:
@@ -891,17 +919,44 @@ class Scene:
                 cen = np.mean(allp, 0) if allp else (a + b) / 2
                 t = b - a; L = norm(t); nrm = V(-t[1], t[0]) / (L + 1e-15)
                 side = c.kw.get("side")
-                sgn = 1.0 if np.dot((a + b) / 2 - cen, nrm) >= 0 else -1.0
-                def _is_edge():
+                tol = max(1e-5, 2e-4 * (self.ref3 if self.panel.dim == 3 else max(L, 1.0)))
+
+                def _pair_match(p, q, u, v):
+                    return (norm(p - u) + norm(q - v) < tol) or (norm(p - v) + norm(q - u) < tol)
+
+                def _poly_edge_sgn():
                     for _st, v in getattr(self, "_draw_vals", []):
                         if isinstance(v, G.Polygon):
-                            P_ = [np.asarray(q, float) for q in v.pts]
+                            P_ = [np.asarray(self.P(q), float) for q in v.pts]
                             for i in range(len(P_)):
                                 e0, e1 = P_[i], P_[(i + 1) % len(P_)]
-                                if (np.allclose(e0, A_) and np.allclose(e1, B_)) or (np.allclose(e0, B_) and np.allclose(e1, A_)):
-                                    return True
-                    return False
-                if abs(t[1]) < 0.35 * abs(t[0]) and not isinstance(side, Name) and not _is_edge():
+                                if _pair_match(e0, e1, a, b):
+                                    pc = np.mean(P_, 0)
+                                    return 1.0 if np.dot((a + b) / 2 - pc, nrm) >= 0 else -1.0
+                    return None
+
+                def _arc_chord_sgn():
+                    for _st, v in getattr(self, "_draw_vals", []):
+                        if isinstance(v, G.Arc):
+                            c0 = v.circ
+                            o = np.asarray(self.P(c0.c), float)
+                            ra, rb = norm(a - o), norm(b - o)
+                            if abs(ra - rb) > tol or min(ra, rb) < tol:
+                                continue
+                            tm = c0.at((v.t0 + v.t1) / 2)
+                            am = np.asarray(self.P(tm), float)
+                            return -1.0 if np.dot(am - (a + b) / 2, nrm) > 0 else 1.0
+                    return None
+
+                def _is_edge():
+                    return _poly_edge_sgn() is not None
+
+                sgn = _poly_edge_sgn()
+                if sgn is None:
+                    sgn = _arc_chord_sgn()
+                if sgn is None:
+                    sgn = 1.0 if np.dot((a + b) / 2 - cen, nrm) >= 0 else -1.0
+                if abs(t[1]) < 0.35 * abs(t[0]) and not isinstance(side, Name) and not _is_edge() and _arc_chord_sgn() is None:
                     sgn = 1.0 if nrm[1] >= 0 else -1.0       # KICE: a horizontal mark that is not a side bulges upward
                 if isinstance(side, Name) and side.id in ("in", "inside"): sgn = -sgn
                 if isinstance(side, Name) and side.id in ("up", "down", "left", "right"):

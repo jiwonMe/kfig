@@ -1,0 +1,27 @@
+# 타원 C1: x^2/a^2 + y^2 = 1 (초점 F, F'), 타원 C2 (초점 G, G', C1의 두 꼭짓점 (±a,0)을 지남)
+param a in (1.05, 5) ~ 1.5
+param c in (0.1, 5)
+param d in (1.01, 10)
+param b2 in (1.01, 10)
+c^2 = a^2 - 1
+d^2 = b2^2 - a^2
+axes(x=[-2.6, 2.6], y=[-2.9, 2.8])
+c1 = curve(x^2/a^2 + y^2 = 1)
+c2 = curve(x^2/a^2 + y^2/b2^2 = 1)
+O = (0, 0)
+F = (c, 0)
+F' = (-c, 0)
+G = (0, d)
+G' = (0, -d)
+P = meet(line(F, G), c1, which=top)
+Q = meet(line(F', P), c2, which=right)
+|GP| = |PF|
+|GP| + |PF'| = 2sqrt(2)
+segment(G, F)
+segment(G, Q)
+segment(F', Q)
+segment(G', Q)
+hide(P)
+text(P + (0.02, -0.17), "\mathrm{P}")
+text((-0.45a, -1.12), "C_1")
+text((-0.9a - 0.05, -0.62b2), "C_2")

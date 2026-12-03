@@ -1,0 +1,29 @@
+# 직사각형 AB1C1D1, AB1=2, AD1=4, E1: AD1을 3:1 내분, F1E1=F1C1, ∠E1F1C1=π/2, 사각형 E1F1C1D1 색칠
+figure caption="\boldsymbol{R_1}" caption_at=left
+rectangle(A, B_1, C_1, D_1)
+vertical(B_1, A)
+|AB_1| = 2
+|AD_1| = 4
+E_1 = divide(A, D_1, 3, 1)
+F_1 = rotate(C_1, mid(E_1, C_1), -90deg)
+polygon(E_1, F_1, C_1, D_1) fill
+segment(E_1, C_1)
+rightangle(E_1, F_1, C_1)
+
+figure caption="\boldsymbol{R_2}" caption_at=left next=down
+rectangle(A, B_1, C_1, D_1)
+vertical(B_1, A)
+|AB_1| = 2
+|AD_1| = 4
+for k in 1..2:
+    E_{k} = divide(A, D_{k}, 3, 1)
+    F_{k} = rotate(C_{k}, mid(E_{k}, C_{k}), -90deg)
+    polygon(E_{k}, F_{k}, C_{k}, D_{k}) fill
+    segment(E_{k}, C_{k})
+    rightangle(E_{k}, F_{k}, C_{k})
+rectangle(A, B_2, C_2, D_2) thin
+on(B_2, segment(A, B_1))
+on(C_2, segment(E_1, F_1))
+|AD_2| = 2|AB_2|
+text(B_1 + (0, -0.45), "\vdots")
+text(mid(B_1, C_1) + (0, -0.45), "\vdots")

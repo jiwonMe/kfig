@@ -1,0 +1,17 @@
+# 직선 x=k와 두 곡선 y=e^{x/2}, y=e^{x/2+3t}의 교점 P, Q; Q를 지나 y축에 수직인 직선과 y=e^{x/2}의 교점 R; |PQ|=|QR|
+param t in (0.05, 1) ~ 0.17
+param k in (0.05, 3) ~ 0.85
+axes(x=[-0.9, 2.7], y=[-0.5, 3.4])
+f(x) = exp(x/2)
+g(x) = exp(x/2 + 3t)
+graph(f, -0.8, 2.45)
+graph(g, -0.8, 1.43)
+P = (k, f(k))
+Q = (k, g(k))
+R = meet(graph(f, -0.8, 2.45), line(Q, Q + (1, 0)))
+|PQ| = |QR|
+line((k, -0.4), (k, 3.4))
+line((-0.75, y(Q)), (2.7, y(Q)))
+label(graph(f, -0.8, 2.45), "y=e^{\frac{x}{2}}", dir=left)
+label(graph(g, -0.8, 1.43), "y=e^{\frac{x}{2}+3t}", dir=left)
+text((k, -0.58), "x=k")

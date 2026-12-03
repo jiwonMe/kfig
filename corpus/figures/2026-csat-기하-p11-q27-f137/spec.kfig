@@ -1,0 +1,28 @@
+figure space angle=90 depth=0.35
+param h in (2, 12)
+cyl = cylinder((0, 0, 0), (0, 0, h), 5/2)
+c1 = bottom(cyl) hidden
+c2 = top(cyl) hidden
+on(A, c1)
+on(B, c1)
+on(C, c2)
+on(D, c2)
+|AB| = 5
+|CD| = 3
+|AD| = |BC|
+parallel(line(A, B), line(C, D))
+H = foot(D, plane(c1))
+area(polygon(A, B, C, D)) = 4 area(polygon(A, B, H))
+polygon(A, B, C, D)
+segment(A, H)
+segment(H, B)
+segment(D, H) dashed
+prefer x(A) < -2
+prefer y(A) > 0.5
+prefer x(B) > 1.5
+prefer y(B) < -0.5
+prefer y(D) > 2.3
+prefer x(C) > 1.8
+prefer y(C) > 0.5
+label(c1, "C_1", dir=bottom)
+label(c2, "C_2", dir=left)

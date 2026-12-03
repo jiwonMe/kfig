@@ -1,0 +1,17 @@
+# 쌍곡선 x^2 - y^2/35 = 1, 초점 F(c,0), F'(-c,0); 제1사분면의 점 P, 직선 PF' 위의 점 Q (|PQ| = |PF|, |PF'| < |QF'|)
+# 삼각형 QF'F ∽ 삼각형 FF'P
+axes(x=[-9, 10], y=[-5, 11])
+h = curve(x^2 - y^2/35 = 1)
+F = (6, 0)
+F' = (-6, 0)
+on(P, h)
+x(P) > 0
+y(P) > 0
+on(Q, line(P, F'))
+between(P, F', Q)
+|PQ| = |PF|
+|QF'| * |PF'| = |F'F|^2
+segment(F', Q)
+segment(P, F)
+segment(Q, F)
+label(h, "x^2-\frac{y^2}{35}=1")

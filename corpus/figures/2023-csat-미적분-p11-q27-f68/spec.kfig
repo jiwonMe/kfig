@@ -1,0 +1,44 @@
+# 부채꼴 OA1B1 (반지름 1, 중심각 π/2), 직사각형 OC1P1D1 (OC1:OD1 = 3:4), 이등변직각삼각형 P1Q1A1 색칠
+figure caption="R_1" caption_at=left
+O = (0, 0)
+A_1 = (1, 0)
+B_1 = (0, 1)
+sector(O, A_1, B_1) bold
+on(P_1, arc(O, A_1, B_1))
+C_1 = foot(P_1, line(O, A_1))
+D_1 = foot(P_1, line(O, B_1))
+4 |OC_1| = 3 |OD_1|
+segment(P_1, C_1)
+segment(P_1, D_1)
+Q_1 = rotate(A_1, mid(P_1, A_1), -90deg)
+polygon(P_1, Q_1, A_1) fill
+rightangle(P_1, Q_1, A_1)
+rightangle(A_1, O, B_1)
+
+figure caption="R_2" caption_at=left next=down
+O = (0, 0)
+A_1 = (1, 0)
+B_1 = (0, 1)
+sector(O, A_1, B_1) bold
+on(P_1, arc(O, A_1, B_1))
+C_1 = foot(P_1, line(O, A_1))
+D_1 = foot(P_1, line(O, B_1))
+4 |OC_1| = 3 |OD_1|
+segment(P_1, C_1)
+segment(P_1, D_1)
+Q_1 = rotate(A_1, mid(P_1, A_1), -90deg)
+polygon(P_1, Q_1, A_1) fill
+rightangle(P_1, Q_1, A_1)
+A_2 = along(O, A_1, |OQ_1|)
+B_2 = along(O, B_1, |OQ_1|)
+arc(O, A_2, B_2) bold
+on(P_2, arc(O, A_2, B_2))
+C_2 = foot(P_2, line(O, A_1))
+D_2 = foot(P_2, line(O, B_1))
+4 |OC_2| = 3 |OD_2|
+segment(P_2, C_2)
+segment(P_2, D_2)
+Q_2 = rotate(A_2, mid(P_2, A_2), -90deg)
+polygon(P_2, Q_2, A_2) fill
+rightangle(P_2, Q_2, A_2)
+rightangle(A_1, O, B_1)

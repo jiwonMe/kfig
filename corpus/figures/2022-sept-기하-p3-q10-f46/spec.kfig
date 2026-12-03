@@ -1,0 +1,16 @@
+# 2022 10번 — y = a sin(bπx) (0 ≤ x ≤ 3/b) 와 직선 y = a 의 교점 A, B; 삼각형 OAB 넓이 5, 기울기 곱 5/4
+param a in (0.5, 5)
+param b in (0.1, 2)
+axes()
+f(x) = a sin(b pi x)
+graph(f, 0, 3/b)
+g(x) = a
+graph(g, -0.4/b, 3.4/b)
+O = (0, 0)
+A = meet(graph(f, 0, 3/b), graph(g), index=1)
+B = meet(graph(f, 0, 3/b), graph(g), index=2)
+area(O, A, B) = 5
+slope(line(O, A)) * slope(line(O, B)) = 5/4
+polygon(O, A, B) fill
+label(graph(f, 0, 3/b), "y=a\sin b\pi x")
+label(graph(g, -0.4/b, 3.4/b), "y=a")

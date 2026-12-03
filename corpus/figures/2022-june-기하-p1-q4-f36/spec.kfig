@@ -1,0 +1,24 @@
+axes(x=[-3.9, 4], y=[-2.7, 2.1])
+f1(x) = -x - 2
+f2(x) = 1
+f3(x) = 1 - x
+f4(x) = x - 2
+graph(f1, -3.8, 0)
+graph(f2, 0, 1)
+graph(f3, 1, 2)
+graph(f4, 2, 3.8)
+dot((0, -2), (1, -1), (2, -1))
+hollow((0, 1), (1, 1), (1, 0), (2, 0))
+segment((1, 1), (3, 1)) dashed thin
+segment((1, 1), (1, -1)) dashed thin
+segment((2, 0), (2, -1)) dashed thin
+segment((0, -1), (2, -1)) dashed thin
+segment((3, 1), (3, 0)) dashed thin
+xtick(-2)
+xtick(1)
+xtick(2)
+xtick(3)
+ytick(1)
+ytick(-1)
+ytick(-2)
+label(graph(f4, 2, 3.8), "y=f(x)", dir=left)

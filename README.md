@@ -30,7 +30,7 @@ tools/rebuild_all.sh                                 # re-render hand ports + co
 |-------|------|
 | `kfig-rs/kfig-core` | Library + `kfig-solve` CLI (`cargo run -p kfig-core --bin kfig-solve -- spec.kfig`) |
 | `kfig-rs/kfig-wasm` | `wasm-bindgen` export `render(source) -> JSON { ok, svg \| error }` |
-| `playground/` | React + Vite playground (CodeMirror, WASM worker, ⌘K 예제 검색, PNG/SVG) |
+| `playground/` | React + Vite playground — **default: Python (Pyodide) + `@penrose/core`**; optional Rust WASM fallback; ⌘K 예제 검색 |
 
 **Parity:** see `docs/RUST_PARITY.md` for specs that do not yet match Python solve/render 1:1.
 
@@ -45,8 +45,10 @@ cargo test -p kfig-core
 # WASM + copy into playground/
 bash tools/build-wasm.sh
 
-# Playground dev server (needs wasm/ from build-wasm.sh)
+# Playground dev server (Python+Penrose default; wasm/ optional for Rust fallback)
 cd playground && npm install && npm run dev
+# 156-figure browser parity vs corpus python.png:
+cd playground && npm run build && npm run parity
 # open http://localhost:5173/kfig/
 
 # Production-like preview under /kfig/

@@ -1,0 +1,12 @@
+# 삼각형 ABC, AD:DB = 3:2, A 중심 D를 지나는 원 O, 원 O와 AC의 교점 E
+# sinA : sinC = 8:5, 넓이 ADE : ABC = 9:35, 외접원 반지름 7, AB < AC
+polygon(A, B, C)
+D = divide(A, B, 3, 2)
+w = circle(A, D)
+E = meet(w, segment(A, C))
+segment(D, E)
+|BC| / |AB| = 8/5
+area(A, D, E) / area(A, B, C) = 9/35
+radius(circle(A, B, C)) = 7
+|AB| < |AC|
+label(w, "O")

@@ -1,0 +1,33 @@
+# 중심 O, 지름 AB = 2인 반원, ∠AOC = π/2, 호 BC 위 P, 호 CA 위 Q (PB = QC), AP 위 R (∠CQR = π/2), S = AP ∩ CO
+horizontal(A, B)
+|AB| = 2
+O = mid(A, B)
+semicircle(A, B)
+segment(A, B)
+on(C, semicircle(A, B))
+angle(A, O, C) = pi/2
+on(P, semicircle(A, B))
+on(Q, semicircle(A, B))
+x(P) > x(C)
+x(Q) < x(C)
+|PB| = |QC|
+param t in (0.1, pi/4) ~ 0.31
+angle(P, A, B) = t
+on(R, segment(A, P))
+angle(C, Q, R) = pi/2
+S = meet(segment(A, P), segment(C, O))
+segment(A, P)
+segment(C, O)
+segment(O, P)
+segment(P, B)
+segment(Q, C)
+segment(Q, R)
+polygon(P, O, B) fill
+polygon(C, Q, R, S) fill
+label(polygon(P, O, B), "f(\theta)")
+label(polygon(C, Q, R, S), "g(\theta)")
+label(angle(P, A, B), "\theta")
+rightangle(C, Q, R)
+rightangle(A, O, C)
+label(O, "\mathrm{O}", dir=bottom)
+dimension(A, B, "2")

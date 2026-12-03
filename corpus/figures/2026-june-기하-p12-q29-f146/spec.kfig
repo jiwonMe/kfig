@@ -1,0 +1,24 @@
+# 두 점 F(c,0), F'(-c,0)을 초점으로 하는 쌍곡선, 제1사분면 위의 점 P, F'P와 y축의 교점 Q,
+# O를 지나고 F'P와 평행한 직선이 쌍곡선과 만나는 제1사분면의 점 R. F'Q = QP, OQ = 2, 삼각형 PQR의 넓이 3
+axes(x=[-5, 5], y=[-2.5, 4.5])
+param a in (0.3, 4) ~ 1.6
+param c in (0.5, 8) ~ 3
+c > a
+O = (0, 0)
+F = (c, 0)
+F' = (-c, 0)
+H = curve(x^2/a^2 - y^2/(c^2 - a^2) = 1)
+on(P, H)
+x(P) > 0
+y(P) > 0
+Q = meet(segment(F', P), line((0, 0), (0, 1)))
+|F'Q| = |QP|
+|OQ| = 2
+m = parline(line(F', P), O)
+R = meet(m, H, which=right)
+area(P, Q, R) = 3
+segment(F', P)
+m
+segment(Q, R)
+segment(P, R)
+dot(F, F')

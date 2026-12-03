@@ -1,0 +1,23 @@
+# 반지름 2√7인 원에 내접하는 삼각형 ABC, ∠A = π/3, 점 A를 포함하지 않는 호 BC 위의 점 D (sin∠BCD = 2√7/7)
+w = circle(O, 2sqrt(7))
+on(A, w)
+on(B, w)
+on(C, w)
+on(D, w)
+distinct(A, B, C, D)
+polygon(A, B, C)
+segment(B, D)
+segment(C, D)
+angle(B, A, C) = pi/3
+sin(angle(B, C, D)) = 2sqrt(7)/7
+horizontal(B, C)
+above(A, line(B, C))
+below(D, line(B, C))
+|AB| > 0.5 |BC|
+x(A) > x(B)
+x(A) < x(C)
+x(D) > x(B)
+prefer x(A) - x(B) = 0.12 |BC|
+prefer x(D) - x(B) = 0.86 |BC|
+label(angle(B, A, C), "\frac{\pi}{3}")
+hide(O)

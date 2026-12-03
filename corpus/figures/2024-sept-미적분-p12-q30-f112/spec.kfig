@@ -1,0 +1,20 @@
+# 길이가 10인 선분 AB를 지름으로 하는 원, AB 위에 AC = 4인 점 C, 원 위의 점 P (∠PCB = θ),
+# P를 지나고 AB에 수직인 직선이 원과 만나는 점 중 P가 아닌 점 Q, 삼각형 PCQ 색칠
+horizontal(A, B)
+|AB| = 10
+O = mid(A, B)
+w = circle(O, A)
+C = along(A, B, 4)
+on(P, w)
+above(P, line(A, B))
+param t in (0.2, 1.4) ~ 0.64
+angle(P, C, B) = t
+m = perpline(line(A, B), P) hidden
+Q = meet(m, w, other=P)
+H = meet(m, line(A, B))
+segment(A, B)
+polygon(P, C, Q) fill
+label(angle(P, C, B), "\theta")
+rightangle(P, H, C)
+label(C, "C", dir=bottom)
+hide(O, H)

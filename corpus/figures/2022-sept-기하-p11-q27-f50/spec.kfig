@@ -1,0 +1,26 @@
+figure space angle=50 depth=0.8
+D = (0, 0, 0)
+solid(A, B, C, D)
+ground(B, C, D)
+|AD| = 3
+|DB| = 2
+|DC| = 2sqrt(3)
+angle(A, D, B) = pi/2
+angle(A, D, C) = pi/2
+angle(B, D, C) = pi/2
+z(A) > 0
+x(B) < x(D)
+y(B) < y(D)
+x(C) > x(D)
+y(C) < y(D)
+prefer y(D) - y(B) > 2 * (x(D) - x(B))
+prefer x(C) > 4 * (y(D) - y(C))
+on(P, segment(B, C))
+param t in (0.3, 0.7) ~ 0.48
+|BP| = t |BC|
+segment(A, P) solid bold
+segment(D, P) solid bold
+rightangle(A, D, B)
+rightangle(A, D, C)
+rightangle(B, D, C)
+label(D, "\mathrm{D}", dir=left)
