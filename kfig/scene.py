@@ -926,7 +926,7 @@ class Scene:
                 def _arc_chord_sgn():
                     for _st, v in getattr(self, "_draw_vals", []):
                         if isinstance(v, G.Arc):
-                            c0 = v.circle
+                            c0 = v.circ
                             o = np.asarray(self.P(c0.c), float)
                             ra, rb = norm(a - o), norm(b - o)
                             if abs(ra - rb) > tol or min(ra, rb) < tol:
