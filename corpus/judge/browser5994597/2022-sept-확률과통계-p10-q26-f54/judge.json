@@ -1,0 +1,56 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Bag A has only 5 balls (2 white, 3 black) instead of the original 6 (2 white, 4 black), so one black ball is missing and the ball count is changed. The ball arrangement in both bags is a neat two-row grid rather than the original scattered layout. Bag shape is much wider and flatter, with a tiny narrow neck. The black balls use a gradient/3D shading instead of flat solid black. The rope is drawn as a flat band rather than a twisted cord. The die is smaller, with slightly different pip appearance.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts and colours match the original (A: 2 white, 3 black; B: 3 white, 2 black), but the balls sit in two neat rows instead of the scattered layout; the black balls are gradient-shaded grey spheres rather than flat solid black; the bag is wider and flatter, with an exaggerated neck and a thin cord rather than a twisted rope; the dice faces and pips look slightly different (the top pip is larger); the labels sit farther below the bags",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bags are wider and squatter than the original, and the balls sit in a different arrangement, though the counts are correct (A: 2 white, 4 black; B: 3 white, 3 black). The dark balls use a gray radial gradient instead of solid black fill. The die's top pip is oversized. The drawstring and neck are drawn as a flat band rather than a twisted rope.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts are correct (A: 2 white and 4 black; B: 3 white and 3 black), but they are arranged in neat rows instead of the original scattered layout. Black balls use a gradient shading instead of solid flat black. The bags are wider and squatter than the original, with a different neck and rope rendering. The die dots look slightly different from the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Bag A has only 5 balls (2 white, 3 black) instead of the original 6 (2 white, 4 black), so one black ball is missing and the ball count is changed. The ball arrangement in both bags is a neat two-row grid rather than the original scattered layout. Bag shape is much wider and flatter, with a tiny narrow neck. The black balls use a gradient/3D shading instead of flat solid black. The rope is drawn as a flat band rather than a twisted cord. The die is smaller, with slightly different pip appearance. | j2: Ball counts and colours match the original (A: 2 white, 3 black; B: 3 white, 2 black), but the balls sit in two neat rows instead of the scattered layout; the black balls are gradient-shaded grey spheres rather than flat solid black; the bag is wider and flatter, with an exaggerated neck and a thin cord rather than a twisted rope; the dice faces and pips look slightly different (the top pip is larger); the labels sit farther below the bags || c1: Bags are wider and squatter than the original, and the balls sit in a different arrangement, though the counts are correct (A: 2 white, 4 black; B: 3 white, 3 black). The dark balls use a gray radial gradient instead of solid black fill. The die's top pip is oversized. The drawstring and neck are drawn as a flat band rather than a twisted rope. | c2: Ball counts are correct (A: 2 white and 4 black; B: 3 white and 3 black), but they are arranged in neat rows instead of the original scattered layout. Black balls use a gradient shading instead of solid flat black. The bags are wider and squatter than the original, with a different neck and rope rendering. The die dots look slightly different from the original.",
+ "confirm_rescued": true
+}

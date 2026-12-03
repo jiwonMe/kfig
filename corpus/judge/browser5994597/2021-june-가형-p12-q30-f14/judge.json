@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p12-q30-f14",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-june-가형-p12-q30-f14.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Dashed lines are somewhat longer-dashed and heavier than in the original; the '1' label sits close to the dashed line; the '-1' and 'O' labels are slightly crowded. Otherwise faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Dashed lines are slightly longer-dashed and heavier than in the original; the '1' tick label sits slightly close to the dashed line; the vertical scale is slightly compressed (the shape is wider and flatter).",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Dashed lines are somewhat longer-dashed and heavier than in the original; the '1' label sits close to the dashed line; the '-1' and 'O' labels are slightly crowded. Otherwise faithful. | j2: Dashed lines are slightly longer-dashed and heavier than in the original; the '1' tick label sits slightly close to the dashed line; the vertical scale is slightly compressed (the shape is wider and flatter).",
+ "confirm_rescued": false
+}

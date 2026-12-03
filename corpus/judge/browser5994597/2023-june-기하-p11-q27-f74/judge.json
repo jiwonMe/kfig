@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p11-q27-f74",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-기하-p11-q27-f74.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none significant; E label sits slightly further left of the intersection than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "label E sits slightly left and below the intersection point compared with the original; minor proportion differences (the trapezoid is slightly shorter); the original's trapezoid edges are slightly bolder",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: none significant; E label sits slightly further left of the intersection than in the original | j2: label E sits slightly left and below the intersection point compared with the original; minor proportion differences (the trapezoid is slightly shorter); the original's trapezoid edges are slightly bolder",
+ "confirm_rescued": false
+}

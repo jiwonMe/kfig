@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-sept-가형-p11-q28-f20.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "semicircle arc drawn thin rather than bold as in original; R label placed to the right of the intersection instead of upper-left; θ label sits slightly farther from its angle arc",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "R label placed right of the point, inside the shaded region, instead of upper-left; g(θ) label sits lower in the region; the semicircle arc is thinner than the bold arc in the original; A/B/O labels are offset slightly lower",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: semicircle arc drawn thin rather than bold as in original; R label placed to the right of the intersection instead of upper-left; θ label sits slightly farther from its angle arc | j2: R label placed right of the point, inside the shaded region, instead of upper-left; g(θ) label sits lower in the region; the semicircle arc is thinner than the bold arc in the original; A/B/O labels are offset slightly lower",
+ "confirm_rescued": false
+}

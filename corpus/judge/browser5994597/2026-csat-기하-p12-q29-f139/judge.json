@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p12-q29-f139",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-기하-p12-q29-f139.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A is placed below-right of the point, squeezed between line AB and the parabola, instead of above-right outside the ellipse as in the original; H label sits slightly higher. Otherwise faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label A is placed below-right of the point, inside the triangle near segment AB, instead of upper-right outside the ellipse as in the original; H label sits slightly higher. Otherwise minor cosmetic differences only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label A is placed below-right of the point, squeezed between line AB and the parabola, instead of above-right outside the ellipse as in the original; H label sits slightly higher. Otherwise faithful. | j2: Label A is placed below-right of the point, inside the triangle near segment AB, instead of upper-right outside the ellipse as in the original; H label sits slightly higher. Otherwise minor cosmetic differences only.",
+ "confirm_rescued": false
+}

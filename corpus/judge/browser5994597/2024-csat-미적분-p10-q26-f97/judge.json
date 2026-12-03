@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-csat-미적분-p10-q26-f97.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels x=3/4π and x=5/4π sit side by side and nearly collide; in the original they are vertically offset. The y=√((1−2x)cos x) label sits tight against the x-axis, and its radical bar extends to the image edge. The y-axis label is placed to the right of the arrow tip rather than to the left. Overall proportions are slightly compressed, though the solid's cross-sections and shading are broadly preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels x=3/4π and x=5/4π sit side by side and nearly touch. The radical label y=√((1−2x)cos x) is crowded against the x-axis, and its overline runs off to the right edge. The figure proportions are more compressed: the solid is shorter and wider relative to the lines. The y-axis arrow and label placement differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels 'x=3/4π' and 'x=5/4π' run into each other with no gap. The equation label 'y=√((1−2x)cos x)' sits cramped against the x-axis and the end of the dashed curve, and its radical bar runs to the image edge. The two vertical lines are not thicker than the axes as in the original. The middle cross-section is shaded darker than in the original. The y label is on the right of the arrow instead of the left. Overall proportions are slightly more compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The labels x=3/4π and x=5/4π run together and nearly touch, with no gap between them. The y=√((1−2x)cos x) label crowds the dashed curve and x-axis, and its radical overline runs to the image edge. The darker cross-section panel sits in a slightly different place than in the original. Proportions are somewhat compressed overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The labels x=3/4π and x=5/4π sit side by side and nearly collide; in the original they are vertically offset. The y=√((1−2x)cos x) label sits tight against the x-axis, and its radical bar extends to the image edge. The y-axis label is placed to the right of the arrow tip rather than to the left. Overall proportions are slightly compressed, though the solid's cross-sections and shading are broadly preserved. | j2: The labels x=3/4π and x=5/4π sit side by side and nearly touch. The radical label y=√((1−2x)cos x) is crowded against the x-axis, and its overline runs off to the right edge. The figure proportions are more compressed: the solid is shorter and wider relative to the lines. The y-axis arrow and label placement differ slightly. || c1: The labels 'x=3/4π' and 'x=5/4π' run into each other with no gap. The equation label 'y=√((1−2x)cos x)' sits cramped against the x-axis and the end of the dashed curve, and its radical bar runs to the image edge. The two vertical lines are not thicker than the axes as in the original. The middle cross-section is shaded darker than in the original. The y label is on the right of the arrow instead of the left. Overall proportions are slightly more compressed. | c2: The labels x=3/4π and x=5/4π run together and nearly touch, with no gap between them. The y=√((1−2x)cos x) label crowds the dashed curve and x-axis, and its radical overline runs to the image edge. The darker cross-section panel sits in a slightly different place than in the original. Proportions are somewhat compressed overall.",
+ "confirm_rescued": false
+}

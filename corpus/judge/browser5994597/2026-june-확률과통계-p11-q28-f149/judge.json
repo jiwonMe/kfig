@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-확률과통계-p11-q28-f149",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-june-확률과통계-p11-q28-f149.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls are flat grey without the original's spherical gradient shading; boxes are proportionally narrower and closer together; minor differences in depth proportions. Same 15 balls in 5 rows of 3 and three open boxes labelled A, B, C.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are flat gray fill without the gradient shading of the original; balls are slightly crowded/closer together; boxes are somewhat shorter and squatter in proportion; the occluded back-edge stubs between boxes are rendered slightly differently",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Balls are flat grey without the original's spherical gradient shading; boxes are proportionally narrower and closer together; minor differences in depth proportions. Same 15 balls in 5 rows of 3 and three open boxes labelled A, B, C. | j2: balls are flat gray fill without the gradient shading of the original; balls are slightly crowded/closer together; boxes are somewhat shorter and squatter in proportion; the occluded back-edge stubs between boxes are rendered slightly differently",
+ "confirm_rescued": false
+}

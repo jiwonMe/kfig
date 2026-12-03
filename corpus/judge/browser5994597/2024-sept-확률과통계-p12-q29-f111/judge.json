@@ -1,0 +1,56 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The flip arrow between the cards is wrong. The original is a near-full elliptical loop with a clear arrowhead pointing left at the top. The redraw is an open hook shape like 'つ' with no visible arrowhead, so the flipping meaning is unclear. The card borders are a much darker, heavier gray than the original's light gray frame. The card corners are more rounded.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Flip arrow is malformed: it is an open hook-shaped curve with no arrowhead instead of the elliptical loop arrow showing the card being turned over. The card border gray is darker and heavier than the original's light gray frame.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The flip arrow between the cards is drawn as an open hook-like curve. It lacks the elliptical loop and clear arrowhead, so the 'turn over' meaning is unclear. The card borders are a much darker, heavier gray than the original's light gray frame.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow between the cards is malformed: it is a small open hook/'つ' shape with no clear arrowhead, not the elliptical loop with a leftward arrowhead in the original. Card borders are a darker, heavier gray than the original's light gray frame. Card outlines are thicker than the original's.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The flip arrow between the cards is wrong. The original is a near-full elliptical loop with a clear arrowhead pointing left at the top. The redraw is an open hook shape like 'つ' with no visible arrowhead, so the flipping meaning is unclear. The card borders are a much darker, heavier gray than the original's light gray frame. The card corners are more rounded. | j2: Flip arrow is malformed: it is an open hook-shaped curve with no arrowhead instead of the elliptical loop arrow showing the card being turned over. The card border gray is darker and heavier than the original's light gray frame. || c1: The flip arrow between the cards is drawn as an open hook-like curve. It lacks the elliptical loop and clear arrowhead, so the 'turn over' meaning is unclear. The card borders are a much darker, heavier gray than the original's light gray frame. | c2: Flip arrow between the cards is malformed: it is a small open hook/'つ' shape with no clear arrowhead, not the elliptical loop with a leftward arrowhead in the original. Card borders are a darker, heavier gray than the original's light gray frame. Card outlines are thicker than the original's.",
+ "confirm_rescued": false
+}

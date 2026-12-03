@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-sept-기하-p11-q28-f108.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C sits at the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the lower front edge. Label S is placed farther from the sphere outline. Outer sphere outlines are drawn with a thinner line weight than the original. T's proportions differ slightly: the left bulge is less pronounced and the intersection ellipse is slightly narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label C sits beside the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the front edge of C. The outer outlines of S and T are thinner than in the original. Minor proportion differences: the circles are slightly shifted and the T region is relatively larger.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label C sits at the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the lower front edge. Label S is placed farther from the sphere outline. Outer sphere outlines are drawn with a thinner line weight than the original. T's proportions differ slightly: the left bulge is less pronounced and the intersection ellipse is slightly narrower. | j2: Label C sits beside the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the front edge of C. The outer outlines of S and T are thinner than in the original. Minor proportion differences: the circles are slightly shifted and the T region is relatively larger.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p5-q14-f136",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-기하-p5-q14-f136.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the upper circle is slightly larger relative to the lower circle. Label font differs slightly (serif Latin instead of the KICE Myeongjo-style font).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the large circle is slightly larger relative to the small circle. Otherwise the figure matches the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Minor proportion differences: the upper circle is slightly larger relative to the lower circle. Label font differs slightly (serif Latin instead of the KICE Myeongjo-style font). | j2: Minor proportion differences: the large circle is slightly larger relative to the small circle. Otherwise the figure matches the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-미적분-p10-q26-f89.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Top edges of the solid are straight, forming a gable roof, instead of the curved edges that follow the curve's height. The solid is shorter and more compact than in the original, which changes the proportions. Placement of the curve and its peak relative to the solid differs slightly. The x=1 and x=2 labels sit close to the line ends rather than below them as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Top edges of the solid are straight instead of curved, so they no longer follow the curve. The solid is flatter and smaller than in the original. The curve does not clearly run along the bottom back edges of the base, and instead appears to cut through the faces at mid-height. The face proportions and position of the dark cross-section differ from the original. The y-axis arrow and label are placed further from the solid.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Top edges of the solid are straight, giving a roof shape, instead of curved as in the original. The solid is noticeably shorter and squatter relative to the axes. The dark cross-section and the dashed vertical are positioned slightly differently. The curve passes over the front face of the solid rather than being hidden behind it. The x=1 and x=2 labels sit beside the lines rather than at their lower-left ends.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Top of the solid is drawn with straight roof-like edges; the original's top edge is curved, following the curve's height. The solid is shorter and squatter than the original, so the square cross-sections look distorted. The overall placement and scale of the solid relative to the curve and axes differ. The 'x = 1' and 'x = 2' labels sit mid-line rather than at the lower ends of the lines.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Top edges of the solid are straight, forming a gable roof, instead of the curved edges that follow the curve's height. The solid is shorter and more compact than in the original, which changes the proportions. Placement of the curve and its peak relative to the solid differs slightly. The x=1 and x=2 labels sit close to the line ends rather than below them as in the original. | j2: Top edges of the solid are straight instead of curved, so they no longer follow the curve. The solid is flatter and smaller than in the original. The curve does not clearly run along the bottom back edges of the base, and instead appears to cut through the faces at mid-height. The face proportions and position of the dark cross-section differ from the original. The y-axis arrow and label are placed further from the solid. || c1: Top edges of the solid are straight, giving a roof shape, instead of curved as in the original. The solid is noticeably shorter and squatter relative to the axes. The dark cross-section and the dashed vertical are positioned slightly differently. The curve passes over the front face of the solid rather than being hidden behind it. The x=1 and x=2 labels sit beside the lines rather than at their lower-left ends. | c2: Top of the solid is drawn with straight roof-like edges; the original's top edge is curved, following the curve's height. The solid is shorter and squatter than the original, so the square cross-sections look distorted. The overall placement and scale of the solid relative to the curve and axes differ. The 'x = 1' and 'x = 2' labels sit mid-line rather than at the lower ends of the lines.",
+ "confirm_rescued": false
+}

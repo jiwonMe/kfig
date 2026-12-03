@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f52",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-sept-기하-p12-q29-f52.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "lines slightly thinner than original; label font differs slightly; point dots slightly larger",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines slightly thinner than the original; label font differs slightly (serif style). Otherwise faithful.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: lines slightly thinner than original; label font differs slightly; point dots slightly larger | j2: Lines slightly thinner than the original; label font differs slightly (serif style). Otherwise faithful.",
+ "confirm_rescued": false
+}

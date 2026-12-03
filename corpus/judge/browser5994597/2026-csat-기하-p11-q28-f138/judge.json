@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p11-q28-f138",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-기하-p11-q28-f138.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 7.0,
+   "problems": "Sphere no longer reaches or crosses edge AB as in the original, so it sits fully inside the face outline. D is placed somewhat lower, which slightly changes the tetrahedron's proportions. The dashed lines BD and BH cross the sphere at slightly different places.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 7.0,
+   "problems": "Tetrahedron is vertically stretched: B and D sit noticeably lower relative to A. The sphere is slightly smaller and lower, so it no longer touches edge AB as it does in the original. Overall configuration, dashed hidden edges and the right-angle mark at H are preserved.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Sphere no longer reaches or crosses edge AB as in the original, so it sits fully inside the face outline. D is placed somewhat lower, which slightly changes the tetrahedron's proportions. The dashed lines BD and BH cross the sphere at slightly different places. | j2: Tetrahedron is vertically stretched: B and D sit noticeably lower relative to A. The sphere is slightly smaller and lower, so it no longer touches edge AB as it does in the original. Overall configuration, dashed hidden edges and the right-angle mark at H are preserved.",
+ "confirm_rescued": false
+}

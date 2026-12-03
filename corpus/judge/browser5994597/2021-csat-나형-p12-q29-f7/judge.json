@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-csat-나형-p12-q29-f7.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag is wider and flatter than the original, with a differently drawn neck and drawstring. The drawstring hangs out to the side instead of down along the bag. The die is drawn somewhat smaller. These are minor cosmetic differences: the ball numbers (3,4 / 4,4,3), their arrangement and the die faces match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement is more grid-like than the original's scattered layout. The bag neck and rope are drawn differently: the rope extends out horizontally instead of hanging down the side. The bag is wider and flatter. The die is smaller and placed higher. Ball counts, numbers and die faces (1, 4, 6) all match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and flatter than the original, with a differently drawn neck and drawstring. The drawstring hangs out to the side instead of down along the bag. The die is drawn somewhat smaller. These are minor cosmetic differences: the ball numbers (3,4 / 4,4,3), their arrangement and the die faces match. | j2: Ball arrangement is more grid-like than the original's scattered layout. The bag neck and rope are drawn differently: the rope extends out horizontally instead of hanging down the side. The bag is wider and flatter. The die is smaller and placed higher. Ball counts, numbers and die faces (1, 4, 6) all match.",
+ "confirm_rescued": false
+}

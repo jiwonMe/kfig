@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-sept-나형-p2-q6-f21.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The 'y=f(x)' label sits very close to the descending segment and nearly touches it; in the original it is placed further right and clear of the line. The curve strokes are thinner than the original's bold graph lines. The dots are slightly smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The 'y=f(x)' label sits very close to the decreasing segment, nearly touching it; in the original it is placed further right. The graph segments are thinner than the original's bold strokes.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The 'y=f(x)' label sits very close to the descending segment and nearly touches it; in the original it is placed further right and clear of the line. The curve strokes are thinner than the original's bold graph lines. The dots are slightly smaller. | j2: The 'y=f(x)' label sits very close to the decreasing segment, nearly touching it; in the original it is placed further right. The graph segments are thinner than the original's bold strokes.",
+ "confirm_rescued": false
+}

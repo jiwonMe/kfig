@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-미적분-p12-q29-f79.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The angle arc for θ at P is very small and barely visible, unlike the clear arc in the original. The θ label sits somewhat far from the vertex. Lines are slightly heavier overall.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The θ angle arc at P is very small and barely visible. The θ label sits farther from P than in the original. Labels R and g(θ) are positioned slightly differently but remain clear.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The angle arc for θ at P is very small and barely visible, unlike the clear arc in the original. The θ label sits somewhat far from the vertex. Lines are slightly heavier overall. | j2: The θ angle arc at P is very small and barely visible. The θ label sits farther from P than in the original. Labels R and g(θ) are positioned slightly differently but remain clear.",
+ "confirm_rescued": false
+}

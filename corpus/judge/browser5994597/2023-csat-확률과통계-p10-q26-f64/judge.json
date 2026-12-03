@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-확률과통계-p10-q26-f64",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-csat-확률과통계-p10-q26-f64.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs (two rows instead of scattered layout), though the counts, numbers and colours match (white 1, white 2, black 1, three black 2). The bag is wider and flatter than the original. The rope/tie is drawn more schematically, as a flat grey band rather than a twisted cord.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball contents match (white 1, 2; black 1, 2, 2, 2), but they are arranged in two neat rows rather than the original scattered layout. The drawstring rope is a thin grey band sticking out to the left, outside the bag, rather than hanging down the bag's side. The bag neck and ruffle are drawn more crudely, and the bag body is flatter and wider.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs (two rows instead of scattered layout), though the counts, numbers and colours match (white 1, white 2, black 1, three black 2). The bag is wider and flatter than the original. The rope/tie is drawn more schematically, as a flat grey band rather than a twisted cord. | j2: Ball contents match (white 1, 2; black 1, 2, 2, 2), but they are arranged in two neat rows rather than the original scattered layout. The drawstring rope is a thin grey band sticking out to the left, outside the bag, rather than hanging down the bag's side. The bag neck and ruffle are drawn more crudely, and the bag body is flatter and wider.",
+ "confirm_rescued": false
+}

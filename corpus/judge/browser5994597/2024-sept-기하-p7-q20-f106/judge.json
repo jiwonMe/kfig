@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-sept-기하-p7-q20-f106.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "angle mark at C is slightly larger and the 3/4π label sits close to it; otherwise near-identical",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "In the redraw, C sits slightly outside the small circle, while the original has it on the circle. The angle labels are slightly smaller than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle mark at C is slightly larger and the 3/4π label sits close to it; otherwise near-identical | j2: In the redraw, C sits slightly outside the small circle, while the original has it on the circle. The angle labels are slightly smaller than in the original.",
+ "confirm_rescued": false
+}

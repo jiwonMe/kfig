@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p12-q29-f34",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-csat-확률과통계-p12-q29-f34.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "graph line slightly heavier than original; the 1/4 level sits slightly lower relative to the axis length (vertical proportion a bit compressed); y-axis extends less above the plot",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "graph line slightly heavier than original; axis arrowheads a bit larger; vertical proportion slightly compressed; y-axis extends less below origin and less above 1/4 relative to original; y=f(x) label spacing differs slightly",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: graph line slightly heavier than original; the 1/4 level sits slightly lower relative to the axis length (vertical proportion a bit compressed); y-axis extends less above the plot | j2: graph line slightly heavier than original; axis arrowheads a bit larger; vertical proportion slightly compressed; y-axis extends less below origin and less above 1/4 relative to original; y=f(x) label spacing differs slightly",
+ "confirm_rescued": false
+}

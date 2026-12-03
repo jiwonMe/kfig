@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-csat-기하-p12-q30-f63.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: equator ellipse slightly taller/more prominent dashing; small-triangle proportions slightly different; overall very close",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the apex and the small triangle sit slightly differently relative to the sphere, and the right equator vertex is slightly higher. The dashed back half of the equator is slightly bolder than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: equator ellipse slightly taller/more prominent dashing; small-triangle proportions slightly different; overall very close | j2: Minor proportion differences: the apex and the small triangle sit slightly differently relative to the sphere, and the right equator vertex is slightly higher. The dashed back half of the equator is slightly bolder than in the original.",
+ "confirm_rescued": false
+}

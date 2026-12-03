@@ -1,0 +1,56 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-sept-미적분-p10-q26-f134.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Shading of the solid is slightly inconsistent, with a faint stray light-grey patch along the top edge between the arcs. The x=√(π/6) and x=√(π/2) labels sit very close together and nearly touch. The y-axis label sits to the right of the arrow tip rather than to the left as in the original. Overall proportions are slightly flatter. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The solid's upper-left outline, the edge joining the small arch to the big arch, is missing or only shown as a fuzzy shading boundary. There is a stray light-gray shading artifact above the solid. The two labels x=√(π/6) and x=√(π/2) sit very close together, almost colliding. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "The solid upper-left edge line joining the small arch top to the large arch top is missing; only faint shading appears there. The shading artifact leaks beyond the outline near the large arch. The two labels x=√(π/6) and x=√(π/2) are crowded close together. The arches are slightly narrower and their proportions differ a little from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Solid's upper-left outline edge (from the small cross-section top to the large one) is missing; only faint shading remains there. The labels x=√(π/6) and x=√(π/2) sit very close together, nearly touching. Line weights are somewhat thinner than the original. Proportions differ slightly, with the solid compressed relative to the axes.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Shading of the solid is slightly inconsistent, with a faint stray light-grey patch along the top edge between the arcs. The x=√(π/6) and x=√(π/2) labels sit very close together and nearly touch. The y-axis label sits to the right of the arrow tip rather than to the left as in the original. Overall proportions are slightly flatter. Line weights are thinner than in the original. | j2: The solid's upper-left outline, the edge joining the small arch to the big arch, is missing or only shown as a fuzzy shading boundary. There is a stray light-gray shading artifact above the solid. The two labels x=√(π/6) and x=√(π/2) sit very close together, almost colliding. Line weights are thinner than in the original. || c1: The solid upper-left edge line joining the small arch top to the large arch top is missing; only faint shading appears there. The shading artifact leaks beyond the outline near the large arch. The two labels x=√(π/6) and x=√(π/2) are crowded close together. The arches are slightly narrower and their proportions differ a little from the original. | c2: Solid's upper-left outline edge (from the small cross-section top to the large one) is missing; only faint shading remains there. The labels x=√(π/6) and x=√(π/2) sit very close together, nearly touching. Line weights are somewhat thinner than the original. Proportions differ slightly, with the solid compressed relative to the axes.",
+ "confirm_rescued": true
+}

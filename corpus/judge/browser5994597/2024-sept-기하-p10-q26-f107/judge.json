@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p10-q26-f107",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-sept-기하-p10-q26-f107.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Slightly different aspect ratio (box appears marginally wider/taller); otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Box is slightly taller and narrower; serif label font differs slightly; otherwise matches the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Slightly different aspect ratio (box appears marginally wider/taller); otherwise matches | j2: Box is slightly taller and narrower; serif label font differs slightly; otherwise matches the original.",
+ "confirm_rescued": false
+}

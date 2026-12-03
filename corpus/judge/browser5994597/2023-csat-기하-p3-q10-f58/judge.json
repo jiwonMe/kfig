@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-csat-기하-p3-q10-f58.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "At the top, the cubic meets the line x=2 right at the line's endpoint. It does not visibly cross and continue past the line as in the original, so the two curves merge into one stroke near the top. The figure is more horizontally compressed and the parabola vertex is relatively lower. The B label sits higher and close to the cubic curve instead of just beside the intersection point.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Horizontal scale is compressed, making region B a very thin sliver and the plot tall and narrow. The cubic meets x=2 almost at the top edge, so the vertical line does not extend well above the intersection as in the original. The cubic's local-max bump left of O is nearly flat compared with the original's visible hump. Label B sits on top of the thin shaded region and the curve boundary instead of clearly inside it. Minor label spacing differs from the original style.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The cubic meets x=2 only at the very top edge of the frame. It does not visibly cross the line and continue upward, so the upper vertex of region B is not clearly shown. Region B therefore becomes a long thin sliver running to the top. The x=2 line does not extend above the intersection as it does in the original. The cubic's local-max bump near O is flattened. The overall horizontal compression changes the proportions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Cubic runs almost along the x=2 line near the top and ends at the line's top, so its crossing with x=2 (top of region B) is not distinct; in the original the cubic crosses the line well below the top and continues to the right. The cubic's local maximum left of O is nearly flat instead of a visible bump. Horizontal proportions are compressed: x=2 sits close to the y-axis and region B is very thin. Label B sits above the curve intersection, close to the parabola, rather than to the right of the intersection inside B.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: At the top, the cubic meets the line x=2 right at the line's endpoint. It does not visibly cross and continue past the line as in the original, so the two curves merge into one stroke near the top. The figure is more horizontally compressed and the parabola vertex is relatively lower. The B label sits higher and close to the cubic curve instead of just beside the intersection point. | j2: Horizontal scale is compressed, making region B a very thin sliver and the plot tall and narrow. The cubic meets x=2 almost at the top edge, so the vertical line does not extend well above the intersection as in the original. The cubic's local-max bump left of O is nearly flat compared with the original's visible hump. Label B sits on top of the thin shaded region and the curve boundary instead of clearly inside it. Minor label spacing differs from the original style. || c1: The cubic meets x=2 only at the very top edge of the frame. It does not visibly cross the line and continue upward, so the upper vertex of region B is not clearly shown. Region B therefore becomes a long thin sliver running to the top. The x=2 line does not extend above the intersection as it does in the original. The cubic's local-max bump near O is flattened. The overall horizontal compression changes the proportions. | c2: Cubic runs almost along the x=2 line near the top and ends at the line's top, so its crossing with x=2 (top of region B) is not distinct; in the original the cubic crosses the line well below the top and continues to the right. The cubic's local maximum left of O is nearly flat instead of a visible bump. Horizontal proportions are compressed: x=2 sits close to the y-axis and region B is very thin. Label B sits above the curve intersection, close to the parabola, rather than to the right of the intersection inside B.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p12-q29-f41",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-june-기하-p12-q29-f41.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The line's lower end stops exactly at the vertical line instead of crossing slightly past it. The dashed segments are coarser and heavier than the original's fine dashes. Overall proportions are slightly narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Lower end of line AB stops at the vertical line instead of extending slightly past it; dashed lines are somewhat coarser and heavier than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The line's lower end stops exactly at the vertical line instead of crossing slightly past it. The dashed segments are coarser and heavier than the original's fine dashes. Overall proportions are slightly narrower. | j2: Lower end of line AB stops at the vertical line instead of extending slightly past it; dashed lines are somewhat coarser and heavier than in the original",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-csat-기하-p5-q13-f113.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The y=f(x) label sits against the steep curve and nearly collides with it; in the original it is clearly to the right of the curve. The leader to A is a plain curve without the arrowhead used in the original. Region A's shading is very thin and hard to distinguish; it appears as a thick edge along the y-axis. Proportions are slightly compressed: the figure is narrower and the local maximum is lower relative to P.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Region A shading is very faint/thin and hard to see; the pointer from label A has no arrowhead; the y=f(x) label sits on the curve and nearly collides with it; the curve's y-intercept is slightly higher relative to P",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The y=f(x) label sits against the steep curve and nearly collides with it; in the original it is clearly to the right of the curve. The leader to A is a plain curve without the arrowhead used in the original. Region A's shading is very thin and hard to distinguish; it appears as a thick edge along the y-axis. Proportions are slightly compressed: the figure is narrower and the local maximum is lower relative to P. | j2: Region A shading is very faint/thin and hard to see; the pointer from label A has no arrowhead; the y=f(x) label sits on the curve and nearly collides with it; the curve's y-intercept is slightly higher relative to P",
+ "confirm_rescued": false
+}

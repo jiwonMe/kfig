@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-csat-기하-p11-q28-f116.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Sphere's light gray shading is missing. Equator ellipse lines are thinner than the original's. Label A sits to the right of the point rather than below-left. Circle O's ellipse proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "No grey sphere shading as in the original; circle O is slightly larger and more elongated, reaching lower; label A sits just outside the sphere outline rather than inside below the point; minor proportion differences in the equator ellipse",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Sphere's light gray shading is missing. Equator ellipse lines are thinner than the original's. Label A sits to the right of the point rather than below-left. Circle O's ellipse proportions differ slightly. | j2: No grey sphere shading as in the original; circle O is slightly larger and more elongated, reaching lower; label A sits just outside the sphere outline rather than inside below the point; minor proportion differences in the equator ellipse",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p1-q4-f70",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-기하-p1-q4-f70.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "x-tick labels '1' and '2' sit slightly left of their tick positions/dashed lines; otherwise minor spacing differences only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "x-axis tick labels 1, 2 and −2 sit slightly left of their actual positions (e.g. '−2' is left of the line's x-intercept); otherwise minor proportion differences only",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: x-tick labels '1' and '2' sit slightly left of their tick positions/dashed lines; otherwise minor spacing differences only | j2: x-axis tick labels 1, 2 and −2 sit slightly left of their actual positions (e.g. '−2' is left of the line's x-intercept); otherwise minor proportion differences only",
+ "confirm_rescued": false
+}

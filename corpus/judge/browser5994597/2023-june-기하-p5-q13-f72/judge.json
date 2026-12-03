@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-기하-p5-q13-f72.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Curve labels are placed above the curve tops rather than beside them as in the original. The curves are drawn somewhat thinner than in the original. The y-axis does not extend as far below the x-axis. Label A sits slightly lower and to the right of the endpoint instead of level with it.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The curve labels sit above the curve tops instead of beside the curves, and the y=16^x and y=2^x labels sit close together. The A label is placed below-right of the point rather than to its right. The curves are drawn somewhat thinner than in the original. Proportions are slightly compressed, with a narrower aspect ratio.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Curve labels are placed above the curve tops rather than beside them as in the original. The curves are drawn somewhat thinner than in the original. The y-axis does not extend as far below the x-axis. Label A sits slightly lower and to the right of the endpoint instead of level with it. | j2: The curve labels sit above the curve tops instead of beside the curves, and the y=16^x and y=2^x labels sit close together. The A label is placed below-right of the point rather than to its right. The curves are drawn somewhat thinner than in the original. Proportions are slightly compressed, with a narrower aspect ratio.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p11-q28-f155",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-sept-기하-p11-q28-f155.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label S sits right on/against the sphere outline instead of clearly outside it (near-collision); diameter drawn slightly heavier than the original; shading a bit darker",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label S sits on or touches the sphere outline instead of floating clearly outside it at the upper right; shading is slightly darker or greyer than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label S sits right on/against the sphere outline instead of clearly outside it (near-collision); diameter drawn slightly heavier than the original; shading a bit darker | j2: Label S sits on or touches the sphere outline instead of floating clearly outside it at the upper right; shading is slightly darker or greyer than the original",
+ "confirm_rescued": false
+}

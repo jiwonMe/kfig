@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-미적분-p10-q26-f142.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Figure is vertically compressed, so the solid looks flatter and the y-axis is at a shallower angle than in the original; the solid's face shading varies in tone (the right part is darker) instead of a uniform light gray with only the cross-section triangle dark; minor differences in the curve's shape and extent",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The figure is vertically compressed, so the solid looks flatter and shorter than in the original. The curve near its start has a slightly kinked or uneven shape. Shading tones differ a little between faces.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Figure is vertically compressed, so the solid looks flatter and the y-axis is at a shallower angle than in the original; the solid's face shading varies in tone (the right part is darker) instead of a uniform light gray with only the cross-section triangle dark; minor differences in the curve's shape and extent | j2: The figure is vertically compressed, so the solid looks flatter and shorter than in the original. The curve near its start has a slightly kinked or uneven shape. Shading tones differ a little between faces.",
+ "confirm_rescued": false
+}

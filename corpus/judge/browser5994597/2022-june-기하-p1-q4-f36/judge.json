@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-june-기하-p1-q4-f36.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits lower, above the dashed y=1 line near x≈2.5, rather than beside the upper right branch; dashes are coarser and heavier than the original's fine dashes; minor tick-label offsets for 1 and 2",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The 'y=f(x)' label is moved to sit just above the dashed line y=1 instead of at the upper right beside the line; the tick labels '1' and '2' are offset slightly sideways from their tick positions; the dashed lines are a little heavier than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: y=f(x) label sits lower, above the dashed y=1 line near x≈2.5, rather than beside the upper right branch; dashes are coarser and heavier than the original's fine dashes; minor tick-label offsets for 1 and 2 | j2: The 'y=f(x)' label is moved to sit just above the dashed line y=1 instead of at the upper right beside the line; the tick labels '1' and '2' are offset slightly sideways from their tick positions; the dashed lines are a little heavier than in the original",
+ "confirm_rescued": false
+}

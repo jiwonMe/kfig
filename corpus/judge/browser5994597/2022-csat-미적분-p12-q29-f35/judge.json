@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-미적분-p12-q29-f35",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-csat-미적분-p12-q29-f35.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arcs at A and B are very small, barely visible compared to the original; the semicircle is slightly flatter in proportion; minor label offsets.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arcs at A and B are very small and hard to see; the θ label sits close to the line AP; overall proportions are nearly identical to the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle arcs at A and B are very small, barely visible compared to the original; the semicircle is slightly flatter in proportion; minor label offsets. | j2: Angle arcs at A and B are very small and hard to see; the θ label sits close to the line AP; overall proportions are nearly identical to the original",
+ "confirm_rescued": false
+}

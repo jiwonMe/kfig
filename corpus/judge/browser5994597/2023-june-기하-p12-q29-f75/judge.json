@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p12-q29-f75",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-기하-p12-q29-f75.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Q sits noticeably closer to the x-axis than in the original (its depth is about 54% of the original vs ~79% scale elsewhere), so triangle F'PQ and segment QF are slightly distorted; overall aspect is slightly squatter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none significant; overall figure slightly smaller but proportions preserved",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Q sits noticeably closer to the x-axis than in the original (its depth is about 54% of the original vs ~79% scale elsewhere), so triangle F'PQ and segment QF are slightly distorted; overall aspect is slightly squatter. | j2: none significant; overall figure slightly smaller but proportions preserved",
+ "confirm_rescued": false
+}

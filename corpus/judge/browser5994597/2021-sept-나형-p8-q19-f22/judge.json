@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-sept-나형-p8-q19-f22.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag neck and rope tie are drawn differently: the original has a ruffled opening with separate rope knots, while the redraw has a wavy rim with a band of rope segments. The cards have a single border with a drop shadow instead of the original's double-border gray frame. Overall the redraw conveys the same items: a bag holding six cards numbered 1–6 in a 2×3 grid.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is slightly different: wider at the bottom and a narrower neck. The cards lack the original's grey outer frame with a double border and instead use a simple drop shadow. The rope tie is rendered differently: diamond knots and a grey strap instead of a twisted rope. Otherwise it shows the same 6 cards numbered 1–6 in a 2x3 arrangement inside the bag.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag neck and rope tie are drawn differently: the original has a ruffled opening with separate rope knots, while the redraw has a wavy rim with a band of rope segments. The cards have a single border with a drop shadow instead of the original's double-border gray frame. Overall the redraw conveys the same items: a bag holding six cards numbered 1–6 in a 2×3 grid. | j2: Bag shape is slightly different: wider at the bottom and a narrower neck. The cards lack the original's grey outer frame with a double border and instead use a simple drop shadow. The rope tie is rendered differently: diamond knots and a grey strap instead of a twisted rope. Otherwise it shows the same 6 cards numbered 1–6 in a 2x3 arrangement inside the bag.",
+ "confirm_rescued": false
+}

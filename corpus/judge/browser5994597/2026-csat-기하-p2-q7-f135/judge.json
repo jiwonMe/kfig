@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-기하-p2-q7-f135.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: upper parabola slightly less steep/less tall relative to original; line x=2 extends slightly above parabola ends similar to original; label spacing slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Upper parabola appears slightly polygonal/less smooth; minor proportion differences (slightly narrower upper parabola); otherwise matching",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: upper parabola slightly less steep/less tall relative to original; line x=2 extends slightly above parabola ends similar to original; label spacing slightly different | j2: Upper parabola appears slightly polygonal/less smooth; minor proportion differences (slightly narrower upper parabola); otherwise matching",
+ "confirm_rescued": false
+}

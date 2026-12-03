@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-sept-기하-p1-q4-f105.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Very minor: the x-axis spacing is slightly wider relative to the y-axis spacing than in the original, and the dash pattern is marginally coarser. Otherwise the figure matches the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the left-hand horizontal piece and the y-intercept open dots sit at y=1 in both figures, so this is consistent; the rendering is nearly identical, with only slight spacing differences in the label positions.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Very minor: the x-axis spacing is slightly wider relative to the y-axis spacing than in the original, and the dash pattern is marginally coarser. Otherwise the figure matches the original. | j2: Minor: the left-hand horizontal piece and the y-intercept open dots sit at y=1 in both figures, so this is consistent; the rendering is nearly identical, with only slight spacing differences in the label positions.",
+ "confirm_rescued": false
+}

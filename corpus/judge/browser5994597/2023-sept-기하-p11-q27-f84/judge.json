@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p11-q27-f84",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-기하-p11-q27-f84.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "In the original, A sits on the left side of the dashed back ellipse and D sits at the right end of the top ellipse. In the redraw, A sits slightly inside the dashed back arc. D sits below the top ellipse's rightmost point, on the front arc, rather than at the rim's right extreme. The cylinder is slightly taller relative to its width. The dashed line pattern is coarser than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "D is placed slightly inside and below the rightmost point of the top ellipse, while the original has it nearly at the rim's right extreme. The dashed back arc uses longer dashes than the original's fine dashes. The cylinder is slightly taller relative to its width.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: In the original, A sits on the left side of the dashed back ellipse and D sits at the right end of the top ellipse. In the redraw, A sits slightly inside the dashed back arc. D sits below the top ellipse's rightmost point, on the front arc, rather than at the rim's right extreme. The cylinder is slightly taller relative to its width. The dashed line pattern is coarser than the original. | j2: D is placed slightly inside and below the rightmost point of the top ellipse, while the original has it nearly at the rim's right extreme. The dashed back arc uses longer dashes than the original's fine dashes. The cylinder is slightly taller relative to its width.",
+ "confirm_rescued": false
+}

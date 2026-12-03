@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p4-q11-f26",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-csat-기하-p4-q11-f26.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than in the original; the curve near O and the right branch are slightly less smooth; the y=f(x) label sits slightly further right.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Curve and line strokes are slightly thinner than in the original; the curve near O is slightly less smooth. Otherwise the figure is essentially identical.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Line weights are slightly thinner than in the original; the curve near O and the right branch are slightly less smooth; the y=f(x) label sits slightly further right. | j2: Curve and line strokes are slightly thinner than in the original; the curve near O is slightly less smooth. Otherwise the figure is essentially identical.",
+ "confirm_rescued": false
+}

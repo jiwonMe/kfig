@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-기하-p5-q13-f81.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "the semicircle outline is slightly thinner than in the original; the label font differs slightly; the angle arc and fraction label sit in nearly the same position, with only minor offsets",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "slightly thinner semicircle stroke than original; minor positional differences of C and D",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: the semicircle outline is slightly thinner than in the original; the label font differs slightly; the angle arc and fraction label sit in nearly the same position, with only minor offsets | j2: slightly thinner semicircle stroke than original; minor positional differences of C and D",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-sept-기하-p10-q26-f154.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The projection is different. The original uses a slanted general-perspective view: AD and BC are tilted downward to the right, and the box is relatively narrow and deep. The redraw uses an oblique view with horizontal AD, EH, BC and FG edges, which makes the box look much wider and flatter, so the overall proportions and orientation differ noticeably. The vertical edge height relative to the base is also somewhat smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Projection differs from the original: AD and BC are drawn horizontal instead of sloping (BC slopes downward to C in the original), so the box looks like an oblique-projection parallelogram slab. The proportions are off: the redraw is much wider relative to its depth and the box height is larger relative to the overall size. The overall look is noticeably different, though all edges, the dashed hidden edges and the bold segment FH are correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The original's projection is lost: the edges AD and BC slope downward to the right in the original, but they are horizontal in the redrawing, so the box looks like an axis-aligned oblique prism rather than the rotated view. The proportions differ: the redrawing is much wider (BC is longer relative to BA depth) and flatter. The box height is also relatively shorter. The shape is recognisable, but the perspective and orientation are noticeably different from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs: in the original, edges AD, EH, BC and FG slope (BC goes down to the right, AD goes down slightly), while the re-drawing makes them perfectly horizontal. The re-drawn box is also wider relative to its depth than the original. The diagonal FH and the dashed hidden edges are correct.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The projection is different. The original uses a slanted general-perspective view: AD and BC are tilted downward to the right, and the box is relatively narrow and deep. The redraw uses an oblique view with horizontal AD, EH, BC and FG edges, which makes the box look much wider and flatter, so the overall proportions and orientation differ noticeably. The vertical edge height relative to the base is also somewhat smaller. | j2: Projection differs from the original: AD and BC are drawn horizontal instead of sloping (BC slopes downward to C in the original), so the box looks like an oblique-projection parallelogram slab. The proportions are off: the redraw is much wider relative to its depth and the box height is larger relative to the overall size. The overall look is noticeably different, though all edges, the dashed hidden edges and the bold segment FH are correct. || c1: The original's projection is lost: the edges AD and BC slope downward to the right in the original, but they are horizontal in the redrawing, so the box looks like an axis-aligned oblique prism rather than the rotated view. The proportions differ: the redrawing is much wider (BC is longer relative to BA depth) and flatter. The box height is also relatively shorter. The shape is recognisable, but the perspective and orientation are noticeably different from the original. | c2: Projection differs: in the original, edges AD, EH, BC and FG slope (BC goes down to the right, AD goes down slightly), while the re-drawing makes them perfectly horizontal. The re-drawn box is also wider relative to its depth than the original. The diagonal FH and the dashed hidden edges are correct.",
+ "confirm_rescued": false
+}

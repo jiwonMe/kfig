@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p4-q12-f17",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-sept-가형-p4-q12-f17.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "lines slightly thinner than the original; label font differs slightly (A sits a bit higher above the vertex)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly thinner lines; label font differs slightly (serif TeX vs original); minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: lines slightly thinner than the original; label font differs slightly (A sits a bit higher above the vertex) | j2: slightly thinner lines; label font differs slightly (serif TeX vs original); minor proportion differences",
+ "confirm_rescued": false
+}

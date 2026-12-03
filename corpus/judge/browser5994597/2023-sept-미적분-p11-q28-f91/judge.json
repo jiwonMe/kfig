@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-미적분-p11-q28-f91",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-미적분-p11-q28-f91.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc for θ at O is very small/barely visible compared to original; θ label placed farther from O; outer lines somewhat heavier than original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arc at O is much smaller than in the original, and the θ label sits detached from it; axis/arc lines are slightly heavier than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle arc for θ at O is very small/barely visible compared to original; θ label placed farther from O; outer lines somewhat heavier than original | j2: Angle arc at O is much smaller than in the original, and the θ label sits detached from it; axis/arc lines are slightly heavier than the original",
+ "confirm_rescued": false
+}

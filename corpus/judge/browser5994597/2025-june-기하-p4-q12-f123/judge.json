@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-기하-p4-q12-f123",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-june-기하-p4-q12-f123.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A sits above-left of the point instead of below-right as in the original; the y=2^x label is above the plot rather than beside the curve; the y=1-2^{-x} curve ends slightly short on the right; minor differences in proportions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A is placed above-left of the point (inside the shaded region) rather than below-right as in the original; the y=2^x label sits above the top end of the curve rather than to its right; the curve y=1-2^{-x} ends a little sooner on the right; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label A sits above-left of the point instead of below-right as in the original; the y=2^x label is above the plot rather than beside the curve; the y=1-2^{-x} curve ends slightly short on the right; minor differences in proportions. | j2: Label A is placed above-left of the point (inside the shaded region) rather than below-right as in the original; the y=2^x label sits above the top end of the curve rather than to its right; the curve y=1-2^{-x} ends a little sooner on the right; minor proportion differences",
+ "confirm_rescued": false
+}

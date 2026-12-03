@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows instead of framed tiles with dark bottom bands and corner rivets; cards are larger and set closer together; the rope is a flat thin band rather than a twisted cord and is not threaded through the neck loops; the neck and ruffle look different (narrower top, gathered lines); overall the bag shape is similar.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "cards drawn as plain rounded rectangles without the original's dark bottom band and corner rivets; cards are larger and set closer together; the drawstring/rope is simplified and the neck is narrower; the bag shape differs slightly, but the same bag and the five cards (1,3,5,7,9) are arranged the same way",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles with drop shadows instead of framed tiles with dark bottom bands and corner rivets; cards are larger and set closer together; the rope is a flat thin band rather than a twisted cord and is not threaded through the neck loops; the neck and ruffle look different (narrower top, gathered lines); overall the bag shape is similar. | j2: cards drawn as plain rounded rectangles without the original's dark bottom band and corner rivets; cards are larger and set closer together; the drawstring/rope is simplified and the neck is narrower; the bag shape differs slightly, but the same bag and the five cards (1,3,5,7,9) are arranged the same way",
+ "confirm_rescued": false
+}

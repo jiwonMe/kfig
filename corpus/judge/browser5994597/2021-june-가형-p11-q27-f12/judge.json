@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p11-q27-f12",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-june-가형-p11-q27-f12.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original: balls sit in neat rows instead of being scattered, and black 4/5 positions are swapped relative to the layout. Balls are larger relative to the bag. Bag neck and drawstring are drawn differently: a flat tied band and short cord instead of a twisted rope hanging down the left side. Ball counts, numbers and colours match (white 1,2,3,4; black 3,4,5,6).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball positions rearranged (same set: white 1,2,3,4 and black 3,4,5,6, but in a different layout); bag silhouette and neck/rope drawn differently (thin rope stub with flat tie instead of a twisted cord hanging down the left side); balls are larger relative to the bag",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs from the original: balls sit in neat rows instead of being scattered, and black 4/5 positions are swapped relative to the layout. Balls are larger relative to the bag. Bag neck and drawstring are drawn differently: a flat tied band and short cord instead of a twisted rope hanging down the left side. Ball counts, numbers and colours match (white 1,2,3,4; black 3,4,5,6). | j2: Ball positions rearranged (same set: white 1,2,3,4 and black 3,4,5,6, but in a different layout); bag silhouette and neck/rope drawn differently (thin rope stub with flat tie instead of a twisted cord hanging down the left side); balls are larger relative to the bag",
+ "confirm_rescued": false
+}

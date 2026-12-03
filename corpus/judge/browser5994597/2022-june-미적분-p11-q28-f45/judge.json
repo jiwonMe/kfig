@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-미적분-p11-q28-f45",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-june-미적분-p11-q28-f45.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Angle θ is smaller (about 25° vs 29°) and Q sits lower relative to AB, so the figure is flatter. The g(θ) leader line has no arrowhead and is drawn as a hook rather than an arrow. The angle arc at A for θ is barely visible. The f(θ) label sits closer to line AP than in the original. Label font is heavier than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "θ is slightly smaller and Q sits noticeably lower, so the g(θ) region is thinner than in the original; the g(θ) leader is a plain curve with no arrowhead; the θ angle arc is barely visible; the label font is heavier and bolder than KICE style",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle θ is smaller (about 25° vs 29°) and Q sits lower relative to AB, so the figure is flatter. The g(θ) leader line has no arrowhead and is drawn as a hook rather than an arrow. The angle arc at A for θ is barely visible. The f(θ) label sits closer to line AP than in the original. Label font is heavier than KICE style. | j2: θ is slightly smaller and Q sits noticeably lower, so the g(θ) region is thinner than in the original; the g(θ) leader is a plain curve with no arrowhead; the θ angle arc is barely visible; the label font is heavier and bolder than KICE style",
+ "confirm_rescued": false
+}

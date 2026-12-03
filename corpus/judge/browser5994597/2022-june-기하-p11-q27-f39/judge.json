@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-june-기하-p11-q27-f39.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Figure is slightly compressed vertically compared with the original. The R label is on the left of the y-axis instead of the right. Otherwise the hyperbola, tangent line, and shaded triangles OQR and PRS match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Figure is somewhat vertically compressed: R sits relatively higher and P relatively lower than in the original. R label is on the left of the y-axis instead of the right. Line weights are slightly thinner.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Figure is slightly compressed vertically compared with the original. The R label is on the left of the y-axis instead of the right. Otherwise the hyperbola, tangent line, and shaded triangles OQR and PRS match. | j2: Figure is somewhat vertically compressed: R sits relatively higher and P relatively lower than in the original. R label is on the left of the y-axis instead of the right. Line weights are slightly thinner.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2022-sept-기하-p8-q21-f48",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-sept-기하-p8-q21-f48.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Label y=-x+4 moved from the lower-right end of the line to the upper-left, where it collides with the line's top end; the exponential curve appears visibly polygonal/segmented near C; the line extends above the y-axis arrow; lines are thinner than the original; proportions are slightly different (A is lower relative to the curve top)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The label y=-x+4 sits at the top-left end of the line, next to the y-axis label, instead of at the bottom-right end as in the original; it collides with the line's start. Proportions differ: the triangle sits further from the axes, the x-axis is placed higher relative to C, and the figure is stretched vertically. Curves are drawn as visible polylines (the exponential curve looks segmented) and line weights are thinner.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label y=−x+4 moved from the lower-right end of the line to the upper-left end, where it touches the line's endpoint near the y-axis arrow; the exponential curve looks visibly polygonal (segmented) near C; line weights are thinner than in the original; the overall aspect ratio is slightly different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label 'y=-x+4' moved from the lower-right end of the line to the upper-left end, where it touches the line's endpoint; the exponential curve near C looks visibly polygonal (segmented) rather than smooth; strokes are thinner than in the original; minor proportion differences (the figure is wider).",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Label y=-x+4 moved from the lower-right end of the line to the upper-left, where it collides with the line's top end; the exponential curve appears visibly polygonal/segmented near C; the line extends above the y-axis arrow; lines are thinner than the original; proportions are slightly different (A is lower relative to the curve top) | j2: The label y=-x+4 sits at the top-left end of the line, next to the y-axis label, instead of at the bottom-right end as in the original; it collides with the line's start. Proportions differ: the triangle sits further from the axes, the x-axis is placed higher relative to C, and the figure is stretched vertically. Curves are drawn as visible polylines (the exponential curve looks segmented) and line weights are thinner. || c1: Label y=−x+4 moved from the lower-right end of the line to the upper-left end, where it touches the line's endpoint near the y-axis arrow; the exponential curve looks visibly polygonal (segmented) near C; line weights are thinner than in the original; the overall aspect ratio is slightly different. | c2: Label 'y=-x+4' moved from the lower-right end of the line to the upper-left end, where it touches the line's endpoint; the exponential curve near C looks visibly polygonal (segmented) rather than smooth; strokes are thinner than in the original; minor proportion differences (the figure is wider).",
+ "confirm_rescued": true
+}

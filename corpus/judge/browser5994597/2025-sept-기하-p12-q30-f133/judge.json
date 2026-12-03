@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-sept-기하-p12-q30-f133.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Label typeface differs slightly from the original (Computer Modern rather than the KICE font); otherwise the proportions and positions match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Labels are set in a bold serif font that is heavier than the original's lighter KICE font; the triangle sides OA and OB are drawn slightly thinner than in the original; proportions are close, with a slightly smaller y-extent relative to x.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label typeface differs slightly from the original (Computer Modern rather than the KICE font); otherwise the proportions and positions match. | j2: Labels are set in a bold serif font that is heavier than the original's lighter KICE font; the triangle sides OA and OB are drawn slightly thinner than in the original; proportions are close, with a slightly smaller y-extent relative to x.",
+ "confirm_rescued": false
+}

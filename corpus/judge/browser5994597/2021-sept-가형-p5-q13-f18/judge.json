@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-sept-가형-p5-q13-f18.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "curve label 'y=2^{ax+b}' sits close to and crowds the 'y=x' label at the top right; the exponential curve ends lower and less steeply above B than in the original; the shading is slightly lighter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y-axis extends less far above B than in the original; the label y=2^{ax+b} sits very close to the y=x label and the line, which crowds the area; the shading in image 2 is lighter than the original's; the curve's endpoint above B is shorter than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: curve label 'y=2^{ax+b}' sits close to and crowds the 'y=x' label at the top right; the exponential curve ends lower and less steeply above B than in the original; the shading is slightly lighter | j2: y-axis extends less far above B than in the original; the label y=2^{ax+b} sits very close to the y=x label and the line, which crowds the area; the shading in image 2 is lighter than the original's; the curve's endpoint above B is shorter than in the original.",
+ "confirm_rescued": false
+}

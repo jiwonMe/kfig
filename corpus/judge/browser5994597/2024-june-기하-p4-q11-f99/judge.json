@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-june-기하-p4-q11-f99.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The y=x^2 label sits above and left of the parabola's end rather than to its right, and it is close to the y=2tx-1 label. Label spacing is wider than in the original. The overall drawing is slightly more compact.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=x^2 label sits above and left of the curve's top end instead of beside it; labels use spaced math styling; the parabola's right branch is cut off at the label height; proportions are slightly different but the configuration is the same",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The y=x^2 label sits above and left of the parabola's end rather than to its right, and it is close to the y=2tx-1 label. Label spacing is wider than in the original. The overall drawing is slightly more compact. | j2: y=x^2 label sits above and left of the curve's top end instead of beside it; labels use spaced math styling; the parabola's right branch is cut off at the label height; proportions are slightly different but the configuration is the same",
+ "confirm_rescued": false
+}

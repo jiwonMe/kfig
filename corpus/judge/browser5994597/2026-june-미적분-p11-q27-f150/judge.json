@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-june-미적분-p11-q27-f150.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Extra solid line drawn at the boundary between the light and dark shaded regions (the original has only a shading change there); the dark shading is noticeably lighter than the original's deep gray; the label '2' sits below the dashed arc instead of interrupting it; f(θ) sits lower in the dark region, near the base",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "extra solid line drawn at the boundary between the dark and light shaded regions (the original has only a shading change); dark shading noticeably lighter than the original; f(θ) label placed lower, near the base, rather than centred in the dark region",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Extra solid line drawn at the boundary between the light and dark shaded regions (the original has only a shading change there); the dark shading is noticeably lighter than the original's deep gray; the label '2' sits below the dashed arc instead of interrupting it; f(θ) sits lower in the dark region, near the base | j2: extra solid line drawn at the boundary between the dark and light shaded regions (the original has only a shading change); dark shading noticeably lighter than the original; f(θ) label placed lower, near the base, rather than centred in the dark region",
+ "confirm_rescued": false
+}

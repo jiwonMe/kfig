@@ -1,0 +1,13 @@
+fid	score	confirm_score	cause	pass_without_confirm	problem
+2023-sept-미적분-p10-q26-f89	5.5	5.5	judged_below_7	False	Top edges of the solid are straight, forming a gable roof, instead of the curved edges that follow the curve's height.
+2024-sept-확률과통계-p12-q29-f111	5.5	6.0	judged_below_7	False	The flip arrow between the cards is wrong.
+2021-csat-가형-p10-q24-f5	6.0	6.0	judged_below_7	False	Triangle is noticeably steeper than the original (angle at A about 41° vs about 34°), so the overall proportions differ; the θ label is crammed inside the narrow angle at A and ...
+2021-june-가형-p8-q20-f11	6.0	6.0	judged_below_7	False	In R2 the small circular segment below chord D2C2 is not shaded (original shades it gray); angle-bisector dots sit slightly farther from A; left vertical ellipsis shifted right
+2023-csat-미적분-p10-q26-f67	6.0	5.5	judged_below_7	False	Stray arrowhead in the middle of the y-axis at about (390,245).
+2024-csat-미적분-p10-q26-f97	6.0	5.5	judged_below_7	False	The labels x=3/4π and x=5/4π sit side by side and nearly collide; in the original they are vertically offset.
+2026-sept-기하-p10-q26-f154	6.0	6.5	judged_below_7	False	The projection is different.
+2022-csat-기하-p3-q9-f25	6.5	6.5	judged_below_7	False	Curves are truncated on the left: both start much further right than in the original, so the upper curve begins at the label rather than at the top-left edge, and the x-axis als...
+2022-june-확률과통계-p12-q29-f42	6.5	6.0	judged_below_7	False	Chairs are drawn crudely: legs splay unnaturally and the seat/back perspective is inconsistent, especially on the two front chairs, whose orientation is ambiguous.
+2023-csat-기하-p11-q28-f61	6.5	6.5	judged_below_7	False	Label C is placed at the top-left near the left branch instead of the right branch; label F sits above the x-axis instead of below it; the line through A and P extends higher, a...
+2023-csat-기하-p3-q10-f58	6.5	6.0	judged_below_7	False	At the top, the cubic meets the line x=2 right at the line's endpoint.
+2024-csat-확률과통계-p11-q28-f96	6.5	6.0	judged_below_7	False	Box B's interior lines are drawn oddly: a rectangular notch replaces the original's inner back wall and floor lines, so it reads less clearly as an open box.

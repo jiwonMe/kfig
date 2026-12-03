@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane drawing on the front faces is a crude abstract shape and does not read clearly as a crane. Coins lack the double rim and gradient shading of the original. The '오백원' text on the fronts is not in a framed box. The back face is less detailed (dotted ring present but simpler). Counts, layout, '앞면'/'뒷면' labels and the 2025/500/한국은행 text are all correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration is reduced to a crude abstract shape with no recognizable bird; coins have no gray metallic shading or double-rim look (they are flat white); the text styling differs (the 500 is in serif type and the 오백원 label is in a plain font rather than the stylized original). The arrangement, count, and labels all match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Crane drawing on the front faces is a crude abstract shape and does not read clearly as a crane. Coins lack the double rim and gradient shading of the original. The '오백원' text on the fronts is not in a framed box. The back face is less detailed (dotted ring present but simpler). Counts, layout, '앞면'/'뒷면' labels and the 2025/500/한국은행 text are all correct. | j2: Crane illustration is reduced to a crude abstract shape with no recognizable bird; coins have no gray metallic shading or double-rim look (they are flat white); the text styling differs (the 500 is in serif type and the 오백원 label is in a plain font rather than the stylized original). The arrangement, count, and labels all match.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p4-q12-f80",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-기하-p4-q12-f80.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original, especially the horizontal line CA and the segment BH. The label 'y=x+t' sits close to the end of the line. Otherwise the figure matches the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the y=x+t label sits right at the line's end and nearly touches it. Line weights are slightly thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Line weights are slightly thinner than the original, especially the horizontal line CA and the segment BH. The label 'y=x+t' sits close to the end of the line. Otherwise the figure matches the original. | j2: Minor: the y=x+t label sits right at the line's end and nearly touches it. Line weights are slightly thinner than the original.",
+ "confirm_rescued": false
+}

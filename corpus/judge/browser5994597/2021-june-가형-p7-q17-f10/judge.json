@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p7-q17-f10",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-june-가형-p7-q17-f10.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Cards are slightly larger and more evenly spaced, with a more regular zigzag than the original; rotation angles differ somewhat. Numerals are smaller relative to the cards than in the original. The drop shadows are a bit heavier.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Card rotations differ somewhat from the original: card 3 is tilted where the original is nearly upright, and card 7 is tilted more. The numerals are smaller relative to the cards than in the original. The vertical zigzag positions are slightly different. The cards look slightly larger and more evenly spaced.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are slightly larger and more evenly spaced, with a more regular zigzag than the original; rotation angles differ somewhat. Numerals are smaller relative to the cards than in the original. The drop shadows are a bit heavier. | j2: Card rotations differ somewhat from the original: card 3 is tilted where the original is nearly upright, and card 7 is tilted more. The numerals are smaller relative to the cards than in the original. The vertical zigzag positions are slightly different. The cards look slightly larger and more evenly spaced.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,1260 @@
+{
+  "generated_at": "2026-12-03T19:43:38.735Z",
+  "engine": "python-penrose-browser",
+  "seed": 0,
+  "variation": "kfig",
+  "total": 156,
+  "render_ok": 156,
+  "elapsed_s": 1118,
+  "figures": [
+    {
+      "fid": "2021-csat-가형-p3-q9-f0",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p3-q10-f1",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 294,
+      "diff_ratio": 0.000665,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p5-q14-f2",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p6-q16-f3",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p8-q19-f4",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 133,
+      "diff_ratio": 0.000434,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p10-q24-f5",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 127,
+      "diff_ratio": 0.000274,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-가형-p10-q26-f6",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-csat-나형-p12-q29-f7",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 133,
+      "diff_ratio": 0.000434,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p3-q8-f8",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p6-q16-f9",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p7-q17-f10",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p8-q20-f11",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 28,
+      "diff_ratio": 0.000031,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p11-q27-f12",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p11-q28-f13",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 234,
+      "diff_ratio": 0.000875,
+      "error": null
+    },
+    {
+      "fid": "2021-june-가형-p12-q30-f14",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-june-나형-p2-q7-f15",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 442,
+      "diff_ratio": 0.001479,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-가형-p3-q9-f16",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-가형-p4-q12-f17",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-가형-p5-q13-f18",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6972,
+      "diff_ratio": 0.015141,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-가형-p6-q16-f19",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 9007,
+      "diff_ratio": 0.028951,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-가형-p11-q28-f20",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 205,
+      "diff_ratio": 0.000747,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-나형-p2-q6-f21",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2021-sept-나형-p8-q19-f22",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p1-q4-f23",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p3-q9-f25",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 793,
+      "diff_ratio": 0.001478,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p4-q11-f26",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6621,
+      "diff_ratio": 0.015132,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p6-q15-f27",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 812,
+      "diff_ratio": 0.00229,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p10-q26-f28",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p11-q27-f29",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p11-q28-f30",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7634,
+      "diff_ratio": 0.016853,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p12-q29-f31",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-기하-p12-q30-f32",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 232,
+      "diff_ratio": 0.000553,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-확률과통계-p10-q26-f33",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-확률과통계-p12-q29-f34",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 309,
+      "diff_ratio": 0.001775,
+      "error": null
+    },
+    {
+      "fid": "2022-csat-미적분-p12-q29-f35",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 31,
+      "diff_ratio": 0.000103,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p1-q4-f36",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 170,
+      "diff_ratio": 0.000616,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p4-q12-f37",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 211,
+      "diff_ratio": 0.000655,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p10-q26-f38",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p11-q27-f39",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p11-q28-f40",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-기하-p12-q29-f41",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-확률과통계-p12-q29-f42",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-확률과통계-p12-q30-f43",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-june-미적분-p10-q26-f44",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7,
+      "diff_ratio": 0.000015,
+      "error": null
+    },
+    {
+      "fid": "2022-june-미적분-p11-q28-f45",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 172,
+      "diff_ratio": 0.000513,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p3-q10-f46",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p4-q12-f47",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 338,
+      "diff_ratio": 0.0008,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p8-q21-f48",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p10-q26-f49",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 451,
+      "diff_ratio": 0.001111,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p11-q27-f50",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p11-q28-f51",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p12-q29-f52",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1,
+      "diff_ratio": 0.000003,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-기하-p12-q29-f53",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-확률과통계-p10-q26-f54",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-미적분-p10-q26-f55",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 18751,
+      "diff_ratio": 0.067559,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-미적분-p11-q27-f56",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 269,
+      "diff_ratio": 0.000337,
+      "error": null
+    },
+    {
+      "fid": "2022-sept-미적분-p11-q28-f57",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p3-q10-f58",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p4-q11-f59",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 11,
+      "diff_ratio": 0.000025,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p11-q27-f60",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p11-q28-f61",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7161,
+      "diff_ratio": 0.018482,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p12-q29-f62",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-기하-p12-q30-f63",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 31,
+      "diff_ratio": 0.000086,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-확률과통계-p10-q26-f64",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-확률과통계-p11-q28-f65",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 201,
+      "diff_ratio": 0.001214,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-확률과통계-p12-q29-f66",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 258,
+      "diff_ratio": 0.001467,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-미적분-p10-q26-f67",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 30092,
+      "diff_ratio": 0.052735,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-미적분-p11-q27-f68",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-csat-미적분-p11-q28-f69",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 153,
+      "diff_ratio": 0.000437,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p1-q4-f70",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 160,
+      "diff_ratio": 0.000426,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p3-q10-f71",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 14,
+      "diff_ratio": 0.000032,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p5-q13-f72",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7128,
+      "diff_ratio": 0.021273,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p10-q26-f73",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p11-q27-f74",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p12-q29-f75",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 436,
+      "diff_ratio": 0.001109,
+      "error": null
+    },
+    {
+      "fid": "2023-june-기하-p12-q30-f76",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-june-확률과통계-p9-q24-f77",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-june-미적분-p10-q26-f78",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2,
+      "diff_ratio": 0.000002,
+      "error": null
+    },
+    {
+      "fid": "2023-june-미적분-p12-q29-f79",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 154,
+      "diff_ratio": 0.000302,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p4-q12-f80",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 8364,
+      "diff_ratio": 0.018476,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p5-q13-f81",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 510,
+      "diff_ratio": 0.001859,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p8-q21-f82",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7920,
+      "diff_ratio": 0.017702,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p10-q25-f83",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p11-q27-f84",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 324,
+      "diff_ratio": 0.000947,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p11-q28-f85",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 4885,
+      "diff_ratio": 0.015778,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-기하-p12-q29-f86",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 372,
+      "diff_ratio": 0.00083,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-확률과통계-p10-q26-f87",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-확률과통계-p12-q29-f88",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-미적분-p10-q26-f89",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 3355,
+      "diff_ratio": 0.007979,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-미적분-p11-q27-f90",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-미적분-p11-q28-f91",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 143,
+      "diff_ratio": 0.000282,
+      "error": null
+    },
+    {
+      "fid": "2023-sept-미적분-p12-q29-f92",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-csat-기하-p5-q13-f93",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 316,
+      "diff_ratio": 0.000748,
+      "error": null
+    },
+    {
+      "fid": "2024-csat-기하-p11-q28-f94",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2,
+      "diff_ratio": 0.000003,
+      "error": null
+    },
+    {
+      "fid": "2024-csat-확률과통계-p10-q25-f95",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-csat-확률과통계-p11-q28-f96",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-csat-미적분-p10-q26-f97",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2023,
+      "diff_ratio": 0.005108,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p3-q10-f98",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p4-q11-f99",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6793,
+      "diff_ratio": 0.018731,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p5-q13-f100",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2,
+      "diff_ratio": 0.000006,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p10-q25-f101",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p12-q29-f102",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 4509,
+      "diff_ratio": 0.012949,
+      "error": null
+    },
+    {
+      "fid": "2024-june-기하-p12-q30-f103",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-june-확률과통계-p12-q30-f104",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-기하-p1-q4-f105",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-기하-p7-q20-f106",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6,
+      "diff_ratio": 0.00001,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-기하-p10-q26-f107",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-기하-p11-q28-f108",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 131,
+      "diff_ratio": 0.00029,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-확률과통계-p9-q24-f109",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-확률과통계-p11-q28-f110",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-확률과통계-p12-q29-f111",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1374,
+      "diff_ratio": 0.010732,
+      "error": null
+    },
+    {
+      "fid": "2024-sept-미적분-p12-q30-f112",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 226,
+      "diff_ratio": 0.000488,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p5-q13-f113",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p5-q14-f114",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2,
+      "diff_ratio": 0.000005,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p11-q27-f115",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 4,
+      "diff_ratio": 0.000008,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p11-q28-f116",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 165138,
+      "diff_ratio": 0.377482,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p12-q29-f117",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 4533,
+      "diff_ratio": 0.011057,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-기하-p12-q30-f118",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-확률과통계-p11-q27-f119",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-확률과통계-p12-q30-f120",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 4645,
+      "diff_ratio": 0.015675,
+      "error": null
+    },
+    {
+      "fid": "2025-csat-미적분-p10-q26-f121",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 781,
+      "diff_ratio": 0.001819,
+      "error": null
+    },
+    {
+      "fid": "2025-june-기하-p1-q4-f122",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1549,
+      "diff_ratio": 0.005098,
+      "error": null
+    },
+    {
+      "fid": "2025-june-기하-p4-q12-f123",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 10049,
+      "diff_ratio": 0.022683,
+      "error": null
+    },
+    {
+      "fid": "2025-june-기하-p5-q13-f124",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-june-기하-p11-q27-f125",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1,
+      "diff_ratio": 0.000004,
+      "error": null
+    },
+    {
+      "fid": "2025-june-확률과통계-p11-q27-f126",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 78761,
+      "diff_ratio": 0.151033,
+      "error": null
+    },
+    {
+      "fid": "2025-june-확률과통계-p11-q28-f127",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1754,
+      "diff_ratio": 0.017379,
+      "error": null
+    },
+    {
+      "fid": "2025-june-미적분-p10-q26-f128",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 9288,
+      "diff_ratio": 0.021071,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-기하-p1-q4-f129",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-기하-p11-q27-f130",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 52,
+      "diff_ratio": 0.000114,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-기하-p11-q28-f131",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 222,
+      "diff_ratio": 0.000558,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-기하-p12-q29-f132",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 5853,
+      "diff_ratio": 0.021088,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-기하-p12-q30-f133",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2025-sept-미적분-p10-q26-f134",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 1404,
+      "diff_ratio": 0.00365,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-기하-p2-q7-f135",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-기하-p5-q14-f136",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 82,
+      "diff_ratio": 0.000268,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-기하-p11-q27-f137",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 218,
+      "diff_ratio": 0.000531,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-기하-p11-q28-f138",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 6,
+      "diff_ratio": 0.000012,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-기하-p12-q29-f139",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 2,
+      "diff_ratio": 0.000006,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-확률과통계-p10-q25-f140",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 30711,
+      "diff_ratio": 0.107706,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-확률과통계-p11-q28-f141",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 31315,
+      "diff_ratio": 0.133271,
+      "error": null
+    },
+    {
+      "fid": "2026-csat-미적분-p10-q26-f142",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-기하-p5-q13-f143",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-기하-p5-q14-f144",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-기하-p11-q28-f145",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-기하-p12-q29-f146",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-기하-p12-q30-f147",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-확률과통계-p11-q27-f148",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-확률과통계-p11-q28-f149",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-june-미적분-p11-q27-f150",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 197,
+      "diff_ratio": 0.001447,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p1-q4-f151",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p5-q14-f152",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 10252,
+      "diff_ratio": 0.023571,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p7-q20-f153",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 7,
+      "diff_ratio": 0.000021,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p10-q26-f154",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p11-q28-f155",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 337,
+      "diff_ratio": 0.000798,
+      "error": null
+    },
+    {
+      "fid": "2026-sept-기하-p12-q29-f156",
+      "render_ok": true,
+      "solve_ok": true,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
+      "error": null
+    }
+  ],
+  "skipped": []
+}

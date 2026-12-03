@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-csat-미적분-p10-q26-f67.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray arrowhead in the middle of the y-axis at about (390,245). The y-axis extends far beyond the solid, with its label placed far away. The top curve looks kinked or doubled near the back face, where it meets the straight top edge. Proportions are slightly different: the solid is taller and narrower.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "y-axis drawn with a stray extra arrowhead in the middle (near the top curve at x=π/3) and extends far beyond the solid to a second arrowhead, unlike the original; top curve/edge near the x=π/3 face is drawn slightly differently (curve and axis overlap near the top corner); proportions somewhat stretched (solid taller/narrower); y label placement differs (at end of long axis rather than near the solid)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "The y-axis runs far beyond the solid and coincides with the top edge of the x=π/3 cross-section, unlike the original. A stray arrowhead sits midway along the y-axis inside the figure. The top curve has a kink and doubled line near the top corner instead of reaching the corner smoothly. Proportions differ: the solid is narrower and taller, and the top curve rises more steeply. The y label is placed at the far end of the extended axis rather than near the solid.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray extra arrowhead in the middle of the y-axis near where it meets the top curve; the y-axis extends far beyond the solid to the upper right, unlike the original where it ends near the top of the solid; the figure is taller/stretched vertically, with a steeper top curve; the shading of the right face is darker than in the original; the x=π/3 line is drawn heavier than the other lines",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Stray arrowhead in the middle of the y-axis at about (390,245). The y-axis extends far beyond the solid, with its label placed far away. The top curve looks kinked or doubled near the back face, where it meets the straight top edge. Proportions are slightly different: the solid is taller and narrower. | j2: y-axis drawn with a stray extra arrowhead in the middle (near the top curve at x=π/3) and extends far beyond the solid to a second arrowhead, unlike the original; top curve/edge near the x=π/3 face is drawn slightly differently (curve and axis overlap near the top corner); proportions somewhat stretched (solid taller/narrower); y label placement differs (at end of long axis rather than near the solid) || c1: The y-axis runs far beyond the solid and coincides with the top edge of the x=π/3 cross-section, unlike the original. A stray arrowhead sits midway along the y-axis inside the figure. The top curve has a kink and doubled line near the top corner instead of reaching the corner smoothly. Proportions differ: the solid is narrower and taller, and the top curve rises more steeply. The y label is placed at the far end of the extended axis rather than near the solid. | c2: Stray extra arrowhead in the middle of the y-axis near where it meets the top curve; the y-axis extends far beyond the solid to the upper right, unlike the original where it ends near the top of the solid; the figure is taller/stretched vertically, with a steeper top curve; the shading of the right face is darker than in the original; the x=π/3 line is drawn heavier than the other lines",
+ "confirm_rescued": false
+}

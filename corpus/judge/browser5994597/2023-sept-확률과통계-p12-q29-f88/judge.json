@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows instead of the original's framed tiles with corner rivets and gray bottom shading; the bag neck rope is drawn as a row of small gray blocks instead of a twisted rope; the bag shape is somewhat wider and flatter, with a different ruffled opening; the dangling rope is thinner and simplified. Same six numbered items in the same 2x3 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows instead of the original framed tiles with corner rivets and gray lower shading; the rope is a flat gray band rather than a twisted cord; the cinched neck is narrower and taller with the rope wrapped as gray blocks; the bag shape is somewhat wider and flatter at the bottom. Same 6 numbered items in the same 2x3 arrangement, so the content is conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles with drop shadows instead of the original's framed tiles with corner rivets and gray bottom shading; the bag neck rope is drawn as a row of small gray blocks instead of a twisted rope; the bag shape is somewhat wider and flatter, with a different ruffled opening; the dangling rope is thinner and simplified. Same six numbered items in the same 2x3 arrangement. | j2: Cards are plain rounded rectangles with drop shadows instead of the original framed tiles with corner rivets and gray lower shading; the rope is a flat gray band rather than a twisted cord; the cinched neck is narrower and taller with the rope wrapped as gray blocks; the bag shape is somewhat wider and flatter at the bottom. Same 6 numbered items in the same 2x3 arrangement, so the content is conveyed.",
+ "confirm_rescued": false
+}

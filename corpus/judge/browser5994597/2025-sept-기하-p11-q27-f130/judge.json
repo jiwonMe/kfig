@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p11-q27-f130",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-sept-기하-p11-q27-f130.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original and the dashes are longer and bolder. Proportions differ slightly: the bottom face is a bit larger relative to the top.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weight is slightly thinner than the original. Dashed lines are slightly heavier and longer-dashed. Proportions differ slightly: the bottom face is a little larger relative to the top.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Line weights are slightly thinner than the original and the dashes are longer and bolder. Proportions differ slightly: the bottom face is a bit larger relative to the top. | j2: Line weight is slightly thinner than the original. Dashed lines are slightly heavier and longer-dashed. Proportions differ slightly: the bottom face is a little larger relative to the top.",
+ "confirm_rescued": false
+}

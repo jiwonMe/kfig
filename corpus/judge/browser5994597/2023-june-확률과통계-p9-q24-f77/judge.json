@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is more pear/trapezoid-like than the original's round bag; card tiles are plain rounded rectangles without the original's metallic frames and corner rivets; in bag A the cards sit higher in the bag than in the original; the rope is rendered as a flat band rather than a twisted rope. Item counts, numbers and arrangement all match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is more pear-shaped/taller with a flatter bottom than the original's round bag; cards are plain rounded rectangles with drop shadows instead of framed tiles with corner rivets and gray shading; rope is drawn as a flat band rather than twisted cord; cards in bag A sit higher relative to the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag shape is more pear/trapezoid-like than the original's round bag; card tiles are plain rounded rectangles without the original's metallic frames and corner rivets; in bag A the cards sit higher in the bag than in the original; the rope is rendered as a flat band rather than a twisted rope. Item counts, numbers and arrangement all match. | j2: Bag shape is more pear-shaped/taller with a flatter bottom than the original's round bag; cards are plain rounded rectangles with drop shadows instead of framed tiles with corner rivets and gray shading; rope is drawn as a flat band rather than twisted cord; cards in bag A sit higher relative to the original",
+ "confirm_rescued": false
+}

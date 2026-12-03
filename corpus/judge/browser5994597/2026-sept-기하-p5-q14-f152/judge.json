@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p5-q14-f152",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-sept-기하-p5-q14-f152.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Labels P, A, B are placed below the line y=k, whereas in the original they sit above it. The x-intercept of f is slightly shifted relative to B and C. The curves are slightly thinner and the proportions are a bit more compressed horizontally.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "P, A, B labels are placed below the horizontal line instead of above it as in the original; the figure is somewhat narrower horizontally (aspect ratio closer to square); otherwise the curves, triangle shading and lines match",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Labels P, A, B are placed below the line y=k, whereas in the original they sit above it. The x-intercept of f is slightly shifted relative to B and C. The curves are slightly thinner and the proportions are a bit more compressed horizontally. | j2: P, A, B labels are placed below the horizontal line instead of above it as in the original; the figure is somewhat narrower horizontally (aspect ratio closer to square); otherwise the curves, triangle shading and lines match",
+ "confirm_rescued": false
+}

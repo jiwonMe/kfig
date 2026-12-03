@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p11-q28-f51",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-sept-기하-p11-q28-f51.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Line F'Q ends exactly at the bottom of the y-axis instead of stopping slightly to its left; slight proportion/extent differences in line lengths",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the line through F' and Q ends exactly at the bottom of the y-axis instead of slightly left of it; slight scale differences only",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Line F'Q ends exactly at the bottom of the y-axis instead of stopping slightly to its left; slight proportion/extent differences in line lengths | j2: Minor: the line through F' and Q ends exactly at the bottom of the y-axis instead of slightly left of it; slight scale differences only",
+ "confirm_rescued": false
+}

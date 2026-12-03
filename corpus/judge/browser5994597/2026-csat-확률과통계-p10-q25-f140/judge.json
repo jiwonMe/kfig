@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are in a regular 3x3-like grid instead of the original scattered arrangement, though the counts and numbers match (white 1,2,3,4,5; black 2,3,4,5,6). The bag is much wider and flatter than the original. The drawstring rope is a thin single cord instead of a twisted rope. The ball shading is flatter than the glossy original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball sets match (white 1–5, black 2–6), but they sit in a rigid 3-row grid rather than the original's scattered layout, and individual positions differ. The bag is much wider and flatter than the original's rounded sack. The rope is a single thin cord off to the left rather than a draped twisted rope. The black balls use a flat dark fill instead of the original's glossy shading.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Balls are in a regular 3x3-like grid instead of the original scattered arrangement, though the counts and numbers match (white 1,2,3,4,5; black 2,3,4,5,6). The bag is much wider and flatter than the original. The drawstring rope is a thin single cord instead of a twisted rope. The ball shading is flatter than the glossy original. | j2: Ball sets match (white 1–5, black 2–6), but they sit in a rigid 3-row grid rather than the original's scattered layout, and individual positions differ. The bag is much wider and flatter than the original's rounded sack. The rope is a single thin cord off to the left rather than a draped twisted rope. The black balls use a flat dark fill instead of the original's glossy shading.",
+ "confirm_rescued": false
+}

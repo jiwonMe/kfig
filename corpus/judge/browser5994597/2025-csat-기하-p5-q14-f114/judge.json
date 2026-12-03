@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p5-q14-f114",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-csat-기하-p5-q14-f114.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label positions differ from the original: D is placed below the point instead of to its left, E below the point instead of to its right, and O at mid-height on the right of the circle rather than upper right. All labels remain readable and attached to the correct objects.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "D label placed below-right of D, inside the region near the segment rather than to the left; E label placed below E inside the triangle rather than to the right; O label at the right side at mid-height instead of the upper right of the circle; circle slightly larger relative to the triangle",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label positions differ from the original: D is placed below the point instead of to its left, E below the point instead of to its right, and O at mid-height on the right of the circle rather than upper right. All labels remain readable and attached to the correct objects. | j2: D label placed below-right of D, inside the region near the segment rather than to the left; E label placed below E inside the triangle rather than to the right; O label at the right side at mid-height instead of the upper right of the circle; circle slightly larger relative to the triangle",
+ "confirm_rescued": false
+}

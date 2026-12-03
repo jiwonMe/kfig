@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-확률과통계-p11-q28-f141",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-csat-확률과통계-p11-q28-f141.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Box interiors lack the short horizontal inner-floor edge seen in the original. The back inner vertical line runs all the way down to the front top edge instead. The gap between the balls and the first box is noticeably larger than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Boxes lack the short horizontal inner edge at the bottom of the inner back vertical line seen in the original; the gap between the balls and the first box is noticeably larger than in the original; box spacing and proportions differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Box interiors lack the short horizontal inner-floor edge seen in the original. The back inner vertical line runs all the way down to the front top edge instead. The gap between the balls and the first box is noticeably larger than in the original. | j2: Boxes lack the short horizontal inner edge at the bottom of the inner back vertical line seen in the original; the gap between the balls and the first box is noticeably larger than in the original; box spacing and proportions differ slightly.",
+ "confirm_rescued": false
+}

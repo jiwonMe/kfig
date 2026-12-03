@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-sept-기하-p8-q21-f82.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label A sits above the x-axis instead of below it as in the original; label C is placed left of the intersection rather than to its right; the B label is near the line but a little lower than in the original; aspect ratio is slightly narrower and the top-left line starts lower; overall proportions are otherwise close",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label A sits above the x-axis instead of below it beside the intersection. Label C is placed left of the line instead of to its right. The left decreasing line is shorter at the top than in the original. Proportions are slightly different (the figure is narrower).",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label A sits above the x-axis instead of below it as in the original; label C is placed left of the intersection rather than to its right; the B label is near the line but a little lower than in the original; aspect ratio is slightly narrower and the top-left line starts lower; overall proportions are otherwise close | j2: Label A sits above the x-axis instead of below it beside the intersection. Label C is placed left of the line instead of to its right. The left decreasing line is shorter at the top than in the original. Proportions are slightly different (the figure is narrower).",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-sept-미적분-p10-q26-f55.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is noticeably shorter and more compressed than the original, with a smaller cross-section square and base curve. The y-axis is extended much farther and is drawn more prominently, crossing the solid. Overall proportions differ somewhat.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is noticeably squatter and smaller than in the original, so the height-to-width proportions differ; the y-axis is extended much longer and is more prominent across the solid; the base curve and the solid occupy less of the figure, with slightly different relative spacing.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Solid is noticeably shorter and more compressed than the original, with a smaller cross-section square and base curve. The y-axis is extended much farther and is drawn more prominently, crossing the solid. Overall proportions differ somewhat. | j2: Solid is noticeably squatter and smaller than in the original, so the height-to-width proportions differ; the y-axis is extended much longer and is more prominent across the solid; the base curve and the solid occupy less of the figure, with slightly different relative spacing.",
+ "confirm_rescued": false
+}

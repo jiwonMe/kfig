@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p10-q26-f33",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-csat-확률과통계-p10-q26-f33.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "bag is wider and flatter than the original's round shape; drawstring rope is a single long rope extending off the bag's left side instead of short hanging tassels on the bag; cards lack the decorative pattern strip at the bottom and have rounded corners with drop shadows; neck shading differs",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original's rounder shape; the rope hangs out to the left as a single long strand instead of the original's short twisted rope with tassels near the neck; the neck/frill is drawn differently; the cards lack the patterned bottom strip and have rounded corners with drop shadows; the cards are somewhat larger relative to the bag.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: bag is wider and flatter than the original's round shape; drawstring rope is a single long rope extending off the bag's left side instead of short hanging tassels on the bag; cards lack the decorative pattern strip at the bottom and have rounded corners with drop shadows; neck shading differs | j2: Bag is wider and flatter than the original's rounder shape; the rope hangs out to the left as a single long strand instead of the original's short twisted rope with tassels near the neck; the neck/frill is drawn differently; the cards lack the patterned bottom strip and have rounded corners with drop shadows; the cards are somewhat larger relative to the bag.",
+ "confirm_rescued": false
+}

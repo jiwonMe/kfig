@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-csat-기하-p11-q28-f94.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label B sits above its point and is crossed by the vertical dashed line PH, where the original places it below-right of the point; label H overlaps the dashed line and its own point; minor proportion differences in the plane extents and ellipse sizes",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "H label collides with the dashed vertical PH line and the point (the 'H' overlaps the line); B label sits above the point, crowded between the P–H dashed line and the C1 curve, rather than beside it as in the original; overall proportions slightly compressed (ellipses smaller relative to the planes); the hidden part of plane α's lower edge (dashed) has a different shape near the right; F′ label placement differs but is fine",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "H label is crossed by the dashed PH line and sits on the segment, so it collides. B label is moved above the point, near the dashed PH line, instead of below-right as in the original. The F′ label is cramped against the point. The hidden dashed edge behind β is drawn slightly differently (it kinks near the lower corner). Proportions are otherwise close.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The H label sits on top of the dashed segment PH and the H point, so they collide. The B label is placed above-left of point B, close to the dashed line from P, rather than below-right as in the original. Minor proportion differences: the planes and ellipses are slightly more compressed vertically.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Label B sits above its point and is crossed by the vertical dashed line PH, where the original places it below-right of the point; label H overlaps the dashed line and its own point; minor proportion differences in the plane extents and ellipse sizes | j2: H label collides with the dashed vertical PH line and the point (the 'H' overlaps the line); B label sits above the point, crowded between the P–H dashed line and the C1 curve, rather than beside it as in the original; overall proportions slightly compressed (ellipses smaller relative to the planes); the hidden part of plane α's lower edge (dashed) has a different shape near the right; F′ label placement differs but is fine || c1: H label is crossed by the dashed PH line and sits on the segment, so it collides. B label is moved above the point, near the dashed PH line, instead of below-right as in the original. The F′ label is cramped against the point. The hidden dashed edge behind β is drawn slightly differently (it kinks near the lower corner). Proportions are otherwise close. | c2: The H label sits on top of the dashed segment PH and the H point, so they collide. The B label is placed above-left of point B, close to the dashed line from P, rather than below-right as in the original. Minor proportion differences: the planes and ellipses are slightly more compressed vertically.",
+ "confirm_rescued": true
+}

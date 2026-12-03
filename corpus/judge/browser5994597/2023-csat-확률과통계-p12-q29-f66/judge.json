@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-확률과통계-p12-q29-f66",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2023-csat-확률과통계-p12-q29-f66.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Card borders are slightly heavier than in the original; the Korean label font differs slightly (serif vs. the original's sans-like font); minor spacing differences.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Card borders are slightly heavier than in the original, the gap between cards and arrows is a bit larger, and the label font differs slightly (serif vs. the original's sans-like Korean font). These are cosmetic differences only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card borders are slightly heavier than in the original; the Korean label font differs slightly (serif vs. the original's sans-like font); minor spacing differences. | j2: Card borders are slightly heavier than in the original, the gap between cards and arrows is a bit larger, and the label font differs slightly (serif vs. the original's sans-like Korean font). These are cosmetic differences only.",
+ "confirm_rescued": false
+}

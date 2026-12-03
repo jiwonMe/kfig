@@ -1,0 +1,56 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn crudely: legs splay unnaturally and the seat/back perspective is inconsistent, especially on the two front chairs, whose orientation is ambiguous. Numbers 2 and 1 are upright instead of rotated with the chair backs. The floor shading ellipse is much larger and harsher than the original's soft shadow. Chair proportions are thinner and more spread out than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are crudely drawn: legs splay oddly and cross beyond the seats, and the backs and seats look disconnected, especially on the two front chairs. Chair proportions differ from the original, with taller and narrower backs. The floor shadow ellipse is much larger and extends past the figure. Labels 2 and 1 are upright instead of rotated along the tilted chair backs. The overall look is less polished than the original illustration, though the count, arrangement and numbering are preserved.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Six chairs are in the correct circular arrangement with the right labels (3, 6, 2, 1, two front chairs unlabeled), but the chair rendering is crude: legs and cross-braces are oddly splayed, frames are distorted and backrests are disconnected-looking. The circle is wider and flatter than the original, and the shaded floor ellipse is much larger. Labels 2 and 1 are upright instead of rotated with the tilted backrests. The front chairs' orientation is less clearly conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "The redrawn chairs are crude and structurally odd: legs splay at strange angles, seats look detached from the frames, and the side chairs' backrests float. The chairs are spaced farther apart, so the circle is less compact than in the original. The floor shadow ellipse is much larger and extends past the chairs. The numbers 2 and 1 are drawn upright instead of rotated with their side-facing backrests. The original's soft shading and chair detail are lost. The overall arrangement (6 chairs in a circle, labels 3, 6, 2, 1, two front chairs seen from behind and unlabeled) is still conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Chairs are drawn crudely: legs splay unnaturally and the seat/back perspective is inconsistent, especially on the two front chairs, whose orientation is ambiguous. Numbers 2 and 1 are upright instead of rotated with the chair backs. The floor shading ellipse is much larger and harsher than the original's soft shadow. Chair proportions are thinner and more spread out than in the original. | j2: Chairs are crudely drawn: legs splay oddly and cross beyond the seats, and the backs and seats look disconnected, especially on the two front chairs. Chair proportions differ from the original, with taller and narrower backs. The floor shadow ellipse is much larger and extends past the figure. Labels 2 and 1 are upright instead of rotated along the tilted chair backs. The overall look is less polished than the original illustration, though the count, arrangement and numbering are preserved. || c1: Six chairs are in the correct circular arrangement with the right labels (3, 6, 2, 1, two front chairs unlabeled), but the chair rendering is crude: legs and cross-braces are oddly splayed, frames are distorted and backrests are disconnected-looking. The circle is wider and flatter than the original, and the shaded floor ellipse is much larger. Labels 2 and 1 are upright instead of rotated with the tilted backrests. The front chairs' orientation is less clearly conveyed. | c2: The redrawn chairs are crude and structurally odd: legs splay at strange angles, seats look detached from the frames, and the side chairs' backrests float. The chairs are spaced farther apart, so the circle is less compact than in the original. The floor shadow ellipse is much larger and extends past the chairs. The numbers 2 and 1 are drawn upright instead of rotated with their side-facing backrests. The original's soft shading and chair detail are lost. The overall arrangement (6 chairs in a circle, labels 3, 6, 2, 1, two front chairs seen from behind and unlabeled) is still conveyed.",
+ "confirm_rescued": false
+}

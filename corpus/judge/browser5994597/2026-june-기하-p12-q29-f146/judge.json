@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p12-q29-f146",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-june-기하-p12-q29-f146.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 7.0,
+   "problems": "Vertical extent above the x-axis is cropped tighter than in the original, so P sits almost at the top end of the right hyperbola branch; the curve barely extends past P instead of continuing well beyond it. The P label is crowded against the curve end. Vertical proportions differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Vertical extent is cropped tighter: the y-axis and hyperbola branches stop just above P, while the original extends well beyond P; less extension below the x-axis. Proportions are otherwise close.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Vertical extent above the x-axis is cropped tighter than in the original, so P sits almost at the top end of the right hyperbola branch; the curve barely extends past P instead of continuing well beyond it. The P label is crowded against the curve end. Vertical proportions differ slightly. | j2: Vertical extent is cropped tighter: the y-axis and hyperbola branches stop just above P, while the original extends well beyond P; less extension below the x-axis. Proportions are otherwise close.",
+ "confirm_rescued": false
+}

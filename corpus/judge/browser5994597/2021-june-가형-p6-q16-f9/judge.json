@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-june-가형-p6-q16-f9.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The line x=k sits much farther from the y-axis relative to the QR distance than in the original (small k originally). The Q, R and P labels are placed below-right of their points instead of upper-left as in the original. The y=e^{x/2+3t} label floats above the upper curve's end rather than sitting beside it. The two curves are closer together and less steep than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "x=k line sits much farther from the y-axis than in the original, so the proportions differ. Q, R and P labels are placed below-right of their points instead of upper-left. The y=e^{x/2+3t} label sits above its curve's end rather than beside it.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The line x=k sits much farther from the y-axis relative to the QR distance than in the original (small k originally). The Q, R and P labels are placed below-right of their points instead of upper-left as in the original. The y=e^{x/2+3t} label floats above the upper curve's end rather than sitting beside it. The two curves are closer together and less steep than in the original. | j2: x=k line sits much farther from the y-axis than in the original, so the proportions differ. Q, R and P labels are placed below-right of their points instead of upper-left. The y=e^{x/2+3t} label sits above its curve's end rather than beside it.",
+ "confirm_rescued": false
+}

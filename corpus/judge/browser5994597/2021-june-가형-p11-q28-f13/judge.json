@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p11-q28-f13",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-june-가형-p11-q28-f13.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "g(θ) label overlaps the line HM and sits partly over the shaded edge; label 2 is pushed down below the dashed arc and does not fit cleanly in its gap; M label is placed slightly right of the point; D label sits a bit farther from its point; shading is lighter than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "g(θ) label overlaps the line HM/ME region more tightly than the original and sits on the segment edge; label '2' sits below the dashed arc gap and is slightly cramped near M; D label placed slightly farther right; minor proportion differences (A, D slightly lower relative to C)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: g(θ) label overlaps the line HM and sits partly over the shaded edge; label 2 is pushed down below the dashed arc and does not fit cleanly in its gap; M label is placed slightly right of the point; D label sits a bit farther from its point; shading is lighter than the original | j2: g(θ) label overlaps the line HM/ME region more tightly than the original and sits on the segment edge; label '2' sits below the dashed arc gap and is slightly cramped near M; D label placed slightly farther right; minor proportion differences (A, D slightly lower relative to C)",
+ "confirm_rescued": false
+}

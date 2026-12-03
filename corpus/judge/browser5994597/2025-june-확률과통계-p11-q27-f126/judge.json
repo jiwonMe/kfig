@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Folding-chair design differs from the original lawn chairs (no armrests), which is acceptable for an illustration; the leg and cross-brace drawing is somewhat crude and inconsistent; the floor shading ellipse is much larger and extends beyond the circle of chairs; labels 6 and 5 are upright rather than following the angled seat-backs; the six-chair circular arrangement with 4, 2, 6, 5 and two unlabeled back-facing front chairs is preserved",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Folding chairs are drawn instead of the original armchair-style lawn chairs; front two chairs face away and show no labels, as in the original; numbers 4, 2, 6, 5 are placed correctly; chair proportions and leg geometry are somewhat odd (side chairs' legs splay oddly); grey floor ellipse is larger and more prominent than the original's soft shadow",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Folding-chair design differs from the original lawn chairs (no armrests), which is acceptable for an illustration; the leg and cross-brace drawing is somewhat crude and inconsistent; the floor shading ellipse is much larger and extends beyond the circle of chairs; labels 6 and 5 are upright rather than following the angled seat-backs; the six-chair circular arrangement with 4, 2, 6, 5 and two unlabeled back-facing front chairs is preserved | j2: Folding chairs are drawn instead of the original armchair-style lawn chairs; front two chairs face away and show no labels, as in the original; numbers 4, 2, 6, 5 are placed correctly; chair proportions and leg geometry are somewhat odd (side chairs' legs splay oddly); grey floor ellipse is larger and more prominent than the original's soft shadow",
+ "confirm_rescued": false
+}

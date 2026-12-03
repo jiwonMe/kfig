@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2025-csat-기하-p11-q27-f115.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "ellipse slightly shifted/sized differently relative to edges AC and AD (tangency to AD and CD looks similar); dashed lines slightly heavier dash pattern; label font is bolder serif than original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Dashed lines BD and MD are slightly bolder and have longer dashes than in the original; the vertex proportions and ellipse placement differ negligibly from the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: ellipse slightly shifted/sized differently relative to edges AC and AD (tangency to AD and CD looks similar); dashed lines slightly heavier dash pattern; label font is bolder serif than original | j2: Dashed lines BD and MD are slightly bolder and have longer dashes than in the original; the vertex proportions and ellipse placement differ negligibly from the original.",
+ "confirm_rescued": false
+}

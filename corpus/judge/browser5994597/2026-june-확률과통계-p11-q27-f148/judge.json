@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-확률과통계-p11-q27-f148",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2026-june-확률과통계-p11-q27-f148.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small seats are slightly larger relative to the table than in the original. The original has subtle shading/gradient on the seats, while the redraw uses flat gray fill. Otherwise equivalent.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small chairs are slightly larger relative to the table than in the original; otherwise the five seats around the round table match in arrangement and shading.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Small seats are slightly larger relative to the table than in the original. The original has subtle shading/gradient on the seats, while the redraw uses flat gray fill. Otherwise equivalent. | j2: Small chairs are slightly larger relative to the table than in the original; otherwise the five seats around the round table match in arrangement and shading.",
+ "confirm_rescued": false
+}

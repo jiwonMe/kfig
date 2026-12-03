@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-csat-가형-p3-q9-f0.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Card labels are noticeably smaller relative to the cards and use a bold/serif font in place of the original light italic-style serif. Card positions follow a strict alternating zigzag, whereas the original's heights are irregular (E sits low, 1 sits high, 2 sits low, 3 sits high). Card rotations differ somewhat. The overall content, card count and order are correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card positions follow a more regular zigzag than the original (original: C low, D high, E low, 1 high, 2 low, 3 high, 4 mid; heights vary more). Rotation angles differ slightly. Label font is smaller relative to the cards and bolder/serif-different (original letters are larger and in a lighter Computer Modern style). Card shadows are slightly heavier.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card labels are noticeably smaller relative to the cards and use a bold/serif font in place of the original light italic-style serif. Card positions follow a strict alternating zigzag, whereas the original's heights are irregular (E sits low, 1 sits high, 2 sits low, 3 sits high). Card rotations differ somewhat. The overall content, card count and order are correct. | j2: Card positions follow a more regular zigzag than the original (original: C low, D high, E low, 1 high, 2 low, 3 high, 4 mid; heights vary more). Rotation angles differ slightly. Label font is smaller relative to the cards and bolder/serif-different (original letters are larger and in a lighter Computer Modern style). Card shadows are slightly heavier.",
+ "confirm_rescued": false
+}

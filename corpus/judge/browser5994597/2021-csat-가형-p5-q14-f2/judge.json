@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p5-q14-f2",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-csat-가형-p5-q14-f2.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "F1 label in R1 sits left of the vertex rather than below it. The left ellipsis sits under B1 rather than under the R labels. The rectangle border is slightly thinner than in the original. Font differs slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "F1 label in R1 placed left of the vertex rather than below-left; the left vertical-ellipsis dots are under the rectangle instead of under the R labels; the R2 rectangle is shifted slightly right of the R1 rectangle; the rectangle outline is slightly thinner than the original's bold border",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: F1 label in R1 sits left of the vertex rather than below it. The left ellipsis sits under B1 rather than under the R labels. The rectangle border is slightly thinner than in the original. Font differs slightly. | j2: F1 label in R1 placed left of the vertex rather than below-left; the left vertical-ellipsis dots are under the rectangle instead of under the R labels; the R2 rectangle is shifted slightly right of the R1 rectangle; the rectangle outline is slightly thinner than the original's bold border",
+ "confirm_rescued": false
+}

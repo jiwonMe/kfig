@@ -1,0 +1,56 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2022-csat-기하-p3-q9-f25.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves are truncated on the left: both start much further right than in the original, so the upper curve begins at the label rather than at the top-left edge, and the x-axis also starts further right. Upper curve label is placed above the curve's start instead of to the right of the curve as in the original. Q label is placed above-left of the intersection instead of below. The 'y' axis label sits left of the arrow and nearly touches the y=2x+k label. Proportions are slightly different (curves are flatter, figure is wider).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Both curves start much further right than in the original (the upper curve begins near the top label rather than at the far left), so the overall proportions differ; the Q label is placed above-left of the intersection instead of below; the upper curve's label sits outside the plotting region, above the curve's start; the axes are shorter on the left; line weights are slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves start further right and the x-axis is shorter on the left, so the upper curve begins abruptly below its label; the overall aspect is wider and shorter than the original. Q label is placed above-left of the intersection rather than below-left. The equation labels sit outside and above the curve ends rather than beside the curves as in the original. The line label y=2x+k nearly touches the line's top end. Line weights are slightly thinner.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Upper and lower curves start further right and are shorter on the left than in the original; Q label placed above-left of the intersection instead of below-left; curve labels sit outside, at the curve ends, rather than beside the curves as in the original; y=2x+k label is crowded near the top of the line and the y-axis label",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Curves are truncated on the left: both start much further right than in the original, so the upper curve begins at the label rather than at the top-left edge, and the x-axis also starts further right. Upper curve label is placed above the curve's start instead of to the right of the curve as in the original. Q label is placed above-left of the intersection instead of below. The 'y' axis label sits left of the arrow and nearly touches the y=2x+k label. Proportions are slightly different (curves are flatter, figure is wider). | j2: Both curves start much further right than in the original (the upper curve begins near the top label rather than at the far left), so the overall proportions differ; the Q label is placed above-left of the intersection instead of below; the upper curve's label sits outside the plotting region, above the curve's start; the axes are shorter on the left; line weights are slightly thinner || c1: Curves start further right and the x-axis is shorter on the left, so the upper curve begins abruptly below its label; the overall aspect is wider and shorter than the original. Q label is placed above-left of the intersection rather than below-left. The equation labels sit outside and above the curve ends rather than beside the curves as in the original. The line label y=2x+k nearly touches the line's top end. Line weights are slightly thinner. | c2: Upper and lower curves start further right and are shorter on the left than in the original; Q label placed above-left of the intersection instead of below-left; curve labels sit outside, at the curve ends, rather than beside the curves as in the original; y=2x+k label is crowded near the top of the line and the y-axis label",
+ "confirm_rescued": false
+}

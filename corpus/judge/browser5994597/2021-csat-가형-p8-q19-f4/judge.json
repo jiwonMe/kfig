@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2021-csat-가형-p8-q19-f4.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag shape differs: wider, flatter body with a narrower neck, and the rope extends out to the left instead of hanging down. Balls are arranged differently (two rows, the bottom row nearly in a straight line) but still show the same numbers 3,4,4,4,3. The die is slightly smaller and placed higher. These are cosmetic differences only.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag is wider and flatter than the original, and its neck and drawstring are drawn differently (a flat cord instead of a twisted rope); ball positions are slightly more compact; the die is relatively smaller; ball numbers and die pip counts match",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag shape differs: wider, flatter body with a narrower neck, and the rope extends out to the left instead of hanging down. Balls are arranged differently (two rows, the bottom row nearly in a straight line) but still show the same numbers 3,4,4,4,3. The die is slightly smaller and placed higher. These are cosmetic differences only. | j2: Bag is wider and flatter than the original, and its neck and drawstring are drawn differently (a flat cord instead of a twisted rope); ball positions are slightly more compact; the die is relatively smaller; ball numbers and die pip counts match",
+ "confirm_rescued": false
+}

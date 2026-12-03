@@ -1,0 +1,39 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "card rotation angles differ slightly (cards 3 and 5 are more tilted); digits are noticeably smaller relative to the cards than in the original; card spacing and vertical stagger differ slightly",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Digits are noticeably smaller relative to the cards than in the original; some card tilt angles differ slightly (e.g., card 3 is more tilted and card 4 less); the spacing is slightly more uniform than the original layout",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: card rotation angles differ slightly (cards 3 and 5 are more tilted); digits are noticeably smaller relative to the cards than in the original; card spacing and vertical stagger differ slightly | j2: Digits are noticeably smaller relative to the cards than in the original; some card tilt angles differ slightly (e.g., card 3 is more tilted and card 4 less); the spacing is slightly more uniform than the original layout",
+ "confirm_rescued": false
+}

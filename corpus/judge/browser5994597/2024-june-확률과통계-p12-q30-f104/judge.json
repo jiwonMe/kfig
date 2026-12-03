@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser5994597/pngs/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are arranged in a regular 3-3-3-style grid instead of the original's scattered layout, and individual ball positions differ. The bag has a different silhouette: a taller, narrower neck and a flatter body. The drawstring is rendered differently, as a flat band with diamond ties instead of a twisted rope. Ball contents and colours match the original: white 1, 2, 3, 4 and dark 4, 5, 6, 7.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Balls are in a regular 3-row grid rather than the original's scattered layout. The bag silhouette differs: more triangular/trapezoidal with a narrower neck, and the rope hangs differently. Contents match: white 1,2,3,4 and dark 4,5,6,7.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Balls are arranged in a regular 3-3-3-style grid instead of the original's scattered layout, and individual ball positions differ. The bag has a different silhouette: a taller, narrower neck and a flatter body. The drawstring is rendered differently, as a flat band with diamond ties instead of a twisted rope. Ball contents and colours match the original: white 1, 2, 3, 4 and dark 4, 5, 6, 7. | j2: Balls are in a regular 3-row grid rather than the original's scattered layout. The bag silhouette differs: more triangular/trapezoidal with a narrower neck, and the rope hangs differently. Contents match: white 1,2,3,4 and dark 4,5,6,7.",
+ "confirm_rescued": false
+}
