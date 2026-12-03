@@ -62,7 +62,8 @@ export async function ensurePyodideKfig(onProgress?: PyLoadProgress): Promise<Py
       onProgress?.("matplotlib · contourpy · shapely…");
       await pyodide.runPythonAsync(`
 import micropip
-for _pkg in ("matplotlib", "contourpy==1.2.1", "shapely==2.0.6"):
+await micropip.install("shapely==2.0.6")
+for _pkg in ("matplotlib", "contourpy"):
     await micropip.install(_pkg)
 `);
       const base = `${self.location.origin}${import.meta.env.BASE_URL}`.replace(/\/$/, "");
