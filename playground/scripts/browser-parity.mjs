@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import pixelmatch from "pixelmatch";
 import { chromium } from "playwright";
 import { PNG } from "pngjs";
-import sharp from "sharp";
+import { spawnSync } from "node:child_process";
 
 const playgroundDir = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const repo = path.resolve(playgroundDir, "..");
@@ -54,13 +54,17 @@ function loadPng(file) {
   return PNG.sync.read(fs.readFileSync(file));
 }
 
-async function svgToPng(svg, refW, refH) {
-  let pipe = sharp(Buffer.from(svg));
-  if (refW && refH) {
-    pipe = pipe.resize(refW, refH, { fit: "contain", background: { r: 255, g: 255, b: 255, alpha: 1 } });
+const svg2png = path.join(repo, "tools", "svg2png.mjs");
+const trimPy = path.join(repo, "tools", "trim.py");
+
+function cliSvgToPng(svgFile, pngFile) {
+  const env = { ...process.env, RESVG_ZOOM: process.env.RESVG_ZOOM || "2" };
+  const r1 = spawnSync("node", [svg2png, svgFile, pngFile], { env, encoding: "utf8" });
+  if (r1.status !== 0) {
+    throw new Error(`svg2png: ${r1.stderr || r1.stdout || r1.status}`);
   }
-  const buf = await pipe.png().toBuffer();
-  return PNG.sync.read(buf);
+  spawnSync("python3", [trimPy, pngFile], { env, encoding: "utf8" });
+  return loadPng(pngFile);
 }
 
 async function diffPng(a, b) {
@@ -135,10 +139,11 @@ async function main() {
       entry.solve_ok = true;
       entry.render_ok = true;
       renderOk += 1;
-      fs.writeFileSync(path.join(outDir, `${fid}.svg`), result.svg, "utf8");
+      const svgOut = path.join(outDir, `${fid}.svg`);
+      const pngOut = path.join(outDir, `${fid}.png`);
+      fs.writeFileSync(svgOut, result.svg, "utf8");
       const ref = fs.existsSync(refPng) ? loadPng(refPng) : null;
-      const got = await svgToPng(result.svg, ref?.width, ref?.height);
-      fs.writeFileSync(path.join(outDir, `${fid}.png`), PNG.sync.write(got));
+      const got = cliSvgToPng(svgOut, pngOut);
       if (ref) {
         const d = await diffPng(got, ref);
         entry.diff_pixels = d.diffPixels;

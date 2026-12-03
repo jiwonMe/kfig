@@ -12,6 +12,7 @@ const PY_MODULES = [
   "model.py",
   "render.py",
   "scene.py",
+  "shapely_robust.py",
 ];
 
 type PyodideInterface = {
@@ -61,7 +62,7 @@ export async function ensurePyodideKfig(onProgress?: PyLoadProgress): Promise<Py
       onProgress?.("matplotlib · contourpy · shapely…");
       await pyodide.runPythonAsync(`
 import micropip
-for _pkg in ("matplotlib", "contourpy", "shapely"):
+for _pkg in ("matplotlib", "contourpy==1.2.1", "shapely==2.0.6"):
     await micropip.install(_pkg)
 `);
       const base = `${self.location.origin}${import.meta.env.BASE_URL}`.replace(/\/$/, "");
