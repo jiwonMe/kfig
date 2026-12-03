@@ -56,25 +56,32 @@ pub fn solve_render_export(
         u64::from_str_radix(&format!("{:x}", h)[..8], 16).unwrap_or(0)
     };
     for p in &panels {
-        set_solve_deadline(Some(Instant::now() + Duration::from_secs(70)));
+        set_solve_deadline(Some(Instant::now() + Duration::from_secs(75)));
         let mut panel = p.borrow_mut();
         let mut best_x = None;
         let mut best_h = f64::INFINITY;
         let mut last_err = String::new();
-        for &seed in &[0u64, solve_seed] {
+        let alt2 = solve_seed.wrapping_add(0x9e3779b97f4a7c15);
+        let try_seed = |panel: &mut Panel, seed: u64, best_h: &mut f64, best_x: &mut Option<Vec<f64>>, last_err: &mut String| {
             if past_solve_deadline() {
-                break;
+                return;
             }
             match panel.solve(30, seed) {
                 Ok(()) => {
-                    let h = hard_cost(&panel, &panel.x);
-                    if h < best_h {
-                        best_h = h;
-                        best_x = Some(panel.x.clone());
+                    let h = hard_cost(panel, &panel.x);
+                    if h < *best_h {
+                        *best_h = h;
+                        *best_x = Some(panel.x.clone());
                     }
                 }
-                Err(e) => last_err = e.format(),
+                Err(e) => *last_err = e.format(),
             }
+        };
+        for seed in [0u64, solve_seed] {
+            try_seed(&mut panel, seed, &mut best_h, &mut best_x, &mut last_err);
+        }
+        if best_h.sqrt() > 1e-3 {
+            try_seed(&mut panel, alt2, &mut best_h, &mut best_x, &mut last_err);
         }
         if let Some(x) = best_x {
             panel.x = x;

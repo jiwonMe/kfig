@@ -2,12 +2,12 @@
 <g transform="translate(40.044,208.000) scale(1,-1)">
 <path d="M 15.456 150.000 L 15.456 -150.000 L 315.456 -150.000 L 315.456 150.000 Z" fill="none" stroke="#000000" stroke-width="1.100" stroke-linecap="round"/>
 </g>
-<text x="364.996" y="367.496" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
-
 <text x="46.004" y="48.504" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
 <text x="364.996" y="48.504" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">D</tspan></text>
 
 <text x="46.004" y="367.496" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
+
+<text x="364.996" y="367.496" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">C</tspan></text>
 
 </svg>

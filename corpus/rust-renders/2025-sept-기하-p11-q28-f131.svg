@@ -18,8 +18,8 @@
 <path d="M 153.624 150.000 L 150.264 141.900 L 153.624 144.168 L 156.984 141.900 Z" fill="#000000" stroke="none" stroke-width="0.000"/>
 <circle cx="41.494" cy="-83.604" r="2.60" fill="#000000" stroke="none"/>
 <circle cx="236.511" cy="-60.639" r="2.60" fill="#000000" stroke="none"/>
-<circle cx="128.070" cy="20.279" r="2.60" fill="#000000" stroke="none"/>
-<circle cx="203.270" cy="4.409" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="123.458" cy="20.989" r="2.60" fill="#000000" stroke="none"/>
+<circle cx="200.169" cy="3.963" r="2.60" fill="#000000" stroke="none"/>
 </g>
 <text x="46.107" y="296.926" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">x</tspan></text>
 
@@ -29,12 +29,12 @@
 
 <text x="183.811" y="238.114" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">O</tspan></text>
 
-<text x="232.838" y="181.209" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
+<text x="286.154" y="241.144" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
+
+<text x="153.487" y="175.771" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
 
 <text x="87.034" y="286.623" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">A</tspan></text>
 
-<text x="286.154" y="241.144" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">B</tspan></text>
-
-<text x="158.100" y="176.481" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">P</tspan></text>
+<text x="230.199" y="179.277" font-family="'DejaVu Serif','Noto Sans CJK KR',serif" font-size="16.0" fill="#000000" text-anchor="middle" dominant-baseline="middle"><tspan font-family="'DejaVu Serif',serif" font-style="italic">Q</tspan></text>
 
 </svg>

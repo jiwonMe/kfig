@@ -23,7 +23,7 @@ pub fn write_tex_text(out: &mut String, tex: &str, x: f64, y: f64, fs: f64, colo
     let hf = (fs * 0.58).max(11.0);
     let ynum = y - fs * 0.18;
     let yden = y + fs * 0.22;
-    let lw = (num.len().max(den.len()) as f64 + 1.0).min(6.0) * fs * 0.22;
+    let lw = (num.chars().count().max(den.chars().count()) as f64 + 1.4).min(8.0) * fs * 0.26;
     let ff = r#"'DejaVu Serif','Noto Sans CJK KR',serif"#;
     out.push_str("<g>\n");
     out.push_str(&format!(

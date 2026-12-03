@@ -135,7 +135,7 @@ pub fn bag(a: &mut Art, kw: &HashMap<String, Value>, _args: &[Value]) {
     let ys: Vec<f64> = rows
         .iter()
         .enumerate()
-        .map(|(ri, _)| hh * 0.42 + step * ((rows.len() - 1) as f64 / 2.0 - ri as f64))
+        .map(|(ri, _)| hh * 0.42 + step * (ri as f64 - (rows.len() - 1) as f64 / 2.0))
         .collect();
     let ytop = ys[0] + if has_cards { 0.6 } else { 0.5 };
     for k in 0..7 {

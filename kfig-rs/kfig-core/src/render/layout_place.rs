@@ -168,10 +168,12 @@ fn place_point(
             let c = offset_center(&p, &u, l.w, l.h, gp);
             let mut ex = extra + 12.0 * dev;
             if onaxis == Some("x") && labels[i].data.dir.is_none() {
-                ex += 30.0 * (0.0_f64).max(u[1] + 0.2);
+                ex += 45.0 * (0.0_f64).max(u[1] + 0.15);
+                ex += 35.0 * (1.0 - (-c[1].abs() / 10.0).exp());
             }
             if onaxis == Some("y") && labels[i].data.dir.is_none() {
-                ex += 14.0 * (0.0_f64).max(u[0] + 0.2);
+                ex += 22.0 * (0.0_f64).max(u[0] + 0.15);
+                ex += 35.0 * (1.0 - (-c[0].abs() / 10.0).exp());
             }
             if onaxis == Some("O") && labels[i].data.dir.is_none() {
                 gdir = v2(-0.707, -0.707);
