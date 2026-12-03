@@ -64,7 +64,7 @@
       "solve_ms": 287,
       "render_ok": true,
       "render_ms": 5,
-      "residual": 4.227546185988467e-7,
+      "residual": 4.227546185988467e-07,
       "iou_diag": 0.024785551101340578,
       "chamfer_diag": 53.54812240510172,
       "error": null
@@ -152,7 +152,7 @@
       "solve_ms": 334,
       "render_ok": true,
       "render_ms": 6,
-      "residual": 2.191268025468775e-7,
+      "residual": 2.191268025468775e-07,
       "iou_diag": 0.05728940512375163,
       "chamfer_diag": 27.35198361594471,
       "error": null
@@ -207,7 +207,7 @@
       "solve_ms": 70311,
       "render_ok": true,
       "render_ms": 158,
-      "residual": 8.146690422084608e-9,
+      "residual": 8.146690422084608e-09,
       "iou_diag": 0.02606161177772105,
       "chamfer_diag": 33.3379524086685,
       "error": null
@@ -229,7 +229,7 @@
       "solve_ms": 719,
       "render_ok": true,
       "render_ms": 6,
-      "residual": 9.132321317109248e-9,
+      "residual": 9.132321317109248e-09,
       "iou_diag": 0.07025558224707597,
       "chamfer_diag": 21.43914024068451,
       "error": null
@@ -273,7 +273,7 @@
       "solve_ms": 31337,
       "render_ok": true,
       "render_ms": 211,
-      "residual": 1.592976417441605e-8,
+      "residual": 1.592976417441605e-08,
       "iou_diag": 0.020831355272402728,
       "chamfer_diag": 46.95223807594286,
       "error": null
@@ -284,7 +284,7 @@
       "solve_ms": 19479,
       "render_ok": true,
       "render_ms": 125,
-      "residual": 1.0953700004090124e-9,
+      "residual": 1.0953700004090124e-09,
       "iou_diag": 0.035395151646918144,
       "chamfer_diag": 26.09112534392664,
       "error": null
@@ -306,7 +306,7 @@
       "solve_ms": 1672,
       "render_ok": true,
       "render_ms": 865,
-      "residual": 6.86453580919373e-6,
+      "residual": 6.86453580919373e-06,
       "iou_diag": 0.070690943180653,
       "chamfer_diag": 20.20727932056669,
       "error": null
@@ -314,12 +314,12 @@
     {
       "fid": "2022-csat-기하-p11-q27-f29",
       "solve_ok": true,
-      "solve_ms": 29,
+      "solve_ms": 24,
       "render_ok": true,
-      "render_ms": 6,
+      "render_ms": 10,
       "residual": -0.0,
-      "iou_diag": 0.05665177681638587,
-      "chamfer_diag": 30.08936857026852,
+      "iou_diag": 0.06414684796560469,
+      "chamfer_diag": 27.37159699303519,
       "error": null
     },
     {
@@ -438,7 +438,7 @@
       "solve_ms": 22,
       "render_ok": true,
       "render_ms": 337,
-      "residual": 1.371884812181989e-9,
+      "residual": 1.371884812181989e-09,
       "iou_diag": 0.0229502128447159,
       "chamfer_diag": 37.40870606366907,
       "error": null
@@ -493,7 +493,7 @@
       "solve_ms": 290,
       "render_ok": true,
       "render_ms": 43,
-      "residual": 3.482642119811009e-7,
+      "residual": 3.482642119811009e-07,
       "iou_diag": 0.03162986851897792,
       "chamfer_diag": 52.59108986200889,
       "error": null
@@ -548,7 +548,7 @@
       "solve_ms": 171,
       "render_ok": true,
       "render_ms": 2,
-      "residual": 7.071935134963157e-6,
+      "residual": 7.071935134963157e-06,
       "iou_diag": 0.05530338496610963,
       "chamfer_diag": 22.057170158432974,
       "error": null
@@ -581,7 +581,7 @@
       "solve_ms": 116,
       "render_ok": true,
       "render_ms": 88,
-      "residual": 6.573804664306801e-7,
+      "residual": 6.573804664306801e-07,
       "iou_diag": 0.10855025109098485,
       "chamfer_diag": 19.26816494574419,
       "error": null
@@ -625,7 +625,7 @@
       "solve_ms": 46,
       "render_ok": true,
       "render_ms": 5,
-      "residual": 1.333229970867933e-9,
+      "residual": 1.333229970867933e-09,
       "iou_diag": 0.05609397453463891,
       "chamfer_diag": 19.848502911993364,
       "error": null
@@ -746,7 +746,7 @@
       "solve_ms": 198,
       "render_ok": true,
       "render_ms": 12,
-      "residual": 9.74056531760236e-7,
+      "residual": 9.74056531760236e-07,
       "iou_diag": 0.05010856856522465,
       "chamfer_diag": 24.266669892818825,
       "error": null
@@ -856,7 +856,7 @@
       "solve_ms": 409,
       "render_ok": true,
       "render_ms": 19,
-      "residual": 5.43791262643631e-8,
+      "residual": 5.43791262643631e-08,
       "iou_diag": 0.06219606583232326,
       "chamfer_diag": 22.678243028412233,
       "error": null
@@ -889,7 +889,7 @@
       "solve_ms": 223,
       "render_ok": true,
       "render_ms": 3,
-      "residual": 0.00009444957750498988,
+      "residual": 9.444957750498988e-05,
       "iou_diag": 0.04470008216926869,
       "chamfer_diag": 28.74435933172639,
       "error": null
@@ -900,7 +900,7 @@
       "solve_ms": 167,
       "render_ok": true,
       "render_ms": 300,
-      "residual": 5.949312128332203e-7,
+      "residual": 5.949312128332203e-07,
       "iou_diag": 0.041946827420975344,
       "chamfer_diag": 21.195297835789304,
       "error": null
@@ -999,7 +999,7 @@
       "solve_ms": 159,
       "render_ok": true,
       "render_ms": 6,
-      "residual": 3.1640639413732262e-9,
+      "residual": 3.1640639413732262e-09,
       "iou_diag": 0.05513458992624346,
       "chamfer_diag": 27.33587122764743,
       "error": null
@@ -1032,7 +1032,7 @@
       "solve_ms": 305,
       "render_ok": true,
       "render_ms": 200,
-      "residual": 1.8167265102286845e-7,
+      "residual": 1.8167265102286845e-07,
       "iou_diag": 0.08419185049381986,
       "chamfer_diag": 28.196392761471714,
       "error": null
@@ -1172,12 +1172,12 @@
     {
       "fid": "2024-sept-기하-p10-q26-f107",
       "solve_ok": true,
-      "solve_ms": 33,
+      "solve_ms": 29,
       "render_ok": true,
-      "render_ms": 6,
+      "render_ms": 9,
       "residual": -0.0,
-      "iou_diag": 0.07007358825098457,
-      "chamfer_diag": 25.481972504118797,
+      "iou_diag": 0.08774357526122564,
+      "chamfer_diag": 21.788670269784735,
       "error": null
     },
     {
@@ -1186,7 +1186,7 @@
       "solve_ms": 396,
       "render_ok": true,
       "render_ms": 7,
-      "residual": 4.958741079872774e-7,
+      "residual": 4.958741079872774e-07,
       "iou_diag": 0.06015345124256016,
       "chamfer_diag": 22.627008955540862,
       "error": null
@@ -1230,7 +1230,7 @@
       "solve_ms": 231,
       "render_ok": true,
       "render_ms": 2,
-      "residual": 2.3156971253042293e-8,
+      "residual": 2.3156971253042293e-08,
       "iou_diag": 0.03146099698319207,
       "chamfer_diag": 30.821379999542415,
       "error": null
@@ -1260,12 +1260,12 @@
     {
       "fid": "2025-csat-기하-p11-q27-f115",
       "solve_ok": true,
-      "solve_ms": 73,
+      "solve_ms": 76,
       "render_ok": true,
       "render_ms": 3,
-      "residual": 2.4167815674404972e-11,
-      "iou_diag": 0.019620117873392982,
-      "chamfer_diag": 92.41362950649815,
+      "residual": 2.4191004030876853e-11,
+      "iou_diag": 0.04628990890598744,
+      "chamfer_diag": 64.1120080423556,
       "error": null
     },
     {
@@ -1274,7 +1274,7 @@
       "solve_ms": 338,
       "render_ok": true,
       "render_ms": 6,
-      "residual": 5.1026412038946524e-8,
+      "residual": 5.1026412038946524e-08,
       "iou_diag": 0.061198587531573194,
       "chamfer_diag": 31.554829959686373,
       "error": null
@@ -1373,7 +1373,7 @@
       "solve_ms": 335,
       "render_ok": true,
       "render_ms": 82,
-      "residual": 1.9827711326228882e-7,
+      "residual": 1.9827711326228882e-07,
       "iou_diag": 0.045439441767735504,
       "chamfer_diag": 34.58511400082874,
       "error": null
@@ -1494,7 +1494,7 @@
       "solve_ms": 315,
       "render_ok": true,
       "render_ms": 5,
-      "residual": 6.070508152286669e-8,
+      "residual": 6.070508152286669e-08,
       "iou_diag": 0.04981472284830194,
       "chamfer_diag": 38.75154288261734,
       "error": null
@@ -1527,7 +1527,7 @@
       "solve_ms": 7574,
       "render_ok": true,
       "render_ms": 1354,
-      "residual": 1.1076205562175998e-6,
+      "residual": 1.1076205562175998e-06,
       "iou_diag": 0.06103730057257213,
       "chamfer_diag": 20.540128348973433,
       "error": null
@@ -1571,7 +1571,7 @@
       "solve_ms": 53112,
       "render_ok": true,
       "render_ms": 104,
-      "residual": 2.8042266999105612e-9,
+      "residual": 2.8042266999105612e-09,
       "iou_diag": 0.04260778495374411,
       "chamfer_diag": 30.41289368398639,
       "error": null
@@ -1582,7 +1582,7 @@
       "solve_ms": 27,
       "render_ok": true,
       "render_ms": 2,
-      "residual": 1.1506932202003369e-8,
+      "residual": 1.1506932202003369e-08,
       "iou_diag": 0.0038343969539336087,
       "chamfer_diag": 72.24274651977069,
       "error": null
@@ -1670,7 +1670,7 @@
       "solve_ms": 70338,
       "render_ok": true,
       "render_ms": 150,
-      "residual": 2.7765412932622198e-9,
+      "residual": 2.7765412932622198e-09,
       "iou_diag": 0.04121683440073193,
       "chamfer_diag": 26.5371023819489,
       "error": null
@@ -1691,10 +1691,10 @@
       "solve_ok": true,
       "solve_ms": 16,
       "render_ok": true,
-      "render_ms": 5,
+      "render_ms": 7,
       "residual": -0.0,
-      "iou_diag": 0.06506939680194206,
-      "chamfer_diag": 38.778894009282105,
+      "iou_diag": 0.0689051586299756,
+      "chamfer_diag": 39.248191802946096,
       "error": null
     },
     {
@@ -1714,7 +1714,7 @@
       "solve_ms": 7768,
       "render_ok": true,
       "render_ms": 2649,
-      "residual": 1.138072762717758e-9,
+      "residual": 1.138072762717758e-09,
       "iou_diag": 0.05202388559592799,
       "chamfer_diag": 21.256950424901845,
       "error": null

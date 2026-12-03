@@ -2,13 +2,14 @@ use crate::error::KFigError;
 use crate::geom::{
     linspace, polyline_curve, GeoObject, Graph, Implicit, Misc, PCurve, Point,
 };
-use crate::geom::{norm, Sphere, Solid};
+use crate::geom::{dot, norm, Sphere, Solid};
 use crate::model::Evaluator;
 use crate::Stmt;
 
 use super::curve3::add_curve3;
 use super::draw::style_from_mods;
 use super::occluder::HullOcc;
+use super::occluder_hull::Hull3d;
 use super::scene::Scene;
 use super::types::Prim;
 
@@ -99,6 +100,21 @@ pub fn draw_sphere(scene: &mut Scene, s: &Sphere, mods: &[String]) -> Result<(),
 pub fn draw_solid(scene: &mut Scene, sol: &Solid, mods: &[String], is3: bool) -> Result<(), KFigError> {
     if !is3 || sol.kind != "hull" {
         return Ok(());
+    }
+    if let Some(h3) = Hull3d::build(&sol.verts) {
+        let w = scene.proj.w_dir();
+        let fill = "#e0e0e0";
+        for (a, b, d, n) in h3.hull_tris() {
+            if dot(&n, &w) > -0.08 {
+                let pts: Vec<Point> = [a, b, d].into_iter().map(|p| scene.p2(&p)).collect();
+                let mut pr = Prim::path(pts);
+                pr.closed = true;
+                pr.fill = Some(fill.into());
+                pr.stroke = "#c8c8c8".into();
+                pr.width = 0.35;
+                scene.prims.push(pr);
+            }
+        }
     }
     let hull = HullOcc::new(&sol.verts, scene.proj.clone());
     for (a, b) in hull.edges(&sol.verts) {
