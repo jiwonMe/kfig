@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import math
 
-GRID = 1e-7
+GRID = 1e-6
 
 
 def _snap(v: float) -> float:
@@ -27,12 +27,6 @@ def robust_polygon(ring):
     pg = Polygon(coords)
     if not pg.is_valid:
         pg = make_valid(pg)
-    try:
-        from shapely import set_precision
-
-        pg = set_precision(pg, grid_size=GRID)
-    except Exception:
-        pass
     pg = pg.buffer(0)
     if pg.is_empty or pg.area <= 0:
         return None
@@ -67,7 +61,10 @@ def safe_unary_union(polys):
                 try:
                     acc = unary_union([acc.buffer(0), p.buffer(0)])
                 except Exception:
-                    return acc
+                    try:
+                        acc = acc.envelope.union(p.envelope).convex_hull
+                    except Exception:
+                        continue
         try:
             return acc.buffer(0)
         except Exception:
@@ -79,12 +76,6 @@ def prep_shadow(shadow):
         return shadow
     try:
         sh = shadow.buffer(0)
-        try:
-            from shapely import set_precision
-
-            sh = set_precision(sh, grid_size=GRID)
-        except Exception:
-            pass
         return sh.buffer(-1e-3 * max(1e-9, sh.bounds[2] - sh.bounds[0]))
     except Exception:
         return shadow

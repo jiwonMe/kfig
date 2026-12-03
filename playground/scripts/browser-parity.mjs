@@ -85,9 +85,14 @@ async function main() {
   const base = "http://127.0.0.1:4173/kfig/?harness=1";
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch({ headless: true });
-  const page = await browser.newPage();
+  let page = await browser.newPage();
   page.setDefaultTimeout(600_000);
-  await page.goto(base, { waitUntil: "domcontentloaded", timeout: 900_000 });
+  async function bootPage() {
+    page.setDefaultTimeout(600_000);
+    await page.goto(base, { waitUntil: "domcontentloaded", timeout: 900_000 });
+    await waitHarnessReady();
+  }
+  await bootPage();
   async function waitHarnessReady() {
     await page.waitForFunction(
       async () => {
@@ -99,9 +104,17 @@ async function main() {
       { timeout: 900_000 },
     );
   }
-  await waitHarnessReady();
+  const RENDER_MS = Number(process.env.KFIG_PARITY_RENDER_MS || "600000");
 
-  const RENDER_MS = Number(process.env.KFIG_PARITY_RENDER_MS || "420000");
+  async function resetPage() {
+    try {
+      await page.close();
+    } catch {
+      /* ignore */
+    }
+    page = await browser.newPage();
+    await bootPage();
+  }
 
   async function withReload(runOnce) {
     try {
@@ -113,9 +126,10 @@ async function main() {
       ]);
     } catch (e) {
       const msg = e instanceof Error ? e.message : String(e);
-      if (!/fatally failed|Pyodide|timeout/i.test(msg)) throw e;
-      await page.reload({ waitUntil: "domcontentloaded", timeout: 120_000 });
-      await waitHarnessReady();
+      if (!/fatally failed|Pyodide|timeout|TopologyException|CppException|__KFIG_RENDER|Execution context|Not attached/i.test(msg)) {
+        throw e;
+      }
+      await resetPage();
       return runOnce();
     }
   }

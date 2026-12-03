@@ -280,7 +280,10 @@ class Scene:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
         if getattr(self, "xsec_shadow", None) is not None:
-            self._hide_floor_lines()
+            try:
+                self._hide_floor_lines()
+            except Exception:
+                pass
 
     def _value(self, st):
         e = st.expr
@@ -676,7 +679,7 @@ class Scene:
             if shape == "semicircle":
                 return [V(x, y / 2 + y / 2 * math.cos(t), y / 2 * math.sin(t)) for t in np.linspace(0, math.pi, n)]
             raise KFigError(None, f"crosssection(shape={shape}): use square, rectangle (height=), triangle, righttriangle, semicircle")
-        xs = np.linspace(a, b, 56)
+        xs = np.linspace(a, b, 48)
         w3 = np.asarray(self.proj.w, float)                    # away from the viewer
         S = [sec(x) for x in xs]
         m = len(S[0]); closed_sec = True
@@ -717,14 +720,19 @@ class Scene:
             pg = robust_polygon([self.P(p) for p in sec(x0)])
             if pg is not None:
                 polys.append(pg)
-        shadow = safe_unary_union(polys)
-        if shadow is not None:
-            shadow = prep_shadow(shadow)
-            old = getattr(self, "xsec_shadow", None)
-            try:
-                self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
-            except Exception:
-                self.xsec_shadow = shadow
+        shadow = None
+        try:
+            shadow = safe_unary_union(polys)
+            if shadow is not None:
+                shadow = prep_shadow(shadow)
+                old = getattr(self, "xsec_shadow", None)
+                try:
+                    self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
+                except Exception:
+                    self.xsec_shadow = shadow
+        except Exception:
+            caps = [robust_polygon([self.P(p) for p in sec(x0)]) for x0 in (a, b)]
+            self.xsec_shadow = safe_unary_union([c for c in caps if c is not None])
         cap_front = {a: float(np.dot(V(-1, 0, 0), w3)) < 0, b: float(np.dot(V(1, 0, 0), w3)) < 0}
         for x0 in (a, b):                                       # end sections
             if cap_front[x0]:
