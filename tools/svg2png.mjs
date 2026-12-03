@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 
 const zoom = Number(process.env.RESVG_ZOOM || "2");
 const root = path.resolve(fileURLToPath(new URL(".", import.meta.url)), "..");
-const resvgPath = path.join(root, "playground", "node_modules", "@resvg", "resvg-js");
+const resvgPath = path.join(root, "playground", "node_modules", "@resvg", "resvg-js", "index.js");
 let resvg;
 try {
   resvg = await import(resvgPath);
