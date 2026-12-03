@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles without the original's framed card style (grey bands, corner rivets); bag shape is more pear-like and taller with a narrower shoulder; rope is simplified to a flat band; in bag A the cards sit higher than in the original. Items, counts, numbers and arrangement all match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards drawn as plain rounded rectangles without the metallic frame and rivets of the original; bag A's cards sit higher in the bag than in the original; rope and neck rendered more simply; bag shape is slightly more bell-like",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Cards are plain rounded rectangles without the original's framed card style (grey bands, corner rivets); bag shape is more pear-like and taller with a narrower shoulder; rope is simplified to a flat band; in bag A the cards sit higher than in the original. Items, counts, numbers and arrangement all match. | j2: Cards drawn as plain rounded rectangles without the metallic frame and rivets of the original; bag A's cards sit higher in the bag than in the original; rope and neck rendered more simply; bag shape is slightly more bell-like"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-기하-p11-q28-f108.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "C label is placed at the right end of the disk without the original's arrow pointing to the circle's lower edge; the front lower edge of disk C is fully solid, while the original dashes the part left of Q; P sits slightly further right on the dashed intersection arc; outer sphere outlines are thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label C sits at the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the ellipse's lower edge. The ellipse's front lower edge is solid along its whole length, whereas in the original only the part from Q to the right is solid. The dashed back arc of the intersection circle is heavier than in the original. P sits slightly further inside the disk. Proportions differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: C label is placed at the right end of the disk without the original's arrow pointing to the circle's lower edge; the front lower edge of disk C is fully solid, while the original dashes the part left of Q; P sits slightly further right on the dashed intersection arc; outer sphere outlines are thinner than in the original | j2: Label C sits at the right end of the ellipse with no leader arrow; the original uses a curved arrow pointing to the ellipse's lower edge. The ellipse's front lower edge is solid along its whole length, whereas in the original only the part from Q to the right is solid. The dashed back arc of the intersection circle is heavier than in the original. P sits slightly further inside the disk. Proportions differ slightly."
+}

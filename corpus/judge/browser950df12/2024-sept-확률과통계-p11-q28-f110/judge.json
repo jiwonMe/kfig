@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs slightly (A: balls 3 and 2 are level in the redraw, whereas 2 sits higher than 3 in the original; B: ball 3 is shifted further right). The die's left face shows 4 pips, matching the original. Bag shape is somewhat squatter and the drawstring is rendered more simply. Labels A and B are smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement in both bags is slightly shifted (A: 2 sits lower, level with 3; B: balls more tightly clustered and 4 placed further right). Dice faces read 1 on top, 4 on the left and 6 on the right, matching the original. Bag shape is slightly more rounded/trapezoidal and has a different drawstring rendering, which is cosmetic. Labels A and B are smaller.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs slightly (A: balls 3 and 2 are level in the redraw, whereas 2 sits higher than 3 in the original; B: ball 3 is shifted further right). The die's left face shows 4 pips, matching the original. Bag shape is somewhat squatter and the drawstring is rendered more simply. Labels A and B are smaller. | j2: Ball arrangement in both bags is slightly shifted (A: 2 sits lower, level with 3; B: balls more tightly clustered and 4 placed further right). Dice faces read 1 on top, 4 on the left and 6 on the right, matching the original. Bag shape is slightly more rounded/trapezoidal and has a different drawstring rendering, which is cosmetic. Labels A and B are smaller."
+}

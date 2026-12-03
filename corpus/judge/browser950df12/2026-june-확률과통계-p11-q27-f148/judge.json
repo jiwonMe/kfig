@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-확률과통계-p11-q27-f148",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-june-확률과통계-p11-q27-f148.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles are slightly larger relative to the central circle than in the original; the original's subtle gradient/shadow on the seats is replaced by flat gray fill (cosmetic).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles are slightly larger relative to the central circle than in the original, and the original's subtle shading gradient on the small circles is replaced by flat gray; both differences are minor.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Small circles are slightly larger relative to the central circle than in the original; the original's subtle gradient/shadow on the seats is replaced by flat gray fill (cosmetic). | j2: Small circles are slightly larger relative to the central circle than in the original, and the original's subtle shading gradient on the small circles is replaced by flat gray; both differences are minor."
+}

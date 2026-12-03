@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-기하-p12-q30-f32.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sphere outline drawn noticeably thicker than original; equator front arc thinner than sphere outline (original uses same weight); x-axis shorter relative to the original; arrowheads slightly different style",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Sphere outline is noticeably thicker than in the original, while the front equator is thinner than the original's bold front arc. The x-axis is shorter and ends higher. The ellipse proportions differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: sphere outline drawn noticeably thicker than original; equator front arc thinner than sphere outline (original uses same weight); x-axis shorter relative to the original; arrowheads slightly different style | j2: Sphere outline is noticeably thicker than in the original, while the front equator is thinner than the original's bold front arc. The x-axis is shorter and ends higher. The ellipse proportions differ slightly."
+}

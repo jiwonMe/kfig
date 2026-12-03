@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-기하-p7-q20-f106.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the small circle (circumcircle of ABCD) appears slightly wider relative to the original; label sizes are a bit smaller. Otherwise matching.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "3/4π label crowds the angle arc at C, with π nearly touching the arc; R1/R2 labels sit in gaps of the dashed arcs, slightly lighter than the original; the middle circle is slightly larger relative to the others",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor: the small circle (circumcircle of ABCD) appears slightly wider relative to the original; label sizes are a bit smaller. Otherwise matching. | j2: 3/4π label crowds the angle arc at C, with π nearly touching the arc; R1/R2 labels sit in gaps of the dashed arcs, slightly lighter than the original; the middle circle is slightly larger relative to the others"
+}

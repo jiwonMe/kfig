@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p10-q26-f49",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-sept-기하-p10-q26-f49.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Curve and line weights are slightly heavier than in the original; equation label uses spaced '=' typesetting. Otherwise the configuration matches the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Curve and line strokes slightly heavier than the original; the equation label is spaced as 'y^2 = 4px' instead of the original's compact form. Otherwise the figure is essentially identical.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Curve and line weights are slightly heavier than in the original; equation label uses spaced '=' typesetting. Otherwise the configuration matches the original. | j2: Curve and line strokes slightly heavier than the original; the equation label is spaced as 'y^2 = 4px' instead of the original's compact form. Otherwise the figure is essentially identical."
+}

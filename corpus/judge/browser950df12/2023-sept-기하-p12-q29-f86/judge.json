@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-sept-기하-p12-q29-f86.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Thick arc artifact at the tangency point where the small sphere's outline dips into the big sphere's top. The O label is placed to the right of the z-axis instead of the left. The small sphere's outline is heavier than in the original. Proportions differ slightly: the small sphere is a bit smaller and the axes are longer.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The tangent region looks cluttered: the small sphere's thick bottom outline seems to overlap or dip into the big sphere's top outline instead of a clean single-point tangency. The O label sits to the right of the z-axis rather than the left as in the original. Sphere outlines and axes are drawn noticeably heavier than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Thick arc artifact at the tangency point where the small sphere's outline dips into the big sphere's top. The O label is placed to the right of the z-axis instead of the left. The small sphere's outline is heavier than in the original. Proportions differ slightly: the small sphere is a bit smaller and the axes are longer. | j2: The tangent region looks cluttered: the small sphere's thick bottom outline seems to overlap or dip into the big sphere's top outline instead of a clean single-point tangency. The O label sits to the right of the z-axis rather than the left as in the original. Sphere outlines and axes are drawn noticeably heavier than in the original."
+}

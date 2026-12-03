@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Box B's interior is drawn incorrectly: inner edges appear as an odd notch/rectangle near the back rather than the open-box inner wall lines of the original. Both boxes recede more steeply and much longer than in the original. The A and B labels are noticeably larger than in the original. The cards lack the original's grey framed border. The bag's neck and drawstring differ in style: the string is grey and straight rather than twisted rope.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Box B interior edges are drawn differently: an odd rectangular notch at the back instead of the original's inner-floor step near the front. Boxes are deeper/taller in perspective than the original. A and B labels are noticeably larger. The bag's drawstring and top ruffle are stylised differently, with the string hanging on the left only.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Box B's interior is drawn incorrectly: inner edges appear as an odd notch/rectangle near the back rather than the open-box inner wall lines of the original. Both boxes recede more steeply and much longer than in the original. The A and B labels are noticeably larger than in the original. The cards lack the original's grey framed border. The bag's neck and drawstring differ in style: the string is grey and straight rather than twisted rope. | j2: Box B interior edges are drawn differently: an odd rectangular notch at the back instead of the original's inner-floor step near the front. Boxes are deeper/taller in perspective than the original. A and B labels are noticeably larger. The bag's drawstring and top ruffle are stylised differently, with the string hanging on the left only."
+}

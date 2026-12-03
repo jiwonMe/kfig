@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball 1 sits closer to balls 2 and 3 (tighter cluster) than in the original; ball 2 is slightly lower. The bag body is narrower at the top with more pointed shoulders. The rope tie is rendered as a band of small diamond shapes rather than a twisted cord, and the hanging rope is flatter and thinner. Shading on the balls is less pronounced.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag body is somewhat more trapezoidal and flatter-bottomed than the original's rounded pouch. The drawstring is a flat grey band with a row of diamond knots rather than a twisted rope with three separate wraps. The rope tassel is thinner. Ball arrangement and labels 3, 2, 1 are correct, with ball 2 slightly lower than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball 1 sits closer to balls 2 and 3 (tighter cluster) than in the original; ball 2 is slightly lower. The bag body is narrower at the top with more pointed shoulders. The rope tie is rendered as a band of small diamond shapes rather than a twisted cord, and the hanging rope is flatter and thinner. Shading on the balls is less pronounced. | j2: Bag body is somewhat more trapezoidal and flatter-bottomed than the original's rounded pouch. The drawstring is a flat grey band with a row of diamond knots rather than a twisted rope with three separate wraps. The rope tassel is thinner. Ball arrangement and labels 3, 2, 1 are correct, with ball 2 slightly lower than in the original."
+}

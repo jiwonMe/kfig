@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-미적분-p10-q26-f128",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-june-미적분-p10-q26-f128.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line labels 'y=5t' and 'y=t' sit above their lines rather than below them as in the original. 'B' is placed to the left of the point instead of to the right. The curve label sits at the top-right rather than beside the curve on its left. Proportions are slightly different (the figure is taller and narrower). Horizontal lines do not extend as far to the right.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Labels 'y=5t' and 'y=t' sit above their lines instead of below them as in the original. Label B is placed to the upper left of the point instead of the right. The curve label sits above the plot rather than to the left of the curve. The horizontal lines end short of the right edge. Proportions differ slightly: the figure is somewhat narrower and the axis extends less.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line labels 'y=5t' and 'y=t' sit above their lines rather than below them as in the original. 'B' is placed to the left of the point instead of to the right. The curve label sits at the top-right rather than beside the curve on its left. Proportions are slightly different (the figure is taller and narrower). Horizontal lines do not extend as far to the right. | j2: Labels 'y=5t' and 'y=t' sit above their lines instead of below them as in the original. Label B is placed to the upper left of the point instead of the right. The curve label sits above the plot rather than to the left of the curve. The horizontal lines end short of the right edge. Proportions differ slightly: the figure is somewhat narrower and the axis extends less."
+}

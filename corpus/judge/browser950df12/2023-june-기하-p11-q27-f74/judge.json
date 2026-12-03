@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-기하-p11-q27-f74",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-june-기하-p11-q27-f74.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "E label sits slightly farther below-left of the intersection than in the original; otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "E label sits slightly further left/below the intersection than in the original; otherwise none",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: E label sits slightly farther below-left of the intersection than in the original; otherwise matches | j2: E label sits slightly further left/below the intersection than in the original; otherwise none"
+}

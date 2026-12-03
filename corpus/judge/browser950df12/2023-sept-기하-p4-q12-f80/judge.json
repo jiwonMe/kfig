@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-기하-p4-q12-f80",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-sept-기하-p4-q12-f80.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the horizontal line is slightly thinner than in the original, and the font is slightly different. Otherwise the figure matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original (the horizontal line and the curves look lighter). The label y=x+t sits slightly closer to the line end. Otherwise the drawing matches.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor: the horizontal line is slightly thinner than in the original, and the font is slightly different. Otherwise the figure matches. | j2: Line weights are slightly thinner than the original (the horizontal line and the curves look lighter). The label y=x+t sits slightly closer to the line end. Otherwise the drawing matches."
+}

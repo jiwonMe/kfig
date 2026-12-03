@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-기하-p3-q10-f58.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The cubic meets the line x=2 essentially at the top end of the line and seems to merge with it, so the original's clear crossing point with the cubic continuing above is lost. Vertical proportions differ: the parabola peak sits relatively lower, and the region B is tall and thin. The cubic's local-max bump near O is barely visible. The B label sits tight against the cubic curve, above the A/B intersection.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Horizontal scale is compressed, so x=2 sits very close to the y-axis and region B becomes a very tall, thin sliver. The cubic meets the line x=2 only at the top edge of the frame instead of crossing it well below the top and continuing past it. The cubic's local max/min near the origin is flattened. Label B is squeezed against the cubic curve. Label y=-x^2+k sits right next to the parabola's vertex rather than off to the left of its branch.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The cubic meets the line x=2 essentially at the top end of the line and seems to merge with it, so the original's clear crossing point with the cubic continuing above is lost. Vertical proportions differ: the parabola peak sits relatively lower, and the region B is tall and thin. The cubic's local-max bump near O is barely visible. The B label sits tight against the cubic curve, above the A/B intersection. | j2: Horizontal scale is compressed, so x=2 sits very close to the y-axis and region B becomes a very tall, thin sliver. The cubic meets the line x=2 only at the top edge of the frame instead of crossing it well below the top and continuing past it. The cubic's local max/min near the origin is flattened. Label B is squeezed against the cubic curve. Label y=-x^2+k sits right next to the parabola's vertex rather than off to the left of its branch."
+}

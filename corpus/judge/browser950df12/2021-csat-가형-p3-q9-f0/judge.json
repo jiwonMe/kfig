@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-csat-가형-p3-q9-f0.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Labels are drawn upright instead of rotating with each card as in the original; label font is noticeably smaller relative to the cards and looks bolder; the cards' tilt angles and the zigzag heights differ slightly from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card labels are rendered in a smaller bold font than the original's large upright serif; the cards follow a strict alternating up/down zigzag at more uniform spacing than the original's irregular arrangement; rotation angles differ slightly",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels are drawn upright instead of rotating with each card as in the original; label font is noticeably smaller relative to the cards and looks bolder; the cards' tilt angles and the zigzag heights differ slightly from the original. | j2: Card labels are rendered in a smaller bold font than the original's large upright serif; the cards follow a strict alternating up/down zigzag at more uniform spacing than the original's irregular arrangement; rotation angles differ slightly"
+}

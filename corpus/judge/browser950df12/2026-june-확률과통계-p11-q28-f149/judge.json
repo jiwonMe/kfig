@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-확률과통계-p11-q28-f149",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-june-확률과통계-p11-q28-f149.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are flat gray without the shaded 3D gradient of the original; boxes are slightly shorter/more compact relative to the original; balls are relatively smaller and closer together; minor differences in the depth proportions of the boxes",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are flat gray without the gradient shading of the original; boxes and balls are slightly smaller and more tightly spaced; minor differences in the inner-edge details of the boxes",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: balls are flat gray without the shaded 3D gradient of the original; boxes are slightly shorter/more compact relative to the original; balls are relatively smaller and closer together; minor differences in the depth proportions of the boxes | j2: balls are flat gray without the gradient shading of the original; boxes and balls are slightly smaller and more tightly spaced; minor differences in the inner-edge details of the boxes"
+}

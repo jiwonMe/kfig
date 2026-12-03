@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-기하-p11-q27-f29.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "H label is placed below-right of vertex H instead of above-left as in the original; otherwise only minor cosmetic differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Cube proportions differ: the front face is wider relative to the receding depth, so the cube looks flatter and wider than the original. The H label sits below-right of the vertex, inside the figure, whereas the original places it above-left. The dashed edge DH and edge AB cross the segment MG area slightly differently. Overall, minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: H label is placed below-right of vertex H instead of above-left as in the original; otherwise only minor cosmetic differences | j2: Cube proportions differ: the front face is wider relative to the receding depth, so the cube looks flatter and wider than the original. The H label sits below-right of the vertex, inside the figure, whereas the original places it above-left. The dashed edge DH and edge AB cross the segment MG area slightly differently. Overall, minor cosmetic differences."
+}

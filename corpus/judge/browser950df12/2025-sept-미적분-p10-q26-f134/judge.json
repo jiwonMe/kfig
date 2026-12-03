@@ -1,0 +1,17 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": false,
+ "render_ok": false,
+ "status_render_ok": false,
+ "png_exists": false,
+ "error": "page.evaluate: CppException geos::util::TopologyException: TopologyException: found non-noded intersection between LINESTRING (1.64897 0.655609, 1.66482 0.668754) and LINESTRING (1.66482 0.668754, 1.64897 0.655609) at 1.6609507479291001 0.66554419792168285\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:50087)\n    at callPyObjectKwargs (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:63657)\n    at Module.callPyObject (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:64836)\n    at Function.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:79927)\n    at Object.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:77205)\n    at D41 (http://127.0.0.1:4173/kfig/assets/harnessApi-C7VaQ2bt.js:8:93)\n    at V41 (http://127.0.0.1:4173/kfig/assets/harnessApi-C7VaQ2bt.js:122:466)\n    at async <anonymous>:381:23",
+ "render_path": null,
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [],
+ "score": 0,
+ "pass": false,
+ "cause": "render_fail",
+ "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: found non-noded intersection between LINESTRING (1.64897 0.655609, 1.66482 0.668754) and LINESTRING (1.66482 0.668754, 1.64897 0.655609) at 1.6609507479291001 0.66554419792168285\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:50087)\n    at callPyObjectKwargs (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:63657)\n    at Module.callPyObject (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:64836)\n    at Function.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:79927)\n    at Object.apply (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:77205)\n    at D41 (http://127.0.0.1:4173/kfig/assets/harnessApi-C7VaQ2bt.js:8:93)\n    at V41 (http://127.0.0.1:4173/kfig/assets/harnessApi-C7VaQ2bt.js:122:466)\n    at async <anonymous>:381:23; png missing"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p6-q15-f27",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-기하-p6-q15-f27.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "θ1 label placed farther from its angle arc than in the original; θ2 label sits noticeably to the right of its arc; angle arcs at O1 and O2 are drawn smaller than the original's; otherwise the configuration matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arcs at O1 and O2 are smaller than in the original. θ1 sits farther left, away from its arc. θ2 and θ3 are slightly displaced from their arcs, so the label-to-angle association is a bit weaker. Otherwise the figure is faithful.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: θ1 label placed farther from its angle arc than in the original; θ2 label sits noticeably to the right of its arc; angle arcs at O1 and O2 are drawn smaller than the original's; otherwise the configuration matches | j2: Angle arcs at O1 and O2 are smaller than in the original. θ1 sits farther left, away from its arc. θ2 and θ3 are slightly displaced from their arcs, so the label-to-angle association is a bit weaker. Otherwise the figure is faithful."
+}

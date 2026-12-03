@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-기하-p11-q27-f115.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the ellipse is slightly narrower and shifted a little to the right, and its tangency with AC and AD is close but slightly different. Dashes are somewhat longer than in the original. Label font is a bolder serif.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the ellipse is slightly shifted right and is a bit smaller, so it touches AC less clearly; the dashed lines are slightly bolder than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor proportion differences: the ellipse is slightly narrower and shifted a little to the right, and its tangency with AC and AD is close but slightly different. Dashes are somewhat longer than in the original. Label font is a bolder serif. | j2: Minor: the ellipse is slightly shifted right and is a bit smaller, so it touches AC less clearly; the dashed lines are slightly bolder than in the original."
+}

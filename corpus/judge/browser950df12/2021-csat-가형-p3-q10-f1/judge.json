@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p3-q10-f1",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-csat-가형-p3-q10-f1.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc at A drawn smaller and the π/3 label sits slightly further from the vertex; B and C sit somewhat lower relative to the center than in the original; circle stroke slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "circle outline is slightly thinner than the original's bold circle; the π/3 label sits slightly farther from the angle arc than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: angle arc at A drawn smaller and the π/3 label sits slightly further from the vertex; B and C sit somewhat lower relative to the center than in the original; circle stroke slightly thinner | j2: circle outline is slightly thinner than the original's bold circle; the π/3 label sits slightly farther from the angle arc than in the original"
+}

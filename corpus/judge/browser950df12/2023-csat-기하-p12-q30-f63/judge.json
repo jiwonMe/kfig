@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-기하-p12-q30-f63.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Image 2 is a slightly larger, slightly wider rendering, and its dashed back half of the equator ellipse is a bit bolder. Otherwise the sphere, pyramid, small top triangle, inner triangle and hidden/visible line conventions match the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: dashed back of equator slightly heavier/longer dashes; small proportion differences in apex height and small triangle",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Image 2 is a slightly larger, slightly wider rendering, and its dashed back half of the equator ellipse is a bit bolder. Otherwise the sphere, pyramid, small top triangle, inner triangle and hidden/visible line conventions match the original. | j2: minor: dashed back of equator slightly heavier/longer dashes; small proportion differences in apex height and small triangle"
+}

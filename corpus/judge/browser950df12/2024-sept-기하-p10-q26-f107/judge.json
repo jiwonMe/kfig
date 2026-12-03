@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p10-q26-f107",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-기하-p10-q26-f107.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the prism is slightly wider relative to its height, and P sits slightly lower and further right. Serif font differs slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels use a bolder serif font than the original. Proportions are very slightly different. Otherwise the figure matches the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor proportion differences: the prism is slightly wider relative to its height, and P sits slightly lower and further right. Serif font differs slightly. | j2: Labels use a bolder serif font than the original. Proportions are very slightly different. Otherwise the figure matches the original."
+}

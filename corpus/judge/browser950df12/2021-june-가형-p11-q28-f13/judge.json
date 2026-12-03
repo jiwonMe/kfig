@@ -1,0 +1,34 @@
+{
+ "fid": "2021-june-가형-p11-q28-f13",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-june-가형-p11-q28-f13.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "The dashed dimension arc for BC = 2 sits above segment BC, inside the triangle, instead of below it. That arc crosses the figure and overlaps the shaded region near M. The label '2' is placed inside the figure next to M, where it could be misread as labelling another object. The 'g(θ)' label collides with segment HM.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "The dashed dimension arc for BC = 2 bows upward above segment BC, crossing the interior of the figure, instead of bowing below BC. The label '2' therefore sits inside the figure near M and E, cluttering it. The g(θ) label overlaps the line HM/EM. The shading is lighter than the original, which is minor.",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The dashed dimension arc for BC = 2 sits above segment BC, inside the triangle, instead of below it. That arc crosses the figure and overlaps the shaded region near M. The label '2' is placed inside the figure next to M, where it could be misread as labelling another object. The 'g(θ)' label collides with segment HM. | j2: The dashed dimension arc for BC = 2 bows upward above segment BC, crossing the interior of the figure, instead of bowing below BC. The label '2' therefore sits inside the figure near M and E, cluttering it. The g(θ) label overlaps the line HM/EM. The shading is lighter than the original, which is minor."
+}

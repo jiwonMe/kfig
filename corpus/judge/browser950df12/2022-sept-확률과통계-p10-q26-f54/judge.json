@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Bag A has only 5 balls (2 white, 3 black); the original has 6 (2 white, 4 black), so the ball count is wrong. Ball arrangement in both bags is a rigid 3+3 / 3+2 grid instead of the original scattered layout. Bag shape is wider and flatter, and the rope/neck are drawn differently. Black balls use a gradient shading instead of flat black. Die proportions and pip rendering differ slightly. Labels A and B are placed far below the bags.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat two-row grids instead of the original scattered layout. The bags are wider and flatter than the original rounded pouches. The rope/drawstring is drawn as a flat band rather than a twisted cord. Black balls use gradient shading instead of the original flat solid black. The die's top pip is larger and pips are less elongated than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Bag A has only 5 balls (2 white, 3 black); the original has 6 (2 white, 4 black), so the ball count is wrong. Ball arrangement in both bags is a rigid 3+3 / 3+2 grid instead of the original scattered layout. Bag shape is wider and flatter, and the rope/neck are drawn differently. Black balls use a gradient shading instead of flat black. Die proportions and pip rendering differ slightly. Labels A and B are placed far below the bags. | j2: Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat two-row grids instead of the original scattered layout. The bags are wider and flatter than the original rounded pouches. The rope/drawstring is drawn as a flat band rather than a twisted cord. Black balls use gradient shading instead of the original flat solid black. The die's top pip is larger and pips are less elongated than in the original."
+}

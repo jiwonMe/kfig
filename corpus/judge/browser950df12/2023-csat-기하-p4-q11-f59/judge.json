@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p4-q11-f59",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-기하-p4-q11-f59.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "angle-mark dots slightly larger and closer to A than in the original; otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "angle-mark dots slightly larger than in the original; otherwise matches",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: angle-mark dots slightly larger and closer to A than in the original; otherwise matches | j2: angle-mark dots slightly larger than in the original; otherwise matches"
+}

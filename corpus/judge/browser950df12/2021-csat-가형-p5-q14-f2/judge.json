@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p5-q14-f2",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-csat-가형-p5-q14-f2.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "F1 label in R1 sits left of the vertex rather than below-left; the left vertical ellipsis is under B1 instead of under the R labels; the rectangle outline is slightly thinner than the original's bold border and the shading is a little lighter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "F1 label placed left of the vertex instead of below it; rectangle outlines and other lines are thinner/uniform weight rather than bold as in the original; vertical-dot positions differ slightly (left dots shifted right).",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: F1 label in R1 sits left of the vertex rather than below-left; the left vertical ellipsis is under B1 instead of under the R labels; the rectangle outline is slightly thinner than the original's bold border and the shading is a little lighter | j2: F1 label placed left of the vertex instead of below it; rectangle outlines and other lines are thinner/uniform weight rather than bold as in the original; vertical-dot positions differ slightly (left dots shifted right)."
+}

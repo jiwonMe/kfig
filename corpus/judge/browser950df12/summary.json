@@ -1,0 +1,800 @@
+{
+ "commit": "950df12",
+ "engine": "python-penrose-browser",
+ "criterion": "render_ok AND official-pipeline PNG exists AND mean of two independent Opus overall scores >= 7/10 (solve_ok := render_ok)",
+ "model": "cc/claude-opus-5-5",
+ "figures_in_scope": 156,
+ "figures_pass": 133,
+ "figure_coverage": 0.8526,
+ "failures_by_cause": {
+  "judged_below_7": 17,
+  "render_fail": 6
+ },
+ "solve_ok": 150,
+ "render_ok": 150,
+ "judged": 150,
+ "score_mean_all_judged": 7.847,
+ "failing": [
+  {
+   "fid": "2021-june-가형-p11-q28-f13",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: The dashed dimension arc for BC = 2 sits above segment BC, inside the triangle, instead of below it. That arc crosses the figure and overlaps the shaded region near M. The label '2' is placed inside the figure next to M, where it could be misread as labelling another object. The 'g(θ)' label collides with segment HM. | j2: The dashed dimension arc for BC = 2 bows upward above segment BC, cross"
+  },
+  {
+   "fid": "2023-csat-미적분-p11-q28-f69",
+   "score": 4.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: The dashed '2' dimension arc bows upward into the semicircle instead of curving below AB, so it crosses the figure. The '2' label sits next to S inside the figure and collides with it. R is placed below line AP rather than to the left of point R. The angle θ arc mark at A is tiny or missing a proper arc. | j2: Dimension arc for AB=2 is drawn above AB, curving up through the figure, when it sho"
+  },
+  {
+   "fid": "2021-csat-가형-p10-q24-f5",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Triangle proportions differ: angle CAB is about 41° versus about 34° in the original, so the figure is noticeably taller. The θ label is squeezed inside the narrow angle at A and collides with the lines. The original's small angle arc with an arrow pointing to θ below the base is missing. Line weights are slightly thinner than the original. | j2: Triangle is noticeably steeper: angle CAB is ab"
+  },
+  {
+   "fid": "2022-sept-확률과통계-p10-q26-f54",
+   "score": 5.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Bag A has only 5 balls (2 white, 3 black); the original has 6 (2 white, 4 black), so the ball count is wrong. Ball arrangement in both bags is a rigid 3+3 / 3+2 grid instead of the original scattered layout. Bag shape is wider and flatter, and the rope/neck are drawn differently. Black balls use a gradient shading instead of flat black. Die proportions and pip rendering differ slightly. Labels"
+  },
+  {
+   "fid": "2022-june-미적분-p11-q28-f45",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Q is noticeably lower (QB ≈1.2r vs ≈1.6r in the original), so θ is smaller and P sits further right, giving different proportions. The g(θ) pointer is a plain curve with no arrowhead. The angle arc for θ at A is missing or barely visible. f(θ) sits close to line AP. | j2: θ is noticeably smaller (about 25° vs about 29°), so P sits lower and Q is shorter relative to AB, which flattens the figur"
+  },
+  {
+   "fid": "2023-csat-기하-p3-q10-f58",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: The cubic meets the line x=2 essentially at the top end of the line and seems to merge with it, so the original's clear crossing point with the cubic continuing above is lost. Vertical proportions differ: the parabola peak sits relatively lower, and the region B is tall and thin. The cubic's local-max bump near O is barely visible. The B label sits tight against the cubic curve, above the A/B "
+  },
+  {
+   "fid": "2023-csat-미적분-p10-q26-f67",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: A stray arrowhead appears partway along the y-axis/top curve near the x=π/3 vertical edge. The top curve has a visible kink where it meets the straight back-face edge instead of rising smoothly to the top corner. The y-axis is extended far beyond the solid, so the y label sits away from the figure. The solid is taller and stretched relative to the original. The x=π/3 line is drawn much heavier"
+  },
+  {
+   "fid": "2024-sept-확률과통계-p12-q29-f111",
+   "score": 6.0,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Flip arrow redrawn as a near-closed circular loop with a small hook instead of the original's flattened elliptical flip arrow with a clear arrowhead, so the flip meaning is less clear; card border is a darker, heavier gray than the original's light gray frame; card proportions are slightly different | j2: Flip arrow drawn as a nearly closed circular loop with a small hook instead of the origin"
+  },
+  {
+   "fid": "2021-june-가형-p6-q16-f9",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: The line x=k sits noticeably farther from the y-axis than in the original. The two curves are drawn closer together, and their shape and spacing differ somewhat. The Q, R and P labels are placed below-right of their points instead of above-left. The curve equation labels on the left float above the curve ends instead of sitting beside them, so y=e^{x/2+3t} is not clearly attached to its curve."
+  },
+  {
+   "fid": "2021-june-가형-p8-q20-f11",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Small circular segment below D2C2 in R2 appears unshaded, while the original shades it; angle-bisector dots sit slightly farther from A; minor spacing differences in the ellipses | j2: In R2 the small circular segment below chord D2C2 is not shaded, although it is shaded in the original. B1 labels sit slightly far left of their points. Otherwise the configuration matches."
+  },
+  {
+   "fid": "2022-csat-기하-p3-q9-f25",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Upper curve starts at a much lower-left x (begins near label, shorter leftward extent), and curves are cropped left so the overall frame is narrower than the original; the line is less steep relative to the original; Q label is placed above-left of the intersection instead of below; the equation labels sit at the curve ends rather than beside the curves; the y=2x+k label is placed at the line'"
+  },
+  {
+   "fid": "2022-june-확률과통계-p12-q29-f42",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Chair rendering is crude: legs splay oddly and seat/back proportions are distorted, especially on chairs 2 and 1 and the two front chairs. The front chairs' backs face the viewer less clearly than in the original. Labels 2 and 1 are upright instead of rotated with the chair backs. The floor shading ellipse is much larger and extends beyond the chair circle. | j2: Chairs are drawn crudely: the "
+  },
+  {
+   "fid": "2022-sept-기하-p11-q27-f50",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: BC slopes noticeably upward from B to C, while the original is nearly horizontal and dips slightly toward C; D sits relatively lower, closer to the base, so the proportions of the tetrahedron differ; C is placed higher relative to B; outer edges AB, AC and BC are thin, while the original draws all solid edges with uniform thick lines (only AP and DP are thick in the redraw) | j2: BC tilts upwa"
+  },
+  {
+   "fid": "2022-sept-기하-p8-q21-f48",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: y=-x+4 label moved from lower-right end to upper-left end and touches/collides with the line's endpoint; exponential curve y=a^{x-1} is visibly polygonal/faceted near C instead of smooth; curves drawn thinner than the original's bold KICE strokes; minor proportion differences (figure wider, line extends less above y-axis) | j2: Label y=-x+4 is moved from the lower-right end of the line to the "
+  },
+  {
+   "fid": "2023-june-미적분-p10-q26-f78",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: In R2 the B2 label sits on the line/circle intersection rather than offset clear of it as in the original; the A2 label in R2 is placed left of the point, crowding the circle and line; the R1 and R2 labels are bold and closer to the circles; minor proportion differences (the R1 circle is slightly larger relative to the panel). | j2: In R2, label B2 overlaps the small circle O2 and the line str"
+  },
+  {
+   "fid": "2024-csat-확률과통계-p11-q28-f96",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: Box B's interior is drawn incorrectly: inner edges appear as an odd notch/rectangle near the back rather than the open-box inner wall lines of the original. Both boxes recede more steeply and much longer than in the original. The A and B labels are noticeably larger than in the original. The cards lack the original's grey framed border. The bag's neck and drawstring differ in style: the string"
+  },
+  {
+   "fid": "2026-june-기하-p5-q13-f143",
+   "score": 6.5,
+   "cause": "judged_below_7",
+   "residual": null,
+   "problems": "j1: The y-axis segment bounding region A is drawn as a thick line, while the original keeps the axis thin. Label C sits low and cramped near the line instead of in the middle of the shaded region. The y=f(x) label is placed farther from the curve. The x=k line extends higher. The overall layout is slightly more compressed. | j2: Region A's shading extends below the x-axis down to the line at the y"
+  },
+  {
+   "fid": "2022-sept-미적분-p10-q26-f55",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: found non-noded intersection between LINESTRING (1.93185 -0.157, 1.93185 -0.266759) and LINESTRING (1.89673 -0.178948, 2.49172 0.192845) at 1.9318516525781366 -0.15699955795286319\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fat"
+  },
+  {
+   "fid": "2023-sept-미적분-p10-q26-f89",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: Ring edge missing at 1.3197005632289889 -0.40347295251737675\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://"
+  },
+  {
+   "fid": "2024-csat-미적분-p10-q26-f97",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: Ring edge missing at 3.1555041932489152 0.66529747219945956\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://c"
+  },
+  {
+   "fid": "2025-csat-미적분-p10-q26-f121",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: Ring edge missing at 0.99840741186348958 -0.36339057958906706\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https:/"
+  },
+  {
+   "fid": "2025-sept-미적분-p10-q26-f134",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: found non-noded intersection between LINESTRING (1.64897 0.655609, 1.66482 0.668754) and LINESTRING (1.66482 0.668754, 1.64897 0.655609) at 1.6609507479291001 0.66554419792168285\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fata"
+  },
+  {
+   "fid": "2026-csat-미적분-p10-q26-f142",
+   "score": 0,
+   "cause": "render_fail",
+   "residual": null,
+   "problems": "status render_ok=false error=page.evaluate: CppException geos::util::TopologyException: TopologyException: Ring edge missing at 1.6618498680881264 -0.23355776761116437\n    at convertCppException (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:48959)\n    at API.fatal_error (https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.asm.js:10:49253)\n    at API.maybe_fatal_error (https://"
+  }
+ ],
+ "passing_scores": [
+  {
+   "fid": "2021-csat-가형-p6-q16-f3",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-june-가형-p11-q27-f12",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-csat-기하-p11-q28-f30",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-csat-확률과통계-p10-q26-f33",
+   "score": 7.0
+  },
+  {
+   "fid": "2022-sept-미적분-p11-q27-f56",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-csat-기하-p11-q27-f60",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-csat-기하-p11-q28-f61",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-csat-확률과통계-p10-q26-f64",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-june-기하-p5-q13-f72",
+   "score": 7.0
+  },
+  {
+   "fid": "2023-sept-기하-p12-q29-f86",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-csat-기하-p11-q28-f94",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-june-기하-p3-q10-f98",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-sept-기하-p11-q28-f108",
+   "score": 7.0
+  },
+  {
+   "fid": "2024-sept-미적분-p12-q30-f112",
+   "score": 7.0
+  },
+  {
+   "fid": "2025-csat-기하-p12-q29-f117",
+   "score": 7.0
+  },
+  {
+   "fid": "2025-csat-기하-p5-q13-f113",
+   "score": 7.0
+  },
+  {
+   "fid": "2025-june-확률과통계-p11-q27-f126",
+   "score": 7.0
+  },
+  {
+   "fid": "2025-june-확률과통계-p11-q28-f127",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-csat-기하-p11-q27-f137",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-csat-확률과통계-p10-q25-f140",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-sept-기하-p1-q4-f151",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-sept-기하-p10-q26-f154",
+   "score": 7.0
+  },
+  {
+   "fid": "2026-sept-기하-p11-q28-f155",
+   "score": 7.0
+  },
+  {
+   "fid": "2021-csat-가형-p3-q9-f0",
+   "score": 7.5
+  },
+  {
+   "fid": "2021-sept-가형-p11-q28-f20",
+   "score": 7.5
+  },
+  {
+   "fid": "2022-csat-기하-p11-q27-f29",
+   "score": 7.5
+  },
+  {
+   "fid": "2022-sept-기하-p3-q10-f46",
+   "score": 7.5
+  },
+  {
+   "fid": "2023-csat-미적분-p11-q27-f68",
+   "score": 7.5
+  },
+  {
+   "fid": "2023-sept-기하-p8-q21-f82",
+   "score": 7.5
+  },
+  {
+   "fid": "2024-sept-확률과통계-p9-q24-f109",
+   "score": 7.5
+  },
+  {
+   "fid": "2025-sept-기하-p11-q28-f131",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-csat-기하-p11-q28-f138",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-csat-확률과통계-p11-q28-f141",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-june-미적분-p11-q27-f150",
+   "score": 7.5
+  },
+  {
+   "fid": "2026-sept-기하-p12-q29-f156",
+   "score": 7.5
+  },
+  {
+   "fid": "2021-csat-가형-p3-q10-f1",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-csat-가형-p5-q14-f2",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-csat-가형-p8-q19-f4",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-csat-나형-p12-q29-f7",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-june-가형-p12-q30-f14",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-june-가형-p7-q17-f10",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-june-나형-p2-q7-f15",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-sept-가형-p5-q13-f18",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-sept-가형-p6-q16-f19",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-sept-나형-p2-q6-f21",
+   "score": 8.0
+  },
+  {
+   "fid": "2021-sept-나형-p8-q19-f22",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-기하-p1-q4-f23",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-기하-p10-q26-f28",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-기하-p12-q30-f32",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-기하-p6-q15-f27",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-미적분-p12-q29-f35",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-확률과통계-p12-q29-f34",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-기하-p1-q4-f36",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-기하-p11-q27-f39",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-기하-p11-q28-f40",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-기하-p12-q29-f41",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-미적분-p10-q26-f44",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-june-확률과통계-p12-q30-f43",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-sept-기하-p11-q28-f51",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-sept-기하-p12-q29-f53",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-sept-미적분-p11-q28-f57",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-기하-p10-q26-f73",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-기하-p12-q29-f75",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-기하-p3-q10-f71",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-미적분-p12-q29-f79",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-june-확률과통계-p9-q24-f77",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-sept-기하-p11-q27-f84",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-sept-미적분-p11-q27-f90",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-sept-미적분-p11-q28-f91",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-sept-미적분-p12-q29-f92",
+   "score": 8.0
+  },
+  {
+   "fid": "2023-sept-확률과통계-p12-q29-f88",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-csat-확률과통계-p10-q25-f95",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-기하-p12-q30-f103",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-기하-p4-q11-f99",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-기하-p5-q13-f100",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-june-확률과통계-p12-q30-f104",
+   "score": 8.0
+  },
+  {
+   "fid": "2024-sept-확률과통계-p11-q28-f110",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-csat-기하-p11-q28-f116",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-csat-기하-p5-q14-f114",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-csat-확률과통계-p11-q27-f119",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-csat-확률과통계-p12-q30-f120",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-june-기하-p4-q12-f123",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-june-기하-p5-q13-f124",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-june-미적분-p10-q26-f128",
+   "score": 8.0
+  },
+  {
+   "fid": "2025-sept-기하-p12-q29-f132",
+   "score": 8.0
+  },
+  {
+   "fid": "2026-csat-기하-p12-q29-f139",
+   "score": 8.0
+  },
+  {
+   "fid": "2026-june-기하-p12-q29-f146",
+   "score": 8.0
+  },
+  {
+   "fid": "2026-june-확률과통계-p11-q28-f149",
+   "score": 8.0
+  },
+  {
+   "fid": "2026-sept-기하-p5-q14-f152",
+   "score": 8.0
+  },
+  {
+   "fid": "2022-csat-기하-p4-q11-f26",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-csat-확률과통계-p11-q28-f65",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-csat-확률과통계-p12-q29-f66",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-june-기하-p1-q4-f70",
+   "score": 8.5
+  },
+  {
+   "fid": "2023-sept-기하-p5-q13-f81",
+   "score": 8.5
+  },
+  {
+   "fid": "2024-sept-기하-p7-q20-f106",
+   "score": 8.5
+  },
+  {
+   "fid": "2025-sept-기하-p12-q30-f133",
+   "score": 8.5
+  },
+  {
+   "fid": "2021-csat-가형-p10-q26-f6",
+   "score": 9.0
+  },
+  {
+   "fid": "2021-june-가형-p3-q8-f8",
+   "score": 9.0
+  },
+  {
+   "fid": "2021-sept-가형-p3-q9-f16",
+   "score": 9.0
+  },
+  {
+   "fid": "2021-sept-가형-p4-q12-f17",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-csat-기하-p12-q29-f31",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-june-기하-p10-q26-f38",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-june-기하-p4-q12-f37",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-sept-기하-p10-q26-f49",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-sept-기하-p12-q29-f52",
+   "score": 9.0
+  },
+  {
+   "fid": "2022-sept-기하-p4-q12-f47",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-csat-기하-p12-q29-f62",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-csat-기하-p12-q30-f63",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-csat-기하-p4-q11-f59",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-june-기하-p11-q27-f74",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-june-기하-p12-q30-f76",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-sept-기하-p10-q25-f83",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-sept-기하-p11-q28-f85",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-sept-기하-p4-q12-f80",
+   "score": 9.0
+  },
+  {
+   "fid": "2023-sept-확률과통계-p10-q26-f87",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-csat-기하-p5-q13-f93",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-june-기하-p10-q25-f101",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-june-기하-p12-q29-f102",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-sept-기하-p1-q4-f105",
+   "score": 9.0
+  },
+  {
+   "fid": "2024-sept-기하-p10-q26-f107",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-csat-기하-p11-q27-f115",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-csat-기하-p12-q30-f118",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-june-기하-p1-q4-f122",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-june-기하-p11-q27-f125",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-sept-기하-p1-q4-f129",
+   "score": 9.0
+  },
+  {
+   "fid": "2025-sept-기하-p11-q27-f130",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-csat-기하-p2-q7-f135",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-csat-기하-p5-q14-f136",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-기하-p11-q28-f145",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-기하-p12-q30-f147",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-기하-p5-q14-f144",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-june-확률과통계-p11-q27-f148",
+   "score": 9.0
+  },
+  {
+   "fid": "2026-sept-기하-p7-q20-f153",
+   "score": 9.0
+  }
+ ],
+ "sheets": [
+  "/workspace/kice-figure/gen/browser950df12/sheet_01.png",
+  "/workspace/kice-figure/gen/browser950df12/sheet_02.png"
+ ],
+ "parity": {
+  "n_rendered": 150,
+  "n_converted": 150,
+  "n_diffed": 150,
+  "same_size": 122,
+  "exact_match": 75,
+  "median_diff_ratio": 1e-06,
+  "mean_diff_ratio": 0.007906986666666666,
+  "min_diff_ratio": 0,
+  "max_diff_ratio": 0.326704,
+  "under_0.15": 149,
+  "under_0.01": 125,
+  "under_0.001": 113,
+  "pipeline": "node svg2png.mjs (resvg zoom 2, white bg, system fonts) + trim.py (invert thresh 16, margin 24)",
+  "diff": "pixelmatch threshold 0.1; if sizes differ, center on max canvas without rescale"
+ },
+ "python_official": {
+  "pass": 155,
+  "fail_fids": [
+   "2024-csat-기하-p11-q28-f94"
+  ],
+  "browser_f94": {
+   "pass": true,
+   "score": 7.0
+  }
+ },
+ "compared_to_python": {
+  "python_pass_browser_fail": [
+   "2021-june-가형-p11-q28-f13",
+   "2023-csat-미적분-p11-q28-f69",
+   "2021-csat-가형-p10-q24-f5",
+   "2022-sept-확률과통계-p10-q26-f54",
+   "2022-june-미적분-p11-q28-f45",
+   "2023-csat-기하-p3-q10-f58",
+   "2023-csat-미적분-p10-q26-f67",
+   "2024-sept-확률과통계-p12-q29-f111",
+   "2021-june-가형-p6-q16-f9",
+   "2021-june-가형-p8-q20-f11",
+   "2022-csat-기하-p3-q9-f25",
+   "2022-june-확률과통계-p12-q29-f42",
+   "2022-sept-기하-p11-q27-f50",
+   "2022-sept-기하-p8-q21-f48",
+   "2023-june-미적분-p10-q26-f78",
+   "2024-csat-확률과통계-p11-q28-f96",
+   "2026-june-기하-p5-q13-f143"
+  ],
+  "python_fail_browser_pass": [
+   "2024-csat-기하-p11-q28-f94"
+  ],
+  "python_fail_browser_fail": [],
+  "browser_only_render_fails": [
+   "2022-sept-미적분-p10-q26-f55",
+   "2023-sept-미적분-p10-q26-f89",
+   "2024-csat-미적분-p10-q26-f97",
+   "2025-csat-미적분-p10-q26-f121",
+   "2025-sept-미적분-p10-q26-f134",
+   "2026-csat-미적분-p10-q26-f142"
+  ]
+ },
+ "themes_among_judged_below_7": {
+  "label_placement_or_collision": 5,
+  "garbled_or_unreadable_labels": 0,
+  "missing_labels": 0,
+  "wrong_or_flipped_geometry": 10,
+  "broken_3d_or_projection": 1,
+  "missing_or_wrong_shading": 6,
+  "missing_dashed_lines": 0,
+  "assets_or_illustrations": 4,
+  "font_or_lineweight_mentioned": 2
+ },
+ "near_miss_6_to_6.5": 13,
+ "judged_score_distribution": {
+  "4.0": 2,
+  "5.5": 2,
+  "6.0": 4,
+  "6.5": 9,
+  "7.0": 23,
+  "7.5": 12,
+  "8.0": 54,
+  "8.5": 7,
+  "9.0": 37
+ }
+}

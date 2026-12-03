@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p12-q29-f117",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-기하-p12-q29-f117.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Equation label sits above the plot area near the top of the left branch instead of to the left of it, partly outside the frame; y-axis is shorter relative to the hyperbola branches (branches extend above the axis arrow); 'O' label sits close to the left branch; F label rendered bold-ish; minor proportion differences (Q lower)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Equation label sits higher, above the curve tops, instead of beside the left branch. The y-axis top is lower relative to the hyperbola branches. The 'O' label is slightly cramped against the left branch. Minor proportion differences: the figure is somewhat more compressed vertically, and Q is placed lower.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Equation label sits above the plot area near the top of the left branch instead of to the left of it, partly outside the frame; y-axis is shorter relative to the hyperbola branches (branches extend above the axis arrow); 'O' label sits close to the left branch; F label rendered bold-ish; minor proportion differences (Q lower) | j2: Equation label sits higher, above the curve tops, instead of beside the left branch. The y-axis top is lower relative to the hyperbola branches. The 'O' label is slightly cramped against the left branch. Minor proportion differences: the figure is somewhat more compressed vertically, and Q is placed lower."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows rather than framed tiles with corner rivets and a shaded bottom band; the rope is drawn as a flat grey band, not a twisted cord, and its tie is a band of diamonds rather than separate rope loops; the bag body is wider and flatter with a narrower neck; the ruffled top is simplified. Items, count, numbers and arrangement all match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are drawn as plain rounded rectangles with drop shadows, without the original's metallic framed tile look and corner rivets; the rope and tie are simplified (a flat grey band instead of a twisted rope, with a compact knot row); the bag neck ruffle is drawn differently; the cards are slightly larger relative to the bag. Same 6 numbered items in a 2x3 arrangement inside a drawstring bag.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Cards are plain rounded rectangles with drop shadows rather than framed tiles with corner rivets and a shaded bottom band; the rope is drawn as a flat grey band, not a twisted cord, and its tie is a band of diamonds rather than separate rope loops; the bag body is wider and flatter with a narrower neck; the ruffled top is simplified. Items, count, numbers and arrangement all match. | j2: Cards are drawn as plain rounded rectangles with drop shadows, without the original's metallic framed tile look and corner rivets; the rope and tie are simplified (a flat grey band instead of a twisted rope, with a compact knot row); the bag neck ruffle is drawn differently; the cards are slightly larger relative to the bag. Same 6 numbered items in a 2x3 arrangement inside a drawstring bag."
+}

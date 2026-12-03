@@ -1,0 +1,34 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-june-기하-p5-q13-f143.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The y-axis segment bounding region A is drawn as a thick line, while the original keeps the axis thin. Label C sits low and cramped near the line instead of in the middle of the shaded region. The y=f(x) label is placed farther from the curve. The x=k line extends higher. The overall layout is slightly more compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Region A's shading extends below the x-axis down to the line at the y-axis; in the original, A stops at the x-axis and the small area near O is unshaded. This changes the meaning of region A. The parabola is somewhat narrower and steeper than in the original. Label C sits low, close to the line.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The y-axis segment bounding region A is drawn as a thick line, while the original keeps the axis thin. Label C sits low and cramped near the line instead of in the middle of the shaded region. The y=f(x) label is placed farther from the curve. The x=k line extends higher. The overall layout is slightly more compressed. | j2: Region A's shading extends below the x-axis down to the line at the y-axis; in the original, A stops at the x-axis and the small area near O is unshaded. This changes the meaning of region A. The parabola is somewhat narrower and steeper than in the original. Label C sits low, close to the line."
+}

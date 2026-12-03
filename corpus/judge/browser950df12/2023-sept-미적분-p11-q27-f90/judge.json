@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-미적분-p11-q27-f90",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-sept-미적분-p11-q27-f90.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Line weights are noticeably thinner than in the original. The E2 leader is a plain curve with no arrowhead. The R2 caption sits lower than the R1 caption, whereas the original aligns them. Minor spacing differences.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "E2 leader line has no arrowhead, unlike the original arrow; line weights are noticeably thinner than the bold KICE strokes; R2 label and ellipses sit slightly lower and misaligned relative to R1",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Line weights are noticeably thinner than in the original. The E2 leader is a plain curve with no arrowhead. The R2 caption sits lower than the R1 caption, whereas the original aligns them. Minor spacing differences. | j2: E2 leader line has no arrowhead, unlike the original arrow; line weights are noticeably thinner than the bold KICE strokes; R2 label and ellipses sit slightly lower and misaligned relative to R1"
+}

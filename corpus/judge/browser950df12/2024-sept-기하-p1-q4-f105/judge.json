@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-기하-p1-q4-f105.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the left horizontal segment sits at y≈1 (aligned with the open circle), and the label '1' sits slightly below that level, matching the original. Line weights and arrows differ slightly. No substantive errors.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the left horizontal piece sits at y=1 (equal to the label 1), which matches the original; the proportions are slightly different (the x-unit is a bit narrower relative to the y-unit); the dash pattern is coarser than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor: the left horizontal segment sits at y≈1 (aligned with the open circle), and the label '1' sits slightly below that level, matching the original. Line weights and arrows differ slightly. No substantive errors. | j2: Minor: the left horizontal piece sits at y=1 (equal to the label 1), which matches the original; the proportions are slightly different (the x-unit is a bit narrower relative to the y-unit); the dash pattern is coarser than the original."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-sept-기하-p12-q29-f156.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C1 label moved from the upper-left of the ellipse down to the x-axis near the left vertex, where it sits awkwardly; C2 label moved from the top-right to beside P at the same height, crowding the P label; proportions otherwise close",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "C1 label moved from upper-left of the ellipse down to the x-axis level, next to the curve; C2 label moved from the upper right to beside P, which crowds the P label; otherwise faithful",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: C1 label moved from the upper-left of the ellipse down to the x-axis near the left vertex, where it sits awkwardly; C2 label moved from the top-right to beside P at the same height, crowding the P label; proportions otherwise close | j2: C1 label moved from upper-left of the ellipse down to the x-axis level, next to the curve; C2 label moved from the upper right to beside P, which crowds the P label; otherwise faithful"
+}

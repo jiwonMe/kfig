@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-기하-p11-q28-f61",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-기하-p11-q28-f61.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C is placed at the upper-left branch instead of near the upper-right branch as in the original; label F is placed above the x-axis instead of below it; minor proportion differences (hyperbola branches slightly narrower, x-axis shorter on the left).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C is placed at the top-left on the left branch instead of the upper right next to the right branch. Label F sits above the x-axis instead of below it. The line through A extends above A, which is consistent with the original. Proportions are slightly different but close.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label C is placed at the upper-left branch instead of near the upper-right branch as in the original; label F is placed above the x-axis instead of below it; minor proportion differences (hyperbola branches slightly narrower, x-axis shorter on the left). | j2: Label C is placed at the top-left on the left branch instead of the upper right next to the right branch. Label F sits above the x-axis instead of below it. The line through A extends above A, which is consistent with the original. Proportions are slightly different but close."
+}

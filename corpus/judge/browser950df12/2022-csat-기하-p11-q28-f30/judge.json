@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p11-q28-f30",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-기하-p11-q28-f30.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x-axis starts to the right of where the left parabola ends, so the parabola overhangs the axis on the left; O label is placed left of the origin instead of right; overall aspect is slightly flatter; lines are thinner than the KICE original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x-axis starts further right than the left end of the y^2=-4x curve, so the curve overhangs the axis; left parabola is shorter and the figure is vertically compressed; O label sits left of the origin instead of right; (y-a)^2=4px label sits at the top rather than right of the curve end; line weights are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: x-axis starts to the right of where the left parabola ends, so the parabola overhangs the axis on the left; O label is placed left of the origin instead of right; overall aspect is slightly flatter; lines are thinner than the KICE original | j2: x-axis starts further right than the left end of the y^2=-4x curve, so the curve overhangs the axis; left parabola is shorter and the figure is vertically compressed; O label sits left of the origin instead of right; (y-a)^2=4px label sits at the top rather than right of the curve end; line weights are thinner than the original"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-sept-나형-p8-q19-f22.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag outline is somewhat wider and squatter than the original. The neck/ruffle and rope are drawn more schematically: the rope is a gray band with simple tassels instead of a twisted cord. The cards have drop shadows rather than the original's double-border gray frame. Minor cosmetic differences only; the 6 cards, numbers and arrangement all match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag illustration is simplified: rope is drawn as flat grey bands rather than twisted cord. Cards lack the original's double-frame/grey border style and use a drop shadow instead. Bag neck is more pinched and the ruffled top is drawn differently. Same six cards (1–6) in a 2×3 arrangement, so the content is conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Bag outline is somewhat wider and squatter than the original. The neck/ruffle and rope are drawn more schematically: the rope is a gray band with simple tassels instead of a twisted cord. The cards have drop shadows rather than the original's double-border gray frame. Minor cosmetic differences only; the 6 cards, numbers and arrangement all match. | j2: Bag illustration is simplified: rope is drawn as flat grey bands rather than twisted cord. Cards lack the original's double-frame/grey border style and use a drop shadow instead. Bag neck is more pinched and the ruffled top is drawn differently. Same six cards (1–6) in a 2×3 arrangement, so the content is conveyed."
+}

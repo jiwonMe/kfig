@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-미적분-p12-q29-f35",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-미적분-p12-q29-f35.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arcs at A and B are very small and hard to see compared to the original. The overall aspect ratio is slightly more compressed. Labels are positioned slightly differently but remain correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arcs at A and B are very small and hard to see compared to original; minor proportion differences in the triangle",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Angle arcs at A and B are very small and hard to see compared to the original. The overall aspect ratio is slightly more compressed. Labels are positioned slightly differently but remain correct. | j2: angle arcs at A and B are very small and hard to see compared to original; minor proportion differences in the triangle"
+}

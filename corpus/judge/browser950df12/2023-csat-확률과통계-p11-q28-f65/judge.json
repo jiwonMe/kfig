@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "negative y-axis extends noticeably longer below the x-axis than in the original, and positive y-axis is slightly shorter; otherwise faithful",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none (minor: overall aspect slightly more compact; arrowheads slightly larger)",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: negative y-axis extends noticeably longer below the x-axis than in the original, and positive y-axis is slightly shorter; otherwise faithful | j2: none (minor: overall aspect slightly more compact; arrowheads slightly larger)"
+}

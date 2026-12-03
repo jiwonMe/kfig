@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-기하-p5-q13-f113.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The y=f(x) label sits against the curve and nearly collides with it. A's leader is a plain line with no arrowhead, unlike the original's curved arrow. Region A's shading is barely visible: it is very thin and looks like a thick line along the y-axis. Proportions are slightly different (the curve's minimum below the x-axis is less pronounced).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The y=f(x) label sits very close to the curve and nearly touches it. The A pointer is a plain line with no arrowhead. Region A's shading is barely visible: it shows as a thin dark wedge along the y-axis. The vertical dashed line is grey and lighter than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: The y=f(x) label sits against the curve and nearly collides with it. A's leader is a plain line with no arrowhead, unlike the original's curved arrow. Region A's shading is barely visible: it is very thin and looks like a thick line along the y-axis. Proportions are slightly different (the curve's minimum below the x-axis is less pronounced). | j2: The y=f(x) label sits very close to the curve and nearly touches it. The A pointer is a plain line with no arrowhead. Region A's shading is barely visible: it shows as a thin dark wedge along the y-axis. The vertical dashed line is grey and lighter than the original."
+}

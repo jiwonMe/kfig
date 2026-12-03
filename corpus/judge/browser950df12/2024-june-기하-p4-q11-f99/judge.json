@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-june-기하-p4-q11-f99.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The y=x^2 label sits above and to the left of the parabola's end rather than beside it, and it crowds the y=2tx-1 label. The y-axis arrow is lower relative to the curves than in the original. The axis arrowheads are filled triangles rather than KICE-style open arrowheads. There are minor proportion differences, with the curves slightly shorter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Curve labels are placed slightly differently: 'y = x^2' sits left of the parabola tip instead of to its right, and both curve labels sit above the curves. The parabola is somewhat narrower and the vertical proportions are slightly compressed. The labels use spaced math typesetting. Otherwise the configuration, the points O, P and Q, and the two lines match the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: The y=x^2 label sits above and to the left of the parabola's end rather than beside it, and it crowds the y=2tx-1 label. The y-axis arrow is lower relative to the curves than in the original. The axis arrowheads are filled triangles rather than KICE-style open arrowheads. There are minor proportion differences, with the curves slightly shorter. | j2: Curve labels are placed slightly differently: 'y = x^2' sits left of the parabola tip instead of to its right, and both curve labels sit above the curves. The parabola is somewhat narrower and the vertical proportions are slightly compressed. The labels use spaced math typesetting. Otherwise the configuration, the points O, P and Q, and the two lines match the original."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-기하-p12-q29-f102",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-june-기하-p12-q29-f102.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the hyperbolas are slightly narrower relative to the frame, and the C1 and C2 labels sit slightly farther left of their curves' tops. Otherwise the curves, points P, Q, F, F′, O, the line segments and the axes all match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Hyperbola branches are slightly closer together than in the original, and the C1 and C2 labels sit a bit further left of their curves. Both differences are minor and cosmetic.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Minor proportion differences: the hyperbolas are slightly narrower relative to the frame, and the C1 and C2 labels sit slightly farther left of their curves' tops. Otherwise the curves, points P, Q, F, F′, O, the line segments and the axes all match. | j2: Hyperbola branches are slightly closer together than in the original, and the C1 and C2 labels sit a bit further left of their curves. Both differences are minor and cosmetic."
+}

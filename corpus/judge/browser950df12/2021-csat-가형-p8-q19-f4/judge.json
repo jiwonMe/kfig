@@ -1,0 +1,34 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-csat-가형-p8-q19-f4.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs: the original has a staggered layout with the bottom-centre ball lower, while the redraw sets the balls in tidier rows. The bag is wider and squatter with a narrower neck. The drawstring rope hangs out to the left instead of draping down the bag. The die is smaller and placed higher. The die's front face shows 4 pips instead of the original's visible pip count. The ball numbers (3,4,4,4,3) and their counts are preserved.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement is more grid-like than the original's scattered layout (bottom row nearly level). The bag neck and string are drawn differently: the cord extends sideways off the bag instead of hanging down. The bag shape is a wider dome. The die faces show the same 1, 4 and 5 pips; it sits slightly smaller and higher. Same balls (3,4,4,4,3) and the same items are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ball arrangement differs: the original has a staggered layout with the bottom-centre ball lower, while the redraw sets the balls in tidier rows. The bag is wider and squatter with a narrower neck. The drawstring rope hangs out to the left instead of draping down the bag. The die is smaller and placed higher. The die's front face shows 4 pips instead of the original's visible pip count. The ball numbers (3,4,4,4,3) and their counts are preserved. | j2: Ball arrangement is more grid-like than the original's scattered layout (bottom row nearly level). The bag neck and string are drawn differently: the cord extends sideways off the bag instead of hanging down. The bag shape is a wider dome. The die faces show the same 1, 4 and 5 pips; it sits slightly smaller and higher. Same balls (3,4,4,4,3) and the same items are conveyed."
+}

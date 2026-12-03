@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-csat-기하-p2-q7-f135.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: upper parabola curve slightly polygonal/less smooth; label spacing slightly different (looser KaTeX-style spacing)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Upper parabola top slightly shorter and a bit less steep in the redraw; label spacing slightly wider than the KICE original (minor).",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: minor: upper parabola curve slightly polygonal/less smooth; label spacing slightly different (looser KaTeX-style spacing) | j2: Upper parabola top slightly shorter and a bit less steep in the redraw; label spacing slightly wider than the KICE original (minor)."
+}

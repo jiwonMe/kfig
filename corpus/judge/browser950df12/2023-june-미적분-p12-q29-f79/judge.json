@@ -1,0 +1,34 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-june-미적분-p12-q29-f79.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "θ angle arc at P is very small, so the θ label sits a little detached from its mark; otherwise minor cosmetic differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "θ angle arc at P is very small or barely visible compared with the original's clear arc; the θ label sits slightly farther from the vertex; P is at a marginally lower angle on the arc",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: θ angle arc at P is very small, so the θ label sits a little detached from its mark; otherwise minor cosmetic differences | j2: θ angle arc at P is very small or barely visible compared with the original's clear arc; the θ label sits slightly farther from the vertex; P is at a marginally lower angle on the arc"
+}

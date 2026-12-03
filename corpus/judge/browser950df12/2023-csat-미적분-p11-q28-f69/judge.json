@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-미적분-p11-q28-f69",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-미적분-p11-q28-f69.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "The dashed '2' dimension arc bows upward into the semicircle instead of curving below AB, so it crosses the figure. The '2' label sits next to S inside the figure and collides with it. R is placed below line AP rather than to the left of point R. The angle θ arc mark at A is tiny or missing a proper arc.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 4.0,
+   "style": 6.0,
+   "overall": 4.0,
+   "problems": "Dimension arc for AB=2 is drawn above AB, curving up through the figure, when it should sit below AB; the '2' label lands inside the figure next to S and collides with it; R label is placed below line AP instead of left of R; extra angle mark at A; lines are thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 4.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: The dashed '2' dimension arc bows upward into the semicircle instead of curving below AB, so it crosses the figure. The '2' label sits next to S inside the figure and collides with it. R is placed below line AP rather than to the left of point R. The angle θ arc mark at A is tiny or missing a proper arc. | j2: Dimension arc for AB=2 is drawn above AB, curving up through the figure, when it should sit below AB; the '2' label lands inside the figure next to S and collides with it; R label is placed below line AP instead of left of R; extra angle mark at A; lines are thinner than the original"
+}

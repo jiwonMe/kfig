@@ -1,0 +1,34 @@
+{
+ "fid": "2022-csat-기하-p10-q26-f28",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-csat-기하-p10-q26-f28.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label C moved from the lower-left of the circle to its left side; the equation label sits slightly closer to the ellipse; strokes are somewhat thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label C is placed beside the circle's left side rather than at the lower left as in the original. The equation label sits slightly close to the ellipse's upper-left arc. Lines are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label C moved from the lower-left of the circle to its left side; the equation label sits slightly closer to the ellipse; strokes are somewhat thinner than the original. | j2: Label C is placed beside the circle's left side rather than at the lower left as in the original. The equation label sits slightly close to the ellipse's upper-left arc. Lines are thinner than in the original."
+}

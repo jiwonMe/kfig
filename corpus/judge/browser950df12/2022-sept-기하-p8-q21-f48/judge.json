@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p8-q21-f48",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-sept-기하-p8-q21-f48.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "y=-x+4 label moved from lower-right end to upper-left end and touches/collides with the line's endpoint; exponential curve y=a^{x-1} is visibly polygonal/faceted near C instead of smooth; curves drawn thinner than the original's bold KICE strokes; minor proportion differences (figure wider, line extends less above y-axis)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label y=-x+4 is moved from the lower-right end of the line to the upper-left end, where it sits tight against the line's endpoint. The exponential curve looks faceted/polygonal near C. Lines are thinner than in the original. Overall proportions are slightly wider than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: y=-x+4 label moved from lower-right end to upper-left end and touches/collides with the line's endpoint; exponential curve y=a^{x-1} is visibly polygonal/faceted near C instead of smooth; curves drawn thinner than the original's bold KICE strokes; minor proportion differences (figure wider, line extends less above y-axis) | j2: Label y=-x+4 is moved from the lower-right end of the line to the upper-left end, where it sits tight against the line's endpoint. The exponential curve looks faceted/polygonal near C. Lines are thinner than in the original. Overall proportions are slightly wider than the original."
+}

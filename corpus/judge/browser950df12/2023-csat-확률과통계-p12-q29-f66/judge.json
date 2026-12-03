@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-확률과통계-p12-q29-f66",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-확률과통계-p12-q29-f66.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Card borders are slightly thicker than in the original. The label font is a lighter serif rather than the original's sans-like Korean font. The arrows sit a little farther below the cards. The wave pattern at the card bottoms is simplified.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Card outlines are slightly heavier than in the original. The labels use a slightly different serif font and sit a bit lower. The arrows are a bit longer. All of these are minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Card borders are slightly thicker than in the original. The label font is a lighter serif rather than the original's sans-like Korean font. The arrows sit a little farther below the cards. The wave pattern at the card bottoms is simplified. | j2: Card outlines are slightly heavier than in the original. The labels use a slightly different serif font and sit a bit lower. The arrows are a bit longer. All of these are minor cosmetic differences."
+}

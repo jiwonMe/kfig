@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-sept-기하-p11-q27-f50.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "BC slopes noticeably upward from B to C, while the original is nearly horizontal and dips slightly toward C; D sits relatively lower, closer to the base, so the proportions of the tetrahedron differ; C is placed higher relative to B; outer edges AB, AC and BC are thin, while the original draws all solid edges with uniform thick lines (only AP and DP are thick in the redraw)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "BC tilts upward toward C, while the original's BC is nearly horizontal and dips slightly toward C, so C sits noticeably higher relative to B; AP and DP are drawn much thicker than AB and AC, but the original uses a more uniform solid weight; the right-angle mark at D is smaller than in the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: BC slopes noticeably upward from B to C, while the original is nearly horizontal and dips slightly toward C; D sits relatively lower, closer to the base, so the proportions of the tetrahedron differ; C is placed higher relative to B; outer edges AB, AC and BC are thin, while the original draws all solid edges with uniform thick lines (only AP and DP are thick in the redraw) | j2: BC tilts upward toward C, while the original's BC is nearly horizontal and dips slightly toward C, so C sits noticeably higher relative to B; AP and DP are drawn much thicker than AB and AC, but the original uses a more uniform solid weight; the right-angle mark at D is smaller than in the original"
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles; the original has framed tiles with corner dots and a dark band at the bottom. Cards sit closer together and are larger relative to the bag. The rope and tie are simplified (thin grey strands instead of a twisted rope). The bag neck and ruffle are styled differently. The same items, count and numbers are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are drawn as plain rounded rectangles with a drop shadow; the original's framed tiles with corner dots and a dark bottom band are missing. The cards are larger and sit closer together. The bag's neck and drawstring are simplified, and the cord detail is different. Overall this is the same configuration: a bag with cards 1 and 3 on the top row and 5, 7 and 9 on the bottom row.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Cards are plain rounded rectangles; the original has framed tiles with corner dots and a dark band at the bottom. Cards sit closer together and are larger relative to the bag. The rope and tie are simplified (thin grey strands instead of a twisted rope). The bag neck and ruffle are styled differently. The same items, count and numbers are conveyed. | j2: Cards are drawn as plain rounded rectangles with a drop shadow; the original's framed tiles with corner dots and a dark bottom band are missing. The cards are larger and sit closer together. The bag's neck and drawstring are simplified, and the cord detail is different. Overall this is the same configuration: a bag with cards 1 and 3 on the top row and 5, 7 and 9 on the bottom row."
+}

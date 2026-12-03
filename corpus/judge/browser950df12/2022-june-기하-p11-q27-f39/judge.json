@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-june-기하-p11-q27-f39.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Figure slightly compressed vertically (R and P are closer to the x-axis than in the original); label R sits left of the y-axis instead of right; the right hyperbola branch near S/P is a little less pronounced.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "R sits relatively higher (shorter OR compared with OS) than in the original; R label is placed left of the y-axis instead of right; the right branch's vertex is slightly closer to S; overall proportions are slightly compressed vertically",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Figure slightly compressed vertically (R and P are closer to the x-axis than in the original); label R sits left of the y-axis instead of right; the right hyperbola branch near S/P is a little less pronounced. | j2: R sits relatively higher (shorter OR compared with OS) than in the original; R label is placed left of the y-axis instead of right; the right branch's vertex is slightly closer to S; overall proportions are slightly compressed vertically"
+}

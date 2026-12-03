@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-미적분-p11-q28-f45",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-june-미적분-p11-q28-f45.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Q is noticeably lower (QB ≈1.2r vs ≈1.6r in the original), so θ is smaller and P sits further right, giving different proportions. The g(θ) pointer is a plain curve with no arrowhead. The angle arc for θ at A is missing or barely visible. f(θ) sits close to line AP.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "θ is noticeably smaller (about 25° vs about 29°), so P sits lower and Q is shorter relative to AB, which flattens the figure; the angle arc for θ at A is tiny or nearly invisible; the g(θ) pointer is a plain curve with no clear arrowhead; f(θ) sits close to line AP rather than centred in the shaded region",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Q is noticeably lower (QB ≈1.2r vs ≈1.6r in the original), so θ is smaller and P sits further right, giving different proportions. The g(θ) pointer is a plain curve with no arrowhead. The angle arc for θ at A is missing or barely visible. f(θ) sits close to line AP. | j2: θ is noticeably smaller (about 25° vs about 29°), so P sits lower and Q is shorter relative to AB, which flattens the figure; the angle arc for θ at A is tiny or nearly invisible; the g(θ) pointer is a plain curve with no clear arrowhead; f(θ) sits close to line AP rather than centred in the shaded region"
+}

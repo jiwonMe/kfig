@@ -1,0 +1,34 @@
+{
+ "fid": "2026-csat-기하-p11-q27-f137",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-csat-기하-p11-q27-f137.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ellipses are noticeably flatter and the cylinder looks taller and narrower than in the original. The C1 label sits below the bottom centre instead of at the lower left. The C2 label sits beside the left end of the top ellipse rather than at the upper left. The A label is placed below the point instead of to its left. Lines are thinner than the KICE original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ellipses are noticeably flatter and the cylinder looks taller and narrower than in the original. Segment BC is nearly vertical, whereas it slants in the original. Label C1 sits below the bottom centre instead of at the lower left. Label A sits below its point instead of to the left. Line weights are thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Ellipses are noticeably flatter and the cylinder looks taller and narrower than in the original. The C1 label sits below the bottom centre instead of at the lower left. The C2 label sits beside the left end of the top ellipse rather than at the upper left. The A label is placed below the point instead of to its left. Lines are thinner than the KICE original. | j2: Ellipses are noticeably flatter and the cylinder looks taller and narrower than in the original. Segment BC is nearly vertical, whereas it slants in the original. Label C1 sits below the bottom centre instead of at the lower left. Label A sits below its point instead of to the left. Line weights are thinner than the original."
+}

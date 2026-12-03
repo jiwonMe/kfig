@@ -1,0 +1,34 @@
+{
+ "fid": "2022-sept-미적분-p11-q28-f57",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-sept-미적분-p11-q28-f57.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label A is placed above-right of the point instead of below-right as in the original. Label C sits lower on the circle, near A, rather than at the upper-right arc. Otherwise the geometry and style match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label A sits above-right of point A instead of below-right as in the original. Label C is placed lower on the circle, near A, rather than at the upper-right of the circle. Label P is slightly lower than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label A is placed above-right of the point instead of below-right as in the original. Label C sits lower on the circle, near A, rather than at the upper-right arc. Otherwise the geometry and style match. | j2: Label A sits above-right of point A instead of below-right as in the original. Label C is placed lower on the circle, near A, rather than at the upper-right of the circle. Label P is slightly lower than in the original."
+}

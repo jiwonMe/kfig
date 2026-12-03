@@ -1,0 +1,34 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-csat-미적분-p10-q26-f67.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "A stray arrowhead appears partway along the y-axis/top curve near the x=π/3 vertical edge. The top curve has a visible kink where it meets the straight back-face edge instead of rising smoothly to the top corner. The y-axis is extended far beyond the solid, so the y label sits away from the figure. The solid is taller and stretched relative to the original. The x=π/3 line is drawn much heavier than the other lines.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray extra arrowhead midway along the y-axis inside the solid; the y-axis extends well past the solid to a far arrow, unlike the original where it ends near the top corner; the top curved edge appears kinked near the x=π/3 face instead of rising smoothly to the top corner; solid proportions are somewhat different (front face taller, back face narrower); the y label is far from its original position",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: A stray arrowhead appears partway along the y-axis/top curve near the x=π/3 vertical edge. The top curve has a visible kink where it meets the straight back-face edge instead of rising smoothly to the top corner. The y-axis is extended far beyond the solid, so the y label sits away from the figure. The solid is taller and stretched relative to the original. The x=π/3 line is drawn much heavier than the other lines. | j2: Stray extra arrowhead midway along the y-axis inside the solid; the y-axis extends well past the solid to a far arrow, unlike the original where it ends near the top corner; the top curved edge appears kinked near the x=π/3 face instead of rising smoothly to the top corner; solid proportions are somewhat different (front face taller, back face narrower); the y label is far from its original position"
+}

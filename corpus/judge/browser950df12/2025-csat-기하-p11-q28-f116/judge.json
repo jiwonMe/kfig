@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-기하-p11-q28-f116.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Sphere gradient shading from the original is missing. Label A sits to the right of the point near the sphere edge rather than below it. Minor proportion differences in the circle O ellipse.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "no sphere shading/gradient as in original; label A placed right of the point near the sphere edge instead of below-left; front equator arc drawn thinner than in original; the dashed circle O is slightly wider and lower",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Sphere gradient shading from the original is missing. Label A sits to the right of the point near the sphere edge rather than below it. Minor proportion differences in the circle O ellipse. | j2: no sphere shading/gradient as in original; label A placed right of the point near the sphere edge instead of below-left; front equator arc drawn thinner than in original; the dashed circle O is slightly wider and lower"
+}

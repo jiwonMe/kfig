@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p12-q29-f132",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-sept-기하-p12-q29-f132.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Right-angle marker at H drawn below HP (inside angle PHF, touching segment HF) instead of above HP as in the original; label C placed left of the curve end rather than to its right; curves extend slightly less below the x-axis",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "right-angle mark at H drawn below segment HP instead of above it; label C placed left of the curve end rather than right; overall figure slightly more compressed horizontally (minor)",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Right-angle marker at H drawn below HP (inside angle PHF, touching segment HF) instead of above HP as in the original; label C placed left of the curve end rather than to its right; curves extend slightly less below the x-axis | j2: right-angle mark at H drawn below segment HP instead of above it; label C placed left of the curve end rather than right; overall figure slightly more compressed horizontally (minor)"
+}

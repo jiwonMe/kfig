@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-기하-p12-q30-f118",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-기하-p12-q30-f118.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "slightly thinner line weight and bolder serif label font than the original; otherwise identical square ABCD with matching label placement",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight is slightly thinner than the original and the label font is slightly different; otherwise the drawing is the same square ABCD with labels in the same positions.",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: slightly thinner line weight and bolder serif label font than the original; otherwise identical square ABCD with matching label placement | j2: Line weight is slightly thinner than the original and the label font is slightly different; otherwise the drawing is the same square ABCD with labels in the same positions."
+}

@@ -1,0 +1,34 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Balls are arranged in a tidy grid instead of the original's scattered layout (same numbers and colours: white 1,2,3,4; dark 4,5,6,7); bag neck and cord drawn differently; bag body slightly wider and flatter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Balls are arranged in a rigid 3-row grid instead of the original's scattered placement, with ball positions reordered. The bag neck and rope are drawn differently: the rope is thinner and the gathered top is narrower. Ball counts, numbers and colours are all correct (white 1, 2, 3, 4; dark 4, 5, 6, 7).",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Balls are arranged in a tidy grid instead of the original's scattered layout (same numbers and colours: white 1,2,3,4; dark 4,5,6,7); bag neck and cord drawn differently; bag body slightly wider and flatter | j2: Balls are arranged in a rigid 3-row grid instead of the original's scattered placement, with ball positions reordered. The bag neck and rope are drawn differently: the rope is thinner and the gathered top is narrower. Ball counts, numbers and colours are all correct (white 1, 2, 3, 4; dark 4, 5, 6, 7)."
+}

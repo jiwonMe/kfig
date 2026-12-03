@@ -1,0 +1,34 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration is drastically simplified into an abstract wing shape, and the front-face design no longer reads clearly as a crane. Coins lack the metallic gradient and rim shading of the original. '오백원' text is plain rather than embossed. Otherwise the same 4 coins, same order, and same labels (앞면×3, 뒷면) with 2025/500/한국은행 are present.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the front faces is very crude: an abstract wing shape instead of a recognizable flying crane. The coins lack the original's double rim and shaded/metallic look. The '오백원' text is plain rather than in a box. The back face lacks the dotted-rim detail fidelity, and its font is a serif instead of the original's bold sans. Still conveys 4 coins: 3 fronts and 1 back (500, 2025, 한국은행), with labels correct.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Crane illustration is drastically simplified into an abstract wing shape, and the front-face design no longer reads clearly as a crane. Coins lack the metallic gradient and rim shading of the original. '오백원' text is plain rather than embossed. Otherwise the same 4 coins, same order, and same labels (앞면×3, 뒷면) with 2025/500/한국은행 are present. | j2: Crane illustration on the front faces is very crude: an abstract wing shape instead of a recognizable flying crane. The coins lack the original's double rim and shaded/metallic look. The '오백원' text is plain rather than in a box. The back face lacks the dotted-rim detail fidelity, and its font is a serif instead of the original's bold sans. Still conveys 4 coins: 3 fronts and 1 back (500, 2025, 한국은행), with labels correct."
+}

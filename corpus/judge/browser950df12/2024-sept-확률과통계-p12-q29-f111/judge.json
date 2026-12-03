@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow redrawn as a near-closed circular loop with a small hook instead of the original's flattened elliptical flip arrow with a clear arrowhead, so the flip meaning is less clear; card border is a darker, heavier gray than the original's light gray frame; card proportions are slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow drawn as a nearly closed circular loop with a small hook instead of the original's horizontal elliptical flip arrow with an arrowhead pointing left; the card border is noticeably darker grey and thicker than the original's light grey border.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "pass": false,
+ "cause": "judged_below_7",
+ "problems": "j1: Flip arrow redrawn as a near-closed circular loop with a small hook instead of the original's flattened elliptical flip arrow with a clear arrowhead, so the flip meaning is less clear; card border is a darker, heavier gray than the original's light gray frame; card proportions are slightly different | j2: Flip arrow drawn as a nearly closed circular loop with a small hook instead of the original's horizontal elliptical flip arrow with an arrowhead pointing left; the card border is noticeably darker grey and thicker than the original's light grey border."
+}

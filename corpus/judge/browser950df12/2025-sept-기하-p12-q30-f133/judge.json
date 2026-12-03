@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-sept-기하-p12-q30-f133.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Labels use a bolder serif font than the original's lighter KICE font; minor proportion differences (A relatively slightly higher, overall scale)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the triangle is slightly narrower relative to its height and point E is placed slightly lower. Label font is a serif (Computer Modern-like) face rather than the KICE sans-like glyphs. Otherwise all objects and labels match.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Labels use a bolder serif font than the original's lighter KICE font; minor proportion differences (A relatively slightly higher, overall scale) | j2: Minor proportion differences: the triangle is slightly narrower relative to its height and point E is placed slightly lower. Label font is a serif (Computer Modern-like) face rather than the KICE sans-like glyphs. Otherwise all objects and labels match."
+}

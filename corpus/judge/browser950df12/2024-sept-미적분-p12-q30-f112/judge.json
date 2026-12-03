@@ -1,0 +1,34 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-sept-미적분-p12-q30-f112.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C sits closer to the circle's centre (about 0.2r from it versus about 0.34r in the original). The chord PQ is shifted further toward B, so proportions differ somewhat. The angle arc at C is very small, and the θ label sits farther from it than in the original. Lines are slightly thinner.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Point C sits noticeably closer to the circle's centre (about 0.40 of AB from A versus about 0.33 in the original), and PQ is slightly closer to B. The θ label is placed a bit farther from its small angle arc.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: C sits closer to the circle's centre (about 0.2r from it versus about 0.34r in the original). The chord PQ is shifted further toward B, so proportions differ somewhat. The angle arc at C is very small, and the θ label sits farther from it than in the original. Lines are slightly thinner. | j2: Point C sits noticeably closer to the circle's centre (about 0.40 of AB from A versus about 0.33 in the original), and PQ is slightly closer to B. The θ label is placed a bit farther from its small angle arc."
+}

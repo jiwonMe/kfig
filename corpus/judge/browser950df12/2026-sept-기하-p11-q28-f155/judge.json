@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p11-q28-f155",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-sept-기하-p11-q28-f155.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label S sits on the sphere outline (touching/colliding) instead of floating clearly outside at upper right as in the original; shading slightly darker/more pronounced gradient than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label S sits directly on the sphere outline (touching/colliding) instead of being clearly outside it in the upper right; shading slightly darker than original",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Label S sits on the sphere outline (touching/colliding) instead of floating clearly outside at upper right as in the original; shading slightly darker/more pronounced gradient than the original | j2: Label S sits directly on the sphere outline (touching/colliding) instead of being clearly outside it in the upper right; shading slightly darker than original"
+}

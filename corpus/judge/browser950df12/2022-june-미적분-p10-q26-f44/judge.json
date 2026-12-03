@@ -1,0 +1,34 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2022-june-미적분-p10-q26-f44.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The π/4 label sits very close to the O1A1 baseline and to its arrow, so it looks slightly crowded. The middle ellipsis is placed beside A2 rather than further right. The double-arc angle marks are slightly smaller than in the original. Otherwise the figure is faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The π/4 label sits close under the O1A1 baseline and is a little cramped. The angle marks at O1 and O2 are smaller than in the original. The R2 figure is slightly smaller relative to R1. Minor font differences.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: The π/4 label sits very close to the O1A1 baseline and to its arrow, so it looks slightly crowded. The middle ellipsis is placed beside A2 rather than further right. The double-arc angle marks are slightly smaller than in the original. Otherwise the figure is faithful. | j2: The π/4 label sits close under the O1A1 baseline and is a little cramped. The angle marks at O1 and O2 are smaller than in the original. The R2 figure is slightly smaller relative to R1. Minor font differences."
+}

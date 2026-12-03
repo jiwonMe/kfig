@@ -1,0 +1,34 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2026-sept-기하-p10-q26-f154.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs from the original: AD and BC are drawn horizontal, whereas in the original BC slopes down to the right and AD slopes slightly down. The box looks like an oblique parallelogram rather than a rotated perspective box, and its proportions are wider and flatter. The vertical edge height is relatively thin. All edges, dashed hidden lines, the bold FH diagonal and the labels are correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The original's projection has edges AD and BC tilted, so BC and FG slope downward to the right. In the re-drawing these edges are horizontal, which makes the box look like an oblique parallelepiped instead of the original's rotated view. The box is also wider relative to its depth than in the original. The height edges are drawn somewhat shorter than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Projection differs from the original: AD and BC are drawn horizontal, whereas in the original BC slopes down to the right and AD slopes slightly down. The box looks like an oblique parallelogram rather than a rotated perspective box, and its proportions are wider and flatter. The vertical edge height is relatively thin. All edges, dashed hidden lines, the bold FH diagonal and the labels are correct. | j2: The original's projection has edges AD and BC tilted, so BC and FG slope downward to the right. In the re-drawing these edges are horizontal, which makes the box look like an oblique parallelepiped instead of the original's rotated view. The box is also wider relative to its depth than in the original. The height edges are drawn somewhat shorter than in the original."
+}

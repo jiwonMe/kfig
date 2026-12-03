@@ -1,0 +1,34 @@
+{
+ "fid": "2023-sept-확률과통계-p10-q26-f87",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2023-sept-확률과통계-p10-q26-f87.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Chairs lack the darker inner ring/border shading of the original (flat gray fill only); small chairs are slightly larger relative to the table; otherwise the 7-seat arrangement and spacing match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Chairs lack the darker inner ring/rim shading of the original (flat grey fill only); small chairs slightly larger relative to the table; otherwise the same 7 chairs in the same arrangement around the round table",
+   "raw_ok": true
+  }
+ ],
+ "score": 9.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Chairs lack the darker inner ring/border shading of the original (flat gray fill only); small chairs are slightly larger relative to the table; otherwise the 7-seat arrangement and spacing match. | j2: Chairs lack the darker inner ring/rim shading of the original (flat grey fill only); small chairs slightly larger relative to the table; otherwise the same 7 chairs in the same arrangement around the round table"
+}

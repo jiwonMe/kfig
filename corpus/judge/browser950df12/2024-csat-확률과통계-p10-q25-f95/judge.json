@@ -1,0 +1,34 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Card numerals are noticeably smaller relative to the cards than in the original. Some rotations differ slightly (cards 3 and 5 are more tilted). Vertical positions follow a more regular zigzag than the original's arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card rotation angles differ somewhat (card 3 is upright in the original but tilted in the redraw; card 4's tilt differs); the numerals are noticeably smaller relative to the cards than in the original; vertical positions of the cards differ slightly",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: Card numerals are noticeably smaller relative to the cards than in the original. Some rotations differ slightly (cards 3 and 5 are more tilted). Vertical positions follow a more regular zigzag than the original's arrangement. | j2: Card rotation angles differ somewhat (card 3 is upright in the original but tilted in the redraw; card 4's tilt differs); the numerals are noticeably smaller relative to the cards than in the original; vertical positions of the cards differ slightly"
+}

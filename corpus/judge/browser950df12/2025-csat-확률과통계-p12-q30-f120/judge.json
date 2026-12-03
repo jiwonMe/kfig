@@ -1,0 +1,34 @@
+{
+ "fid": "2025-csat-확률과통계-p12-q30-f120",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-csat-확률과통계-p12-q30-f120.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "crane illustration on front-face coins is a crude abstract shape rather than a bird; coins are smaller relative to the text; '500' and other coin text is smaller and in a serif bold font; position labels use a lighter weight than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Crane illustration on the front face is a crude abstract shape rather than a recognizable bird; the coins are slightly smaller relative to the text and spaced more widely; the arrows are lighter and thinner than in the original; the coin rims lack the original's metallic shading.",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: crane illustration on front-face coins is a crude abstract shape rather than a bird; coins are smaller relative to the text; '500' and other coin text is smaller and in a serif bold font; position labels use a lighter weight than the original | j2: Crane illustration on the front face is a crude abstract shape rather than a recognizable bird; the coins are slightly smaller relative to the text and spaced more widely; the arrows are lighter and thinner than in the original; the coin rims lack the original's metallic shading."
+}

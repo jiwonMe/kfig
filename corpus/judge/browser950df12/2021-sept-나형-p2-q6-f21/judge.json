@@ -1,0 +1,34 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2021-sept-나형-p2-q6-f21.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits very close to the decreasing segment (original places it further away, to the right); graph segments are drawn thinner than the original's bold curve lines; the '2' tick label is slightly offset to the right of the point (2,0)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits very close to the descending segment, whereas the original places it farther to the right; the curve segments are slightly thinner than the original's bold strokes; the tick label '2' is offset a little right of the point (2,0)",
+   "raw_ok": true
+  }
+ ],
+ "score": 8.0,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: y=f(x) label sits very close to the decreasing segment (original places it further away, to the right); graph segments are drawn thinner than the original's bold curve lines; the '2' tick label is slightly offset to the right of the point (2,0) | j2: y=f(x) label sits very close to the descending segment, whereas the original places it farther to the right; the curve segments are slightly thinner than the original's bold strokes; the tick label '2' is offset a little right of the point (2,0)"
+}

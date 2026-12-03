@@ -1,0 +1,34 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser950df12/pngs/2025-sept-기하-p11-q28-f131.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "P and Q labels placed beside their points (P to the right, Q to the left) instead of above them as in the original; O label sits to the right of the origin instead of below-left; sphere shading is slightly darker with a stronger gradient; sphere is slightly smaller relative to the axes",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "P and Q labels are placed beside their points (P to the right, Q to the left) instead of above them; O label sits to the right of the origin instead of the left; sphere shading is darker and more gradient-heavy than the original's light grey; the z-axis extends relatively further above the sphere",
+   "raw_ok": true
+  }
+ ],
+ "score": 7.5,
+ "pass": true,
+ "cause": null,
+ "problems": "j1: P and Q labels placed beside their points (P to the right, Q to the left) instead of above them as in the original; O label sits to the right of the origin instead of below-left; sphere shading is slightly darker with a stronger gradient; sphere is slightly smaller relative to the axes | j2: P and Q labels are placed beside their points (P to the right, Q to the left) instead of above them; O label sits to the right of the origin instead of the left; sphere shading is darker and more gradient-heavy than the original's light grey; the z-axis extends relatively further above the sphere"
+}
