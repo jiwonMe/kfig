@@ -86,6 +86,7 @@ async function main() {
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage();
+  page.setDefaultTimeout(600_000);
   await page.goto(base, { waitUntil: "domcontentloaded", timeout: 900_000 });
   async function waitHarnessReady() {
     await page.waitForFunction(
@@ -100,16 +101,28 @@ async function main() {
   }
   await waitHarnessReady();
 
-  async function renderSpec(spec) {
+  const RENDER_MS = Number(process.env.KFIG_PARITY_RENDER_MS || "420000");
+
+  async function withReload(runOnce) {
     try {
-      return await page.evaluate(async ({ s }) => window.__KFIG_RENDER(s, 0), { s: spec });
+      return await Promise.race([
+        runOnce(),
+        sleep(RENDER_MS).then(() => {
+          throw new Error("render timeout");
+        }),
+      ]);
     } catch (e) {
       const msg = e instanceof Error ? e.message : String(e);
-      if (!/fatally failed|Pyodide/i.test(msg)) throw e;
+      if (!/fatally failed|Pyodide|timeout/i.test(msg)) throw e;
       await page.reload({ waitUntil: "domcontentloaded", timeout: 120_000 });
       await waitHarnessReady();
-      return page.evaluate(async ({ s }) => window.__KFIG_RENDER(s, 0), { s: spec });
+      return runOnce();
     }
+  }
+
+  async function renderSpec(spec) {
+    const run = () => page.evaluate(async ({ s }) => window.__KFIG_RENDER(s, 0), { s: spec });
+    return withReload(run);
   }
 
   const rows = [];
