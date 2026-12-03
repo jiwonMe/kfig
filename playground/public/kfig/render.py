@@ -91,9 +91,6 @@ def build_px(scene):
             r += prior * 4.5
             a0 = math.atan2(*(B - A)[::-1]); a1 = math.atan2(*(C - A)[::-1])
             da = (a1 - a0 + math.pi) % (2 * math.pi) - math.pi
-            span = abs(da)
-            if span > 0.42:
-                r *= max(0.62, 0.9 - 0.35 * (span - 0.42))
             narc = 3 if "triple" in mods else 2 if "double" in mods else 1      # KICE: equal angles share the arc count
             if tex:   # KICE: in a tight angle the arc shrinks so the value still fits between the arc and the next line
                 mid0 = a0 + da / 2; u0 = V(math.cos(mid0), math.sin(mid0))
@@ -183,7 +180,7 @@ def layout(prims, pts, labels, dots, hol):
             mm = (np.abs(ptarr[:, 0] - c[0]) < L.w / 2 + 3) & (np.abs(ptarr[:, 1] - c[1]) < L.h / 2 + 3)
             cst += 300 * int(mm.sum())
         for jj, (c2, w2, h2) in boxes.items():
-            if jj != cur[0]: cst += 150 * box_overlap(c, L.w, L.h, c2, w2, h2, pad=4)
+            if jj != cur[0]: cst += 150 * box_overlap(c, L.w, L.h, c2, w2, h2, pad=3)
         return cst
     order = sorted(range(len(labels)), key=lambda i: {"fixed": 0, "xtick": 1, "ytick": 1, "axis": 1, "origin": 1, "angle": 2, "point": 3, "segment": 4, "region": 5, "curve": 6, "free": 3}.get(labels[i].kind, 9))
     def place(i):
@@ -323,7 +320,7 @@ def layout(prims, pts, labels, dots, hol):
         boxes[i] = (L.center, L.w, L.h)
     for i in order: place(i)
     # refinement: re-place every movable label knowing where all the others went (fixes greedy-order crowding)
-    for _ in range(3):
+    for _ in range(2):
         for i in order:
             if labels[i].kind != "fixed": place(i)
     return labels

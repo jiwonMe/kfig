@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T16:35:06.141Z",
+  "generated_at": "2026-12-03T19:11:09.540Z",
   "engine": "python-penrose-browser",
   "seed": 0,
   "variation": "kfig",
   "total": 156,
   "render_ok": 156,
-  "elapsed_s": 797,
+  "elapsed_s": 1756,
   "figures": [
     {
       "fid": "2021-csat-가형-p3-q9-f0",
@@ -443,8 +443,8 @@
       "fid": "2022-sept-미적분-p10-q26-f55",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 18751,
-      "diff_ratio": 0.067559,
+      "diff_pixels": 33891,
+      "diff_ratio": 0.133845,
       "error": null
     },
     {
@@ -507,8 +507,8 @@
       "fid": "2023-csat-기하-p12-q30-f63",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 43,
-      "diff_ratio": 0.000119,
+      "diff_pixels": 31,
+      "diff_ratio": 0.000086,
       "error": null
     },
     {
@@ -539,8 +539,8 @@
       "fid": "2023-csat-미적분-p10-q26-f67",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 30092,
-      "diff_ratio": 0.052735,
+      "diff_pixels": 66697,
+      "diff_ratio": 0.128385,
       "error": null
     },
     {
@@ -595,8 +595,8 @@
       "fid": "2023-june-기하-p11-q27-f74",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 6754,
-      "diff_ratio": 0.034796,
+      "diff_pixels": 0,
+      "diff_ratio": 0,
       "error": null
     },
     {
@@ -715,8 +715,8 @@
       "fid": "2023-sept-미적분-p10-q26-f89",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 3355,
-      "diff_ratio": 0.007979,
+      "diff_pixels": 10705,
+      "diff_ratio": 0.025522,
       "error": null
     },
     {
@@ -779,8 +779,8 @@
       "fid": "2024-csat-미적분-p10-q26-f97",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 2023,
-      "diff_ratio": 0.005108,
+      "diff_pixels": 21032,
+      "diff_ratio": 0.054401,
       "error": null
     },
     {
@@ -891,8 +891,8 @@
       "fid": "2024-sept-확률과통계-p12-q29-f111",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 852,
-      "diff_ratio": 0.006655,
+      "diff_pixels": 855,
+      "diff_ratio": 0.006678,
       "error": null
     },
     {
@@ -971,8 +971,8 @@
       "fid": "2025-csat-미적분-p10-q26-f121",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 781,
-      "diff_ratio": 0.001819,
+      "diff_pixels": 19432,
+      "diff_ratio": 0.045248,
       "error": null
     },
     {
@@ -1075,8 +1075,8 @@
       "fid": "2025-sept-미적분-p10-q26-f134",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 1404,
-      "diff_ratio": 0.00365,
+      "diff_pixels": 34450,
+      "diff_ratio": 0.095425,
       "error": null
     },
     {
@@ -1139,8 +1139,8 @@
       "fid": "2026-csat-미적분-p10-q26-f142",
       "render_ok": true,
       "solve_ok": true,
-      "diff_pixels": 0,
-      "diff_ratio": 0,
+      "diff_pixels": 20513,
+      "diff_ratio": 0.083022,
       "error": null
     },
     {

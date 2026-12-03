@@ -281,7 +281,9 @@ class Scene:
                     np.linalg.norm(np.asarray(p, float) - self.P(np.zeros(3))) < 1e-6:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
-        if getattr(self, "_xsec_footprint", None) and getattr(self, "xsec_shadow", None) is None:
+        if is_pyodide():
+            pass  # Pyodide GEOS: skip floor-line clipping (would TopologyException)
+        elif getattr(self, "_xsec_footprint", None) and getattr(self, "xsec_shadow", None) is None:
             self._hide_floor_lines_py()
         elif getattr(self, "xsec_shadow", None) is not None:
             try:
@@ -323,25 +325,6 @@ class Scene:
             v = self.panel.E.ev(a, self.env)
             out.extend(v if isinstance(v, PointSeq) else [v])
         return out
-
-    def _thick_vertical_cuts(self):
-        cuts = []
-        for st in self.panel.stmts:
-            if st.kind != "draw" or not isinstance(st.expr, Call) or st.expr.fn != "segment":
-                continue
-            if "thick" not in st.mods:
-                continue
-            try:
-                pts = self._pts_args(st.expr.args)
-                if len(pts) != 2:
-                    continue
-                a, b = np.asarray(pts[0], float), np.asarray(pts[1], float)
-                if min(a.size, b.size) < 2 or abs(a[0] - b[0]) > 1e-5 * (1 + self.ref3):
-                    continue
-                cuts.append(float(a[0]))
-            except Exception:
-                pass
-        return cuts
 
     # ---------------------------------------------------- styles
     def style(self, mods, default_dash=None):
@@ -413,7 +396,7 @@ class Scene:
         dense = []
         for i in range(len(pts3) - 1):
             a, b = pts3[i], pts3[i + 1]
-            n = max(2, int(norm(b - a) / (self.ref3 * 0.03)) + 1)
+            n = max(2, int(norm(b - a) / (self.ref3 * 0.03)) + 1) if len(pts3) < 40 else 2
             for t in np.linspace(0, 1, n, endpoint=(i == len(pts3) - 2)):
                 dense.append(a + t * (b - a))
         occ = [o for o in self.occ if getattr(o, "own", None) in (None, owner)]
@@ -466,8 +449,13 @@ class Scene:
             want_arrow = val.kind == "vector" or "arrow" in mods
             if want_arrow and is3 and self.axes is not None and val.kind == "segment" and "arrow" in mods:
                 o3, e3 = np.asarray(a, float), np.asarray(b, float)
-                if abs(o3[0]) < 1e-5 and abs(e3[0]) < 1e-5 and abs(o3[2]) < 1e-2 and abs(e3[2]) < 1e-2:
-                    want_arrow = False
+                ax = self.axes.data if hasattr(self.axes, "data") else {}
+                yr = ax.get("y")
+                if yr and abs(o3[0]) < 1e-6 and abs(e3[0]) < 1e-6 and abs(o3[2]) < 1e-3 and abs(e3[2]) < 1e-3:
+                    ymn, ymx = float(yr[0]), float(yr[1])
+                    seg_lo, seg_hi = sorted((float(o3[1]), float(e3[1])))
+                    if seg_lo >= ymn - 0.05 and seg_hi <= ymx + 0.05:
+                        want_arrow = False
             if want_arrow:
                 self.math_items.append(("arrow", (self.P(a), self.P(b)), w))
             return
@@ -505,11 +493,6 @@ class Scene:
         if isinstance(val, (G.Graph, G.Implicit, G.PCurve)):
             view = self.view_box()
             for pl in G.polyline_curve(val, view, 500):
-                if (not is3 and isinstance(val, G.Graph) and pl.shape[1] == 2
-                        and (cuts := self._thick_vertical_cuts())):
-                    xc = min((c for c in cuts if np.any(pl[:, 0] < c - 1e-6)), default=None)
-                    if xc is not None:
-                        pl = pl[pl[:, 0] <= xc - 2e-4]
                 if is3 and pl.shape[1] == 2: pl = np.c_[pl, np.zeros(len(pl))]
                 if is3 or pl.shape[1] == 3: self.add_curve3(list(pl), mods)
                 else:
@@ -734,8 +717,7 @@ class Scene:
             if shape == "semicircle":
                 return [V(x, y / 2 + y / 2 * math.cos(t), y / 2 * math.sin(t)) for t in np.linspace(0, math.pi, n)]
             raise KFigError(None, f"crosssection(shape={shape}): use square, rectangle (height=), triangle, righttriangle, semicircle")
-        nx = max(56, min(96, int(48 + 28 * (b - a))))
-        xs = np.linspace(a, b, nx)
+        xs = np.linspace(a, b, 56)
         w3 = np.asarray(self.proj.w, float)                    # away from the viewer
         S = [sec(x) for x in xs]
         m = len(S[0]); closed_sec = True

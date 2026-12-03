@@ -301,7 +301,7 @@ def _chairs(A, numbers, start=None):
         def tube(pts, layer):                               # steel tube: dark outline, light core
             A.path(pts, width=g * 2.6, stroke="#3a3a3a", layer=layer)
             A.path(pts, width=g * 1.3, stroke="#c8c8c8", layer=layer)
-        def rounded(u0, u1, z0, z1, r, vz, nseg=7):         # rounded panel in the chair's (u, z) plane, v = vz(z)
+        def rounded(u0, u1, z0, z1, r, vz, nseg=5):         # rounded panel in the chair's (u, z) plane, v = vz(z)
             pts = []
             for (cu, cz, a0) in ((u1 - r, z1 - r, 0), (u0 + r, z1 - r, 90), (u0 + r, z0 + r, 180), (u1 - r, z0 + r, 270)):
                 for a in np.linspace(a0, a0 + 90, nseg):
@@ -311,7 +311,7 @@ def _chairs(A, numbers, start=None):
         def seatpoly(z, shrink=0.0):
             r = 0.07; pts = []
             for (cu, cv, a0) in ((hw - r, sd / 2 - r, 0), (-hw + r, sd / 2 - r, 90), (-hw + r, -sd / 2 + r, 180), (hw - r, -sd / 2 + r, 270)):
-                for a in np.linspace(a0, a0 + 90, 6):
+                for a in np.linspace(a0, a0 + 90, 4):
                     pts.append(L(cu + r * math.cos(math.radians(a)) - shrink, cv + r * math.sin(math.radians(a)), z))
             return pts
         tilt = lambda z: -sd / 2 - 0.12 * (z - sh) / (bh1 - sh)      # backrest leans back a little
