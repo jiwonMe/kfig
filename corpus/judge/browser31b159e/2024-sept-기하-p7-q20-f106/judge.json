@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-기하-p7-q20-f106.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "3/4π label sits slightly away from the BD line compared with the original, and the angle arc at C is close to the π symbol; label font sizes differ slightly; otherwise the configuration matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the middle circle is slightly smaller relative to the others, and the 3/4π label sits a bit closer to the line BD. Otherwise none.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: 3/4π label sits slightly away from the BD line compared with the original, and the angle arc at C is close to the π symbol; label font sizes differ slightly; otherwise the configuration matches | j2: Minor proportion differences: the middle circle is slightly smaller relative to the others, and the 3/4π label sits a bit closer to the line BD. Otherwise none.",
+ "confirm_rescued": false
+}

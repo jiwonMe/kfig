@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p4-q12-f80",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-기하-p4-q12-f80.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: parabola slightly wider/flatter relative to the original; the line y=x+t label sits slightly close to the line end; otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weights are slightly thinner than the original. Label positions differ trivially; the y=x+t label sits closer to the line end. Otherwise none.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: parabola slightly wider/flatter relative to the original; the line y=x+t label sits slightly close to the line end; otherwise matches | j2: Line weights are slightly thinner than the original. Label positions differ trivially; the y=x+t label sits closer to the line end. Otherwise none.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,13 @@
+fid	score	confirm_score	cause	pass_without_confirm	problem
+2023-sept-미적분-p10-q26-f89	5.0	5.5	judged_below_7	False	The solid's top edges are drawn straight.
+2023-csat-미적분-p10-q26-f67	5.5	6.0	judged_below_7	False	The y-axis has a stray extra arrowhead midway (around the top of the x=π/3 section) and runs past the solid to a second arrowhead, where the original has a single arrow ending i...
+2024-csat-미적분-p10-q26-f97	5.5	5.0	judged_below_7	False	The labels x=3/4π and x=5/4π are crammed side by side and nearly touch; in the original they are well separated below each line.
+2021-csat-가형-p10-q24-f5	6.0	6.0	judged_below_7	False	Triangle proportions differ: angle CAB is noticeably larger (~40° vs ~30°), so the figure is taller and narrower than the original.
+2024-sept-확률과통계-p12-q29-f111	6.0	6.0	judged_below_7	False	Flip arrow is a different shape: an open hook-like curve with no visible arrowhead, instead of the original near-full elliptical loop with an arrowhead pointing left, so the tur...
+2022-june-확률과통계-p12-q29-f42	6.5	6.0	judged_below_7	False	Chairs are drawn crudely: leg and frame geometry is inconsistent, with stray crossing legs and odd splayed struts.
+2022-sept-미적분-p10-q26-f55	6.5	6.5	judged_below_7	False	Solid is noticeably squatter and less tall than in the original.
+2023-csat-기하-p3-q10-f58	6.5	6.5	judged_below_7	False	Cubic meets x=2 at the very top of the frame and stops there; the original shows the intersection well below the top with the cubic and the line continuing above it.
+2024-csat-확률과통계-p11-q28-f96	6.5	6.0	judged_below_7	False	Box B's interior is drawn oddly: a rectangular notch at the back replaces the original's inner-edge lines, so the open box looks less convincing.
+2024-sept-기하-p11-q28-f108	6.5	6.5	judged_below_7	False	C label sits at the ellipse's right end, touching sphere S's outline, with no leader arrow, so its referent is ambiguous; S label floats far from the sphere; Q label is placed b...
+2025-sept-미적분-p10-q26-f134	6.5	6.5	judged_below_7	False	Solid's upper-left silhouette edge (from the small semicircle top to the large semicircle) is missing; shading there is faint and ragged.
+2022-june-기하-p11-q27-f39			render_fail	False	status render_ok=false error=render timeout (implicit Penrose optimize); harness PARITY_SKIP; png missing

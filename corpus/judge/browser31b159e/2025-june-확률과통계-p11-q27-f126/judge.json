@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Folding chairs are drawn as a different style (no armrests, upright back panels) rather than the original's reclining lawn chairs; the floor ellipse shading is larger and extends beyond the chair circle; the labels on chairs 6 and 5 are upright instead of rotated with the chair backs; the bottom two chairs show their backs as in the original, but the perspective differs; the chair arrangement and counts (6 chairs, labels 4, 2, 6, 5, and two unlabeled) are preserved",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn as simple folding chairs instead of the original armchair-style lawn chairs. The chair perspective is somewhat awkward, with legs splayed inconsistently. The labels 6 and 5 are upright rather than following the tilted backrest as in the original. The shaded floor ellipse is larger and extends past the chairs.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Folding chairs are drawn as a different style (no armrests, upright back panels) rather than the original's reclining lawn chairs; the floor ellipse shading is larger and extends beyond the chair circle; the labels on chairs 6 and 5 are upright instead of rotated with the chair backs; the bottom two chairs show their backs as in the original, but the perspective differs; the chair arrangement and counts (6 chairs, labels 4, 2, 6, 5, and two unlabeled) are preserved | j2: Chairs are drawn as simple folding chairs instead of the original armchair-style lawn chairs. The chair perspective is somewhat awkward, with legs splayed inconsistently. The labels 6 and 5 are upright rather than following the tilted backrest as in the original. The shaded floor ellipse is larger and extends past the chairs.",
+ "confirm_rescued": false
+}

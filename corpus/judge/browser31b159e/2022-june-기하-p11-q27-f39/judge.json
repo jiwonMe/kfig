@@ -1,0 +1,22 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": false,
+ "render_ok": false,
+ "status_render_ok": false,
+ "png_exists": false,
+ "error": "render timeout (implicit Penrose optimize); harness PARITY_SKIP",
+ "render_path": null,
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [],
+ "confirm_calls": [],
+ "score": 0,
+ "confirm_score": null,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "render_fail",
+ "cause_without_confirm": "render_fail",
+ "problems": "status render_ok=false error=render timeout (implicit Penrose optimize); harness PARITY_SKIP; png missing",
+ "confirm_rescued": false
+}

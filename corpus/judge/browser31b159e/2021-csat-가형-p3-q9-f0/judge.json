@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-csat-가형-p3-q9-f0.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card positions follow a more regular zigzag than the original's irregular arrangement (e.g., E and 1 sit differently). Rotation angles differ from the original. Glyphs are bold and smaller relative to the cards, while the original uses larger, lighter Computer Modern text. Card proportions are slightly wider.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cards are evenly spaced in a regular zigzag (alternating low/high), whereas the original has irregular positions and rotations. In the original, D and 1 sit high and E sits low, and 3 is high while 2 and 4 are low. Rotation angles differ. Labels are smaller and bold-ish rather than the larger serif glyphs of the original. The image has a wider aspect ratio.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card positions follow a more regular zigzag than the original's irregular arrangement (e.g., E and 1 sit differently). Rotation angles differ from the original. Glyphs are bold and smaller relative to the cards, while the original uses larger, lighter Computer Modern text. Card proportions are slightly wider. | j2: Cards are evenly spaced in a regular zigzag (alternating low/high), whereas the original has irregular positions and rotations. In the original, D and 1 sit high and E sits low, and 3 is high while 2 and 4 are low. Rotation angles differ. Labels are smaller and bold-ish rather than the larger serif glyphs of the original. The image has a wider aspect ratio.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-sept-나형-p2-q6-f21.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Graph segments are thinner than the original's bold curve strokes. The y=f(x) label sits close to the descending segment. The vertical dashed line at x=1 may run continuously from y=1 to y=-1, whereas the original appears to stop at the axis. The '2' tick label is slightly offset right of the dot at (2,0).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Graph segments are drawn with thinner lines than the original's bold strokes; the 'y = f(x)' label sits closer to the slanted segment, nearly touching it; the label '2' on the x-axis is slightly offset to the right of its point.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Graph segments are thinner than the original's bold curve strokes. The y=f(x) label sits close to the descending segment. The vertical dashed line at x=1 may run continuously from y=1 to y=-1, whereas the original appears to stop at the axis. The '2' tick label is slightly offset right of the dot at (2,0). | j2: Graph segments are drawn with thinner lines than the original's bold strokes; the 'y = f(x)' label sits closer to the slanted segment, nearly touching it; the label '2' on the x-axis is slightly offset to the right of its point.",
+ "confirm_rescued": false
+}

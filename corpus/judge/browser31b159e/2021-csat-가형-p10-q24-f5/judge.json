@@ -1,0 +1,56 @@
+{
+ "fid": "2021-csat-가형-p10-q24-f5",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-csat-가형-p10-q24-f5.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Triangle proportions differ: angle CAB is noticeably larger (~40° vs ~30°), so the figure is taller and narrower than the original. The small angle mark at A and the curved arrow pointing to it are missing. The θ label is squeezed inside the narrow angle at A, crowding the lines AF and AB, instead of sitting below AB with the arrow.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Triangle proportions differ noticeably: angle CAB is much steeper (about 41° vs about 30° in the original), so the figure is taller and C sits relatively higher. The θ label is crammed inside the small angle at A instead of below it with the curved arrow; the arrow is missing and θ collides with the lines. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Triangle is noticeably steeper: angle CAB is about 41° versus about 34° in the original, so C sits much higher relative to AB. The θ label is crammed inside the narrow angle at A, nearly touching the lines, instead of sitting below AB with the small arc-and-arrow pointer used in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Triangle is noticeably steeper (angle CAB about 41° vs about 34° in the original), so the overall proportions differ. The θ label is crammed inside the tiny angle at A and collides with lines AF/AB. The original instead places θ below AB with a small arc and an arrow pointing to the angle, and that arc/arrow marker is missing.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Triangle proportions differ: angle CAB is noticeably larger (~40° vs ~30°), so the figure is taller and narrower than the original. The small angle mark at A and the curved arrow pointing to it are missing. The θ label is squeezed inside the narrow angle at A, crowding the lines AF and AB, instead of sitting below AB with the arrow. | j2: Triangle proportions differ noticeably: angle CAB is much steeper (about 41° vs about 30° in the original), so the figure is taller and C sits relatively higher. The θ label is crammed inside the small angle at A instead of below it with the curved arrow; the arrow is missing and θ collides with the lines. Line weights are thinner than in the original. || c1: Triangle is noticeably steeper: angle CAB is about 41° versus about 34° in the original, so C sits much higher relative to AB. The θ label is crammed inside the narrow angle at A, nearly touching the lines, instead of sitting below AB with the small arc-and-arrow pointer used in the original. | c2: Triangle is noticeably steeper (angle CAB about 41° vs about 34° in the original), so the overall proportions differ. The θ label is crammed inside the tiny angle at A and collides with lines AF/AB. The original instead places θ below AB with a small arc and an arrow pointing to the angle, and that arc/arrow marker is missing.",
+ "confirm_rescued": false
+}

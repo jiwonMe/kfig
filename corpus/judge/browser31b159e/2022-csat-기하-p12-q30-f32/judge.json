@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-기하-p12-q30-f32.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Sphere outline drawn noticeably thicker than the original, while the equator's front arc is thinner than in the original, so the line weights are inconsistent. The x-axis is shorter, the sphere is slightly narrower relative to the axes, and the dashes are longer, giving a minor proportion difference.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Sphere outline drawn noticeably heavier than in the original, while the equator's front arc is thinner than the outline (in the original they have similar weight). The x-axis is shorter, with its label placed further below the arrowhead. The sphere's proportions and position differ slightly from the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Sphere outline drawn noticeably thicker than the original, while the equator's front arc is thinner than in the original, so the line weights are inconsistent. The x-axis is shorter, the sphere is slightly narrower relative to the axes, and the dashes are longer, giving a minor proportion difference. | j2: Sphere outline drawn noticeably heavier than in the original, while the equator's front arc is thinner than the outline (in the original they have similar weight). The x-axis is shorter, with its label placed further below the arrowhead. The sphere's proportions and position differ slightly from the original.",
+ "confirm_rescued": false
+}

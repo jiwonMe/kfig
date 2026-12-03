@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p1-q4-f70",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-june-기하-p1-q4-f70.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "tick labels 1 and 2 sit slightly left of their tick positions (minor); otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "tick labels 1 and 2 sit slightly left of their tick positions (more offset than in the original); the right line segment ends a little shorter than in the original; minor spacing differences in the y=f(x) label",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: tick labels 1 and 2 sit slightly left of their tick positions (minor); otherwise matches | j2: tick labels 1 and 2 sit slightly left of their tick positions (more offset than in the original); the right line segment ends a little shorter than in the original; minor spacing differences in the y=f(x) label",
+ "confirm_rescued": false
+}

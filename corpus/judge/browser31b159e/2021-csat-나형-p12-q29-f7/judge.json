@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-csat-나형-p12-q29-f7.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and squatter than the original. The neck and drawstring are drawn differently: a flat grey strap replaces the twisted rope. The balls are more tightly clustered and the bottom row is less staggered. The die is drawn slightly smaller relative to the bag. The die pips are roughly consistent with the original, but the right face is hard to verify exactly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag shape differs: wider and flatter, with a narrower neck. The rope hangs differently. The balls are arranged in a tighter cluster than the original's scattered layout, but the counts and numbers match (3,4,4,4,3). The die is similar (1 on top, 4 on front, 6 on right). Minor style differences in the bag top and rope.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and squatter than the original. The neck and drawstring are drawn differently: a flat grey strap replaces the twisted rope. The balls are more tightly clustered and the bottom row is less staggered. The die is drawn slightly smaller relative to the bag. The die pips are roughly consistent with the original, but the right face is hard to verify exactly. | j2: Bag shape differs: wider and flatter, with a narrower neck. The rope hangs differently. The balls are arranged in a tighter cluster than the original's scattered layout, but the counts and numbers match (3,4,4,4,3). The die is similar (1 on top, 4 on front, 6 on right). Minor style differences in the bag top and rope.",
+ "confirm_rescued": false
+}

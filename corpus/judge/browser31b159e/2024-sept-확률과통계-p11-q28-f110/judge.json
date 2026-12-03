@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag shapes are taller and narrower than the original, and the ball arrangement is slightly different (ball 2 sits lower in A). The die's side faces show 4 and 5 pips, consistent with the original (1 on top). The drawstring is simplified. Labels A and B are smaller and use a different font. Otherwise the same items, counts, numbers and shading are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag shape is more trapezoidal, with the rope bundled differently; the bag neck is wider and less gathered. Die pips look slightly different: the front face is fine, but the right face shows 5 pips arranged slightly differently. Ball arrangement in B is slightly shifted (2 is closer to 1), but numbers and counts match. Labels A/B are smaller. These are cosmetic differences only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag shapes are taller and narrower than the original, and the ball arrangement is slightly different (ball 2 sits lower in A). The die's side faces show 4 and 5 pips, consistent with the original (1 on top). The drawstring is simplified. Labels A and B are smaller and use a different font. Otherwise the same items, counts, numbers and shading are conveyed. | j2: Bag shape is more trapezoidal, with the rope bundled differently; the bag neck is wider and less gathered. Die pips look slightly different: the front face is fine, but the right face shows 5 pips arranged slightly differently. Ball arrangement in B is slightly shifted (2 is closer to 1), but numbers and counts match. Labels A/B are smaller. These are cosmetic differences only.",
+ "confirm_rescued": false
+}

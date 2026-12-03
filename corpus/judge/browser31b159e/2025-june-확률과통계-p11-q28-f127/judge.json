@@ -1,0 +1,56 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 5.0,
+   "overall": 6.0,
+   "problems": "Crane illustration replaced by a crude abstract shape that does not read as a bird; the coins lack the original's double rim and grey shading; the 오백원 text is not boxed as in the original; the reverse face's dotted border is simplified; the font style differs (serif vs sans). Items, counts, and arrangement are conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "The crane is drawn as a crude abstract shape (a fan or sail plus a curve) and does not clearly read as a flying bird. The coins have a single outline with no inner rim ring and look flatter than the original. The '오백원' text is small and plain rather than embossed. The tail side shows 500, 2025 and 한국은행 correctly, but the font is serif instead of sans and the dotted ring is less distinct. The 4-coin arrangement, the face/tail assignment and the captions all match the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the front faces is a crude abstract shape and doesn't read as a bird. The '오백원' text is not boxed as in the original. Coins have no shading or embossed look, while the original has grey gradients and a double rim. Font styles differ (serif vs. sans-serif). Counts, arrangement and labels are all correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the front faces is replaced by a crude abstract wing/triangle shape that does not read as a bird; the original's inner rim ring and gray coin shading are missing; the back face's dotted border is lighter and the text is smaller; the overall coin look is simplified. Coin count, order, labels (앞면×3, 뒷면) and the 2025/500/한국은행 text are all correct.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Crane illustration replaced by a crude abstract shape that does not read as a bird; the coins lack the original's double rim and grey shading; the 오백원 text is not boxed as in the original; the reverse face's dotted border is simplified; the font style differs (serif vs sans). Items, counts, and arrangement are conveyed correctly. | j2: The crane is drawn as a crude abstract shape (a fan or sail plus a curve) and does not clearly read as a flying bird. The coins have a single outline with no inner rim ring and look flatter than the original. The '오백원' text is small and plain rather than embossed. The tail side shows 500, 2025 and 한국은행 correctly, but the font is serif instead of sans and the dotted ring is less distinct. The 4-coin arrangement, the face/tail assignment and the captions all match the original. || c1: Crane illustration on the front faces is a crude abstract shape and doesn't read as a bird. The '오백원' text is not boxed as in the original. Coins have no shading or embossed look, while the original has grey gradients and a double rim. Font styles differ (serif vs. sans-serif). Counts, arrangement and labels are all correct. | c2: Crane illustration on the front faces is replaced by a crude abstract wing/triangle shape that does not read as a bird; the original's inner rim ring and gray coin shading are missing; the back face's dotted border is lighter and the text is smaller; the overall coin look is simplified. Coin count, order, labels (앞면×3, 뒷면) and the 2025/500/한국은행 text are all correct.",
+ "confirm_rescued": true
+}

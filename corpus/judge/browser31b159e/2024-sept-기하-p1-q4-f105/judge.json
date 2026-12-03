@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-기하-p1-q4-f105.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the −2 label on the y-axis sits slightly closer to the filled point at (0,−2) than in the original; the dashed lines are slightly bolder. Otherwise matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the original's open circle at (-2,1) sits slightly left of x=-2, while the redraw places it exactly at x=-2; dashed lines are slightly bolder; otherwise interchangeable",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Minor: the −2 label on the y-axis sits slightly closer to the filled point at (0,−2) than in the original; the dashed lines are slightly bolder. Otherwise matches. | j2: Minor: the original's open circle at (-2,1) sits slightly left of x=-2, while the redraw places it exactly at x=-2; dashed lines are slightly bolder; otherwise interchangeable",
+ "confirm_rescued": false
+}

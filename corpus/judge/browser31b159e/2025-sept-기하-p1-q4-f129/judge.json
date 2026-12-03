@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-sept-기하-p1-q4-f129.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: curve and line weights are slightly heavier than the original. The '-2' label on the y-axis sits a bit closer to the axis line. Small proportion differences overall, all negligible.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels are bolder and use a slightly different font. The −2 label on the y-axis sits close to the open circle at (0,−2). Otherwise this is a faithful redrawing.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Minor: curve and line weights are slightly heavier than the original. The '-2' label on the y-axis sits a bit closer to the axis line. Small proportion differences overall, all negligible. | j2: Labels are bolder and use a slightly different font. The −2 label on the y-axis sits close to the open circle at (0,−2). Otherwise this is a faithful redrawing.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-sept-가형-p5-q13-f18.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Shading in image 2 covers only the region under the curve (trapezoid area minus the region between line and curve appears lighter/unshaded), whereas the original shades the full trapezoid ACDB including the region between line and curve — actually image 2 seems to shade the full trapezoid too but the lens between line and curve is slightly ambiguous; curve label y=2^{ax+b} placed close to the y=x label, less separated than in the original; the exponential curve ends lower relative to the line top; slightly lighter shading and thinner lines.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Curve and line labels 'y = 2^{ax+b}' and 'y = x' sit close together at the top right and nearly run into each other; the label 'y = 2^{ax+b}' sits farther from its curve's end than in the original. Proportions differ slightly: B is lower relative to the frame, and the exponential curve ends lower. Shading is lighter grey and the y-axis label is slightly offset; both are cosmetic.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Shading in image 2 covers only the region under the curve (trapezoid area minus the region between line and curve appears lighter/unshaded), whereas the original shades the full trapezoid ACDB including the region between line and curve — actually image 2 seems to shade the full trapezoid too but the lens between line and curve is slightly ambiguous; curve label y=2^{ax+b} placed close to the y=x label, less separated than in the original; the exponential curve ends lower relative to the line top; slightly lighter shading and thinner lines. | j2: Curve and line labels 'y = 2^{ax+b}' and 'y = x' sit close together at the top right and nearly run into each other; the label 'y = 2^{ax+b}' sits farther from its curve's end than in the original. Proportions differ slightly: B is lower relative to the frame, and the exponential curve ends lower. Shading is lighter grey and the y-axis label is slightly offset; both are cosmetic.",
+ "confirm_rescued": false
+}

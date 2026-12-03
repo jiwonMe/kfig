@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-기하-p5-q13-f81.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arc at E is placed slightly differently, sitting more clearly above line AD. The semicircle line weight is lighter than in the original, which uses a heavier arc and diameter. Otherwise the figure is faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line weights are slightly heavier and more uniform than the original, where the arc and the diameter are drawn bolder than the chords. Label fonts and placement differ slightly. The angle arc at E sits slightly differently but still marks the same angle.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle arc at E is placed slightly differently, sitting more clearly above line AD. The semicircle line weight is lighter than in the original, which uses a heavier arc and diameter. Otherwise the figure is faithful. | j2: Line weights are slightly heavier and more uniform than the original, where the arc and the diameter are drawn bolder than the chords. Label fonts and placement differ slightly. The angle arc at E sits slightly differently but still marks the same angle.",
+ "confirm_rescued": false
+}

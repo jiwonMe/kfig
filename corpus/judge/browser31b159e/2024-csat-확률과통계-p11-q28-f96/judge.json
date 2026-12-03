@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Box B's interior is drawn oddly: a rectangular notch at the back replaces the original's inner-edge lines, so the open box looks less convincing. Both boxes are taller and narrower in perspective than the original. Cards lack the original's grey shaded border. The bag's drawstring and rope differ in style. Label 'A' looks slightly larger than 'B'.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Box B interior is drawn oddly: the inner back wall appears as a notch/rectangle cut into the top instead of a visible inner floor and back edge. Boxes are narrower and taller than in the original. Ball arrangement differs: a 3×3 grid of each colour versus the original's 2-3-3 staggered packing. Cards lack the grey shaded border. Labels A and B are larger and bolder. The bag's drawstring and rope are drawn differently.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Ball counts in box A differ: the original has 8 dark and 8 white balls, the redraw has 9 dark and 9 white. Box B's interior edges are drawn oddly (a notch-like inner rectangle instead of the original's inner corner lines). The boxes are taller and narrower than in the original. The A and B labels are larger than the original. The bag's drawstring and top styling differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Box B's interior back-edge lines form an odd notch shape. Ball counts and rows in box A may differ slightly from the original, which has about 8 dark balls with the top row partly hidden. Box proportions differ: the redraw is deeper and more oblique. The bag shape and drawstring are drawn differently. The A/B labels are noticeably larger than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Box B's interior is drawn oddly: a rectangular notch at the back replaces the original's inner-edge lines, so the open box looks less convincing. Both boxes are taller and narrower in perspective than the original. Cards lack the original's grey shaded border. The bag's drawstring and rope differ in style. Label 'A' looks slightly larger than 'B'. | j2: Box B interior is drawn oddly: the inner back wall appears as a notch/rectangle cut into the top instead of a visible inner floor and back edge. Boxes are narrower and taller than in the original. Ball arrangement differs: a 3×3 grid of each colour versus the original's 2-3-3 staggered packing. Cards lack the grey shaded border. Labels A and B are larger and bolder. The bag's drawstring and rope are drawn differently. || c1: Ball counts in box A differ: the original has 8 dark and 8 white balls, the redraw has 9 dark and 9 white. Box B's interior edges are drawn oddly (a notch-like inner rectangle instead of the original's inner corner lines). The boxes are taller and narrower than in the original. The A and B labels are larger than the original. The bag's drawstring and top styling differ slightly. | c2: Box B's interior back-edge lines form an odd notch shape. Ball counts and rows in box A may differ slightly from the original, which has about 8 dark balls with the top row partly hidden. Box proportions differ: the redraw is deeper and more oblique. The bag shape and drawstring are drawn differently. The A/B labels are noticeably larger than in the original.",
+ "confirm_rescued": false
+}

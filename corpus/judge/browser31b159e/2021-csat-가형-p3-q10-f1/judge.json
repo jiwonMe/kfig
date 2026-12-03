@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p3-q10-f1",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-csat-가형-p3-q10-f1.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "circle line slightly thinner than original; otherwise none",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Point A sits slightly lower on the circle and the arc AC is slightly larger than in the original. The angle arc at A is smaller and drawn closer to the vertex. The π/3 label sits a bit farther from the angle mark. Line weights are slightly thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: circle line slightly thinner than original; otherwise none | j2: Point A sits slightly lower on the circle and the arc AC is slightly larger than in the original. The angle arc at A is smaller and drawn closer to the vertex. The π/3 label sits a bit farther from the angle mark. Line weights are slightly thinner than the original.",
+ "confirm_rescued": false
+}

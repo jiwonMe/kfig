@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p10-q26-f33",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-확률과통계-p10-q26-f33.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original; the rope is a single long cord trailing off to the left, where the original has two short tassels hanging down; the cards lack the decorative patterned bottom strip and are drawn as rounded rectangles with drop shadows; the neck ruffle and tie are stylized differently. The card count, numbers 1-10 and the 2x5 arrangement are all correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original. The neck is narrower and the ruffled top is drawn differently. The rope is a single long strand extending far out to the left instead of the short dangling braided tassels. The cards have rounded corners and drop shadows, and lack the decorative patterned strip at the bottom. Card numbers 1-10 are correct, readable, and in the same 2x5 arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and flatter than the original; the rope is a single long cord trailing off to the left, where the original has two short tassels hanging down; the cards lack the decorative patterned bottom strip and are drawn as rounded rectangles with drop shadows; the neck ruffle and tie are stylized differently. The card count, numbers 1-10 and the 2x5 arrangement are all correct. | j2: Bag is wider and flatter than the original. The neck is narrower and the ruffled top is drawn differently. The rope is a single long strand extending far out to the left instead of the short dangling braided tassels. The cards have rounded corners and drop shadows, and lack the decorative patterned strip at the bottom. Card numbers 1-10 are correct, readable, and in the same 2x5 arrangement.",
+ "confirm_rescued": false
+}

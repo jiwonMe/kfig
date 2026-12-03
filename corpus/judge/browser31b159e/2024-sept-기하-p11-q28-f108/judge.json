@@ -1,0 +1,56 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-기하-p11-q28-f108.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "C label sits at the ellipse's right end, touching sphere S's outline, with no leader arrow, so its referent is ambiguous; S label floats far from the sphere; Q label is placed below the point instead of above-right; the whole front lower arc of ellipse C is solid, while the original dashes the part inside T; the hidden arc of the tilted great circle is drawn heavier than the original's thin dashes; proportions of T relative to S differ slightly",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C label has no leader arrow and sits at the right tip of the ellipse, touching the S outline, so it is ambiguous; Q label is placed below the ellipse rather than above-right as in the original; S label floats farther from the sphere; T sphere is slightly smaller and proportions are slightly different",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C label is placed at the right end of the disk with no leader arrow, whereas the original uses an arrow pointing to the front edge of the disk; P sits further inside the disk at the dashed intersection curve instead of near the left end of the disk; the hidden dashed arcs differ somewhat in shape and position from the original; Q label is below the point rather than to its right; T and S outline proportions are slightly different",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The front half of the ellipse C is drawn solid along the whole bottom edge; in the original only the portion inside S near Q is solid. The left part of the B–Q intersection ellipse is drawn dashed through P, which differs from the original's dashing. Label C sits at the right end of the ellipse with no leader arrow, whereas the original points to C with an arrow. Q is labelled below its point instead of to the upper right. S and T labels are placed farther from their circles. The inner dashed circle positions differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: C label sits at the ellipse's right end, touching sphere S's outline, with no leader arrow, so its referent is ambiguous; S label floats far from the sphere; Q label is placed below the point instead of above-right; the whole front lower arc of ellipse C is solid, while the original dashes the part inside T; the hidden arc of the tilted great circle is drawn heavier than the original's thin dashes; proportions of T relative to S differ slightly | j2: C label has no leader arrow and sits at the right tip of the ellipse, touching the S outline, so it is ambiguous; Q label is placed below the ellipse rather than above-right as in the original; S label floats farther from the sphere; T sphere is slightly smaller and proportions are slightly different || c1: C label is placed at the right end of the disk with no leader arrow, whereas the original uses an arrow pointing to the front edge of the disk; P sits further inside the disk at the dashed intersection curve instead of near the left end of the disk; the hidden dashed arcs differ somewhat in shape and position from the original; Q label is below the point rather than to its right; T and S outline proportions are slightly different | c2: The front half of the ellipse C is drawn solid along the whole bottom edge; in the original only the portion inside S near Q is solid. The left part of the B–Q intersection ellipse is drawn dashed through P, which differs from the original's dashing. Label C sits at the right end of the ellipse with no leader arrow, whereas the original points to C with an arrow. Q is labelled below its point instead of to the upper right. S and T labels are placed farther from their circles. The inner dashed circle positions differ slightly.",
+ "confirm_rescued": false
+}

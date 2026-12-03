@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-csat-미적분-p10-q26-f67.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The y-axis has a stray extra arrowhead midway (around the top of the x=π/3 section) and runs past the solid to a second arrowhead, where the original has a single arrow ending inside the solid's top. Near the top-right vertex, a curve and a straight edge are duplicated and overlap, so the top edge looks messy. The upper part of the solid is proportionally taller and stretched. The x=π/3 label sits below the x-axis rather than at the foot of the bold line. The right-face edges and the vertical line at x=π/3 differ slightly from the original layout.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray extra arrowhead in the middle of the y-axis near the top edge of the solid; the y-axis extends well beyond the solid, unlike the original where its arrow ends near the top; the upper edge of the back face looks kinked (curve then a straight segment to the top corner) instead of one smooth curve; the solid is taller and more stretched than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "y-axis has a stray extra arrowhead midway (near the top edge of the solid) in addition to the end arrow; the top edge curve of the solid shows a kink with overlapping curve and straight segments near the far corner instead of one smooth curve; the y-axis extends well beyond the solid and the y label is placed far from the original position; proportions are somewhat taller and stretched compared to the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray extra arrowhead on the y-axis/curve near the middle of the solid, around the x=π/3 section. The top edges of the solid have a visible kink and are near-straight to the peak instead of smooth curves. The y-axis extends well beyond the solid, so the proportions differ from the original. The x=π/3 label sits farther from its line.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The y-axis has a stray extra arrowhead midway (around the top of the x=π/3 section) and runs past the solid to a second arrowhead, where the original has a single arrow ending inside the solid's top. Near the top-right vertex, a curve and a straight edge are duplicated and overlap, so the top edge looks messy. The upper part of the solid is proportionally taller and stretched. The x=π/3 label sits below the x-axis rather than at the foot of the bold line. The right-face edges and the vertical line at x=π/3 differ slightly from the original layout. | j2: Stray extra arrowhead in the middle of the y-axis near the top edge of the solid; the y-axis extends well beyond the solid, unlike the original where its arrow ends near the top; the upper edge of the back face looks kinked (curve then a straight segment to the top corner) instead of one smooth curve; the solid is taller and more stretched than the original. || c1: y-axis has a stray extra arrowhead midway (near the top edge of the solid) in addition to the end arrow; the top edge curve of the solid shows a kink with overlapping curve and straight segments near the far corner instead of one smooth curve; the y-axis extends well beyond the solid and the y label is placed far from the original position; proportions are somewhat taller and stretched compared to the original | c2: Stray extra arrowhead on the y-axis/curve near the middle of the solid, around the x=π/3 section. The top edges of the solid have a visible kink and are near-straight to the peak instead of smooth curves. The y-axis extends well beyond the solid, so the proportions differ from the original. The x=π/3 label sits farther from its line.",
+ "confirm_rescued": false
+}

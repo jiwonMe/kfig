@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-기하-p11-q27-f29.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The cube's receding (depth) edges are proportionally shorter and steeper than in the original, so the perspective differs slightly. The H label sits below-right of its vertex inside the face rather than above-left as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "H label is placed below-right of vertex H, inside the bottom face near the dashed edges; the original places it upper-left of H. Otherwise faithful.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The cube's receding (depth) edges are proportionally shorter and steeper than in the original, so the perspective differs slightly. The H label sits below-right of its vertex inside the face rather than above-left as in the original. | j2: H label is placed below-right of vertex H, inside the bottom face near the dashed edges; the original places it upper-left of H. Otherwise faithful.",
+ "confirm_rescued": false
+}

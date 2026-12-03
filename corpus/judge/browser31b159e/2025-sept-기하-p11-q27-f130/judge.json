@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p11-q27-f130",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-sept-기하-p11-q27-f130.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Hidden edges use slightly longer dashes and the lines are slightly thinner than in the original; the overall proportions are slightly taller. Otherwise all vertices, edges and labels match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly larger dashes on hidden edges; solid lines slightly thinner than original; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Hidden edges use slightly longer dashes and the lines are slightly thinner than in the original; the overall proportions are slightly taller. Otherwise all vertices, edges and labels match. | j2: slightly larger dashes on hidden edges; solid lines slightly thinner than original; minor proportion differences",
+ "confirm_rescued": false
+}

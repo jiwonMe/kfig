@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-기하-p11-q27-f115.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Dashed lines have slightly longer dashes than the original; label font is bolder serif; ellipse is slightly shifted; minor proportion differences only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels use a bold-ish serif font that differs slightly from the original; the ellipse and vertex positions are shifted very slightly. Otherwise the drawing matches the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Dashed lines have slightly longer dashes than the original; label font is bolder serif; ellipse is slightly shifted; minor proportion differences only | j2: Labels use a bold-ish serif font that differs slightly from the original; the ellipse and vertex positions are shifted very slightly. Otherwise the drawing matches the original.",
+ "confirm_rescued": false
+}

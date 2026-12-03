@@ -1,0 +1,56 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-기하-p5-q13-f113.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Region A (between the y-axis, the curve and segment OP) appears unshaded, while the original shades it gray; only a thickened y-axis segment marks it. The 'y = f(x)' label nearly touches the curve. The A pointer is a plain curved leader with no arrowhead. Q's label is positioned slightly differently.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The y=f(x) label sits right against the curve and slightly collides with it. Region A is rendered very thin and is hard to see as shaded. The A pointer is a plain curved line with no arrowhead.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The 'y = f(x)' label sits very close to the steep branch of the curve and nearly touches it. The A pointer is a plain curved line with no arrowhead. Region A's shading is very thin and dark, so it reads more like a thick line along the y-axis than a shaded region. Other proportions are close.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "'y=f(x)' label touches/overlaps the curve near its top; the pointer from A to its region is a plain curve with no arrowhead; region A is a very thin, faint sliver and harder to see than in the original; the graph is slightly narrower overall",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Region A (between the y-axis, the curve and segment OP) appears unshaded, while the original shades it gray; only a thickened y-axis segment marks it. The 'y = f(x)' label nearly touches the curve. The A pointer is a plain curved leader with no arrowhead. Q's label is positioned slightly differently. | j2: The y=f(x) label sits right against the curve and slightly collides with it. Region A is rendered very thin and is hard to see as shaded. The A pointer is a plain curved line with no arrowhead. || c1: The 'y = f(x)' label sits very close to the steep branch of the curve and nearly touches it. The A pointer is a plain curved line with no arrowhead. Region A's shading is very thin and dark, so it reads more like a thick line along the y-axis than a shaded region. Other proportions are close. | c2: 'y=f(x)' label touches/overlaps the curve near its top; the pointer from A to its region is a plain curve with no arrowhead; region A is a very thin, faint sliver and harder to see than in the original; the graph is slightly narrower overall",
+ "confirm_rescued": true
+}

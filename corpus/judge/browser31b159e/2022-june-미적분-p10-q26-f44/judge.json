@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-june-미적분-p10-q26-f44.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "π/4 label sits slightly close to the baseline and arrow; the angle arcs at O2 are small; R1 and R2 captions sit closer to the figures than in the original; the upper ellipsis is closer to A2; otherwise faithful",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle arcs at O1 and O2 are smaller than in the original. The π/4 label sits close to the O1 baseline and is slightly cramped. The ellipsis by A2 is placed near the label. Font differs slightly. Otherwise faithful.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: π/4 label sits slightly close to the baseline and arrow; the angle arcs at O2 are small; R1 and R2 captions sit closer to the figures than in the original; the upper ellipsis is closer to A2; otherwise faithful | j2: Angle arcs at O1 and O2 are smaller than in the original. The π/4 label sits close to the O1 baseline and is slightly cramped. The ellipsis by A2 is placed near the label. Font differs slightly. Otherwise faithful.",
+ "confirm_rescued": false
+}

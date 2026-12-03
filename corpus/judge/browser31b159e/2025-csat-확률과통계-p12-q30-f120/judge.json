@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-확률과통계-p12-q30-f120",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-확률과통계-p12-q30-f120.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the heads coins is a crude abstract wing shape rather than a recognizable crane; coins are slightly smaller relative to the text; '오백원' and '한국은행' lack the original's stylized curved placement; arrows are thinner and taller; overall the information conveyed is the same (2 heads, 3 tails, labels correct).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the heads coins is simplified and crude, resembling a wing or leaf rather than a crane; the coins are slightly smaller relative to the text; the tails coins have a lighter dotted rim and the '500' font differs; the label text is smaller and thinner than in the original. Item counts, labels and arrangement all match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Crane illustration on the heads coins is a crude abstract wing shape rather than a recognizable crane; coins are slightly smaller relative to the text; '오백원' and '한국은행' lack the original's stylized curved placement; arrows are thinner and taller; overall the information conveyed is the same (2 heads, 3 tails, labels correct). | j2: Crane illustration on the heads coins is simplified and crude, resembling a wing or leaf rather than a crane; the coins are slightly smaller relative to the text; the tails coins have a lighter dotted rim and the '500' font differs; the label text is smaller and thinner than in the original. Item counts, labels and arrangement all match.",
+ "confirm_rescued": false
+}

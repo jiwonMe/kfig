@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-sept-기하-p12-q30-f133.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none (only minor differences in line weight and font rendering)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Minor proportion differences: in the original, A sits at about 0.8 of OB's length (A height ≈500 vs OB ≈495), while the re-drawing is similar; E is positioned slightly differently relative to O; label font is bold serif rather than the KICE-style font; slight line weight differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: none (only minor differences in line weight and font rendering) | j2: Minor proportion differences: in the original, A sits at about 0.8 of OB's length (A height ≈500 vs OB ≈495), while the re-drawing is similar; E is positioned slightly differently relative to O; label font is bold serif rather than the KICE-style font; slight line weight differences.",
+ "confirm_rescued": false
+}

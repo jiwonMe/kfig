@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are laid out in a regular grid rather than the original scattered arrangement, though the counts, numbers and colours match (white 1,2,3,4; dark 4,5,6,7). Bag neck and rope are drawn differently: the original has a ruffled cloth top and a braided cord, while the redraw has a thin funnel neck and a simple cord. White balls lack the original's subtle shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "ball arrangement is a neat 3-3-2 grid instead of scattered positions (same numbers and colours: white 1,2,3,4; dark 4,5,6,7); bag neck and drawstring drawn differently, with a narrower neck and a single rope; white balls lack the subtle shading of the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Balls are laid out in a regular grid rather than the original scattered arrangement, though the counts, numbers and colours match (white 1,2,3,4; dark 4,5,6,7). Bag neck and rope are drawn differently: the original has a ruffled cloth top and a braided cord, while the redraw has a thin funnel neck and a simple cord. White balls lack the original's subtle shading. | j2: ball arrangement is a neat 3-3-2 grid instead of scattered positions (same numbers and colours: white 1,2,3,4; dark 4,5,6,7); bag neck and drawstring drawn differently, with a narrower neck and a single rope; white balls lack the subtle shading of the original",
+ "confirm_rescued": false
+}

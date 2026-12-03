@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q28-f30",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-기하-p11-q28-f30.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Left parabola y^2=-4x starts at a higher, more rightward point and the x-axis is shortened on the left, so the overall framing is narrower; the curve below the x-axis is very short; the label y^2=-4x sits outside, left of the curve's endpoint, instead of below the curve; the (y-a)^2=4px label sits above the curve's end rather than to its right; line weights are slightly thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "x-axis starts much farther right and does not extend left past the y²=−4x curve, leaving the left branch floating; the y²=−4x label sits outside the curve's end; slightly thinner line weights; the y-axis extends only a little below O",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Left parabola y^2=-4x starts at a higher, more rightward point and the x-axis is shortened on the left, so the overall framing is narrower; the curve below the x-axis is very short; the label y^2=-4x sits outside, left of the curve's endpoint, instead of below the curve; the (y-a)^2=4px label sits above the curve's end rather than to its right; line weights are slightly thinner than the original | j2: x-axis starts much farther right and does not extend left past the y²=−4x curve, leaving the left branch floating; the y²=−4x label sits outside the curve's end; slightly thinner line weights; the y-axis extends only a little below O",
+ "confirm_rescued": false
+}

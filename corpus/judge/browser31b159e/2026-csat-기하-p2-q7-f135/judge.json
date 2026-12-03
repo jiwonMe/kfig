@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-csat-기하-p2-q7-f135.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Upper parabola appears slightly polygonal/segmented rather than smooth; minor proportion differences (aspect slightly different)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the upper parabola appears slightly polygonal or piecewise rather than smooth. Proportions differ slightly from the original, with a narrower overall aspect.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Upper parabola appears slightly polygonal/segmented rather than smooth; minor proportion differences (aspect slightly different) | j2: Minor: the upper parabola appears slightly polygonal or piecewise rather than smooth. Proportions differ slightly from the original, with a narrower overall aspect.",
+ "confirm_rescued": false
+}

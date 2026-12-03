@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-sept-기하-p10-q26-f154.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 7.0,
+   "problems": "The original has a tilted perspective: AD slopes down to the right and BC slopes down toward C. In the redraw, AD, EH, BC and FG are all horizontal, so the box reads as an oblique parallelepiped with a different orientation. Proportions are also changed: the box is wider and flatter, and the thickness relative to the width differs slightly. Hidden edges are correctly dashed and FH is correctly bold.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs from the original: the edges AD, EH, BC and FG are drawn horizontal, where the original tilts them. The box looks like a flat parallelogram slab rather than the original's skewed perspective. The box is also relatively flatter and wider than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The original has a tilted perspective: AD slopes down to the right and BC slopes down toward C. In the redraw, AD, EH, BC and FG are all horizontal, so the box reads as an oblique parallelepiped with a different orientation. Proportions are also changed: the box is wider and flatter, and the thickness relative to the width differs slightly. Hidden edges are correctly dashed and FH is correctly bold. | j2: Projection differs from the original: the edges AD, EH, BC and FG are drawn horizontal, where the original tilts them. The box looks like a flat parallelogram slab rather than the original's skewed perspective. The box is also relatively flatter and wider than in the original.",
+ "confirm_rescued": false
+}

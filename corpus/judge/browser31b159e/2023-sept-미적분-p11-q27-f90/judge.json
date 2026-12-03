@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-미적분-p11-q27-f90",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-미적분-p11-q27-f90.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "E2 leader line lacks the arrowhead of the original; line weights thinner than the KICE original; labels are slightly more spaced from their vertices",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "E2 leader line has no arrowhead and ends slightly away from the E2 point; lines are noticeably thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: E2 leader line lacks the arrowhead of the original; line weights thinner than the KICE original; labels are slightly more spaced from their vertices | j2: E2 leader line has no arrowhead and ends slightly away from the E2 point; lines are noticeably thinner than in the original",
+ "confirm_rescued": false
+}

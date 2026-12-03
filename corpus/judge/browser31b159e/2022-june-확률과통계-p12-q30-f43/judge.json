@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball 3 sits slightly higher than ball 2 (the original has 3 slightly lower), a minor arrangement difference. The rope tie is drawn more schematically, as flat grey strips instead of twisted rope. The bag shape is a bit more triangular and peaked. Ball 1 sits closer to balls 2 and 3. The numbers 3, 2 and 1 are all present and readable.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag is narrower at the top and has a flatter shape. The drawstring cord is drawn as flat grey strips rather than twisted rope, and it hangs at a different angle. The cinched neck looks more stylized. Ball placement differs slightly: ball 3 sits higher and ball 1 sits closer to ball 2. Items, numbers and shading are all conveyed correctly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball 3 sits slightly higher than ball 2 (the original has 3 slightly lower), a minor arrangement difference. The rope tie is drawn more schematically, as flat grey strips instead of twisted rope. The bag shape is a bit more triangular and peaked. Ball 1 sits closer to balls 2 and 3. The numbers 3, 2 and 1 are all present and readable. | j2: Bag is narrower at the top and has a flatter shape. The drawstring cord is drawn as flat grey strips rather than twisted rope, and it hangs at a different angle. The cinched neck looks more stylized. Ball placement differs slightly: ball 3 sits higher and ball 1 sits closer to ball 2. Items, numbers and shading are all conveyed correctly.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p10-q26-f38",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-june-기하-p10-q26-f38.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "arrowheads slightly smaller/thinner than the original; otherwise the hexagon, vectors AE and BC, and labels match",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "arrowheads slightly smaller/thinner than original; vertex labels sit slightly farther from vertices; otherwise matches",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: arrowheads slightly smaller/thinner than the original; otherwise the hexagon, vectors AE and BC, and labels match | j2: arrowheads slightly smaller/thinner than original; vertex labels sit slightly farther from vertices; otherwise matches",
+ "confirm_rescued": false
+}

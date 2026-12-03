@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-csat-기하-p12-q30-f63.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "The equator ellipse in the redraw is slightly thicker and taller than in the original. Overall proportions are very close; the figure has no labels in either version.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Very minor: the equator ellipse is slightly flatter in the redraw. The right vertex sits slightly inside the sphere edge rather than on the equator. The proportions are otherwise very close. There are no labels in either figure.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The equator ellipse in the redraw is slightly thicker and taller than in the original. Overall proportions are very close; the figure has no labels in either version. | j2: Very minor: the equator ellipse is slightly flatter in the redraw. The right vertex sits slightly inside the sphere edge rather than on the equator. The proportions are otherwise very close. There are no labels in either figure.",
+ "confirm_rescued": false
+}

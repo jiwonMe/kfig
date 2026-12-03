@@ -1,0 +1,194 @@
+[
+ {
+  "fid": "2021-csat-가형-p3-q9-f0",
+  "vs_old_python": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  },
+  "vs_new_browser": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  },
+  "native_changed": false
+ },
+ {
+  "fid": "2021-csat-가형-p3-q10-f1",
+  "vs_old_python": {
+   "aw": 680,
+   "ah": 650,
+   "bw": 680,
+   "bh": 650,
+   "same_size": true,
+   "diff_pixels": 290,
+   "total": 442000,
+   "diff_ratio": 0.000656
+  },
+  "vs_new_browser": {
+   "aw": 680,
+   "ah": 650,
+   "bw": 680,
+   "bh": 650,
+   "same_size": true,
+   "diff_pixels": 4,
+   "total": 442000,
+   "diff_ratio": 9e-06
+  },
+  "native_changed": true
+ },
+ {
+  "fid": "2024-csat-기하-p11-q28-f94",
+  "vs_old_python": {
+   "aw": 893,
+   "ah": 667,
+   "bw": 893,
+   "bh": 667,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 595631,
+   "diff_ratio": 0
+  },
+  "vs_new_browser": {
+   "aw": 893,
+   "ah": 667,
+   "bw": 893,
+   "bh": 667,
+   "same_size": true,
+   "diff_pixels": 2,
+   "total": 595631,
+   "diff_ratio": 3e-06
+  },
+  "native_changed": false
+ },
+ {
+  "fid": "2021-june-가형-p11-q28-f13",
+  "vs_old_python": {
+   "aw": 711,
+   "ah": 376,
+   "bw": 711,
+   "bh": 376,
+   "same_size": true,
+   "diff_pixels": 35,
+   "total": 267336,
+   "diff_ratio": 0.000131
+  },
+  "vs_new_browser": {
+   "aw": 711,
+   "ah": 376,
+   "bw": 711,
+   "bh": 376,
+   "same_size": true,
+   "diff_pixels": 198,
+   "total": 267336,
+   "diff_ratio": 0.000741
+  },
+  "native_changed": true
+ },
+ {
+  "fid": "2023-csat-미적분-p10-q26-f67",
+  "vs_old_python": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 639,
+   "same_size": false,
+   "diff_pixels": 19570,
+   "total": 617063,
+   "diff_ratio": 0.031715
+  },
+  "vs_new_browser": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 691,
+   "same_size": true,
+   "diff_pixels": 92,
+   "total": 617063,
+   "diff_ratio": 0.000149
+  },
+  "native_changed": true
+ },
+ {
+  "fid": "2023-csat-미적분-p11-q28-f69",
+  "vs_old_python": {
+   "aw": 710,
+   "ah": 493,
+   "bw": 710,
+   "bh": 493,
+   "same_size": true,
+   "diff_pixels": 134,
+   "total": 350030,
+   "diff_ratio": 0.000383
+  },
+  "vs_new_browser": {
+   "aw": 710,
+   "ah": 493,
+   "bw": 710,
+   "bh": 493,
+   "same_size": true,
+   "diff_pixels": 20,
+   "total": 350030,
+   "diff_ratio": 5.7e-05
+  },
+  "native_changed": true
+ },
+ {
+  "fid": "2024-sept-확률과통계-p12-q29-f111",
+  "vs_old_python": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 295,
+   "same_size": false,
+   "diff_pixels": 3271,
+   "total": 128898,
+   "diff_ratio": 0.025377
+  },
+  "vs_new_browser": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 297,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 128898,
+   "diff_ratio": 0
+  },
+  "native_changed": true
+ },
+ {
+  "fid": "2026-csat-미적분-p10-q26-f142",
+  "vs_old_python": {
+   "aw": 785,
+   "ah": 355,
+   "bw": 785,
+   "bh": 355,
+   "same_size": true,
+   "diff_pixels": 379,
+   "total": 278675,
+   "diff_ratio": 0.00136
+  },
+  "vs_new_browser": {
+   "aw": 785,
+   "ah": 355,
+   "bw": 785,
+   "bh": 355,
+   "same_size": true,
+   "diff_pixels": 352,
+   "total": 278675,
+   "diff_ratio": 0.001263
+  },
+  "native_changed": true
+ }
+]

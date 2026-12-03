@@ -1,0 +1,56 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-미적분-p10-q26-f55.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Solid is noticeably squatter and less tall than in the original. The base-plane curve y=√((3x+1)/x²) is truncated: it does not extend beyond the solid toward the upper-right as in the original. The y-axis is drawn longer and more prominently across the solid. The shading contrast between the faces and the cross-section is weaker. Overall proportions and perspective differ somewhat.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is shorter and more compact than in the original, so the cross-section box and curved top differ somewhat in proportion; the y-axis is longer and extends well past the solid; the base curve's shape and position relative to the box differ slightly; equation label spacing differs slightly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is narrower and more compressed than the original; the upper branch of the base curve is shortened and no longer extends beyond the solid toward the y-axis side; the y-axis is drawn much longer and more prominent, passing well beyond the solid; the cross-section square is relatively smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The upper branch of the curve y=√((3x+1)/x²) that extends beyond the solid toward the top right is missing. The solid is noticeably shorter and squatter than the original. The y-axis is drawn much longer, extending far beyond the solid to the upper right. The cross-section and dashed line are slightly repositioned relative to the curve's vertex. Label spacing differs slightly ('x = 1' vs 'x=1'), but labels are readable and correctly placed.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Solid is noticeably squatter and less tall than in the original. The base-plane curve y=√((3x+1)/x²) is truncated: it does not extend beyond the solid toward the upper-right as in the original. The y-axis is drawn longer and more prominently across the solid. The shading contrast between the faces and the cross-section is weaker. Overall proportions and perspective differ somewhat. | j2: Solid is shorter and more compact than in the original, so the cross-section box and curved top differ somewhat in proportion; the y-axis is longer and extends well past the solid; the base curve's shape and position relative to the box differ slightly; equation label spacing differs slightly. || c1: Solid is narrower and more compressed than the original; the upper branch of the base curve is shortened and no longer extends beyond the solid toward the y-axis side; the y-axis is drawn much longer and more prominent, passing well beyond the solid; the cross-section square is relatively smaller. | c2: The upper branch of the curve y=√((3x+1)/x²) that extends beyond the solid toward the top right is missing. The solid is noticeably shorter and squatter than the original. The y-axis is drawn much longer, extending far beyond the solid to the upper right. The cross-section and dashed line are slightly repositioned relative to the curve's vertex. Label spacing differs slightly ('x = 1' vs 'x=1'), but labels are readable and correctly placed.",
+ "confirm_rescued": false
+}

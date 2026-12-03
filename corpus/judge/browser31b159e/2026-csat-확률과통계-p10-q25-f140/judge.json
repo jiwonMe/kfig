@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement is a regular grid rather than the original scattered layout, though the white {1,2,3,4,5} and black {2,3,4,5,6} sets match. The bag is much wider and flatter than the rounded original. The drawstring rope is thin and single rather than a thick twisted rope tied at the neck.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball sets match (white 1–5, black 2–6), but the balls are rearranged into a regular 3×3+1 grid instead of the original scattered layout. The bag is much wider and flatter than the original. The drawstring is drawn as a thin single cord, unlike the original's thick twisted rope with knots.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement is a regular grid rather than the original scattered layout, though the white {1,2,3,4,5} and black {2,3,4,5,6} sets match. The bag is much wider and flatter than the rounded original. The drawstring rope is thin and single rather than a thick twisted rope tied at the neck. | j2: Ball sets match (white 1–5, black 2–6), but the balls are rearranged into a regular 3×3+1 grid instead of the original scattered layout. The bag is much wider and flatter than the original. The drawstring is drawn as a thin single cord, unlike the original's thick twisted rope with knots.",
+ "confirm_rescued": false
+}

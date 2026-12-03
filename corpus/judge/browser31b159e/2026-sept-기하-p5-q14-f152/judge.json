@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p5-q14-f152",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-sept-기하-p5-q14-f152.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "P, A, and B are placed below the line y=k instead of above it as in the original, and P now sits inside the first quadrant right of the y-axis; overall aspect ratio is slightly squarer than the original; the y=f(x) label is positioned a bit differently",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Labels P, A and B sit below the line y=k instead of above it as in the original. The overall aspect ratio is slightly different (more square). The left curve's shape and intersection are close, but the curvature differs slightly. Line weights are slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: P, A, and B are placed below the line y=k instead of above it as in the original, and P now sits inside the first quadrant right of the y-axis; overall aspect ratio is slightly squarer than the original; the y=f(x) label is positioned a bit differently | j2: Labels P, A and B sit below the line y=k instead of above it as in the original. The overall aspect ratio is slightly different (more square). The left curve's shape and intersection are close, but the curvature differs slightly. Line weights are slightly thinner than in the original.",
+ "confirm_rescued": false
+}

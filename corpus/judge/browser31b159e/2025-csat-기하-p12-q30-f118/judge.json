@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p12-q30-f118",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-기하-p12-q30-f118.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels use a slightly different font and are a bit smaller relative to the figure; otherwise none",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight is slightly thinner than the original. The label font is a slightly different serif face. Otherwise the two figures are equivalent.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Labels use a slightly different font and are a bit smaller relative to the figure; otherwise none | j2: Line weight is slightly thinner than the original. The label font is a slightly different serif face. Otherwise the two figures are equivalent.",
+ "confirm_rescued": false
+}

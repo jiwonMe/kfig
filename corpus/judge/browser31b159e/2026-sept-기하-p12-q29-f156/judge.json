@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p12-q29-f156",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-sept-기하-p12-q29-f156.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C1 label sits just above the x-axis beside the left vertex instead of at the upper left of the ellipse; C2 label is placed at P's height to the right rather than at the upper right; minor proportion differences, with C2 slightly smaller relative to C1",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "C1 label moved from the upper-left of the ellipse to the left near the x-axis; C2 label moved from above-right of C2 to its right side at P's height, so labels sit in different positions than the original; otherwise faithful",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: C1 label sits just above the x-axis beside the left vertex instead of at the upper left of the ellipse; C2 label is placed at P's height to the right rather than at the upper right; minor proportion differences, with C2 slightly smaller relative to C1 | j2: C1 label moved from the upper-left of the ellipse to the left near the x-axis; C2 label moved from above-right of C2 to its right side at P's height, so labels sit in different positions than the original; otherwise faithful",
+ "confirm_rescued": false
+}

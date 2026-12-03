@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles with a drop shadow instead of framed tiles with corner rivets and grey lower shading; the rope is a flat grey band rather than a twisted rope; the bag neck and ruffle are drawn differently. The same six numbered items appear in the same 2x3 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are drawn as plain rounded rectangles with drop shadows instead of framed tiles with corner rivets and grey bottom shading; the rope is simplified to a flat grey band rather than a twisted cord; the bag's top ruffle and neck differ slightly in shape. Items, count, numbers and arrangement all match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles with a drop shadow instead of framed tiles with corner rivets and grey lower shading; the rope is a flat grey band rather than a twisted rope; the bag neck and ruffle are drawn differently. The same six numbered items appear in the same 2x3 arrangement. | j2: Cards are drawn as plain rounded rectangles with drop shadows instead of framed tiles with corner rivets and grey bottom shading; the rope is simplified to a flat grey band rather than a twisted cord; the bag's top ruffle and neck differ slightly in shape. Items, count, numbers and arrangement all match.",
+ "confirm_rescued": false
+}

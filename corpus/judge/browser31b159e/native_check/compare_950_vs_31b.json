@@ -1,0 +1,217 @@
+[
+ {
+  "fid": "2021-june-가형-p11-q28-f13",
+  "native950_vs_python": {
+   "aw": 709,
+   "ah": 361,
+   "bw": 711,
+   "bh": 376,
+   "same_size": false,
+   "diff_pixels": 13186,
+   "total": 267336,
+   "diff_ratio": 0.049324
+  },
+  "native31_vs_python": {
+   "aw": 711,
+   "ah": 376,
+   "bw": 711,
+   "bh": 376,
+   "same_size": true,
+   "diff_pixels": 35,
+   "total": 267336,
+   "diff_ratio": 0.000131
+  },
+  "native31_vs_native950": {
+   "aw": 709,
+   "ah": 361,
+   "bw": 711,
+   "bh": 376,
+   "same_size": false,
+   "diff_pixels": 13177,
+   "total": 267336,
+   "diff_ratio": 0.04929
+  },
+  "native31_vs_browser": {
+   "aw": 711,
+   "ah": 376,
+   "bw": 711,
+   "bh": 376,
+   "same_size": true,
+   "diff_pixels": 198,
+   "total": 267336,
+   "diff_ratio": 0.000741
+  }
+ },
+ {
+  "fid": "2023-csat-미적분-p10-q26-f67",
+  "native950_vs_python": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 639,
+   "same_size": false,
+   "diff_pixels": 19721,
+   "total": 617063,
+   "diff_ratio": 0.031959
+  },
+  "native31_vs_python": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 639,
+   "same_size": false,
+   "diff_pixels": 19570,
+   "total": 617063,
+   "diff_ratio": 0.031715
+  },
+  "native31_vs_native950": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 691,
+   "same_size": true,
+   "diff_pixels": 256,
+   "total": 617063,
+   "diff_ratio": 0.000415
+  },
+  "native31_vs_browser": {
+   "aw": 893,
+   "ah": 691,
+   "bw": 893,
+   "bh": 691,
+   "same_size": true,
+   "diff_pixels": 92,
+   "total": 617063,
+   "diff_ratio": 0.000149
+  }
+ },
+ {
+  "fid": "2023-csat-미적분-p11-q28-f69",
+  "native950_vs_python": {
+   "aw": 707,
+   "ah": 426,
+   "bw": 710,
+   "bh": 493,
+   "same_size": false,
+   "diff_pixels": 35215,
+   "total": 350030,
+   "diff_ratio": 0.100606
+  },
+  "native31_vs_python": {
+   "aw": 710,
+   "ah": 493,
+   "bw": 710,
+   "bh": 493,
+   "same_size": true,
+   "diff_pixels": 134,
+   "total": 350030,
+   "diff_ratio": 0.000383
+  },
+  "native31_vs_native950": {
+   "aw": 707,
+   "ah": 426,
+   "bw": 710,
+   "bh": 493,
+   "same_size": false,
+   "diff_pixels": 35214,
+   "total": 350030,
+   "diff_ratio": 0.100603
+  },
+  "native31_vs_browser": {
+   "aw": 710,
+   "ah": 493,
+   "bw": 710,
+   "bh": 493,
+   "same_size": true,
+   "diff_pixels": 20,
+   "total": 350030,
+   "diff_ratio": 5.7e-05
+  }
+ },
+ {
+  "fid": "2024-sept-확률과통계-p12-q29-f111",
+  "native950_vs_python": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 295,
+   "same_size": false,
+   "diff_pixels": 2962,
+   "total": 128898,
+   "diff_ratio": 0.022979
+  },
+  "native31_vs_python": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 295,
+   "same_size": false,
+   "diff_pixels": 3271,
+   "total": 128898,
+   "diff_ratio": 0.025377
+  },
+  "native31_vs_native950": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 297,
+   "same_size": true,
+   "diff_pixels": 279,
+   "total": 128898,
+   "diff_ratio": 0.002165
+  },
+  "native31_vs_browser": {
+   "aw": 434,
+   "ah": 297,
+   "bw": 434,
+   "bh": 297,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 128898,
+   "diff_ratio": 0
+  }
+ },
+ {
+  "fid": "2021-csat-가형-p3-q9-f0",
+  "native950_vs_python": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  },
+  "native31_vs_python": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  },
+  "native31_vs_native950": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  },
+  "native31_vs_browser": {
+   "aw": 975,
+   "ah": 205,
+   "bw": 975,
+   "bh": 205,
+   "same_size": true,
+   "diff_pixels": 0,
+   "total": 199875,
+   "diff_ratio": 0
+  }
+ }
+]

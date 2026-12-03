@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-csat-기하-p3-q10-f58.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Cubic meets x=2 at the very top of the frame and stops there; the original shows the intersection well below the top with the cubic and the line continuing above it. The x-direction is compressed relative to the original, so the cubic hugs the line x=2 and region B is much thinner. The cubic's local maximum near the origin is flattened. Label B sits above the intersection point rather than to its right inside region B.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Horizontal scale is compressed, so the figure is narrower and region B is a thin sliver. The cubic's local maximum bump near x=-2/3 is flattened. The cubic meets x=2 at the very top with little continuation above. Label B sits tight against the cubic curve, higher than in the original. Label spacing differs ('y = x^3 + x^2' instead of compact 'y=x^3+x^2').",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Horizontal scale is compressed, so region B becomes a very thin sliver squeezed against x=2. The cubic meets x=2 almost at the top of the vertical line, so the two nearly merge instead of crossing clearly with the line extending above. The local-max bump of the cubic left of O is barely visible. Label B sits on or next to the cubic curve rather than clearly inside region B. Labels are typeset with spaces (y = x^3 + x^2), a minor style difference.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The cubic ends almost exactly where it meets x=2 at the top, so it no longer visibly crosses and continues past the line as in the original. The figure is horizontally compressed, which makes the cubic's local bump near O much flatter. Label B sits higher, above the intersection, rather than beside it. Labels use spaced LaTeX formatting (y = x^3 + x^2) instead of the compact KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Cubic meets x=2 at the very top of the frame and stops there; the original shows the intersection well below the top with the cubic and the line continuing above it. The x-direction is compressed relative to the original, so the cubic hugs the line x=2 and region B is much thinner. The cubic's local maximum near the origin is flattened. Label B sits above the intersection point rather than to its right inside region B. | j2: Horizontal scale is compressed, so the figure is narrower and region B is a thin sliver. The cubic's local maximum bump near x=-2/3 is flattened. The cubic meets x=2 at the very top with little continuation above. Label B sits tight against the cubic curve, higher than in the original. Label spacing differs ('y = x^3 + x^2' instead of compact 'y=x^3+x^2'). || c1: Horizontal scale is compressed, so region B becomes a very thin sliver squeezed against x=2. The cubic meets x=2 almost at the top of the vertical line, so the two nearly merge instead of crossing clearly with the line extending above. The local-max bump of the cubic left of O is barely visible. Label B sits on or next to the cubic curve rather than clearly inside region B. Labels are typeset with spaces (y = x^3 + x^2), a minor style difference. | c2: The cubic ends almost exactly where it meets x=2 at the top, so it no longer visibly crosses and continues past the line as in the original. The figure is horizontally compressed, which makes the cubic's local bump near O much flatter. Label B sits higher, above the intersection, rather than beside it. Labels use spaced LaTeX formatting (y = x^3 + x^2) instead of the compact KICE style.",
+ "confirm_rescued": false
+}

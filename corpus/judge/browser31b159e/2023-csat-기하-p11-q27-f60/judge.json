@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p11-q27-f60",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-csat-기하-p11-q27-f60.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Parallelogram is narrower and more steeply skewed than the original, so the plane has noticeably different proportions. The plane outline is drawn heavier than the original's thin lines. The α label sits close to the bottom-left corner. The dashed segment below A is somewhat longer relative to the figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Plane parallelogram is noticeably narrower and more steeply slanted than the original; its outline is drawn as heavily as the lines, whereas the original uses a thin outline. Points B and C sit at slightly different relative positions.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Parallelogram is narrower and more steeply skewed than the original, so the plane has noticeably different proportions. The plane outline is drawn heavier than the original's thin lines. The α label sits close to the bottom-left corner. The dashed segment below A is somewhat longer relative to the figure. | j2: Plane parallelogram is noticeably narrower and more steeply slanted than the original; its outline is drawn as heavily as the lines, whereas the original uses a thin outline. Points B and C sit at slightly different relative positions.",
+ "confirm_rescued": false
+}

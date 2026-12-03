@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f52",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-기하-p12-q29-f52.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Rectangle is slightly wider relative to its height than in the original. Line weights are a bit thinner. The point dots are slightly larger.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Semicircle ends are slightly rounder and fuller than in the original; the rectangle proportions differ slightly. Point dots are a bit larger and the line weight is slightly thinner.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Rectangle is slightly wider relative to its height than in the original. Line weights are a bit thinner. The point dots are slightly larger. | j2: Semicircle ends are slightly rounder and fuller than in the original; the rectangle proportions differ slightly. Point dots are a bit larger and the line weight is slightly thinner.",
+ "confirm_rescued": false
+}

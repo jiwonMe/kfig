@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-미적분-p12-q30-f112.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C sits closer to the circle's centre (about 0.2r vs about 0.34r left of centre), so triangle CPQ is proportionally larger and chord PQ lies further right than in the original; θ label sits farther from its small angle arc",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Point C sits closer to the circle's centre than in the original (AC:CB is about 0.4:0.6 instead of about 0.33:0.67), so CP is shorter relative to the radius. The angle arc at C is much smaller than in the original, and the θ label is placed far from the arc.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: C sits closer to the circle's centre (about 0.2r vs about 0.34r left of centre), so triangle CPQ is proportionally larger and chord PQ lies further right than in the original; θ label sits farther from its small angle arc | j2: Point C sits closer to the circle's centre than in the original (AC:CB is about 0.4:0.6 instead of about 0.33:0.67), so CP is shorter relative to the radius. The angle arc at C is much smaller than in the original, and the θ label is placed far from the arc.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-기하-p11-q27-f50.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "BC slopes upward toward C instead of being nearly horizontal and slightly descending, so C sits noticeably higher than B; overall proportions are slightly stretched (taller and wider); AB, AC and BC are drawn thin while AP and DP are heavy, whereas the original uses uniform bold solid edges; the right-angle marker at D is smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "BC rises toward C instead of being nearly horizontal and sloping slightly down; D sits relatively higher above BC, changing the proportions; AP and DP are drawn heavier than the other edges, whereas the original uses uniform thick solid edges; other edges are thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: BC slopes upward toward C instead of being nearly horizontal and slightly descending, so C sits noticeably higher than B; overall proportions are slightly stretched (taller and wider); AB, AC and BC are drawn thin while AP and DP are heavy, whereas the original uses uniform bold solid edges; the right-angle marker at D is smaller. | j2: BC rises toward C instead of being nearly horizontal and sloping slightly down; D sits relatively higher above BC, changing the proportions; AP and DP are drawn heavier than the other edges, whereas the original uses uniform thick solid edges; other edges are thinner than in the original",
+ "confirm_rescued": false
+}

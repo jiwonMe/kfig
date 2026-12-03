@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p12-q29-f139",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-csat-기하-p12-q29-f139.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A is placed below-right of the point, inside the region between the parabola and segment AB, rather than upper-right as in the original; label H sits slightly higher relative to its point; minor differences in line weight.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A is placed below-right of the point, inside the region between the parabola and segment AB, rather than above-right as in the original. This makes it slightly crowded. Otherwise the figure is faithful, with minor line-weight differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label A is placed below-right of the point, inside the region between the parabola and segment AB, rather than upper-right as in the original; label H sits slightly higher relative to its point; minor differences in line weight. | j2: Label A is placed below-right of the point, inside the region between the parabola and segment AB, rather than above-right as in the original. This makes it slightly crowded. Otherwise the figure is faithful, with minor line-weight differences.",
+ "confirm_rescued": false
+}

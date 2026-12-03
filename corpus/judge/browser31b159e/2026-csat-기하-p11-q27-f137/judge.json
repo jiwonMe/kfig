@@ -1,0 +1,56 @@
+{
+ "fid": "2026-csat-기하-p11-q27-f137",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-csat-기하-p11-q27-f137.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Cylinder is noticeably taller and the ellipses flatter than in the original. In the original, D and H sit at the top/back of the ellipses with HD vertical; in the redraw H is near the back of the bottom ellipse and D near the top, which is roughly fine, but A sits on the front-left of the ellipse rather than the left side. The front arc of the bottom ellipse appears solid while the back is dashed, which is OK, but the AH and HB lines differ in proportion. C1 is placed below the bottom center instead of at the lower-left, and C2 is at the left middle rather than the upper-left. The A label is placed below the point instead of to its left. Overall proportions differ, and BC is almost vertical, similar to the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Cylinder is noticeably taller relative to its width than the original. Segment CB is drawn almost exactly vertical; in the original it is visibly slanted. The C1 label sits at the bottom centre instead of the lower left. The dashed back arc of the bottom ellipse is a little heavier than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cylinder is noticeably taller relative to its width than in the original; edge CB is nearly vertical, whereas in the original C sits slightly right of B; C1 label is placed bottom-center instead of bottom-left; C2 label sits beside the ellipse rather than above-left; segment lines are thinner than the original's bold segments",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cylinder is noticeably taller/narrower than the original, which was squatter. C sits higher on the top ellipse, so DC is flatter. Label C1 is moved to below the bottom centre instead of the lower left. Label C2 sits beside the ellipse's side rather than at the upper left. Label A is placed below its point rather than to the left. Lines are thinner than the KICE originals.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Cylinder is noticeably taller and the ellipses flatter than in the original. In the original, D and H sit at the top/back of the ellipses with HD vertical; in the redraw H is near the back of the bottom ellipse and D near the top, which is roughly fine, but A sits on the front-left of the ellipse rather than the left side. The front arc of the bottom ellipse appears solid while the back is dashed, which is OK, but the AH and HB lines differ in proportion. C1 is placed below the bottom center instead of at the lower-left, and C2 is at the left middle rather than the upper-left. The A label is placed below the point instead of to its left. Overall proportions differ, and BC is almost vertical, similar to the original. | j2: Cylinder is noticeably taller relative to its width than the original. Segment CB is drawn almost exactly vertical; in the original it is visibly slanted. The C1 label sits at the bottom centre instead of the lower left. The dashed back arc of the bottom ellipse is a little heavier than in the original. || c1: Cylinder is noticeably taller relative to its width than in the original; edge CB is nearly vertical, whereas in the original C sits slightly right of B; C1 label is placed bottom-center instead of bottom-left; C2 label sits beside the ellipse rather than above-left; segment lines are thinner than the original's bold segments | c2: Cylinder is noticeably taller/narrower than the original, which was squatter. C sits higher on the top ellipse, so DC is flatter. Label C1 is moved to below the bottom centre instead of the lower left. Label C2 sits beside the ellipse's side rather than at the upper left. Label A is placed below its point rather than to the left. Lines are thinner than the KICE originals.",
+ "confirm_rescued": true
+}

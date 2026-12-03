@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-미적분-p10-q26-f121",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-미적분-p10-q26-f121.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Solid sits slightly more compactly in the frame, and the upper extensions of the curve and lines differ a little in length and angle. The y-axis label is placed right of the arrow rather than left. Shading is a bit lighter than the original. Otherwise faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Overall proportions slightly more compact. The cross-section square uses uniform dark shading instead of the original's two-tone shading. The y-axis label sits on the right of the arrow tip rather than the left. Minor differences in the curvature of the floor curve near the dashed line.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Solid sits slightly more compactly in the frame, and the upper extensions of the curve and lines differ a little in length and angle. The y-axis label is placed right of the arrow rather than left. Shading is a bit lighter than the original. Otherwise faithful. | j2: Overall proportions slightly more compact. The cross-section square uses uniform dark shading instead of the original's two-tone shading. The y-axis label sits on the right of the arrow tip rather than the left. Minor differences in the curvature of the floor curve near the dashed line.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles rather than the framed cards with corner pins and grey bands; the bag is taller and narrower, with a flatter bottom; the rope is drawn as a flat striped band rather than a twisted cord; in bag A the cards sit higher than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is more bell/trapezoidal (wider at bottom) than the original round pouch; cards are plain rounded rectangles without the metallic frame/corner rivets and gray lower shading; rope is a simple flat band rather than a twisted cord; in bag A the cards sit higher than in the original; overall the items, counts, numbers and arrangement match",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles rather than the framed cards with corner pins and grey bands; the bag is taller and narrower, with a flatter bottom; the rope is drawn as a flat striped band rather than a twisted cord; in bag A the cards sit higher than in the original. | j2: Bag shape is more bell/trapezoidal (wider at bottom) than the original round pouch; cards are plain rounded rectangles without the metallic frame/corner rivets and gray lower shading; rope is a simple flat band rather than a twisted cord; in bag A the cards sit higher than in the original; overall the items, counts, numbers and arrangement match",
+ "confirm_rescued": false
+}

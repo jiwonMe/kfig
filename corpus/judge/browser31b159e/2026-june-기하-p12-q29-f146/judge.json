@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p12-q29-f146",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-june-기하-p12-q29-f146.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Vertical extent is cropped tighter than the original: the hyperbola branches and y-axis end just above P instead of extending well beyond it, and the bottom is shortened. The line through O is also shorter. Label P sits near the top edge of the figure.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "right hyperbola branch is cut off just above P, while the original extends well beyond P; overall vertical extent is slightly compressed. Otherwise the figure is faithful.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Vertical extent is cropped tighter than the original: the hyperbola branches and y-axis end just above P instead of extending well beyond it, and the bottom is shortened. The line through O is also shorter. Label P sits near the top edge of the figure. | j2: right hyperbola branch is cut off just above P, while the original extends well beyond P; overall vertical extent is slightly compressed. Otherwise the figure is faithful.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-기하-p5-q13-f124",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-june-기하-p5-q13-f124.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The curve label y=1/4x^3+1/2x sits very close to the top of the cubic curve and nearly touches it. Line weights are slightly thinner than in the original. Overall proportions are slightly more compressed vertically.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Curve label y=1/4x^3+1/2x sits very close to the cubic curve's top end and slightly touches it. The x=2 vertical line extends somewhat lower relative to the original. Overall aspect is slightly more compressed vertically. Otherwise the shading, labels and intersections match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The curve label y=1/4x^3+1/2x sits very close to the top of the cubic curve and nearly touches it. Line weights are slightly thinner than in the original. Overall proportions are slightly more compressed vertically. | j2: Curve label y=1/4x^3+1/2x sits very close to the cubic curve's top end and slightly touches it. The x=2 vertical line extends somewhat lower relative to the original. Overall aspect is slightly more compressed vertically. Otherwise the shading, labels and intersections match.",
+ "confirm_rescued": false
+}

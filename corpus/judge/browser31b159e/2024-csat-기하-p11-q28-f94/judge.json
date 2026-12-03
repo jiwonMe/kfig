@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-csat-기하-p11-q28-f94.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Label B sits on the dashed PH line instead of clear beside point B. Label H overlaps the dashed line and the H point marker. The hidden dashed segments of plane α below β are routed somewhat differently from the original. Proportions are slightly compressed: the planes are flatter and C1 is smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Label H is overlapped by the dashed line PH and the solid segment, so it is hard to read. Label B sits above the point, overlapping the PH dashed line area. The β plane's dashed back edge and the hidden α edge are positioned slightly differently; the dashed hidden part of the α plane edge has a kink with an extra segment. C1's proportions are a bit narrower. F' is placed left of its dot, close to other lines.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "H label crowded by the point and the dashed PH line, which nearly collide; B label sits above-left of its point, crowding the dashed line, rather than below-right as in the original; slight proportion differences (C1 ellipse is somewhat smaller relative to the planes)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "H label is crossed by the dashed PH line and reads like H'; B label sits left of its point near the dashed line instead of below-right; minor proportion differences in the plane outlines",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Label B sits on the dashed PH line instead of clear beside point B. Label H overlaps the dashed line and the H point marker. The hidden dashed segments of plane α below β are routed somewhat differently from the original. Proportions are slightly compressed: the planes are flatter and C1 is smaller. | j2: Label H is overlapped by the dashed line PH and the solid segment, so it is hard to read. Label B sits above the point, overlapping the PH dashed line area. The β plane's dashed back edge and the hidden α edge are positioned slightly differently; the dashed hidden part of the α plane edge has a kink with an extra segment. C1's proportions are a bit narrower. F' is placed left of its dot, close to other lines. || c1: H label crowded by the point and the dashed PH line, which nearly collide; B label sits above-left of its point, crowding the dashed line, rather than below-right as in the original; slight proportion differences (C1 ellipse is somewhat smaller relative to the planes) | c2: H label is crossed by the dashed PH line and reads like H'; B label sits left of its point near the dashed line instead of below-right; minor proportion differences in the plane outlines",
+ "confirm_rescued": true
+}

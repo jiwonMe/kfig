@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p3-q10-f46",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-기하-p3-q10-f46.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The curve label y = a sin bπx sits below the x-axis next to the x label, rather than beside the curve between B and the axis as in the original. This makes it less clearly attached to the curve and crowds the x label. The line y = a extends less far to the left and right than in the original (minor).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Curve label 'y = a sin bπx' is moved below the x-axis near the x label instead of beside the descending branch above the axis, so its attachment to the curve is less clear; the y=a line is shorter on the right; shading is slightly lighter than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The curve label y = a sin bπx sits below the x-axis next to the x label, rather than beside the curve between B and the axis as in the original. This makes it less clearly attached to the curve and crowds the x label. The line y = a extends less far to the left and right than in the original (minor). | j2: Curve label 'y = a sin bπx' is moved below the x-axis near the x label instead of beside the descending branch above the axis, so its attachment to the curve is less clear; the y=a line is shorter on the right; shading is slightly lighter than the original",
+ "confirm_rescued": false
+}

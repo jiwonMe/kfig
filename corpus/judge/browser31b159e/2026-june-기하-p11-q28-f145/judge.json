@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p11-q28-f145",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-june-기하-p11-q28-f145.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none significant; only minor differences in label offsets and font rendering",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "none significant; proportions and label placements are very close to the original, with only minor rendering differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: none significant; only minor differences in label offsets and font rendering | j2: none significant; proportions and label placements are very close to the original, with only minor rendering differences.",
+ "confirm_rescued": false
+}

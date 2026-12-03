@@ -1,0 +1,56 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-기하-p12-q29-f86.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Near the tangency point the small sphere's outline dips into the large sphere, forming a thick cup-shaped arc instead of a clean single-point contact; the O label sits to the right of the z-axis instead of the left; axes and outlines are noticeably heavier than in the original; proportions are slightly different (smaller big sphere, and the small sphere sits relatively larger and lower).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Small sphere appears to overlap/intersect the large sphere near O instead of touching it at a single tangent point, leaving a thick doubled arc at the contact. O label sits right of the z-axis, whereas the original places it on the left. Sphere outlines and axes are noticeably heavier than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Spheres are outlined with noticeably heavier strokes than the original, and the small sphere outline overlaps the large sphere at the tangent point, creating a thick dark cluster around O. The O label sits right of the z-axis instead of left. The small sphere's equator ellipse is slightly lower and flatter. Otherwise the configuration matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Sphere outlines are drawn much heavier than in the original. The lines near the tangent point at O are thick and cluttered: the small sphere's bottom dashed rim and the overlapping outlines look like a heavy dark blob. The O label sits to the right of the z-axis instead of the left. The x- and y-axis lines are drawn solid across the big sphere, which matches the original. The small sphere sits slightly lower relative to the axes. Proportions are otherwise close.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Near the tangency point the small sphere's outline dips into the large sphere, forming a thick cup-shaped arc instead of a clean single-point contact; the O label sits to the right of the z-axis instead of the left; axes and outlines are noticeably heavier than in the original; proportions are slightly different (smaller big sphere, and the small sphere sits relatively larger and lower). | j2: Small sphere appears to overlap/intersect the large sphere near O instead of touching it at a single tangent point, leaving a thick doubled arc at the contact. O label sits right of the z-axis, whereas the original places it on the left. Sphere outlines and axes are noticeably heavier than in the original. || c1: Spheres are outlined with noticeably heavier strokes than the original, and the small sphere outline overlaps the large sphere at the tangent point, creating a thick dark cluster around O. The O label sits right of the z-axis instead of left. The small sphere's equator ellipse is slightly lower and flatter. Otherwise the configuration matches. | c2: Sphere outlines are drawn much heavier than in the original. The lines near the tangent point at O are thick and cluttered: the small sphere's bottom dashed rim and the overlapping outlines look like a heavy dark blob. The O label sits to the right of the z-axis instead of the left. The x- and y-axis lines are drawn solid across the big sphere, which matches the original. The small sphere sits slightly lower relative to the axes. Proportions are otherwise close.",
+ "confirm_rescued": true
+}

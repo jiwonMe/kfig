@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p10-q25-f101",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-june-기하-p10-q25-f101.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight is slightly thinner relative to figure size. Label font differs slightly. Otherwise none.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "line weight slightly thinner relative to figure size; otherwise none",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Line weight is slightly thinner relative to figure size. Label font differs slightly. Otherwise none. | j2: line weight slightly thinner relative to figure size; otherwise none",
+ "confirm_rescued": false
+}

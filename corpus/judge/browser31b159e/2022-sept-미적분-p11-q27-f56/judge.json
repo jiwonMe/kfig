@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-미적분-p11-q27-f56",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-미적분-p11-q27-f56.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Angle markers at D1 and D2 are drawn as arcs instead of the original dots; the vertical ellipses (⋮) below R2 are missing; the H1 label sits above the intersection rather than below it; R1/R2 are not bold; shading is slightly lighter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "the vertical ellipsis marks (⋮) below R2 are missing; the angle-equality marks at D1/D2 are drawn as arcs instead of dots; R1/R2 are not bold; the H1 label sits slightly differently, above the intersection rather than below it",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle markers at D1 and D2 are drawn as arcs instead of the original dots; the vertical ellipses (⋮) below R2 are missing; the H1 label sits above the intersection rather than below it; R1/R2 are not bold; shading is slightly lighter | j2: the vertical ellipsis marks (⋮) below R2 are missing; the angle-equality marks at D1/D2 are drawn as arcs instead of dots; R1/R2 are not bold; the H1 label sits slightly differently, above the intersection rather than below it",
+ "confirm_rescued": false
+}

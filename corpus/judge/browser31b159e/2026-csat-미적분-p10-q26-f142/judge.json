@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-csat-미적분-p10-q26-f142.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Solid is somewhat flatter/shorter vertically than in the original; y label is placed to the right of the arrowhead instead of the left; shading tones differ slightly",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is noticeably flatter and less tall than in the original, so the overall aspect ratio is compressed. The top edge and base curve look slightly piecewise and less smoothly curved. Shading contrast is lighter than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Solid is somewhat flatter/shorter vertically than in the original; y label is placed to the right of the arrowhead instead of the left; shading tones differ slightly | j2: Solid is noticeably flatter and less tall than in the original, so the overall aspect ratio is compressed. The top edge and base curve look slightly piecewise and less smoothly curved. Shading contrast is lighter than the original.",
+ "confirm_rescued": false
+}

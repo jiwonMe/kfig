@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-csat-가형-p8-q19-f4.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Balls are in a more regular grid with the bottom row level, whereas the original staggers them. The bag is wider and squatter, with a different neck and a cord that extends outside the bag on the left. The die is slightly smaller. Ball numbers and counts (3,4,4,4,3) and the die faces (1, 4, 6 visible) match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and squatter than the original; the rope is drawn as a flat stiff band extending sideways rather than a hanging twisted cord; the bottom-row balls sit in a nearly straight line instead of the original staggered arrangement; the die is slightly smaller and its pips are rendered a little differently",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Balls are in a more regular grid with the bottom row level, whereas the original staggers them. The bag is wider and squatter, with a different neck and a cord that extends outside the bag on the left. The die is slightly smaller. Ball numbers and counts (3,4,4,4,3) and the die faces (1, 4, 6 visible) match. | j2: Bag is wider and squatter than the original; the rope is drawn as a flat stiff band extending sideways rather than a hanging twisted cord; the bottom-row balls sit in a nearly straight line instead of the original staggered arrangement; the die is slightly smaller and its pips are rendered a little differently",
+ "confirm_rescued": false
+}

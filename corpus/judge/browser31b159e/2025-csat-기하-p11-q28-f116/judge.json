@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-기하-p11-q28-f116.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "No gray sphere shading as in the original; label A sits outside the sphere's right edge rather than just inside it; the equator's solid front arc is thinner than in the original; minor proportion differences in the tilted circle O.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Sphere's light gray shading is missing. Equator front arc is drawn thinner than the outline. C sits slightly inside the left edge rather than at the equator's endpoint. The right-angle mark at B is small and cramped. Label A is placed to the right of the point instead of below it.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: No gray sphere shading as in the original; label A sits outside the sphere's right edge rather than just inside it; the equator's solid front arc is thinner than in the original; minor proportion differences in the tilted circle O. | j2: Sphere's light gray shading is missing. Equator front arc is drawn thinner than the outline. C sits slightly inside the left edge rather than at the equator's endpoint. The right-angle mark at B is small and cramped. Label A is placed to the right of the point instead of below it.",
+ "confirm_rescued": false
+}

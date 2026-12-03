@@ -1,0 +1,56 @@
+{
+ "fid": "2021-june-가형-p8-q20-f11",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-june-가형-p8-q20-f11.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "In R2 the small circular segment below chord D2C2 is not shaded (it is grey in the original); angle-bisector dots sit slightly lower/farther from A than in the original; left-column ellipsis is shifted right compared with the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "In R2 the small circular segment below chord D2C2 appears unshaded, while the original shades it gray; the angle-bisector dots sit slightly farther from A; the bottom ellipsis dots are shifted horizontally",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle-mark dots placed a bit farther from A; B1 labels sit left of the vertex rather than below; left vertical ellipsis shifted right; R labels rendered in bold upright rather than italic; minor proportion differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Small circular segment below D2C2 in R2 appears unshaded or very faint, while the original shades it; angle-bisector dots sit farther from A than in the original; B1 label is placed left of the point instead of below; left vertical-dots continuation mark is shifted right; R1/R2 labels are bold upright instead of italic",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.5,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: In R2 the small circular segment below chord D2C2 is not shaded (it is grey in the original); angle-bisector dots sit slightly lower/farther from A than in the original; left-column ellipsis is shifted right compared with the original | j2: In R2 the small circular segment below chord D2C2 appears unshaded, while the original shades it gray; the angle-bisector dots sit slightly farther from A; the bottom ellipsis dots are shifted horizontally || c1: angle-mark dots placed a bit farther from A; B1 labels sit left of the vertex rather than below; left vertical ellipsis shifted right; R labels rendered in bold upright rather than italic; minor proportion differences | c2: Small circular segment below D2C2 in R2 appears unshaded or very faint, while the original shades it; angle-bisector dots sit farther from A than in the original; B1 label is placed left of the point instead of below; left vertical-dots continuation mark is shifted right; R1/R2 labels are bold upright instead of italic",
+ "confirm_rescued": true
+}

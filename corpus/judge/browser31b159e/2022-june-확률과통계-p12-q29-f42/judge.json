@@ -1,0 +1,56 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are drawn crudely: leg and frame geometry is inconsistent, with stray crossing legs and odd splayed struts. Chair orientations and perspective differ somewhat from the original; the front chairs read less clearly as facing the center. Numbers 2 and 1 are upright instead of rotated with the tilted chair backs. The floor shading ellipse is much larger and extends beyond the chairs. Overall it looks less polished than the KICE illustration.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn more crudely: the leg frames are splayed and crossing oddly, and the seats look detached from the frames. Labels 2 and 1 are upright instead of rotated with the chair backs as in the original. The floor shading ellipse is larger and more prominent. The arrangement, the count of six chairs and the numbers 3, 6, 2, 1 are all preserved.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chair frames are crude: legs and cross-braces look tangled, and the seat/back perspective is inconsistent, especially on the side chairs and the two front chairs. The front chairs' orientation toward the centre is ambiguous. The floor-shading ellipse is much larger and wider than in the original. Labels 2 and 1 are drawn upright instead of rotated with the chair backs. The chairs are spaced more widely, so the arrangement looks less like a tight circle.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are crudely constructed: leg frames splay oddly, there are extra crossing bars, and the backrests float or are detached from the frames (especially chairs 2 and 1). The front two chairs' backs are oriented differently from the original. The floor shading ellipse is much larger and extends past the chairs. Numbers 2 and 1 are drawn upright rather than rotated with the chair backs as in the original. The overall look is less polished than the KICE illustration.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Chairs are drawn crudely: leg and frame geometry is inconsistent, with stray crossing legs and odd splayed struts. Chair orientations and perspective differ somewhat from the original; the front chairs read less clearly as facing the center. Numbers 2 and 1 are upright instead of rotated with the tilted chair backs. The floor shading ellipse is much larger and extends beyond the chairs. Overall it looks less polished than the KICE illustration. | j2: Chairs are drawn more crudely: the leg frames are splayed and crossing oddly, and the seats look detached from the frames. Labels 2 and 1 are upright instead of rotated with the chair backs as in the original. The floor shading ellipse is larger and more prominent. The arrangement, the count of six chairs and the numbers 3, 6, 2, 1 are all preserved. || c1: Chair frames are crude: legs and cross-braces look tangled, and the seat/back perspective is inconsistent, especially on the side chairs and the two front chairs. The front chairs' orientation toward the centre is ambiguous. The floor-shading ellipse is much larger and wider than in the original. Labels 2 and 1 are drawn upright instead of rotated with the chair backs. The chairs are spaced more widely, so the arrangement looks less like a tight circle. | c2: Chairs are crudely constructed: leg frames splay oddly, there are extra crossing bars, and the backrests float or are detached from the frames (especially chairs 2 and 1). The front two chairs' backs are oriented differently from the original. The floor shading ellipse is much larger and extends past the chairs. Numbers 2 and 1 are drawn upright rather than rotated with the chair backs as in the original. The overall look is less polished than the KICE illustration.",
+ "confirm_rescued": false
+}

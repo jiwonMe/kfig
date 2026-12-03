@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-june-기하-p1-q4-f36.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "y-axis label −2 sits noticeably below the filled dot at (0,−2) instead of level with it; x-labels 1 and 2 are shifted sideways off their tick positions; dashed guide lines are heavier and longer-dashed than the original's fine dashes",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits above the dashed line near x≈2.5 instead of beside the upper-right curve; x-tick labels 1 and 2 are offset to the left and right of their points; dashed lines are heavier and longer-dashed than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: y-axis label −2 sits noticeably below the filled dot at (0,−2) instead of level with it; x-labels 1 and 2 are shifted sideways off their tick positions; dashed guide lines are heavier and longer-dashed than the original's fine dashes | j2: y=f(x) label sits above the dashed line near x≈2.5 instead of beside the upper-right curve; x-tick labels 1 and 2 are offset to the left and right of their points; dashed lines are heavier and longer-dashed than the original",
+ "confirm_rescued": false
+}

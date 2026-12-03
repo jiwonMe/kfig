@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-june-가형-p6-q16-f9.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "x=k line sits farther from the y-axis than in the original; the two curves are closer together, so P is relatively higher; labels Q, R and P are placed below/right of their points instead of above/left as in the original; curve-equation labels sit above the curve ends rather than at them; curve strokes are thinner than the original's",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The line x=k sits noticeably farther right of the y-axis than in the original. The two curves are closer together and less steep. The Q, R and P labels are placed below-right of their points instead of upper-left. The label y=e^{x/2+3t} floats above the left end of its curve rather than beside it. The curves are drawn thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: x=k line sits farther from the y-axis than in the original; the two curves are closer together, so P is relatively higher; labels Q, R and P are placed below/right of their points instead of above/left as in the original; curve-equation labels sit above the curve ends rather than at them; curve strokes are thinner than the original's | j2: The line x=k sits noticeably farther right of the y-axis than in the original. The two curves are closer together and less steep. The Q, R and P labels are placed below-right of their points instead of upper-left. The label y=e^{x/2+3t} floats above the left end of its curve rather than beside it. The curves are drawn thinner than in the original.",
+ "confirm_rescued": false
+}

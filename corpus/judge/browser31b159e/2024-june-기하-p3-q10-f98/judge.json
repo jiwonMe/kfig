@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-june-기하-p3-q10-f98.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Curve's right branch is too short: it ends well below the local max height, whereas in the original it rises above it. Overall proportions are narrower and taller. Q label sits above the axis (original is below-right). y=f(x) label is placed lower and mid-height rather than at the top end of the curve. Shaded boundary along the x-axis is drawn as a thicker line.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Right branch ends much lower than the original (well below the hump peak instead of rising above it); Q label sits above the axis instead of below; the y=f(x) label is placed mid-height rather than at the top; the x-axis segment from O to Q is drawn heavier than the rest of the axis; the curve is slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Curve's right branch is too short: it ends well below the local max height, whereas in the original it rises above it. Overall proportions are narrower and taller. Q label sits above the axis (original is below-right). y=f(x) label is placed lower and mid-height rather than at the top end of the curve. Shaded boundary along the x-axis is drawn as a thicker line. | j2: Right branch ends much lower than the original (well below the hump peak instead of rising above it); Q label sits above the axis instead of below; the y=f(x) label is placed mid-height rather than at the top; the x-axis segment from O to Q is drawn heavier than the rest of the axis; the curve is slightly thinner",
+ "confirm_rescued": false
+}

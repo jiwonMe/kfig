@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-확률과통계-p11-q28-f149",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2026-june-확률과통계-p11-q28-f149.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are flat gray without the original's gradient shading; boxes are relatively shorter/more compact and spaced more tightly; the inner back-edge detail of each box is slightly different; line weights are somewhat heavier",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "balls are flat gray without the original's gradient shading; balls are slightly smaller and closer together; the box depth looks slightly shorter and back edges show minor differences; line weight is a bit heavier",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: balls are flat gray without the original's gradient shading; boxes are relatively shorter/more compact and spaced more tightly; the inner back-edge detail of each box is slightly different; line weights are somewhat heavier | j2: balls are flat gray without the original's gradient shading; balls are slightly smaller and closer together; the box depth looks slightly shorter and back edges show minor differences; line weight is a bit heavier",
+ "confirm_rescued": false
+}

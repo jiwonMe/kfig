@@ -1,0 +1,56 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-미적분-p10-q26-f89.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 4.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The solid's top edges are drawn straight. In the original the top edge is curved because the square side length varies with the function. The curve y=√(kx/(2x²+1)) passes over the front of the solid and through the top-left corner of the dark cross-section. In the original it runs behind the solid to the back base corners, so the solid's 3D configuration is inconsistent. The solid's proportions and position differ, with a flatter, wider box. The x=1 and x=2 labels sit in slightly different positions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The solid's top is drawn with straight edges, so it looks like a gabled house roof, while the original has curved top edges that follow the curve's height. The cross-section square and the solid's proportions differ: the solid is wider and shorter, and the dark section's top corner sits on the curve. The curve's path through the solid differs from the original. The x=1 and x=2 labels sit beside the lines rather than at the line ends, and x=1 is cramped near the line.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "In the original the solid's top edges are curved, following the curve's height; the redraw has straight, flat top edges so it reads as a prism. The solid's proportions and position differ somewhat: it is wider and lower, and the shaded cross-section sits at a different depth. The curve crosses in front of the solid's face differently. Labels use spaced '=' and a larger root sign but are otherwise correct and placed properly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The solid's top edge is drawn as straight roof-like segments instead of the original's curved concave edge. The solid's proportions are flatter and squatter than the original's tall square cross-sections. The curve passes through the solid at a different position and seems to meet the dark cross-section at a raised corner rather than lying on the base plane. The x=1 and x=2 labels sit slightly offset from their lines.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.0,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The solid's top edges are drawn straight. In the original the top edge is curved because the square side length varies with the function. The curve y=√(kx/(2x²+1)) passes over the front of the solid and through the top-left corner of the dark cross-section. In the original it runs behind the solid to the back base corners, so the solid's 3D configuration is inconsistent. The solid's proportions and position differ, with a flatter, wider box. The x=1 and x=2 labels sit in slightly different positions. | j2: The solid's top is drawn with straight edges, so it looks like a gabled house roof, while the original has curved top edges that follow the curve's height. The cross-section square and the solid's proportions differ: the solid is wider and shorter, and the dark section's top corner sits on the curve. The curve's path through the solid differs from the original. The x=1 and x=2 labels sit beside the lines rather than at the line ends, and x=1 is cramped near the line. || c1: In the original the solid's top edges are curved, following the curve's height; the redraw has straight, flat top edges so it reads as a prism. The solid's proportions and position differ somewhat: it is wider and lower, and the shaded cross-section sits at a different depth. The curve crosses in front of the solid's face differently. Labels use spaced '=' and a larger root sign but are otherwise correct and placed properly. | c2: The solid's top edge is drawn as straight roof-like segments instead of the original's curved concave edge. The solid's proportions are flatter and squatter than the original's tall square cross-sections. The curve passes through the solid at a different position and seems to meet the dark cross-section at a raised corner rather than lying on the base plane. The x=1 and x=2 labels sit slightly offset from their lines.",
+ "confirm_rescued": false
+}

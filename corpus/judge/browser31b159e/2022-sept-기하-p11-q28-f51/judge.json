@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p11-q28-f51",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-sept-기하-p11-q28-f51.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "steep line through F' ends exactly on the y-axis at the bottom (original stops just short of it); otherwise only minor proportion differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line through F′ ends exactly on the y-axis at the bottom, whereas in the original it stops slightly left of it; otherwise only minor proportion and cosmetic differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: steep line through F' ends exactly on the y-axis at the bottom (original stops just short of it); otherwise only minor proportion differences | j2: Line through F′ ends exactly on the y-axis at the bottom, whereas in the original it stops slightly left of it; otherwise only minor proportion and cosmetic differences",
+ "confirm_rescued": false
+}

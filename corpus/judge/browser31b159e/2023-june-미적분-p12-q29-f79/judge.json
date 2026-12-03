@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-june-미적분-p12-q29-f79.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The θ angle arc at P is drawn very small and is barely visible. θ sits slightly farther from its vertex than in the original. The outer quarter-circle and axes are a bit heavier than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "θ angle arc at P is very small, and the θ label sits noticeably far left of the vertex compared with the original; outline lines are slightly heavier",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The θ angle arc at P is drawn very small and is barely visible. θ sits slightly farther from its vertex than in the original. The outer quarter-circle and axes are a bit heavier than in the original. | j2: θ angle arc at P is very small, and the θ label sits noticeably far left of the vertex compared with the original; outline lines are slightly heavier",
+ "confirm_rescued": false
+}

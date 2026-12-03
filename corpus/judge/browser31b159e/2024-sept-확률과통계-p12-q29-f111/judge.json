@@ -1,0 +1,56 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow is a different shape: an open hook-like curve with no visible arrowhead, instead of the original near-full elliptical loop with an arrowhead pointing left, so the turning direction is lost. Card borders are a darker, thicker gray than the original's light gray frame.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow between the cards is drawn as a simple open curve with no clear arrowhead, unlike the original's looped elliptical arrow pointing left; the card border shading is darker and thicker than the original's light gray frame; cards are slightly narrower/taller.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The flip arrow between the cards is wrong. The original is a loop/ellipse-shaped arrow with a clear arrowhead; the redraw is a plain open curve with no visible arrowhead, so the flip meaning is weakened. The card frame gray is darker and the border thicker than the original's light gray frame.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow redrawn as an open reversed-C curve with no visible arrowhead; the original is a horizontal elliptical loop with a left-pointing arrowhead. Card borders are darker and heavier gray than the original's light gray frame. Card proportions are slightly different.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Flip arrow is a different shape: an open hook-like curve with no visible arrowhead, instead of the original near-full elliptical loop with an arrowhead pointing left, so the turning direction is lost. Card borders are a darker, thicker gray than the original's light gray frame. | j2: Flip arrow between the cards is drawn as a simple open curve with no clear arrowhead, unlike the original's looped elliptical arrow pointing left; the card border shading is darker and thicker than the original's light gray frame; cards are slightly narrower/taller. || c1: The flip arrow between the cards is wrong. The original is a loop/ellipse-shaped arrow with a clear arrowhead; the redraw is a plain open curve with no visible arrowhead, so the flip meaning is weakened. The card frame gray is darker and the border thicker than the original's light gray frame. | c2: Flip arrow redrawn as an open reversed-C curve with no visible arrowhead; the original is a horizontal elliptical loop with a left-pointing arrowhead. Card borders are darker and heavier gray than the original's light gray frame. Card proportions are slightly different.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2024-csat-미적분-p10-q26-f97.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels x=3/4π and x=5/4π are crammed side by side and nearly touch; in the original they are well separated below each line. The y=√((1−2x)cos x) label sits on or against the x-axis and runs to the right image edge. The darker shaded cross-section is shifted and proportioned differently from the original. The solid's overall proportions are somewhat compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 5.0,
+   "problems": "Labels x=3/4π and x=5/4π are crammed together and nearly touch; the function label sqrt sign is oversized, its radical bar runs off the right edge, and the label crowds the x-axis arrow. The solid is shifted left and narrower, and the darker cross-section panel sits in a different position. The y label sits beside the arrow instead of at its tip. The original's distinct shading tones are not well reproduced.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The labels x=3/4π and x=5/4π sit side by side and nearly collide. In the original they are well separated. The darker cross-section is placed differently: it appears as the left slab between the lines rather than in the middle. The solid is narrower and taller than in the original, so its proportions differ. The y-axis label is placed to the right of the arrow rather than at its left. The equation label's radical bar extends to the image edge and looks cramped.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Labels x=3/4π and x=5/4π are crammed together and nearly touch each other; the radical in the curve label y=√((1−2x)cos x) extends past the image edge and is cut off; the y label sits beside the arrow rather than at its tip; the solid is compressed and the lines are closer together than in the original; the darker shaded cross-section is placed differently (to the left of the 3/4π line instead of the middle slab); overall proportions are narrower.",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 5.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The labels x=3/4π and x=5/4π are crammed side by side and nearly touch; in the original they are well separated below each line. The y=√((1−2x)cos x) label sits on or against the x-axis and runs to the right image edge. The darker shaded cross-section is shifted and proportioned differently from the original. The solid's overall proportions are somewhat compressed. | j2: Labels x=3/4π and x=5/4π are crammed together and nearly touch; the function label sqrt sign is oversized, its radical bar runs off the right edge, and the label crowds the x-axis arrow. The solid is shifted left and narrower, and the darker cross-section panel sits in a different position. The y label sits beside the arrow instead of at its tip. The original's distinct shading tones are not well reproduced. || c1: The labels x=3/4π and x=5/4π sit side by side and nearly collide. In the original they are well separated. The darker cross-section is placed differently: it appears as the left slab between the lines rather than in the middle. The solid is narrower and taller than in the original, so its proportions differ. The y-axis label is placed to the right of the arrow rather than at its left. The equation label's radical bar extends to the image edge and looks cramped. | c2: Labels x=3/4π and x=5/4π are crammed together and nearly touch each other; the radical in the curve label y=√((1−2x)cos x) extends past the image edge and is cut off; the y label sits beside the arrow rather than at its tip; the solid is compressed and the lines are closer together than in the original; the darker shaded cross-section is placed differently (to the left of the 3/4π line instead of the middle slab); overall proportions are narrower.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-sept-나형-p8-q19-f22.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "bag neck/rope drawn differently (rope wraps neck as a band of shaded segments rather than separate knots, tassels simpler); cards lack the double-border inner frame of the original, shown as rounded cards with drop shadow; bag body slightly flatter/wider at bottom — cosmetic illustration differences only, same 6 cards with numbers 1–6 in a 2x3 arrangement",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape differs slightly: the neck is narrower and the ruffled top is flatter. The rope is drawn as gray bands rather than a twisted cord. The cards lack the double-border frame of the original and use a drop shadow instead. These are cosmetic illustration differences; the six cards numbered 1-6 in a 2x3 arrangement are conveyed correctly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: bag neck/rope drawn differently (rope wraps neck as a band of shaded segments rather than separate knots, tassels simpler); cards lack the double-border inner frame of the original, shown as rounded cards with drop shadow; bag body slightly flatter/wider at bottom — cosmetic illustration differences only, same 6 cards with numbers 1–6 in a 2x3 arrangement | j2: Bag shape differs slightly: the neck is narrower and the ruffled top is flatter. The rope is drawn as gray bands rather than a twisted cord. The cards lack the double-border frame of the original and use a drop shadow instead. These are cosmetic illustration differences; the six cards numbered 1-6 in a 2x3 arrangement are conveyed correctly.",
+ "confirm_rescued": false
+}

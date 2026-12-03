@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-확률과통계-p10-q26-f64",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-csat-확률과통계-p10-q26-f64.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs (two neat rows instead of scattered layout), though counts, colours and numbers match (white 1, white 2, black 1, three black 2). Bag is wider and squatter. Drawstring rope is rendered as a stiff grey strip sticking out to the left rather than a twisted cord draped over the bag. Neck ruffle looks different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs (two neat rows instead of a scattered layout), though the counts, colours and numbers match: white 1 and 2; black 1, 2, 2, 2. The bag is wider and flatter. The drawstring is a flat grey ribbon rather than a twisted rope, and it hangs outside rather than over the bag.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs (two neat rows instead of scattered layout), though counts, colours and numbers match (white 1, white 2, black 1, three black 2). Bag is wider and squatter. Drawstring rope is rendered as a stiff grey strip sticking out to the left rather than a twisted cord draped over the bag. Neck ruffle looks different. | j2: Ball arrangement differs (two neat rows instead of a scattered layout), though the counts, colours and numbers match: white 1 and 2; black 1, 2, 2, 2. The bag is wider and flatter. The drawstring is a flat grey ribbon rather than a twisted rope, and it hangs outside rather than over the bag.",
+ "confirm_rescued": false
+}

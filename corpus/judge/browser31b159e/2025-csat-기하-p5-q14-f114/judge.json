@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p5-q14-f114",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2025-csat-기하-p5-q14-f114.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label D sits below/right of the point instead of to its left; label E is below the point instead of to its right; label O is beside the circle's rightmost point instead of at the upper right",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "D and E labels sit below their points instead of to the left/right as in the original; the E label is inside the triangle close to the arc. The O label is moved from the upper-right of the circle to the middle-right.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label D sits below/right of the point instead of to its left; label E is below the point instead of to its right; label O is beside the circle's rightmost point instead of at the upper right | j2: D and E labels sit below their points instead of to the left/right as in the original; the E label is inside the triangle close to the arc. The O label is moved from the upper-right of the circle to the middle-right.",
+ "confirm_rescued": false
+}

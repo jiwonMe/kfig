@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p11-q27-f74",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-june-기하-p11-q27-f74.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the E label is placed slightly farther below-left of the intersection than in the original. Proportions differ slightly but the configuration matches.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Trapezoid is slightly shorter relative to its width, a minor proportion difference; the E label sits slightly further below the intersection point",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Minor: the E label is placed slightly farther below-left of the intersection than in the original. Proportions differ slightly but the configuration matches. | j2: Trapezoid is slightly shorter relative to its width, a minor proportion difference; the E label sits slightly further below the intersection point",
+ "confirm_rescued": false
+}

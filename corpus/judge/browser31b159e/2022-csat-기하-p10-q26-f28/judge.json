@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p10-q26-f28",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-기하-p10-q26-f28.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label C placed outside the circle at its left middle instead of inside near the lower left; line weights are thinner than in the original; the equation label sits slightly closer to the ellipse",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label C is placed at the left side of the circle, mid-height, instead of the lower-left; the F′ label sits close to the secant line; the axis extents are slightly different",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label C placed outside the circle at its left middle instead of inside near the lower left; line weights are thinner than in the original; the equation label sits slightly closer to the ellipse | j2: Label C is placed at the left side of the circle, mid-height, instead of the lower-left; the F′ label sits close to the secant line; the axis extents are slightly different",
+ "confirm_rescued": false
+}

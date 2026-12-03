@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2021-sept-가형-p11-q28-f20.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "R label placed right of the intersection (original upper-left), sitting close to segment lines; g(θ) label positioned lower near the PB line rather than centered in the region; label A/B/O slightly lower/offset; arc line weight thinner than original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "R label is placed to the right of point R, on the shaded side, instead of the left; the arc and baseline are thinner than the original's heavier semicircle; the shading is a lighter gray; label positions are slightly shifted (g(θ) lower, θ farther from O)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: R label placed right of the intersection (original upper-left), sitting close to segment lines; g(θ) label positioned lower near the PB line rather than centered in the region; label A/B/O slightly lower/offset; arc line weight thinner than original | j2: R label is placed to the right of point R, on the shaded side, instead of the left; the arc and baseline are thinner than the original's heavier semicircle; the shading is a lighter gray; label positions are slightly shifted (g(θ) lower, θ farther from O)",
+ "confirm_rescued": false
+}

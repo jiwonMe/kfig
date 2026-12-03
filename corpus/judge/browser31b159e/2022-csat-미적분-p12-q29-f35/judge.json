@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-미적분-p12-q29-f35",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2022-csat-미적분-p12-q29-f35.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arcs at A (θ) and B (2θ) are drawn much smaller than in the original; otherwise faithful",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arcs for θ at A and 2θ at B are much smaller and barely visible compared with the original; otherwise faithful",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle arcs at A (θ) and B (2θ) are drawn much smaller than in the original; otherwise faithful | j2: angle arcs for θ at A and 2θ at B are much smaller and barely visible compared with the original; otherwise faithful",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-미적분-p11-q28-f91",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser31b159e/pngs/2023-sept-미적분-p11-q28-f91.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc at O is very small and hard to see compared to the original; outer lines (OA, OB, arc) slightly heavier than the original; minor label position shifts",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc at O for θ is very small, nearly invisible compared to the original; outer lines (OA, OB, arc) are slightly heavier than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle arc at O is very small and hard to see compared to the original; outer lines (OA, OB, arc) slightly heavier than the original; minor label position shifts | j2: angle arc at O for θ is very small, nearly invisible compared to the original; outer lines (OA, OB, arc) are slightly heavier than in the original",
+ "confirm_rescued": false
+}
