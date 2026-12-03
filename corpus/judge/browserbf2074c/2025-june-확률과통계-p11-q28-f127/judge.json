@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration is very crude (abstract wing shape instead of a flying crane); coin gray shading and inner ring styling simplified; '오백원' not in a banner; 500 font differs (serif vs sans). The same items, counts, text and arrangement are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration is reduced to a crude abstract wing shape; coins lack the double rim and gradient shading of the original; '오백원' text is plain rather than boxed; fonts differ (serif 500 vs bold sans). Counts, arrangement, and labels (앞면×3, 뒷면, 2025, 500, 한국은행) are all correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Crane illustration is very crude (abstract wing shape instead of a flying crane); coin gray shading and inner ring styling simplified; '오백원' not in a banner; 500 font differs (serif vs sans). The same items, counts, text and arrangement are conveyed. | j2: Crane illustration is reduced to a crude abstract wing shape; coins lack the double rim and gradient shading of the original; '오백원' text is plain rather than boxed; fonts differ (serif 500 vs bold sans). Counts, arrangement, and labels (앞면×3, 뒷면, 2025, 500, 한국은행) are all correct.",
+ "confirm_rescued": false
+}

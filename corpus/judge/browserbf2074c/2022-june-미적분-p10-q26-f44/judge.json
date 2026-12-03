@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-미적분-p10-q26-f44.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "minor: π/4 label slightly close to baseline/arrow; angle marks small; label font differs slightly; spacing between R1 and R2 tighter",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "π/4 label sits slightly closer to the O1 vertex and baseline than in the original; arc markers at O2 in R2 are slightly smaller; R2 is a bit compressed relative to the original; otherwise faithful",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: π/4 label slightly close to baseline/arrow; angle marks small; label font differs slightly; spacing between R1 and R2 tighter | j2: π/4 label sits slightly closer to the O1 vertex and baseline than in the original; arc markers at O2 in R2 are slightly smaller; R2 is a bit compressed relative to the original; otherwise faithful",
+ "confirm_rescued": false
+}

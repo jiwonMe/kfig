@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p5-q13-f143",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-june-기하-p5-q13-f143.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Parabola is somewhat narrower and the line slightly steeper than in the original; the shading of A and its y-axis boundary is drawn heavier and extends visibly below the x-axis; the y=f(x) label sits farther from the curve; the C label is close to the line",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "The y-axis segment bounding region A is drawn thick, while the original uses a thin axis line. The y=f(x) label sits slightly farther from the curve. The C label sits close to the line. Proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Parabola is somewhat narrower and the line slightly steeper than in the original; the shading of A and its y-axis boundary is drawn heavier and extends visibly below the x-axis; the y=f(x) label sits farther from the curve; the C label is close to the line | j2: The y-axis segment bounding region A is drawn thick, while the original uses a thin axis line. The y=f(x) label sits slightly farther from the curve. The C label sits close to the line. Proportions are slightly compressed.",
+ "confirm_rescued": false
+}

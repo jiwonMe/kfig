@@ -1,0 +1,56 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-june-가형-p6-q16-f9.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The x=k line sits much farther from the y-axis than in the original, where k is small and close to the y-axis. The horizontal gap between the two curves (QR) is noticeably smaller relative to the distance from the y-axis to Q, so the curves look closer together and flatter. Q, R and P are placed below/right of their points instead of above-left/left as in the original. The curve-equation labels sit above the curve endpoints rather than beside them, which makes their attachment less clear.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "x=k line sits noticeably farther right of the y-axis than in the original, so the proportions differ; the curves are closer together and the horizontal line is higher relative to the curves. Labels Q, R and P are placed below-right of their points instead of above-left. The curve labels sit above the curve endpoints rather than beside them, so their attachment is slightly weaker.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "x=k line sits noticeably farther right of the y-axis than in the original, so k looks larger. Labels Q, R and P are placed below-right of their points instead of upper-left as in the original. Both curve-equation labels sit above the curve ends rather than beside them, so the y=e^{x/2} label falls between the two curves and is ambiguous. Curves are drawn thinner than the original's bold curves.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The x=k line sits much farther right of the y-axis than in the original, where it is close to the axis. The curves are vertically closer together and the Q–R horizontal gap is shorter, so proportions differ. The curve labels are not attached to the curve ends: the y=e^{x/2} label sits between the two curves, making it ambiguous which curve it names. The Q, R and P labels are placed below/right of their points instead of above-left as in the original. Lines are slightly thinner overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The x=k line sits much farther from the y-axis than in the original, where k is small and close to the y-axis. The horizontal gap between the two curves (QR) is noticeably smaller relative to the distance from the y-axis to Q, so the curves look closer together and flatter. Q, R and P are placed below/right of their points instead of above-left/left as in the original. The curve-equation labels sit above the curve endpoints rather than beside them, which makes their attachment less clear. | j2: x=k line sits noticeably farther right of the y-axis than in the original, so the proportions differ; the curves are closer together and the horizontal line is higher relative to the curves. Labels Q, R and P are placed below-right of their points instead of above-left. The curve labels sit above the curve endpoints rather than beside them, so their attachment is slightly weaker. || c1: x=k line sits noticeably farther right of the y-axis than in the original, so k looks larger. Labels Q, R and P are placed below-right of their points instead of upper-left as in the original. Both curve-equation labels sit above the curve ends rather than beside them, so the y=e^{x/2} label falls between the two curves and is ambiguous. Curves are drawn thinner than the original's bold curves. | c2: The x=k line sits much farther right of the y-axis than in the original, where it is close to the axis. The curves are vertically closer together and the Q–R horizontal gap is shorter, so proportions differ. The curve labels are not attached to the curve ends: the y=e^{x/2} label sits between the two curves, making it ambiguous which curve it names. The Q, R and P labels are placed below/right of their points instead of above-left as in the original. Lines are slightly thinner overall.",
+ "confirm_rescued": false
+}

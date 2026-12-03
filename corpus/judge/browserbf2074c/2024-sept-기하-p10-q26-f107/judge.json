@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p10-q26-f107",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-sept-기하-p10-q26-f107.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Slightly different proportions (the box is a bit wider and taller relative to the original). Point P sits slightly lower and further right. The font is bolder and serif rather than the KICE font.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Point P sits slightly lower relative to the box than in the original. The box is slightly wider in proportion. Font is a bolder serif than the original's. No missing or extra objects, and solid/dashed lines match the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Slightly different proportions (the box is a bit wider and taller relative to the original). Point P sits slightly lower and further right. The font is bolder and serif rather than the KICE font. | j2: Point P sits slightly lower relative to the box than in the original. The box is slightly wider in proportion. Font is a bolder serif than the original's. No missing or extra objects, and solid/dashed lines match the original.",
+ "confirm_rescued": false
+}

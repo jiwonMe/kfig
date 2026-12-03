@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p1-q4-f105",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-sept-기하-p1-q4-f105.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Very minor: the '-2' and '1' tick labels sit slightly differently, and the '-2' y-label sits close to the filled dot at (0,-2). The x-axis also extends slightly differently, but proportions are essentially the same.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the y-axis extends farther below the -2 point than in the original. The overall drawing is slightly more square in proportion. Otherwise the figure is essentially identical.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Very minor: the '-2' and '1' tick labels sit slightly differently, and the '-2' y-label sits close to the filled dot at (0,-2). The x-axis also extends slightly differently, but proportions are essentially the same. | j2: Minor: the y-axis extends farther below the -2 point than in the original. The overall drawing is slightly more square in proportion. Otherwise the figure is essentially identical.",
+ "confirm_rescued": false
+}

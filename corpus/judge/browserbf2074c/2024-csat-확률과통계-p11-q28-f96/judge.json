@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Box B's interior edges are drawn oddly: the inner vertical/horizontal line arrangement does not match the original's open-box perspective. Boxes are narrower and taller relative to the original. Bag shape is more pear-like and the drawstring is simplified. Cards lack the gray framed border. Labels A/B are larger than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Ball counts in box A differ: the original shows 8 dark and 8 white visible balls in staggered rows, while the redraw shows a 3x3 grid of 9 dark and 9 white. Box B's interior back edges are drawn as an odd notch instead of the original's inner-corner lines. Both boxes are taller and narrower in front than the original, with a different perspective. The bag is wider at the bottom and its drawstring/rope looks different. The number cards lack the grey shaded border. Labels A and B are noticeably larger than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Box B's interior lines are wrong: an odd vertical-plus-horizontal inner edge near the back replaces the original's short inner bottom edge near the front opening. Box A's ball packing differs slightly (full 3×3 black block, with balls arranged differently in perspective). The bag cards lack the original's gray framed/shaded borders. The bag's tie rope is drawn differently. The A/B labels are noticeably larger than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Box A ball arrangement differs: the redraw shows neat 3x3 grids of black and white balls, while the original has a more irregular packing with possibly different visible counts. Box B's interior is drawn oddly: a notch-like rectangle replaces the original's inner back-wall edges, so it reads less clearly as an open empty box. The boxes are taller and narrower than in the original. The bag's drawstring and neck are styled differently, and the cards lack the grey shaded frame. The A and B labels are noticeably larger.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Box B's interior edges are drawn oddly: the inner vertical/horizontal line arrangement does not match the original's open-box perspective. Boxes are narrower and taller relative to the original. Bag shape is more pear-like and the drawstring is simplified. Cards lack the gray framed border. Labels A/B are larger than in the original. | j2: Ball counts in box A differ: the original shows 8 dark and 8 white visible balls in staggered rows, while the redraw shows a 3x3 grid of 9 dark and 9 white. Box B's interior back edges are drawn as an odd notch instead of the original's inner-corner lines. Both boxes are taller and narrower in front than the original, with a different perspective. The bag is wider at the bottom and its drawstring/rope looks different. The number cards lack the grey shaded border. Labels A and B are noticeably larger than in the original. || c1: Box B's interior lines are wrong: an odd vertical-plus-horizontal inner edge near the back replaces the original's short inner bottom edge near the front opening. Box A's ball packing differs slightly (full 3×3 black block, with balls arranged differently in perspective). The bag cards lack the original's gray framed/shaded borders. The bag's tie rope is drawn differently. The A/B labels are noticeably larger than in the original. | c2: Box A ball arrangement differs: the redraw shows neat 3x3 grids of black and white balls, while the original has a more irregular packing with possibly different visible counts. Box B's interior is drawn oddly: a notch-like rectangle replaces the original's inner back-wall edges, so it reads less clearly as an open empty box. The boxes are taller and narrower than in the original. The bag's drawstring and neck are styled differently, and the cards lack the grey shaded frame. The A and B labels are noticeably larger.",
+ "confirm_rescued": false
+}

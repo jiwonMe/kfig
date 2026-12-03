@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-확률과통계-p12-q29-f88",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-확률과통계-p12-q29-f88.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows instead of the original's framed tiles with corner rivets and dark lower band; the rope is a flat grey band, not a twisted cord; the drawstring wraps continuously around the neck rather than passing through three separate loops; the bag body is wider and flatter at the bottom; the neck ruffle is simplified.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Cards are plain rounded rectangles with drop shadows rather than the original framed tiles with corner rivets and gray lower band; the rope is a flat gray band instead of a twisted rope; the bag neck and ruffle are drawn more simply; the bag shape is slightly different but conveys the same bag holding six numbered cards 1-6 in a 2x3 arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles with drop shadows instead of the original's framed tiles with corner rivets and dark lower band; the rope is a flat grey band, not a twisted cord; the drawstring wraps continuously around the neck rather than passing through three separate loops; the bag body is wider and flatter at the bottom; the neck ruffle is simplified. | j2: Cards are plain rounded rectangles with drop shadows rather than the original framed tiles with corner rivets and gray lower band; the rope is a flat gray band instead of a twisted rope; the bag neck and ruffle are drawn more simply; the bag shape is slightly different but conveys the same bag holding six numbered cards 1-6 in a 2x3 arrangement.",
+ "confirm_rescued": false
+}

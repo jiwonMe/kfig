@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-기하-p11-q27-f39.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Figure is vertically compressed compared with the original: R sits relatively higher and the hyperbola branches are flatter. Label R is placed to the left of the point instead of below-right. Overall proportions are slightly off, but all objects and the shading regions match.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Figure is vertically compressed: the tangent line is less steep (slope ≈1.2 vs ≈1.4), R sits relatively higher, and the hyperbola branches look flatter/wider. The R label is placed left of the y-axis instead of to the right. Lines are slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Figure is vertically compressed compared with the original: R sits relatively higher and the hyperbola branches are flatter. Label R is placed to the left of the point instead of below-right. Overall proportions are slightly off, but all objects and the shading regions match. | j2: Figure is vertically compressed: the tangent line is less steep (slope ≈1.2 vs ≈1.4), R sits relatively higher, and the hyperbola branches look flatter/wider. The R label is placed left of the y-axis instead of to the right. Lines are slightly thinner than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Die faces differ slightly: the original shows 1, 4 and 5 pips, while the re-drawing shows 1, 4 and 4 pips; the right face looks like 4 instead of 5. Bag shapes are a bit narrower at the top and the rope tie is simplified. Ball positions in bag A shift slightly, and the ball labels are smaller.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag shapes are slightly different (wider bottom, rope tie rendered as flat band); ball positions shifted slightly (in B the 3 is more centered); the die's visible faces show 4 and 5 pips on the sides vs original 4 and 5 arrangement roughly matching; drawstring less detailed. Same items, counts, numbers, and arrangement are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Die faces differ slightly: the original shows 1, 4 and 5 pips, while the re-drawing shows 1, 4 and 4 pips; the right face looks like 4 instead of 5. Bag shapes are a bit narrower at the top and the rope tie is simplified. Ball positions in bag A shift slightly, and the ball labels are smaller. | j2: Bag shapes are slightly different (wider bottom, rope tie rendered as flat band); ball positions shifted slightly (in B the 3 is more centered); the die's visible faces show 4 and 5 pips on the sides vs original 4 and 5 arrangement roughly matching; drawstring less detailed. Same items, counts, numbers, and arrangement are conveyed.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-미적분-p10-q26-f89.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The solid's top edges are drawn as straight lines, giving a roof shape; in the original the top surface is curved to follow the square sizes. The solid is noticeably shorter and squatter, so the cross-section squares no longer look square. The curve passes through the top corner of the dark cross-section instead of meeting the base edges as in the original, which makes the 3D configuration inconsistent. The dark cross-section's position and proportions differ from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Top edges of the solid are drawn as straight segments, but in the original the far top edge is curved (side length varies with the curve); solid proportions are squatter/smaller relative to the axes; x=1 and x=2 lines are shorter, with labels placed closer to the solid",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Top edges of the solid are straight slanted lines, giving a roof-like shape, instead of curves that follow the y-curve; the solid is noticeably shorter and squatter than in the original; the y-axis is drawn much longer, which shifts the proportions; the label 'x = 1' sits beside the line end rather than below it as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The solid's top edge running from x=1 to x=2 is drawn as a straight line; in the original it is curved, following the function. The solid is noticeably shorter and squatter than the original. The cross-section square's proportions and placement differ slightly. Labels are present and readable, but the spacing differs slightly ('y = ', 'x = 1').",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The solid's top edges are drawn as straight lines, giving a roof shape; in the original the top surface is curved to follow the square sizes. The solid is noticeably shorter and squatter, so the cross-section squares no longer look square. The curve passes through the top corner of the dark cross-section instead of meeting the base edges as in the original, which makes the 3D configuration inconsistent. The dark cross-section's position and proportions differ from the original. | j2: Top edges of the solid are drawn as straight segments, but in the original the far top edge is curved (side length varies with the curve); solid proportions are squatter/smaller relative to the axes; x=1 and x=2 lines are shorter, with labels placed closer to the solid || c1: Top edges of the solid are straight slanted lines, giving a roof-like shape, instead of curves that follow the y-curve; the solid is noticeably shorter and squatter than in the original; the y-axis is drawn much longer, which shifts the proportions; the label 'x = 1' sits beside the line end rather than below it as in the original. | c2: The solid's top edge running from x=1 to x=2 is drawn as a straight line; in the original it is curved, following the function. The solid is noticeably shorter and squatter than the original. The cross-section square's proportions and placement differ slightly. Labels are present and readable, but the spacing differs slightly ('y = ', 'x = 1').",
+ "confirm_rescued": false
+}

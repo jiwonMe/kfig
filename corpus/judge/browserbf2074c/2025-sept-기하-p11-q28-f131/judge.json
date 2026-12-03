@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-sept-기하-p11-q28-f131.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "P label placed right of its point and Q label left of its point (original has both labels above their points); O label on right of origin instead of left; sphere slightly smaller relative to axes, with a longer z-axis above it; shading gradient slightly darker",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "P label placed to the right of its point instead of above; Q label placed to the left instead of above; O label sits right of the z-axis instead of left; sphere slightly smaller relative to the axes; shading is somewhat darker than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: P label placed right of its point and Q label left of its point (original has both labels above their points); O label on right of origin instead of left; sphere slightly smaller relative to axes, with a longer z-axis above it; shading gradient slightly darker | j2: P label placed to the right of its point instead of above; Q label placed to the left instead of above; O label sits right of the z-axis instead of left; sphere slightly smaller relative to the axes; shading is somewhat darker than the original",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-미적분-p11-q27-f68",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-미적분-p11-q27-f68.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Missing the vertical ellipsis (⋮) marks below R2; R1/R2 labels are not bold as in the original; aspect ratio slightly stretched/wider; Q1 in R2 sits right on the small arc, with its label crowded near the arc",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Missing the vertical ellipsis (⋮) marks below the R2 figure; R1/R2 labels are not bold italic as in the original; the Q1 label in R2 sits tight against the small arc and the triangle edge",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Missing the vertical ellipsis (⋮) marks below R2; R1/R2 labels are not bold as in the original; aspect ratio slightly stretched/wider; Q1 in R2 sits right on the small arc, with its label crowded near the arc | j2: Missing the vertical ellipsis (⋮) marks below the R2 figure; R1/R2 labels are not bold italic as in the original; the Q1 label in R2 sits tight against the small arc and the triangle edge",
+ "confirm_rescued": false
+}

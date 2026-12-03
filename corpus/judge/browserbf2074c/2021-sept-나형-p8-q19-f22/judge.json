@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-sept-나형-p8-q19-f22.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag neck and rope are drawn more simply: a wrapped band instead of a knotted drawstring, with thinner tassel ends. Cards have a single rounded border with a drop shadow instead of the original's double frame with grey fill. Bag silhouette is slightly wider and flatter. Same six cards numbered 1-6 in the same 2x3 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are drawn as single rounded rectangles with a drop shadow rather than the original's double-bordered cards on a grey background. The bag neck is narrower and the ruffle is styled differently. The rope is a flat grey band instead of a twisted cord. The bag is a slightly different shape: wider bottom and narrower top. Same 6 cards (1–6) in the same 2×3 arrangement.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag neck and rope are drawn more simply: a wrapped band instead of a knotted drawstring, with thinner tassel ends. Cards have a single rounded border with a drop shadow instead of the original's double frame with grey fill. Bag silhouette is slightly wider and flatter. Same six cards numbered 1-6 in the same 2x3 arrangement. | j2: Cards are drawn as single rounded rectangles with a drop shadow rather than the original's double-bordered cards on a grey background. The bag neck is narrower and the ruffle is styled differently. The rope is a flat grey band instead of a twisted cord. The bag is a slightly different shape: wider bottom and narrower top. Same 6 cards (1–6) in the same 2×3 arrangement.",
+ "confirm_rescued": false
+}

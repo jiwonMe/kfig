@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-미적분-p10-q26-f67.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Stray extra arrowhead in the middle of the y-axis where it meets the top curve. The top curve kinks into a straight segment to the far top corner instead of rising smoothly. The y-axis is extended well beyond the solid, with its label far away at the top right, unlike the original. A small dashed artifact appears near the top corner. The solid is somewhat narrower and taller in proportion.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "stray extra arrowhead on the y-axis in the middle of the figure; the y-axis extends well beyond the solid to the upper right, whereas the original arrow ends inside the solid; near the top corner the top curve and the y-axis overlap and look cluttered; minor proportion differences (the solid is narrower and taller)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "A stray arrowhead appears partway along the y-axis inside the solid. The y-axis runs past the top of the solid, whereas the original's arrow ends near the top edge. The top curve and the straight top edge near the upper corner meet awkwardly, with overlapping lines and artifacts. The solid's proportions are somewhat stretched: the top region is taller and the front part shorter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "stray extra arrowhead in the middle of the y-axis near the top curve; y-axis extends well beyond the solid, unlike the original where it ends near the top curve; top edge near the apex shows doubled or messy lines with a visible kink where the curve meets the x=π/3 plane; overall solid is taller and stretched compared with the original proportions",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Stray extra arrowhead in the middle of the y-axis where it meets the top curve. The top curve kinks into a straight segment to the far top corner instead of rising smoothly. The y-axis is extended well beyond the solid, with its label far away at the top right, unlike the original. A small dashed artifact appears near the top corner. The solid is somewhat narrower and taller in proportion. | j2: stray extra arrowhead on the y-axis in the middle of the figure; the y-axis extends well beyond the solid to the upper right, whereas the original arrow ends inside the solid; near the top corner the top curve and the y-axis overlap and look cluttered; minor proportion differences (the solid is narrower and taller) || c1: A stray arrowhead appears partway along the y-axis inside the solid. The y-axis runs past the top of the solid, whereas the original's arrow ends near the top edge. The top curve and the straight top edge near the upper corner meet awkwardly, with overlapping lines and artifacts. The solid's proportions are somewhat stretched: the top region is taller and the front part shorter. | c2: stray extra arrowhead in the middle of the y-axis near the top curve; y-axis extends well beyond the solid, unlike the original where it ends near the top curve; top edge near the apex shows doubled or messy lines with a visible kink where the curve meets the x=π/3 plane; overall solid is taller and stretched compared with the original proportions",
+ "confirm_rescued": false
+}

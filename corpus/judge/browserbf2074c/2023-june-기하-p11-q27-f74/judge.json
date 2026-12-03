@@ -1,0 +1,56 @@
+{
+ "fid": "2023-june-기하-p11-q27-f74",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-기하-p11-q27-f74.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "Figure is vertically flipped: BC is on top and AD on the bottom, so the trapezoid is upside down. Vector AF arrow points upward instead of downward. Label F sits on the left of the line rather than near the junction as in the original. Label E is placed above the intersection instead of below it. The overall orientation does not match the original, so the figure is not interchangeable.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down relative to the original. The A→F arrow points upward instead of downward. The diagonals and intersection layout are mirrored, and the E placement differs. F is placed beside the arrow rather than at the foot point on BD. Proportions are also somewhat shorter/flatter than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "Figure is flipped vertically: BC is on top and AD on the bottom, the reverse of the original. The diagonals are wrong: they appear to run B→D and A→C, which crosses differently from the original's AC and BD. Point E lies at a different position. The arrow AF points upward from A toward F near H, so its direction is inconsistent with the original. The F label sits beside the arrow and does not mark the intersection point clearly. Overall proportions differ, with a shorter, squatter trapezoid.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 3.0,
+   "problems": "Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down. The arrows now point upward and down-left instead of matching the original orientation. Label placement is also inverted: H is above, and E sits above the intersection rather than below it. Overall the configuration does not match the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Figure is vertically flipped: BC is on top and AD on the bottom, so the trapezoid is upside down. Vector AF arrow points upward instead of downward. Label F sits on the left of the line rather than near the junction as in the original. Label E is placed above the intersection instead of below it. The overall orientation does not match the original, so the figure is not interchangeable. | j2: Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down relative to the original. The A→F arrow points upward instead of downward. The diagonals and intersection layout are mirrored, and the E placement differs. F is placed beside the arrow rather than at the foot point on BD. Proportions are also somewhat shorter/flatter than the original. || c1: Figure is flipped vertically: BC is on top and AD on the bottom, the reverse of the original. The diagonals are wrong: they appear to run B→D and A→C, which crosses differently from the original's AC and BD. Point E lies at a different position. The arrow AF points upward from A toward F near H, so its direction is inconsistent with the original. The F label sits beside the arrow and does not mark the intersection point clearly. Overall proportions differ, with a shorter, squatter trapezoid. | c2: Figure is vertically flipped: BC is drawn on top and AD on the bottom, so the trapezoid is upside down. The arrows now point upward and down-left instead of matching the original orientation. Label placement is also inverted: H is above, and E sits above the intersection rather than below it. Overall the configuration does not match the original.",
+ "confirm_rescued": false
+}

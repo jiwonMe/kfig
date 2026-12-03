@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-csat-가형-p8-q19-f4.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs slightly: the original has an upper pair and a staggered lower trio, while the redraw has a more regular grid with the bottom row level. The bag is wider and flatter with a narrower neck, so its shape is less faithful. The drawstring hangs outside the bag to the left instead of draping across the bag body. The die and the ball numbers (3,4,4,4,3) are conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement is more regular (two rows) than the original scattered layout, but the counts and numbers match (3,4,4,4,3). Bag shape differs slightly, with a narrower neck and a rope drawn as a flat band. Die is somewhat smaller and positioned higher relative to the bag. Cosmetic differences only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs slightly: the original has an upper pair and a staggered lower trio, while the redraw has a more regular grid with the bottom row level. The bag is wider and flatter with a narrower neck, so its shape is less faithful. The drawstring hangs outside the bag to the left instead of draping across the bag body. The die and the ball numbers (3,4,4,4,3) are conveyed correctly. | j2: Ball arrangement is more regular (two rows) than the original scattered layout, but the counts and numbers match (3,4,4,4,3). Bag shape differs slightly, with a narrower neck and a rope drawn as a flat band. Die is somewhat smaller and positioned higher relative to the bag. Cosmetic differences only.",
+ "confirm_rescued": false
+}

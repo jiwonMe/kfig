@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p12-q29-f117",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-csat-기하-p12-q29-f117.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Equation label sits higher, above the curves' tops, rather than at mid-left beside the left branch. The y-axis is shorter than the hyperbola branches, which extend above its arrow. The overall vertical extent is slightly compressed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "equation label sits higher, above the curve tops near the y-axis label, rather than at the left mid-height as in the original; upper-left crowding; the original's y-axis extends higher above the hyperbola tops, whereas the redraw's axis is shorter relative to the curves; P at the hyperbola–line intersection, which is fine; overall proportions slightly compressed",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Equation label sits higher, above the curves' tops, rather than at mid-left beside the left branch. The y-axis is shorter than the hyperbola branches, which extend above its arrow. The overall vertical extent is slightly compressed. | j2: equation label sits higher, above the curve tops near the y-axis label, rather than at the left mid-height as in the original; upper-left crowding; the original's y-axis extends higher above the hyperbola tops, whereas the redraw's axis is shorter relative to the curves; P at the hyperbola–line intersection, which is fine; overall proportions slightly compressed",
+ "confirm_rescued": false
+}

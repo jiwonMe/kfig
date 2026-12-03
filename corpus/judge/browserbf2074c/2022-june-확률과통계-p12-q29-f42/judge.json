@@ -1,0 +1,56 @@
+{
+ "fid": "2022-june-확률과통계-p12-q29-f42",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-확률과통계-p12-q29-f42.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are crudely drawn: leg frames splay oddly and are disconnected from the seats, and the side chairs (2, 1) have distorted leg geometry. The circle is wider and flatter than the original, and the floor shading ellipse is larger. Labels 2 and 1 are upright rather than rotated with the chair backs. Overall, the 6-chair circular arrangement and numbering are conveyed, but the chairs look less realistic than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chair drawings are crude: legs splay at odd angles and cross unnaturally, and seats look detached from the frames, especially on chairs 2 and 1 and the two front chairs. The floor shading ellipse is much larger and more prominent than in the original. Numbers 2 and 1 are drawn upright rather than rotated with the chair backs as in the original. Chair proportions (tall narrow backs) differ from the original. Overall arrangement and count are correct: six chairs, four numbered 3, 6, 2, 1 in the right positions, two unnumbered front chairs seen from behind.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are crudely constructed: the backs float as separate panels, the leg and brace lines splay and cross awkwardly, and the folding-chair shape is not convincing. The bottom two chairs' backs are ambiguous about facing inward. The circle is wider and more spread out than the original. Labels 2 and 1 are upright instead of rotated with the chair backs as in the original. Line weights and shading are heavier and less polished than KICE style.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chair rendering is crude: the legs splay at odd angles, and the frames look disconnected or awkward compared with the folding chairs in the original. The circle is a much wider, flatter ellipse. The front two chairs' orientation and back/seat relationship are ambiguous. Labels 2 and 1 are upright instead of rotated with the chair backs. The floor shading is a large gradient ellipse rather than the subtle shadow in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Chairs are crudely drawn: leg frames splay oddly and are disconnected from the seats, and the side chairs (2, 1) have distorted leg geometry. The circle is wider and flatter than the original, and the floor shading ellipse is larger. Labels 2 and 1 are upright rather than rotated with the chair backs. Overall, the 6-chair circular arrangement and numbering are conveyed, but the chairs look less realistic than the original. | j2: Chair drawings are crude: legs splay at odd angles and cross unnaturally, and seats look detached from the frames, especially on chairs 2 and 1 and the two front chairs. The floor shading ellipse is much larger and more prominent than in the original. Numbers 2 and 1 are drawn upright rather than rotated with the chair backs as in the original. Chair proportions (tall narrow backs) differ from the original. Overall arrangement and count are correct: six chairs, four numbered 3, 6, 2, 1 in the right positions, two unnumbered front chairs seen from behind. || c1: Chairs are crudely constructed: the backs float as separate panels, the leg and brace lines splay and cross awkwardly, and the folding-chair shape is not convincing. The bottom two chairs' backs are ambiguous about facing inward. The circle is wider and more spread out than the original. Labels 2 and 1 are upright instead of rotated with the chair backs as in the original. Line weights and shading are heavier and less polished than KICE style. | c2: Chair rendering is crude: the legs splay at odd angles, and the frames look disconnected or awkward compared with the folding chairs in the original. The circle is a much wider, flatter ellipse. The front two chairs' orientation and back/seat relationship are ambiguous. Labels 2 and 1 are upright instead of rotated with the chair backs. The floor shading is a large gradient ellipse rather than the subtle shadow in the original.",
+ "confirm_rescued": false
+}

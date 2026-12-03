@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-sept-기하-p12-q30-f133.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Overall aspect is slightly compressed vertically (A about 0.97·OB vs 1.0 in the original); the left side of the triangle along the y-axis is drawn thinner/lighter than the original's bold segment OA; label font differs slightly (serif vs. original's gothic-like). Otherwise all objects and labels are present and correctly placed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Triangle proportions are slightly different. In the original, A is at about 500 px height and B at 495 px width, so the triangle is nearly isosceles. In the redraw, A is at about 333 px and B at 335 px, so the ratio is similar. E is slightly further left relative to O. These are minor differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Overall aspect is slightly compressed vertically (A about 0.97·OB vs 1.0 in the original); the left side of the triangle along the y-axis is drawn thinner/lighter than the original's bold segment OA; label font differs slightly (serif vs. original's gothic-like). Otherwise all objects and labels are present and correctly placed. | j2: Triangle proportions are slightly different. In the original, A is at about 500 px height and B at 495 px width, so the triangle is nearly isosceles. In the redraw, A is at about 333 px and B at 335 px, so the ratio is similar. E is slightly further left relative to O. These are minor differences.",
+ "confirm_rescued": false
+}

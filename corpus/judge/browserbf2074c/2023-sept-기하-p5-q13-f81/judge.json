@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p5-q13-f81",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-기하-p5-q13-f81.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle-arc marker is slightly larger and sits a little differently around E. Line weights are slightly heavier and less uniform than the original (the semicircle is thinner relative to the chords). Labels are placed slightly farther from the points (e.g., C, D).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc mark at E sits slightly differently (small arc above line, less offset); line weights slightly lighter/heavier than original; minor proportion differences in point positions",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle-arc marker is slightly larger and sits a little differently around E. Line weights are slightly heavier and less uniform than the original (the semicircle is thinner relative to the chords). Labels are placed slightly farther from the points (e.g., C, D). | j2: angle arc mark at E sits slightly differently (small arc above line, less offset); line weights slightly lighter/heavier than original; minor proportion differences in point positions",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p1-q4-f23.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Labels 1, 2 and 3 on the y-axis sit slightly too close to or touch the dashed lines (e.g. '2' overlaps the dashed line end). The x-axis labels sit somewhat further below the axis. Proportions are slightly different (the figure is a bit more compressed horizontally). The left ray is shorter. Overall it is faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y-tick labels 2 and 1 sit tight against/overlapping the dashed lines; the dashed line from y=1 starts at the y-axis rather than matching the original exactly; the label y = f(x) is positioned slightly differently and has wider spacing; the tick-label fonts are smaller and lighter",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Labels 1, 2 and 3 on the y-axis sit slightly too close to or touch the dashed lines (e.g. '2' overlaps the dashed line end). The x-axis labels sit somewhat further below the axis. Proportions are slightly different (the figure is a bit more compressed horizontally). The left ray is shorter. Overall it is faithful. | j2: y-tick labels 2 and 1 sit tight against/overlapping the dashed lines; the dashed line from y=1 starts at the y-axis rather than matching the original exactly; the label y = f(x) is positioned slightly differently and has wider spacing; the tick-label fonts are smaller and lighter",
+ "confirm_rescued": false
+}

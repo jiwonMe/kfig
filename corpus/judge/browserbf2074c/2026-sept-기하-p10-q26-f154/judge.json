@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-sept-기하-p10-q26-f154.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs from the original: AD, EH, BC and FG are drawn horizontal, whereas in the original they slant (BC/FG slope downward to the right and AD/EH slope slightly). The box is proportionally wider and flatter, so the original's oblique perspective is lost. Topology, the dashed hidden edges and the bold FH diagonal are all correct.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The projection differs from the original. In the original, the edges AD, EH, BC and FG slope (perspective-like oblique view). In the redraw, these edges are perfectly horizontal. The redrawn box is wider and flatter, and its aspect ratio is noticeably different. Topology, dashed hidden edges, the bold FH diagonal and the labels are all correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Projection differs from the original: AD, EH, BC and FG are drawn horizontal, whereas in the original they slant (BC/FG slope downward to the right and AD/EH slope slightly). The box is proportionally wider and flatter, so the original's oblique perspective is lost. Topology, the dashed hidden edges and the bold FH diagonal are all correct. | j2: The projection differs from the original. In the original, the edges AD, EH, BC and FG slope (perspective-like oblique view). In the redraw, these edges are perfectly horizontal. The redrawn box is wider and flatter, and its aspect ratio is noticeably different. Topology, dashed hidden edges, the bold FH diagonal and the labels are all correct.",
+ "confirm_rescued": false
+}

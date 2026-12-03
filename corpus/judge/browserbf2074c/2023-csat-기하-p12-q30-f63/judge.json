@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p12-q30-f63",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-기하-p12-q30-f63.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "the dashed back half of the equator is drawn heavier than in the original, where it is lighter and finer; there are slight proportion differences, with the apex and the small top triangle positioned slightly differently",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "In the re-drawing the small upper triangle sits slightly differently relative to the sphere; its top edge lies a bit inside the sphere outline instead of meeting the sphere boundary. The dashes on the back of the equator ellipse are longer and heavier than in the original. Overall proportions differ slightly: the apex sits a little lower relative to the sphere.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: the dashed back half of the equator is drawn heavier than in the original, where it is lighter and finer; there are slight proportion differences, with the apex and the small top triangle positioned slightly differently | j2: In the re-drawing the small upper triangle sits slightly differently relative to the sphere; its top edge lies a bit inside the sphere outline instead of meeting the sphere boundary. The dashes on the back of the equator ellipse are longer and heavier than in the original. Overall proportions differ slightly: the apex sits a little lower relative to the sphere.",
+ "confirm_rescued": false
+}

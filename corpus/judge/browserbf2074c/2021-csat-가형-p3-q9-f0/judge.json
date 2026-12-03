@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p3-q9-f0",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-csat-가형-p3-q9-f0.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card positions follow a regular zigzag instead of the original's irregular arrangement (e.g., E and 1 sit at different heights than in the original); letters are smaller and bold rather than large, light serif; card rotations differ slightly",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards follow a regular zigzag with near-uniform tilts, whereas the original arrangement is more irregular (e.g., E sits low and 1 sits high in the original). Labels are smaller and bolder than the original's large thin serif letters. Card proportions are slightly wider.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card positions follow a regular zigzag instead of the original's irregular arrangement (e.g., E and 1 sit at different heights than in the original); letters are smaller and bold rather than large, light serif; card rotations differ slightly | j2: Cards follow a regular zigzag with near-uniform tilts, whereas the original arrangement is more irregular (e.g., E sits low and 1 sits high in the original). Labels are smaller and bolder than the original's large thin serif letters. Card proportions are slightly wider.",
+ "confirm_rescued": false
+}

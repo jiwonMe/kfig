@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-csat-기하-p2-q7-f135.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Upper parabola segments look slightly polygonal (less smooth than the original); the x=2 label sits a bit farther below the line end; spacing differs slightly. Otherwise equivalent.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: curves slightly polygonal (visible kinks) on the upper parabola; slightly different proportions/cropping; label spacing is a little wider than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Upper parabola segments look slightly polygonal (less smooth than the original); the x=2 label sits a bit farther below the line end; spacing differs slightly. Otherwise equivalent. | j2: Minor: curves slightly polygonal (visible kinks) on the upper parabola; slightly different proportions/cropping; label spacing is a little wider than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p10-q26-f33",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-확률과통계-p10-q26-f33.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original's rounder shape; the rope is drawn as a single long cord hanging far to the left instead of short knotted tassels near the neck; the cards lack the decorative pattern strip at the bottom and have rounded corners with drop shadows; the neck ruffle is drawn differently. The same 10 numbered cards appear in the same 2x5 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "bag is wider and flatter than the original; drawstring is drawn as a single long cord extending outside the bag outline instead of tied ropes with tassels hanging on the bag; cards lack the patterned bottom strip and have rounded corners with drop shadows; the ruffled top is styled differently",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and flatter than the original's rounder shape; the rope is drawn as a single long cord hanging far to the left instead of short knotted tassels near the neck; the cards lack the decorative pattern strip at the bottom and have rounded corners with drop shadows; the neck ruffle is drawn differently. The same 10 numbered cards appear in the same 2x5 arrangement. | j2: bag is wider and flatter than the original; drawstring is drawn as a single long cord extending outside the bag outline instead of tied ropes with tassels hanging on the bag; cards lack the patterned bottom strip and have rounded corners with drop shadows; the ruffled top is styled differently",
+ "confirm_rescued": false
+}

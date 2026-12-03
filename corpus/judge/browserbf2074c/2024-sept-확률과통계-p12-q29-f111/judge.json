@@ -1,0 +1,56 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow is redrawn as a tall, nearly circular open loop with the arrowhead at the lower left, instead of the flat horizontal elliptical loop with the arrowhead at the upper left; its sense of rotation reads differently. Card borders are much darker gray with heavier outlines than the light gray frames in the original. Cards are proportionally slightly wider.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow is drawn as a tall open circular curl with the arrowhead at the lower left, instead of the original's flat horizontal elliptical loop with the arrowhead at the top left. Card borders are a much darker, heavier gray with thicker outlines than the original's light gray frame. Cards are slightly narrower and taller in proportion.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow is drawn wrong: the original is a flat horizontal elliptical loop with the arrowhead at the top-left, while the redraw is a taller, D-shaped loop with the arrowhead at the bottom-left, so the flip motion reads differently. The card border is darker and thicker than the original's light gray frame. The cards' outer outlines are heavier than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow is drawn as a tall, near-circular loop with the arrowhead at the lower left. The original is a flat horizontal ellipse with the arrowhead at the upper left pointing left, so the arrow reads differently and less clearly as a flip. The card border shading is darker and thicker than the original's light gray frame, with heavier outlines.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Flip arrow is redrawn as a tall, nearly circular open loop with the arrowhead at the lower left, instead of the flat horizontal elliptical loop with the arrowhead at the upper left; its sense of rotation reads differently. Card borders are much darker gray with heavier outlines than the light gray frames in the original. Cards are proportionally slightly wider. | j2: Flip arrow is drawn as a tall open circular curl with the arrowhead at the lower left, instead of the original's flat horizontal elliptical loop with the arrowhead at the top left. Card borders are a much darker, heavier gray with thicker outlines than the original's light gray frame. Cards are slightly narrower and taller in proportion. || c1: Flip arrow is drawn wrong: the original is a flat horizontal elliptical loop with the arrowhead at the top-left, while the redraw is a taller, D-shaped loop with the arrowhead at the bottom-left, so the flip motion reads differently. The card border is darker and thicker than the original's light gray frame. The cards' outer outlines are heavier than in the original. | c2: Flip arrow is drawn as a tall, near-circular loop with the arrowhead at the lower left. The original is a flat horizontal ellipse with the arrowhead at the upper left pointing left, so the arrow reads differently and less clearly as a flip. The card border shading is darker and thicker than the original's light gray frame, with heavier outlines.",
+ "confirm_rescued": false
+}

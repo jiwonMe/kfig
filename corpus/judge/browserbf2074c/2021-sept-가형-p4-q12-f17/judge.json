@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p4-q12-f17",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-sept-가형-p4-q12-f17.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "lines slightly thinner than original; otherwise none",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines are slightly thinner than in the original. The label font is a serif TeX style rather than the KICE font. Proportions are nearly identical.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: lines slightly thinner than original; otherwise none | j2: Lines are slightly thinner than in the original. The label font is a serif TeX style rather than the KICE font. Proportions are nearly identical.",
+ "confirm_rescued": false
+}

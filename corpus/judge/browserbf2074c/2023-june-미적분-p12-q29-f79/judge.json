@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-미적분-p12-q29-f79.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "θ angle arc at P is very small and nearly invisible, and the θ label sits far from the vertex; g(θ) label sits higher inside the shaded triangle; outer lines are slightly heavier than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "θ angle arc at P is very small and the θ label sits slightly far from it; line weights slightly heavier than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: θ angle arc at P is very small and nearly invisible, and the θ label sits far from the vertex; g(θ) label sits higher inside the shaded triangle; outer lines are slightly heavier than in the original | j2: θ angle arc at P is very small and the θ label sits slightly far from it; line weights slightly heavier than the original",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-기하-p1-q4-f36.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The y=f(x) label sits lower and closer to the dashed y=1 line than in the original. Dash pattern is coarser than the original's fine dashes. Tick labels 1 and 2 are offset slightly differently.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The y=f(x) label sits lower, just above the dashed y=1 line rather than near the upper-right branch. The -2 tick label on the y-axis is slightly below its filled point. The dashed lines use longer, heavier dashes than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The y=f(x) label sits lower and closer to the dashed y=1 line than in the original. Dash pattern is coarser than the original's fine dashes. Tick labels 1 and 2 are offset slightly differently. | j2: The y=f(x) label sits lower, just above the dashed y=1 line rather than near the upper-right branch. The -2 tick label on the y-axis is slightly below its filled point. The dashed lines use longer, heavier dashes than the original.",
+ "confirm_rescued": false
+}

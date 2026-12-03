@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-확률과통계-p12-q30-f120",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-csat-확률과통계-p12-q30-f120.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Crane illustration on the front-side coins is very crude (abstract shape rather than a crane); coins are slightly smaller relative to the text; the '500' and '2025' text is smaller and less prominent than in the original; the coins lack the original's metallic shading/gradient; the arrows are taller and the spacing is looser.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Coins are smaller relative to the text, and the vertical spacing is more spread out. The crane illustration is crude and reads as an abstract shape. Labels inside the coins are small, and the coin text is in a different font. The arrows and text are thinner and lighter than the KICE style. The coin shading and border detail are simplified.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Crane illustration on the front-side coins is very crude (abstract shape rather than a crane); coins are slightly smaller relative to the text; the '500' and '2025' text is smaller and less prominent than in the original; the coins lack the original's metallic shading/gradient; the arrows are taller and the spacing is looser. | j2: Coins are smaller relative to the text, and the vertical spacing is more spread out. The crane illustration is crude and reads as an abstract shape. Labels inside the coins are small, and the coin text is in a different font. The arrows and text are thinner and lighter than the KICE style. The coin shading and border detail are simplified.",
+ "confirm_rescued": false
+}

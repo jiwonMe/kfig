@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-미적분-p11-q28-f69",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-미적분-p11-q28-f69.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "S label placed to the left of OC, inside the shaded region, instead of to the right of the line; R label sits to the right of/above point R rather than to its left; θ angle arc is very small and the θ label sits farther from A; the dashed '2' arc dips deeper than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "S label sits left of segment OC instead of right; R label sits right of/above point R, inside the shaded region, instead of to its left; θ angle arc is very small/barely visible; the dashed dimension arc for 2 sags more than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: S label placed to the left of OC, inside the shaded region, instead of to the right of the line; R label sits to the right of/above point R rather than to its left; θ angle arc is very small and the θ label sits farther from A; the dashed '2' arc dips deeper than in the original | j2: S label sits left of segment OC instead of right; R label sits right of/above point R, inside the shaded region, instead of to its left; θ angle arc is very small/barely visible; the dashed dimension arc for 2 sags more than in the original",
+ "confirm_rescued": false
+}

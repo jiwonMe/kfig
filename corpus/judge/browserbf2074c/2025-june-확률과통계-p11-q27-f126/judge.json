@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn as folding chairs rather than the original's folding lawn chairs with armrests. The floor shading ellipse is larger and extends beyond the chairs. Labels are drawn upright, whereas the original rotates them with the chair backs (the 6 and 5 are rotated). The bottom two chairs show seat and back differently from the original's rear view. Six chairs in a circular arrangement are preserved, with the same numbers in the same positions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn as a different design (rigid folding chairs instead of camp chairs with armrests), so the chairs look somewhat stiff and their perspective is inconsistent; the shaded floor ellipse is much larger and extends beyond the chairs, whereas the original's shading sits inside the circle; label 5 sits near the edge of its chair back",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Chairs are drawn as folding chairs rather than the original's folding lawn chairs with armrests. The floor shading ellipse is larger and extends beyond the chairs. Labels are drawn upright, whereas the original rotates them with the chair backs (the 6 and 5 are rotated). The bottom two chairs show seat and back differently from the original's rear view. Six chairs in a circular arrangement are preserved, with the same numbers in the same positions. | j2: Chairs are drawn as a different design (rigid folding chairs instead of camp chairs with armrests), so the chairs look somewhat stiff and their perspective is inconsistent; the shaded floor ellipse is much larger and extends beyond the chairs, whereas the original's shading sits inside the circle; label 5 sits near the edge of its chair back",
+ "confirm_rescued": false
+}

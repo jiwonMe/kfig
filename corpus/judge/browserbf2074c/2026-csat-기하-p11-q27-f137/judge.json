@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p11-q27-f137",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-csat-기하-p11-q27-f137.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cylinder is taller and its ellipses are flatter than in the original. CB is nearly vertical, whereas the original slants slightly. The C1 label sits below the bottom centre instead of at the lower left. The A label is placed below and inside the point rather than to its left. Line weights are thinner overall, and the top ellipse is not emphasized as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Ellipses are noticeably flatter and the cylinder looks relatively taller than in the original. Segment CB is nearly vertical, while it is visibly slanted in the original. A sits lower on the base ellipse and its label is placed below the point instead of to the left. C1 is placed at bottom centre rather than lower-left. C2 is placed at the mid-left of the top ellipse rather than at its upper-left.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cylinder is taller and its ellipses are flatter than in the original. CB is nearly vertical, whereas the original slants slightly. The C1 label sits below the bottom centre instead of at the lower left. The A label is placed below and inside the point rather than to its left. Line weights are thinner overall, and the top ellipse is not emphasized as in the original. | j2: Ellipses are noticeably flatter and the cylinder looks relatively taller than in the original. Segment CB is nearly vertical, while it is visibly slanted in the original. A sits lower on the base ellipse and its label is placed below the point instead of to the left. C1 is placed at bottom centre rather than lower-left. C2 is placed at the mid-left of the top ellipse rather than at its upper-left.",
+ "confirm_rescued": false
+}

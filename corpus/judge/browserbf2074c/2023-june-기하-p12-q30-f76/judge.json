@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p12-q30-f76",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-기하-p12-q30-f76.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels sit slightly farther from the vertices than in the original. Line weight is slightly thinner. Both differences are minor.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels sit slightly farther from the vertices and are placed directly above or below them rather than diagonally offset. The line weight is slightly thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Labels sit slightly farther from the vertices than in the original. Line weight is slightly thinner. Both differences are minor. | j2: Labels sit slightly farther from the vertices and are placed directly above or below them rather than diagonally offset. The line weight is slightly thinner than the original.",
+ "confirm_rescued": false
+}

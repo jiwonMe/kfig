@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p12-q30-f118",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-csat-기하-p12-q30-f118.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Label font is slightly bolder (Computer Modern instead of KICE serif); otherwise none",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Line weight is slightly thinner than the original. The label font is a bold-ish serif instead of the original's lighter serif. Both differences are minor and cosmetic.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label font is slightly bolder (Computer Modern instead of KICE serif); otherwise none | j2: Line weight is slightly thinner than the original. The label font is a bold-ish serif instead of the original's lighter serif. Both differences are minor and cosmetic.",
+ "confirm_rescued": false
+}

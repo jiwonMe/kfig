@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p12-q29-f41",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-기하-p12-q29-f41.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The slanted line ends at the left vertical line instead of extending slightly past it. The dashed segments use longer dashes than the original's fine dashes. The image is slightly narrower overall.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "dashed lines CA and DB are heavier and more coarsely dashed than the original's fine dashes; the lower end of the line through A and B stops exactly on the vertical line instead of extending slightly past it; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The slanted line ends at the left vertical line instead of extending slightly past it. The dashed segments use longer dashes than the original's fine dashes. The image is slightly narrower overall. | j2: dashed lines CA and DB are heavier and more coarsely dashed than the original's fine dashes; the lower end of the line through A and B stops exactly on the vertical line instead of extending slightly past it; minor proportion differences",
+ "confirm_rescued": false
+}

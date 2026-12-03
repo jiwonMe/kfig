@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p12-q29-f146",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-june-기하-p12-q29-f146.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Hyperbola branches and y-axis are cropped lower, so P sits near the top of the figure instead of having curve extend well above it; slight proportion differences in vertical extent",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Vertical extent is cropped: the right hyperbola branch ends just past P instead of continuing well above it, and P sits at the top of the figure level with the y-axis arrow. Proportions are otherwise close to the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Hyperbola branches and y-axis are cropped lower, so P sits near the top of the figure instead of having curve extend well above it; slight proportion differences in vertical extent | j2: Vertical extent is cropped: the right hyperbola branch ends just past P instead of continuing well above it, and P sits at the top of the figure level with the y-axis arrow. Proportions are otherwise close to the original.",
+ "confirm_rescued": false
+}

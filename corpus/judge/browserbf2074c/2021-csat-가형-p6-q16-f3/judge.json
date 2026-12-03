@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p6-q16-f3",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-csat-가형-p6-q16-f3.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Figure is noticeably taller and narrower than the original, and the ratio of the P_n height to the P_{n+1} height differs somewhat. The y-intercept of the curve sits relatively higher. The origin label O is placed above the x-axis instead of below-left of the origin. The y=2^x label sits above the top of the curve rather than beside it.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Figure is taller and narrower than the original (stretched vertically). The y=2^x label sits above the curves at the top rather than to the left of them. The O label is placed above the x-axis instead of below-left of the origin. Line weights are slightly thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Figure is noticeably taller and narrower than the original, and the ratio of the P_n height to the P_{n+1} height differs somewhat. The y-intercept of the curve sits relatively higher. The origin label O is placed above the x-axis instead of below-left of the origin. The y=2^x label sits above the top of the curve rather than beside it. | j2: Figure is taller and narrower than the original (stretched vertically). The y=2^x label sits above the curves at the top rather than to the left of them. The O label is placed above the x-axis instead of below-left of the origin. Line weights are slightly thinner than in the original.",
+ "confirm_rescued": false
+}

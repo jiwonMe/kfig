@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p5-q13-f113",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-csat-기하-p5-q13-f113.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The 'y = f(x)' label sits against the curve near P, nearly colliding with it, whereas the original places it clear to the right. The A leader is a plain line without the arrowhead used in the original. Region A's shading is very thin and hard to see, appearing almost as a thick line along the y-axis. Slight proportion differences: the figure is narrower overall.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The curve passes through or touches the 'y = f(x)' label, causing a collision. The pointer to A is a plain curved line with no arrowhead, unlike the original arrow. Region A's shading is barely visible as a thin sliver along the y-axis. The y-axis segment beside region A looks heavier than in the original. The proportions are slightly wider and less tall.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The 'y = f(x)' label sits against the curve near P, nearly colliding with it, whereas the original places it clear to the right. The A leader is a plain line without the arrowhead used in the original. Region A's shading is very thin and hard to see, appearing almost as a thick line along the y-axis. Slight proportion differences: the figure is narrower overall. | j2: The curve passes through or touches the 'y = f(x)' label, causing a collision. The pointer to A is a plain curved line with no arrowhead, unlike the original arrow. Region A's shading is barely visible as a thin sliver along the y-axis. The y-axis segment beside region A looks heavier than in the original. The proportions are slightly wider and less tall.",
+ "confirm_rescued": false
+}

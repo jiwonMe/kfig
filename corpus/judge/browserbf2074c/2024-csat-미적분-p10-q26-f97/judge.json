@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-csat-미적분-p10-q26-f97.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Labels x=3/4π and x=5/4π are crammed together and nearly touch; the y=√((1−2x)cos x) label sits on or very near the x-axis, and its radical bar runs to the image edge; the darker shaded cross-section strip sits in a slightly different place relative to the line x=3π/4; overall proportions are somewhat compressed compared with the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels x=3/4π and x=5/4π nearly touch and crowd each other at the bottom. The y=√((1−2x)cos x) label sits right on the x-axis line, and its radical bar runs to the image edge. The solid is drawn somewhat narrower and taller, and its proportions are shifted relative to the axes. The darker shaded cross-section panel is darker and sits in a different place than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 4.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "Labels 'x=3/4π' and 'x=5/4π' sit almost touching each other and are crowded at the bottoms of the lines. The curve label y=√((1−2x)cos x) sits on or overlaps the x-axis, and its radical overline runs off the right edge. The solid is somewhat narrower and taller than in the original, with slightly different proportions.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 5.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The labels x=3/4π and x=5/4π sit too close together and nearly touch. The y=√((1−2x)cos x) label sits right on or against the x-axis line, and its radical bar is overly long. The overall proportions are somewhat compressed (the solid is narrower and the lines are steeper). The y-axis label is placed beside the arrow rather than at its tip.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Labels x=3/4π and x=5/4π are crammed together and nearly touch; the y=√((1−2x)cos x) label sits on or very near the x-axis, and its radical bar runs to the image edge; the darker shaded cross-section strip sits in a slightly different place relative to the line x=3π/4; overall proportions are somewhat compressed compared with the original | j2: The labels x=3/4π and x=5/4π nearly touch and crowd each other at the bottom. The y=√((1−2x)cos x) label sits right on the x-axis line, and its radical bar runs to the image edge. The solid is drawn somewhat narrower and taller, and its proportions are shifted relative to the axes. The darker shaded cross-section panel is darker and sits in a different place than in the original. || c1: Labels 'x=3/4π' and 'x=5/4π' sit almost touching each other and are crowded at the bottoms of the lines. The curve label y=√((1−2x)cos x) sits on or overlaps the x-axis, and its radical overline runs off the right edge. The solid is somewhat narrower and taller than in the original, with slightly different proportions. | c2: The labels x=3/4π and x=5/4π sit too close together and nearly touch. The y=√((1−2x)cos x) label sits right on or against the x-axis line, and its radical bar is overly long. The overall proportions are somewhat compressed (the solid is narrower and the lines are steeper). The y-axis label is placed beside the arrow rather than at its tip.",
+ "confirm_rescued": false
+}

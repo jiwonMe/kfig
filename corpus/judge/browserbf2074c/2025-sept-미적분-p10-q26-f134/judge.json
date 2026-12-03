@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-sept-미적분-p10-q26-f134.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The upper silhouette edge of the solid, joining the small left arc to the large arc, is missing or only a faint shaded blur instead of a solid line. The labels x=√(π/6) and x=√(π/2) are crowded close together. The shading shapes differ slightly from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Upper-left silhouette edge of the solid (from the small cross-section's top to the large semicircle) is missing; only a faint shading boundary remains. The two x= labels sit very close together, nearly touching. Shading tones differ slightly from the original, with the leftmost part lighter. Overall proportions are slightly compressed.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The upper silhouette edge of the solid, joining the small left arc to the large arc, is missing or only a faint shaded blur instead of a solid line. The labels x=√(π/6) and x=√(π/2) are crowded close together. The shading shapes differ slightly from the original. | j2: Upper-left silhouette edge of the solid (from the small cross-section's top to the large semicircle) is missing; only a faint shading boundary remains. The two x= labels sit very close together, nearly touching. Shading tones differ slightly from the original, with the leftmost part lighter. Overall proportions are slightly compressed.",
+ "confirm_rescued": false
+}

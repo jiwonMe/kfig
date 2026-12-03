@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p5-q13-f18",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-sept-가형-p5-q13-f18.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y-axis extends noticeably higher than in the original; the curve ends lower and less steep beyond B; the label y=2^{ax+b} sits close to the y=x label and the line end, so the two crowd each other; the shading is slightly lighter; the A and B intersections are proportionally similar",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Shading in the original covers the full trapezoid ACDB beneath the line y=x, including the sliver between the line and the curve; in the redraw that sliver is also shaded, so this is fine. The curve label y=2^{ax+b} sits next to y=x and is crowded, almost reading as a single label, and it is not placed clearly near the curve's end. The exponential curve ends lower and less steeply than in the original. The y-axis does not extend as far below the x-axis. The redraw is slightly wider overall.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: y-axis extends noticeably higher than in the original; the curve ends lower and less steep beyond B; the label y=2^{ax+b} sits close to the y=x label and the line end, so the two crowd each other; the shading is slightly lighter; the A and B intersections are proportionally similar | j2: Shading in the original covers the full trapezoid ACDB beneath the line y=x, including the sliver between the line and the curve; in the redraw that sliver is also shaded, so this is fine. The curve label y=2^{ax+b} sits next to y=x and is crowded, almost reading as a single label, and it is not placed clearly near the curve's end. The exponential curve ends lower and less steeply than in the original. The y-axis does not extend as far below the x-axis. The redraw is slightly wider overall.",
+ "confirm_rescued": false
+}

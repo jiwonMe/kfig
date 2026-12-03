@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p3-q8-f8",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-june-가형-p3-q8-f8.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "small chairs slightly larger relative to the table than in the original; otherwise the same 7-seat arrangement around the central circle",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles are slightly smaller relative to the central circle than in the original, with slightly larger gaps; otherwise the same layout of 7 seats around the table.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: small chairs slightly larger relative to the table than in the original; otherwise the same 7-seat arrangement around the central circle | j2: Small circles are slightly smaller relative to the central circle than in the original, with slightly larger gaps; otherwise the same layout of 7 seats around the table.",
+ "confirm_rescued": false
+}

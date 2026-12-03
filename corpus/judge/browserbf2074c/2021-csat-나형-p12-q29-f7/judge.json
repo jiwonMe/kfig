@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-csat-나형-p12-q29-f7.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original. The neck and ruffle are drawn differently. The rope is a flat grey strap instead of a twisted cord hanging down the side. The ball layout is slightly more compact, with the bottom row in a straight line. The die is drawn somewhat smaller. The ball numbers (3,4 / 4,4,3) and the die faces are conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag is flatter and wider, and the neck and drawstring are drawn differently (the rope is a thin grey band rather than a twisted cord). Ball arrangement is slightly more grid-like than in the original, though the numbers and counts match (3,4 / 4,4,3). The die is smaller and the dots on its faces are drawn slightly differently; it may be worth confirming the pip counts on both side faces.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and flatter than the original. The neck and ruffle are drawn differently. The rope is a flat grey strap instead of a twisted cord hanging down the side. The ball layout is slightly more compact, with the bottom row in a straight line. The die is drawn somewhat smaller. The ball numbers (3,4 / 4,4,3) and the die faces are conveyed correctly. | j2: Bag is flatter and wider, and the neck and drawstring are drawn differently (the rope is a thin grey band rather than a twisted cord). Ball arrangement is slightly more grid-like than in the original, though the numbers and counts match (3,4 / 4,4,3). The die is smaller and the dots on its faces are drawn slightly differently; it may be worth confirming the pip counts on both side faces.",
+ "confirm_rescued": false
+}

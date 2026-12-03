@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p10-q26-f6",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-csat-가형-p10-q26-f6.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "small circles sit slightly farther from the central circle than in the original; otherwise identical",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "small chairs sit slightly farther from the table relative to its size than in the original; otherwise the same layout: one large circle with six small circles placed top, bottom and at the four diagonals",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: small circles sit slightly farther from the central circle than in the original; otherwise identical | j2: small chairs sit slightly farther from the table relative to its size than in the original; otherwise the same layout: one large circle with six small circles placed top, bottom and at the four diagonals",
+ "confirm_rescued": false
+}

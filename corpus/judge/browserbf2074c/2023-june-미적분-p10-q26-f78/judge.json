@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-미적분-p10-q26-f78",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-미적분-p10-q26-f78.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "In R2 the B2 label overlaps the circle arc and lines at the point. The A2 label in R2 touches the line segment. The R1/R2 row labels sit slightly closer to the circle than in the original. Otherwise faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "In R2, the B2 label sits on the intersection point and overlaps the lines and the small circle O2. The A2 label in R2 is placed to the left of the point and touches the circle and lines. R1 and R2 labels sit closer to the circles than in the original. Line weights are slightly different.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: In R2 the B2 label overlaps the circle arc and lines at the point. The A2 label in R2 touches the line segment. The R1/R2 row labels sit slightly closer to the circle than in the original. Otherwise faithful. | j2: In R2, the B2 label sits on the intersection point and overlaps the lines and the small circle O2. The A2 label in R2 is placed to the left of the point and touches the circle and lines. R1 and R2 labels sit closer to the circles than in the original. Line weights are slightly different.",
+ "confirm_rescued": false
+}

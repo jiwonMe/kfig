@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-확률과통계-p10-q26-f87",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-확률과통계-p10-q26-f87.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Seats lack the darker inner ring/rim shading of the original (flat gray fill only); the seats are slightly larger relative to the table. Otherwise the 7 seats around the round table match in count and arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Chairs lack the inner darker ring/rim shading seen in the original (flat grey fill only); the chairs sit slightly farther from the table relative to its size, a minor proportion difference",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Seats lack the darker inner ring/rim shading of the original (flat gray fill only); the seats are slightly larger relative to the table. Otherwise the 7 seats around the round table match in count and arrangement. | j2: Chairs lack the inner darker ring/rim shading seen in the original (flat grey fill only); the chairs sit slightly farther from the table relative to its size, a minor proportion difference",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p4-q12-f37",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-기하-p4-q12-f37.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "dashed arcs bulge slightly more and have larger gaps around the labels 4 and 5; label font is slightly different (serif bold vs original); minor differences in dash pattern",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "dashed arcs bulge slightly more outward and have larger gaps around the labels 4 and 5; label fonts are slightly different; otherwise this matches the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: dashed arcs bulge slightly more and have larger gaps around the labels 4 and 5; label font is slightly different (serif bold vs original); minor differences in dash pattern | j2: dashed arcs bulge slightly more outward and have larger gaps around the labels 4 and 5; label fonts are slightly different; otherwise this matches the original",
+ "confirm_rescued": false
+}

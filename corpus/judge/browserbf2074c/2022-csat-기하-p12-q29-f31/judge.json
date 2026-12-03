@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p12-q29-f31",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p12-q29-f31.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Lines slightly thinner than the original; labels sit a bit farther from their vertices (B above, A below rather than level with the vertex), a cosmetic difference only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Labels sit slightly farther from vertices (B above-left, A/O below) than in the original; lines slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Lines slightly thinner than the original; labels sit a bit farther from their vertices (B above, A below rather than level with the vertex), a cosmetic difference only | j2: Labels sit slightly farther from vertices (B above-left, A/O below) than in the original; lines slightly thinner",
+ "confirm_rescued": false
+}

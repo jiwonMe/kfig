@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p8-q21-f82",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-기하-p8-q21-f82.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Label A sits above the x-axis instead of below it as in the original. Label C is on the left of the line rather than the right. The left decreasing line starts lower, so it is slightly shorter at the top. The curve and Q proportions are slightly different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label A is placed above the x-axis, on the right of the line, whereas the original puts it below the axis. Label C is to the left of the line rather than to the right. The left line starts lower and is shorter than in the original. The curve rises somewhat more steeply, giving slight proportion differences. The original is otherwise faithfully reproduced.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label A sits above the x-axis instead of below it as in the original. Label C is on the left of the line rather than the right. The left decreasing line starts lower, so it is slightly shorter at the top. The curve and Q proportions are slightly different. | j2: Label A is placed above the x-axis, on the right of the line, whereas the original puts it below the axis. Label C is to the left of the line rather than to the right. The left line starts lower and is shorter than in the original. The curve rises somewhat more steeply, giving slight proportion differences. The original is otherwise faithfully reproduced.",
+ "confirm_rescued": false
+}

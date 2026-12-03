@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-sept-가형-p6-q16-f19.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Curve is drawn with the same thin weight as the other lines, while the original uses a bold curve. Point spacing and proportions differ somewhat: P_n sits relatively closer to O and the steps are wider, though the figure is still mathematically consistent. The x-axis label 'x' sits very close to the P_{n+2} label.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "curve drawn with thinner line than original's bold curve; x-axis label crowds P_{n+2} label; slightly different proportions (Q_n higher relative to axis spacing); right-angle marks fine",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Curve is drawn with the same thin weight as the other lines, while the original uses a bold curve. Point spacing and proportions differ somewhat: P_n sits relatively closer to O and the steps are wider, though the figure is still mathematically consistent. The x-axis label 'x' sits very close to the P_{n+2} label. | j2: curve drawn with thinner line than original's bold curve; x-axis label crowds P_{n+2} label; slightly different proportions (Q_n higher relative to axis spacing); right-angle marks fine",
+ "confirm_rescued": false
+}

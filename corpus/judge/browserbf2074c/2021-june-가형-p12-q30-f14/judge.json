@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p12-q30-f14",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-june-가형-p12-q30-f14.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "vertical scale slightly compressed relative to the original; dashed lines have longer dashes and look a bit heavier; '-1' and 'O' labels sit close together; label '1' is close to the dashed line",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Dashes are slightly longer/heavier than in the original; the '1' label sits close to the dashed line and the curve; '-1' and 'O' are slightly crowded; the axis labels use a different font weight. All of these are minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: vertical scale slightly compressed relative to the original; dashed lines have longer dashes and look a bit heavier; '-1' and 'O' labels sit close together; label '1' is close to the dashed line | j2: Dashes are slightly longer/heavier than in the original; the '1' label sits close to the dashed line and the curve; '-1' and 'O' are slightly crowded; the axis labels use a different font weight. All of these are minor cosmetic differences.",
+ "confirm_rescued": false
+}

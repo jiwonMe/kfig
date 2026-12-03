@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-기하-p5-q13-f72.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "curve labels y=16^x and y=2^x are placed above the curve tops, side by side, instead of beside the curves; A label sits below-right of the point rather than to the right; curve strokes are slightly thinner than the original's; the original's y=16^x curve stays to the left of the y-axis label region with slightly different proportions (minor)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Curve labels y=16^x and y=2^x sit above the curve tops rather than beside them at mid-height as in the original. Label A is placed below-right of the point instead of to the right. Curves are drawn slightly thinner than in the original. Proportions are otherwise close.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: curve labels y=16^x and y=2^x are placed above the curve tops, side by side, instead of beside the curves; A label sits below-right of the point rather than to the right; curve strokes are slightly thinner than the original's; the original's y=16^x curve stays to the left of the y-axis label region with slightly different proportions (minor) | j2: Curve labels y=16^x and y=2^x sit above the curve tops rather than beside them at mid-height as in the original. Label A is placed below-right of the point instead of to the right. Curves are drawn slightly thinner than in the original. Proportions are otherwise close.",
+ "confirm_rescued": false
+}

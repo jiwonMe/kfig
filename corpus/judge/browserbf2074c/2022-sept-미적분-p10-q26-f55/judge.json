@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-sept-미적분-p10-q26-f55.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is smaller and narrower relative to the axes; the y-axis is much longer and extends far beyond the figure; the upper branch of the curve outside the solid is shorter or missing compared with the original; the cross-section proportions differ slightly; label spacing differs ('x = 1' vs 'x=1'), which is cosmetic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Solid is drawn smaller relative to the axes, and the x=1 and x=2 lines extend much farther; the y-axis is much longer and extends beyond the solid to the top right; the square cross-section and curve proportions differ slightly from the original; label spacing differs ('x = 1' vs 'x=1'), but this is cosmetic.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Solid is smaller and narrower relative to the axes; the y-axis is much longer and extends far beyond the figure; the upper branch of the curve outside the solid is shorter or missing compared with the original; the cross-section proportions differ slightly; label spacing differs ('x = 1' vs 'x=1'), which is cosmetic. | j2: Solid is drawn smaller relative to the axes, and the x=1 and x=2 lines extend much farther; the y-axis is much longer and extends beyond the solid to the top right; the square cross-section and curve proportions differ slightly from the original; label spacing differs ('x = 1' vs 'x=1'), but this is cosmetic.",
+ "confirm_rescued": false
+}

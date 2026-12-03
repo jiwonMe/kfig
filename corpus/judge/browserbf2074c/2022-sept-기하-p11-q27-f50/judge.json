@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-sept-기하-p11-q27-f50.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "BC tilts upward toward C, while in the original it is nearly horizontal and dips slightly; C sits noticeably higher relative to B. Edges AB, AC and BC are thin, whereas the original draws all solid edges equally bold; only AP and DP are emphasized in the redraw. The right-angle cube mark at D is smaller than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "BC is tilted upward toward C (C clearly higher than B), whereas in the original BC is nearly horizontal with C slightly lower; the overall shape is a bit wider and taller in proportion. The outer edges AB, AC and BC are drawn thin, while in the original all solid edges are equally thick; AP and DP are emphasized more heavily than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: BC tilts upward toward C, while in the original it is nearly horizontal and dips slightly; C sits noticeably higher relative to B. Edges AB, AC and BC are thin, whereas the original draws all solid edges equally bold; only AP and DP are emphasized in the redraw. The right-angle cube mark at D is smaller than in the original. | j2: BC is tilted upward toward C (C clearly higher than B), whereas in the original BC is nearly horizontal with C slightly lower; the overall shape is a bit wider and taller in proportion. The outer edges AB, AC and BC are drawn thin, while in the original all solid edges are equally thick; AP and DP are emphasized more heavily than in the original.",
+ "confirm_rescued": false
+}

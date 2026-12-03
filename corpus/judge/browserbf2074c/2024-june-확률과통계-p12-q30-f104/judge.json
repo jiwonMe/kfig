@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs: the redraw uses a regular 3-row grid instead of the original's scattered layout. Bag shape differs: narrower neck, a frilled rim instead of the gathered cloth top, and a flat rope instead of a twisted cord. Ball numbers and colours match the original (white 1, 2, 3, 4; dark 4, 5, 6, 7).",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Balls are arranged in a regular grid rather than the original's scattered layout (same numbers and colours: white 1,2,3,4; dark 4,5,6,7). The bag has a narrower neck and taller shape. The drawstring and tie are drawn differently. These are cosmetic differences only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs: the redraw uses a regular 3-row grid instead of the original's scattered layout. Bag shape differs: narrower neck, a frilled rim instead of the gathered cloth top, and a flat rope instead of a twisted cord. Ball numbers and colours match the original (white 1, 2, 3, 4; dark 4, 5, 6, 7). | j2: Balls are arranged in a regular grid rather than the original's scattered layout (same numbers and colours: white 1,2,3,4; dark 4,5,6,7). The bag has a narrower neck and taller shape. The drawstring and tie are drawn differently. These are cosmetic differences only.",
+ "confirm_rescued": false
+}

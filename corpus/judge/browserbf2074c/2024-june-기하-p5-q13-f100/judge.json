@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p5-q13-f100",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-june-기하-p5-q13-f100.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label E sits to the left of segment AC, while the original places it to the right; otherwise only minor font and proportion differences",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label E sits to the left of line AC, while the original places it to the right; this is minor. Proportions are otherwise very close.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label E sits to the left of segment AC, while the original places it to the right; otherwise only minor font and proportion differences | j2: Label E sits to the left of line AC, while the original places it to the right; this is minor. Proportions are otherwise very close.",
+ "confirm_rescued": false
+}

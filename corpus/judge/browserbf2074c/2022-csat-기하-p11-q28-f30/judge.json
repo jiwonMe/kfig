@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q28-f30",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p11-q28-f30.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Left parabola extends slightly past the left end of the x-axis. The y²=−4x label sits beside the curve's end rather than below the curve. The (y−a)²=4px label is placed above the curve top instead of to its right. Line weights are slightly thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "x-axis starts to the right of the left parabola's end, so it is shorter on the left than in the original; the y-axis does not extend below the x-axis; the (y-a)^2=4px label sits above the curve end instead of to its right; the y^2=-4x label sits outside the curve's end rather than below it; lines are slightly thinner than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Left parabola extends slightly past the left end of the x-axis. The y²=−4x label sits beside the curve's end rather than below the curve. The (y−a)²=4px label is placed above the curve top instead of to its right. Line weights are slightly thinner than the original. | j2: x-axis starts to the right of the left parabola's end, so it is shorter on the left than in the original; the y-axis does not extend below the x-axis; the (y-a)^2=4px label sits above the curve end instead of to its right; the y^2=-4x label sits outside the curve's end rather than below it; lines are slightly thinner than in the original",
+ "confirm_rescued": false
+}

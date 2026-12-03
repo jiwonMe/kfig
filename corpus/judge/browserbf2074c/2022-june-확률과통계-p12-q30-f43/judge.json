@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag outline is more pear-shaped, with a narrower neck and a flatter bottom. The drawstring is rendered as simplified flat ribbons rather than twisted rope. The tie wrap is a series of gray blocks. Ball positions are slightly shifted (ball 1 is closer to the other two). Otherwise the bag and the same three numbered gray balls are conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag body is more bell-shaped, with a narrower top and a flatter bottom. Ball 3 sits a bit higher and smaller relative to the others. The ball arrangement is slightly more compact. The drawstring/rope is drawn as a flat grey band instead of a twisted rope, and the knot around the neck differs. Ruffle details are simplified. The conveyed content (bag with balls 3, 2, 1) is the same.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag outline is more pear-shaped, with a narrower neck and a flatter bottom. The drawstring is rendered as simplified flat ribbons rather than twisted rope. The tie wrap is a series of gray blocks. Ball positions are slightly shifted (ball 1 is closer to the other two). Otherwise the bag and the same three numbered gray balls are conveyed correctly. | j2: Bag body is more bell-shaped, with a narrower top and a flatter bottom. Ball 3 sits a bit higher and smaller relative to the others. The ball arrangement is slightly more compact. The drawstring/rope is drawn as a flat grey band instead of a twisted rope, and the knot around the neck differs. Ruffle details are simplified. The conveyed content (bag with balls 3, 2, 1) is the same.",
+ "confirm_rescued": false
+}

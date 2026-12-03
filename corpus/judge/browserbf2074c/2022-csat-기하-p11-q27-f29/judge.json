@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p11-q27-f29.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Cube proportions differ: the front face ABFE is relatively larger and the receding depth edges are shorter and steeper, so the perspective looks flatter than the original. The H label sits below-right of the vertex instead of above-left as in the original. The figure is drawn noticeably larger overall.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 7.0,
+   "problems": "Depth offset of the back face is proportionally smaller (cube looks wider and flatter than the original). The H label sits below-right of the vertex instead of upper-left, close to the dashed lines.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cube proportions differ: the front face ABFE is relatively larger and the receding depth edges are shorter and steeper, so the perspective looks flatter than the original. The H label sits below-right of the vertex instead of above-left as in the original. The figure is drawn noticeably larger overall. | j2: Depth offset of the back face is proportionally smaller (cube looks wider and flatter than the original). The H label sits below-right of the vertex instead of upper-left, close to the dashed lines.",
+ "confirm_rescued": false
+}

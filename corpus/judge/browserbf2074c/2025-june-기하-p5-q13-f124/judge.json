@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-기하-p5-q13-f124",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-june-기하-p5-q13-f124.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "cubic label slightly crowds the curve near its top end; label spacing differs (y = mx + 2 has wider spacing); proportions slightly compressed vertically; line weights thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Slightly different aspect ratio (re-drawing is somewhat vertically compressed); the cubic label sits very close to the curve's upper end; label spacing ('y = mx + 2' vs 'y=mx+2') differs cosmetically",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: cubic label slightly crowds the curve near its top end; label spacing differs (y = mx + 2 has wider spacing); proportions slightly compressed vertically; line weights thinner | j2: Slightly different aspect ratio (re-drawing is somewhat vertically compressed); the cubic label sits very close to the curve's upper end; label spacing ('y = mx + 2' vs 'y=mx+2') differs cosmetically",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p12-q30-f147",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-june-기하-p12-q30-f147.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "labels sit slightly diagonally outside the corners rather than level with them; the label font looks a little heavier and the stroke relatively thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels sit slightly diagonally outside the corners rather than beside them; lines are a bit thinner than the original. Both differences are cosmetic only.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: labels sit slightly diagonally outside the corners rather than level with them; the label font looks a little heavier and the stroke relatively thinner than the original | j2: Labels sit slightly diagonally outside the corners rather than beside them; lines are a bit thinner than the original. Both differences are cosmetic only.",
+ "confirm_rescued": false
+}

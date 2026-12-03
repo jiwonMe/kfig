@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-june-기하-p4-q11-f99.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "In the original, the y=x^2 label sits to the right of the parabola's top end; in the redraw it sits left of and above the parabola end. Proportions differ slightly: the parabola is a bit narrower and the y-axis arrow sits lower relative to the curves. Minor font/spacing differences in the equation labels.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Curve labels y=x^2 and y=2tx-1 sit above the curve ends rather than beside them, and they are close together; label spacing is slightly looser than the original; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: In the original, the y=x^2 label sits to the right of the parabola's top end; in the redraw it sits left of and above the parabola end. Proportions differ slightly: the parabola is a bit narrower and the y-axis arrow sits lower relative to the curves. Minor font/spacing differences in the equation labels. | j2: Curve labels y=x^2 and y=2tx-1 sit above the curve ends rather than beside them, and they are close together; label spacing is slightly looser than the original; minor proportion differences",
+ "confirm_rescued": false
+}

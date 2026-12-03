@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-sept-기하-p1-q4-f129.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: label '-2' on the y-axis sits slightly closer to the axis. Font weight is slightly bolder. Otherwise essentially identical.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the axis-number font is bolder and heavier than the original; the open circles are slightly larger. Otherwise the curves, points, dashed guides and labels match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Minor: label '-2' on the y-axis sits slightly closer to the axis. Font weight is slightly bolder. Otherwise essentially identical. | j2: Minor: the axis-number font is bolder and heavier than the original; the open circles are slightly larger. Otherwise the curves, points, dashed guides and labels match.",
+ "confirm_rescued": false
+}

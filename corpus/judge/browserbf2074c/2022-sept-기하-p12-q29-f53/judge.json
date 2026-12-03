@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f53",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-sept-기하-p12-q29-f53.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Q label sits to the right of point Q, crowding the dashed line QH, rather than above-left as in the original; otherwise minor proportion differences only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Q label is placed to the right of point Q instead of the upper-left; the figure is slightly wider and the proportions differ a little; otherwise the figure matches the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Q label sits to the right of point Q, crowding the dashed line QH, rather than above-left as in the original; otherwise minor proportion differences only | j2: Q label is placed to the right of point Q instead of the upper-left; the figure is slightly wider and the proportions differ a little; otherwise the figure matches the original",
+ "confirm_rescued": false
+}

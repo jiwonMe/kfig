@@ -1,0 +1,56 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-june-기하-p3-q10-f98.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Right branch of the curve is truncated: it ends well below the local maximum, whereas the original rises above the maximum's height to the top of the figure. Q label is placed above the x-axis, left of the crossing; the original puts it below-right. The y=f(x) label sits lower and to the left instead of at the top end of the curve. The y-axis extends further below the axis than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Right branch of the curve is truncated well below the height of the local maximum, while the original rises above it to the top of the figure. Q label is placed above the axis on the left of the curve instead of below-right. The y=f(x) label sits left of the curve end rather than to its right. The x-axis segment from O to Q is drawn thicker than the rest of the axis.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Right branch of the curve stops much lower (well below the max height) than in the original, where it rises to about the top of the figure. The Q label sits above the x-axis, left of the curve, instead of below-right as in the original. The y=f(x) label is lower and positioned differently. The figure's aspect ratio is narrower. The x-axis segment along the shaded region is drawn heavier.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Right branch of the curve is cut off well below the height of the local maximum; in the original it rises above the maximum to the top of the figure. Label Q sits above the x-axis, left of the curve, instead of below the axis to the right of the crossing. The y=f(x) label is placed much lower, matching the truncated branch. The x-axis segment bounding the shaded regions is drawn noticeably thicker than the rest of the axis.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Right branch of the curve is truncated: it ends well below the local maximum, whereas the original rises above the maximum's height to the top of the figure. Q label is placed above the x-axis, left of the crossing; the original puts it below-right. The y=f(x) label sits lower and to the left instead of at the top end of the curve. The y-axis extends further below the axis than in the original. | j2: Right branch of the curve is truncated well below the height of the local maximum, while the original rises above it to the top of the figure. Q label is placed above the axis on the left of the curve instead of below-right. The y=f(x) label sits left of the curve end rather than to its right. The x-axis segment from O to Q is drawn thicker than the rest of the axis. || c1: Right branch of the curve stops much lower (well below the max height) than in the original, where it rises to about the top of the figure. The Q label sits above the x-axis, left of the curve, instead of below-right as in the original. The y=f(x) label is lower and positioned differently. The figure's aspect ratio is narrower. The x-axis segment along the shaded region is drawn heavier. | c2: Right branch of the curve is cut off well below the height of the local maximum; in the original it rises above the maximum to the top of the figure. Label Q sits above the x-axis, left of the curve, instead of below the axis to the right of the crossing. The y=f(x) label is placed much lower, matching the truncated branch. The x-axis segment bounding the shaded regions is drawn noticeably thicker than the rest of the axis.",
+ "confirm_rescued": false
+}

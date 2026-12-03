@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p12-q30-f32",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p12-q30-f32.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "The sphere outline is noticeably heavier than in the original. The front equator arc is thinner than the sphere outline, while in the original both have the same weight. The equator ellipse is somewhat flatter than in the original. The x-axis is shorter, and its label sits below the arrow rather than beside it. Dash patterns differ slightly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "sphere outline drawn noticeably thicker than in the original; equator front arc thinner than the original's bold arc; equator ellipse slightly flatter; x-axis shorter",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The sphere outline is noticeably heavier than in the original. The front equator arc is thinner than the sphere outline, while in the original both have the same weight. The equator ellipse is somewhat flatter than in the original. The x-axis is shorter, and its label sits below the arrow rather than beside it. Dash patterns differ slightly. | j2: sphere outline drawn noticeably thicker than in the original; equator front arc thinner than the original's bold arc; equator ellipse slightly flatter; x-axis shorter",
+ "confirm_rescued": false
+}

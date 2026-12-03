@@ -1,0 +1,15 @@
+fid	score	confirm_score	cause	pass_without_confirm	problem
+2023-june-기하-p11-q27-f74	3.0	3.0	judged_below_7	False	Figure is vertically flipped: BC is on top and AD on the bottom, so the trapezoid is upside down.
+2021-csat-가형-p10-q24-f5	5.5	6.0	judged_below_7	False	Triangle is noticeably steeper (angle CAB ≈41° vs ≈34° in original), so proportions differ; θ label is crammed inside the narrow angle at A and collides with the lines instead o...
+2023-sept-미적분-p10-q26-f89	5.5	6.0	judged_below_7	False	The solid's top edges are drawn as straight lines, giving a roof shape; in the original the top surface is curved to follow the square sizes.
+2022-june-확률과통계-p12-q29-f42	6.0	6.0	judged_below_7	False	Chairs are crudely drawn: leg frames splay oddly and are disconnected from the seats, and the side chairs (2, 1) have distorted leg geometry.
+2023-csat-미적분-p10-q26-f67	6.0	6.0	judged_below_7	False	Stray extra arrowhead in the middle of the y-axis where it meets the top curve.
+2024-csat-미적분-p10-q26-f97	6.0	5.5	judged_below_7	False	Labels x=3/4π and x=5/4π are crammed together and nearly touch; the y=√((1−2x)cos x) label sits on or very near the x-axis, and its radical bar runs to the image edge; the darke...
+2024-sept-확률과통계-p12-q29-f111	6.0	6.0	judged_below_7	False	Flip arrow is redrawn as a tall, nearly circular open loop with the arrowhead at the lower left, instead of the flat horizontal elliptical loop with the arrowhead at the upper l...
+2021-june-가형-p6-q16-f9	6.5	6.0	judged_below_7	False	The x=k line sits much farther from the y-axis than in the original, where k is small and close to the y-axis.
+2022-csat-기하-p3-q9-f25	6.5	6.0	judged_below_7	False	Upper curve begins much further right and lower than in the original, which also leaves the left side of the figure empty and changes the proportions.
+2022-sept-기하-p8-q21-f48	6.5	6.5	judged_below_7	False	The label 'y=-x+4' is placed at the upper-left end of the line, touching the line.
+2023-csat-기하-p3-q10-f58	6.5	6.0	judged_below_7	False	Cubic meets the line x=2 only at the very top of the figure.
+2024-csat-확률과통계-p11-q28-f96	6.5	6.0	judged_below_7	False	Box B's interior edges are drawn oddly: the inner vertical/horizontal line arrangement does not match the original's open-box perspective.
+2024-june-기하-p3-q10-f98	6.5	6.5	judged_below_7	False	Right branch of the curve is truncated: it ends well below the local maximum, whereas the original rises above the maximum's height to the top of the figure.
+2026-sept-기하-p1-q4-f151	6.5	6.5	judged_below_7	False	x-axis label '−1' is shifted left from x=−1 (sits about at −1.4) and crowds against '−2'; y-axis '−1' label nearly touches the open circle at (0,−1); curve line weight slightly ...

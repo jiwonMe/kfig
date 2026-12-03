@@ -1,0 +1,56 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p3-q9-f25.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Upper curve begins much further right and lower than in the original, which also leaves the left side of the figure empty and changes the proportions. Lower curve likewise starts further right. Label Q is placed above-left of the intersection instead of below as in the original. Curve labels sit outside and above the curve ends rather than beside the curves. The x-axis does not extend as far left as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves start much farther right than in the original, and the x-axis begins further right, so the left portion of the figure is missing and proportions change. Both curve labels sit outside, above and left of the curve ends, instead of beside the curves. Q is labeled above-left of the intersection rather than below-left. The upper curve's label touches the start of the curve. The y=2x+k label nearly collides with the line's top end.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves begin further right than in the original and do not extend to the left edge, so the figure is narrower and the proportions shift. The upper curve's label sits at its left endpoint rather than beside the curve. The upper curve's label also nearly touches the curve start, and the lower curve's label likewise sits at its endpoint. Q is placed above-left of the intersection instead of below. The line is drawn with a thinner weight than the curves, unlike the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves begin further right than in the original; the upper curve starts below its label instead of from the upper-left corner, which changes the proportions. Q is placed above-left of the intersection instead of below-left. The curve labels sit at the curve endpoints rather than beside the curves, and the label 'y=2x+k' crowds the y-axis area. Line weights are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Upper curve begins much further right and lower than in the original, which also leaves the left side of the figure empty and changes the proportions. Lower curve likewise starts further right. Label Q is placed above-left of the intersection instead of below as in the original. Curve labels sit outside and above the curve ends rather than beside the curves. The x-axis does not extend as far left as in the original. | j2: Curves start much farther right than in the original, and the x-axis begins further right, so the left portion of the figure is missing and proportions change. Both curve labels sit outside, above and left of the curve ends, instead of beside the curves. Q is labeled above-left of the intersection rather than below-left. The upper curve's label touches the start of the curve. The y=2x+k label nearly collides with the line's top end. || c1: Curves begin further right than in the original and do not extend to the left edge, so the figure is narrower and the proportions shift. The upper curve's label sits at its left endpoint rather than beside the curve. The upper curve's label also nearly touches the curve start, and the lower curve's label likewise sits at its endpoint. Q is placed above-left of the intersection instead of below. The line is drawn with a thinner weight than the curves, unlike the original. | c2: Curves begin further right than in the original; the upper curve starts below its label instead of from the upper-left corner, which changes the proportions. Q is placed above-left of the intersection instead of below-left. The curve labels sit at the curve endpoints rather than beside the curves, and the label 'y=2x+k' crowds the y-axis area. Line weights are thinner than in the original.",
+ "confirm_rescued": false
+}

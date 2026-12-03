@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p8-q20-f11",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2021-june-가형-p8-q20-f11.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Angle-bisector dots sit slightly farther from vertex A than in the original; the shaded segment under D2C2 in R2 is very faint or possibly missing; the left ellipsis is shifted right; minor proportion differences only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "In R2 the small circular segment below chord D2C2 appears unshaded, while the original shades it; the angle-bisector dots sit slightly farther from A than in the original; the vertical ellipsis dots are positioned differently.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle-bisector dots sit slightly farther from vertex A than in the original; the shaded segment under D2C2 in R2 is very faint or possibly missing; the left ellipsis is shifted right; minor proportion differences only | j2: In R2 the small circular segment below chord D2C2 appears unshaded, while the original shades it; the angle-bisector dots sit slightly farther from A than in the original; the vertical ellipsis dots are positioned differently.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-미적분-p12-q29-f92",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-미적분-p12-q29-f92.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "label f(x)=e^x+x sits tight against the curve, its 'f' nearly touching the line; wider spacing around '=' and '+' than in the original; slightly different proportions overall",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "function label sits slightly closer to/touching the curve than in the original; label spacing is wider ('f(x) = e^x + x' vs the tighter original); 'O' is placed slightly differently; arrowheads are slightly heavier",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: label f(x)=e^x+x sits tight against the curve, its 'f' nearly touching the line; wider spacing around '=' and '+' than in the original; slightly different proportions overall | j2: function label sits slightly closer to/touching the curve than in the original; label spacing is wider ('f(x) = e^x + x' vs the tighter original); 'O' is placed slightly differently; arrowheads are slightly heavier",
+ "confirm_rescued": false
+}

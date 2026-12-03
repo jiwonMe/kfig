@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-미적분-p11-q28-f45",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-june-미적분-p11-q28-f45.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Q sits noticeably lower relative to the semicircle (about 1.2r above B instead of about 1.55r), so triangle PQR and the g(θ) region are smaller and flatter; P is at a slightly different angle; the g(θ) leader is a curve without a clear arrowhead; the θ label sits farther from A than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Figure is flatter: θ is smaller and Q sits relatively lower above B. The g(θ) pointer is a plain curve with no arrowhead. The angle arc at A for θ is barely visible. The f(θ) label sits close to segment AP. Label fonts differ, with a bold-looking Q.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Q sits noticeably lower relative to the semicircle (about 1.2r above B instead of about 1.55r), so triangle PQR and the g(θ) region are smaller and flatter; P is at a slightly different angle; the g(θ) leader is a curve without a clear arrowhead; the θ label sits farther from A than in the original | j2: Figure is flatter: θ is smaller and Q sits relatively lower above B. The g(θ) pointer is a plain curve with no arrowhead. The angle arc at A for θ is barely visible. The f(θ) label sits close to segment AP. Label fonts differ, with a bold-looking Q.",
+ "confirm_rescued": false
+}

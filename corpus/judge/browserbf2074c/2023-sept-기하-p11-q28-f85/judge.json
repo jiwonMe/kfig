@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p11-q28-f85",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-sept-기하-p11-q28-f85.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: overall aspect slightly wider/shorter than the original; C2 label sits slightly above the curve end; F2 is placed a bit more centrally relative to C2's vertex",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the figure is slightly wider relative to its height, and the y-axis extends a little less above C2 than in the original. The C2 label sits slightly higher, above the curve's end. All objects, points and labels match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: overall aspect slightly wider/shorter than the original; C2 label sits slightly above the curve end; F2 is placed a bit more centrally relative to C2's vertex | j2: Minor proportion differences: the figure is slightly wider relative to its height, and the y-axis extends a little less above C2 than in the original. The C2 label sits slightly higher, above the curve's end. All objects, points and labels match.",
+ "confirm_rescued": false
+}

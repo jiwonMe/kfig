@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball counts and numbers match (white 1–5, black 2–6), but the balls are in a different arrangement: a 3×3 grid plus one extra ball instead of the original scattered layout. The bag is much wider and flatter than the original rounded bag. The neck and rope tie are drawn differently, with a single thin cord in place of the thick braided rope.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball colours and numbers match (white 1,2,3,4,5; black 2,3,4,5,6), but the balls are in a regular grid instead of the original scattered layout. The bag is wider and flatter than the original. The drawstring rope is thinner and differently drawn.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball counts and numbers match (white 1–5, black 2–6), but the balls are in a different arrangement: a 3×3 grid plus one extra ball instead of the original scattered layout. The bag is much wider and flatter than the original rounded bag. The neck and rope tie are drawn differently, with a single thin cord in place of the thick braided rope. | j2: Ball colours and numbers match (white 1,2,3,4,5; black 2,3,4,5,6), but the balls are in a regular grid instead of the original scattered layout. The bag is wider and flatter than the original. The drawstring rope is thinner and differently drawn.",
+ "confirm_rescued": false
+}

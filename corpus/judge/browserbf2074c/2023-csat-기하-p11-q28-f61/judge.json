@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p11-q28-f61",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-기하-p11-q28-f61.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Curve label C is placed at the upper left beside the left branch instead of the upper right beside the right branch. F is placed above the x-axis instead of below it as in the original. The line through A extends slightly farther upward than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C sits beside the left branch at top-left; in the original it is beside the right branch at top-right. Label F is placed above the x-axis instead of below it. The upper hyperbola branches are slightly shorter. The line through A extends higher than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Curve label C is placed at the upper left beside the left branch instead of the upper right beside the right branch. F is placed above the x-axis instead of below it as in the original. The line through A extends slightly farther upward than in the original. | j2: Label C sits beside the left branch at top-left; in the original it is beside the right branch at top-right. Label F is placed above the x-axis instead of below it. The upper hyperbola branches are slightly shorter. The line through A extends higher than in the original.",
+ "confirm_rescued": false
+}

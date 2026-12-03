@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p5-q14-f114",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2025-csat-기하-p5-q14-f114.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "D and E labels placed below/inside rather than left/right of points as in original (D below the point, E below-left inside circle); O label placed at right of circle mid-height instead of upper right; circle slightly larger relative to triangle",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "D label sits below point D instead of to its left; E label sits below E instead of to its right; O label is at the circle's middle-right instead of upper-right",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: D and E labels placed below/inside rather than left/right of points as in original (D below the point, E below-left inside circle); O label placed at right of circle mid-height instead of upper right; circle slightly larger relative to triangle | j2: D label sits below point D instead of to its left; E label sits below E instead of to its right; O label is at the circle's middle-right instead of upper-right",
+ "confirm_rescued": false
+}

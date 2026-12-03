@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2026-june-미적분-p11-q27-f150.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Dark region is noticeably lighter gray than in the original; an extra solid line separates the light and dark bands, which the original shows only as a tone change; the '2' label sits below the dashed arc instead of in a gap within it; the dashes are heavier than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Lower shaded region is a noticeably lighter gray than the original's dark gray, which weakens the contrast between the two shaded bands; an explicit solid line is drawn between the light and dark regions where the original shows only a shading change; the dashed base arc and its '2' label sit slightly lower than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Dark region is noticeably lighter gray than in the original; an extra solid line separates the light and dark bands, which the original shows only as a tone change; the '2' label sits below the dashed arc instead of in a gap within it; the dashes are heavier than in the original | j2: Lower shaded region is a noticeably lighter gray than the original's dark gray, which weakens the contrast between the two shaded bands; an explicit solid line is drawn between the light and dark regions where the original shows only a shading change; the dashed base arc and its '2' label sit slightly lower than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-미적분-p12-q30-f112",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2024-sept-미적분-p12-q30-f112.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "C sits closer to the circle's centre (about 0.40 of AB from A vs about 0.33 in the original); θ label is placed farther from the vertex with a smaller angle arc; line weights are thinner than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "C sits closer to the circle's centre than in the original (about 0.2r left of centre vs about 0.35r). P and Q sit further right, so the triangle proportions differ somewhat. The angle arc at C is smaller than the original's. The θ label is placed farther from vertex C. Lines are slightly thinner than the original's.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: C sits closer to the circle's centre (about 0.40 of AB from A vs about 0.33 in the original); θ label is placed farther from the vertex with a smaller angle arc; line weights are thinner than the original | j2: C sits closer to the circle's centre than in the original (about 0.2r left of centre vs about 0.35r). P and Q sit further right, so the triangle proportions differ somewhat. The angle arc at C is smaller than the original's. The θ label is placed farther from vertex C. Lines are slightly thinner than the original's.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-확률과통계-p9-q24-f77",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-june-확률과통계-p9-q24-f77.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card styling simplified (plain rounded rectangles without the gray-band metallic frame and corner rivets); in bag A the cards sit in the upper-middle of the bag rather than the centre; bag shape is more pear-like with a taller narrow neck; the rope is drawn as a flat band rather than a twisted cord. Same items, counts and numbers are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles without the original's framed card style (grey bands, corner dots); bag shape is slightly more pear-shaped/taller; rope drawn as a flat band rather than a twisted cord; cards in bag A sit a bit higher than in the original. Counts, numbers and arrangement are all correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card styling simplified (plain rounded rectangles without the gray-band metallic frame and corner rivets); in bag A the cards sit in the upper-middle of the bag rather than the centre; bag shape is more pear-like with a taller narrow neck; the rope is drawn as a flat band rather than a twisted cord. Same items, counts and numbers are conveyed. | j2: Cards are plain rounded rectangles without the original's framed card style (grey bands, corner dots); bag shape is slightly more pear-shaped/taller; rope drawn as a flat band rather than a twisted cord; cards in bag A sit a bit higher than in the original. Counts, numbers and arrangement are all correct.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Ball counts per bag are correct (A: 2 white and 3 black; B: 3 white and 2 black), but the balls sit in neat rows rather than the original's scattered layout. The bags are wider and flatter than the original, and the drawstring and neck are drawn differently. The black balls are gradient-shaded grey spheres instead of flat solid black. The die is slightly smaller, with simpler pips.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bags are wider and flatter than the original, and the drawstring/neck is drawn differently. The balls sit in two neat rows instead of the original scattered layout, though the counts are correct (A: 2 white, 4 black; B: 3 white, 3 black). Black balls use a gradient shading rather than solid black. The die's top pip is larger and its proportions differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball counts per bag are correct (A: 2 white and 3 black; B: 3 white and 2 black), but the balls sit in neat rows rather than the original's scattered layout. The bags are wider and flatter than the original, and the drawstring and neck are drawn differently. The black balls are gradient-shaded grey spheres instead of flat solid black. The die is slightly smaller, with simpler pips. | j2: Bags are wider and flatter than the original, and the drawstring/neck is drawn differently. The balls sit in two neat rows instead of the original scattered layout, though the counts are correct (A: 2 white, 4 black; B: 3 white, 3 black). Black balls use a gradient shading rather than solid black. The die's top pip is larger and its proportions differ slightly.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p11-q27-f60",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2023-csat-기하-p11-q27-f60.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Plane parallelogram is noticeably more slanted and relatively narrower than the original; the plane outline is drawn as thick as the lines, whereas the original uses a thinner plane edge; the figure proportions are slightly compressed overall",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Plane α is drawn narrower with steeper slanted sides than the original's wide, shallow parallelogram, so the overall proportions differ. The plane outline uses the same heavy stroke as the lines; in the original the plane edges are thinner than lines AB and AC.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Plane parallelogram is noticeably more slanted and relatively narrower than the original; the plane outline is drawn as thick as the lines, whereas the original uses a thinner plane edge; the figure proportions are slightly compressed overall | j2: Plane α is drawn narrower with steeper slanted sides than the original's wide, shallow parallelogram, so the overall proportions differ. The plane outline uses the same heavy stroke as the lines; in the original the plane edges are thinner than lines AB and AC.",
+ "confirm_rescued": false
+}

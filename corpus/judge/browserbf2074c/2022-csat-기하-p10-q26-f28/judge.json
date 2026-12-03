@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p10-q26-f28",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browserbf2074c/pngs/2022-csat-기하-p10-q26-f28.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label C is placed outside the circle at its left side rather than inside near its lower left as in the original; line weights are slightly thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label C is placed at the left middle of the circle instead of the lower-left position used in the original. There are also slight scale and cropping differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label C is placed outside the circle at its left side rather than inside near its lower left as in the original; line weights are slightly thinner than the original. | j2: Label C is placed at the left middle of the circle instead of the lower-left position used in the original. There are also slight scale and cropping differences.",
+ "confirm_rescued": false
+}
