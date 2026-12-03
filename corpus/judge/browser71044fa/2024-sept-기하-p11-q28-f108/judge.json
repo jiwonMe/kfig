@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p11-q28-f108",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-sept-기하-p11-q28-f108.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C has no arrow/leader and sits at the disk's right edge instead of pointing to the circle's front rim. The front lower edge of the shaded disk is fully solid, whereas the original has a dashed left portion. Q is labelled below the point rather than to its right. S and T labels sit somewhat farther from their spheres. P sits a bit further inside the disk than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Label C sits at the disk's right end and lacks the original's curved leader arrow pointing to the front edge. The disk's front lower edge appears solid all the way across, whereas in the original part of it seems dashed. The outer sphere outlines are thinner than the original's bold strokes. P is positioned slightly differently, sitting more on the dashed arc. S and T label placement differs slightly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label C has no arrow/leader and sits at the disk's right edge instead of pointing to the circle's front rim. The front lower edge of the shaded disk is fully solid, whereas the original has a dashed left portion. Q is labelled below the point rather than to its right. S and T labels sit somewhat farther from their spheres. P sits a bit further inside the disk than in the original. | j2: Label C sits at the disk's right end and lacks the original's curved leader arrow pointing to the front edge. The disk's front lower edge appears solid all the way across, whereas in the original part of it seems dashed. The outer sphere outlines are thinner than the original's bold strokes. P is positioned slightly differently, sitting more on the dashed arc. S and T label placement differs slightly.",
+ "confirm_rescued": false
+}

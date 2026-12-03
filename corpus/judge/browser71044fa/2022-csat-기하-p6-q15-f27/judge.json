@@ -1,0 +1,56 @@
+{
+ "fid": "2022-csat-기하-p6-q15-f27",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p6-q15-f27.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Angle arcs at O1 and O2 are much smaller than in the original. At O1 the θ1 and θ2 arcs look like one tiny arc, so the two angles are hard to tell apart. The θ1, θ2 and θ3 labels sit far from their tiny arcs (θ2 is nearly halfway to O2, θ3 is well left of O2), which weakens the label-angle association. Line weights are slightly thinner than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Angle arcs at O1 are tiny, and only one small arc is visible instead of two separate arcs for θ1 and θ2. The θ1 and θ2 labels sit far from vertex O1 (θ2 is near the middle of O1O2), so it is unclear which angles they mark. The θ3 arc at O2 is much smaller than in the original. Line weights are slightly thinner than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Angle arcs are tiny compared with the original, and it is unclear whether separate arcs for θ1 and θ2 at O1 are drawn at all (θ1's arc appears missing). The θ1 and θ2 labels sit far from vertex O1, so their angles are ambiguous; θ2 is placed far along O1O2 instead of between O1C and O1O2. θ3's arc at O2 is tiny and its label is far from it. Lines are slightly thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 5.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Angle arcs at O1 and O2 are tiny, unlike the clear medium-radius arcs in the original; the θ1 arc may be missing or merged with the θ2 arc. Labels θ1, θ2 and θ3 sit far from their vertices: θ2 is midway along O1O2 and θ1 is near the middle of AO1. Their attachment to specific angles is ambiguous. The θ3 arc at O2 is much smaller than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Angle arcs at O1 and O2 are much smaller than in the original. At O1 the θ1 and θ2 arcs look like one tiny arc, so the two angles are hard to tell apart. The θ1, θ2 and θ3 labels sit far from their tiny arcs (θ2 is nearly halfway to O2, θ3 is well left of O2), which weakens the label-angle association. Line weights are slightly thinner than the original. | j2: Angle arcs at O1 are tiny, and only one small arc is visible instead of two separate arcs for θ1 and θ2. The θ1 and θ2 labels sit far from vertex O1 (θ2 is near the middle of O1O2), so it is unclear which angles they mark. The θ3 arc at O2 is much smaller than in the original. Line weights are slightly thinner than the original. || c1: Angle arcs are tiny compared with the original, and it is unclear whether separate arcs for θ1 and θ2 at O1 are drawn at all (θ1's arc appears missing). The θ1 and θ2 labels sit far from vertex O1, so their angles are ambiguous; θ2 is placed far along O1O2 instead of between O1C and O1O2. θ3's arc at O2 is tiny and its label is far from it. Lines are slightly thinner than in the original. | c2: Angle arcs at O1 and O2 are tiny, unlike the clear medium-radius arcs in the original; the θ1 arc may be missing or merged with the θ2 arc. Labels θ1, θ2 and θ3 sit far from their vertices: θ2 is midway along O1O2 and θ1 is near the middle of AO1. Their attachment to specific angles is ambiguous. The θ3 arc at O2 is much smaller than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-기하-p7-q20-f106",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-sept-기하-p7-q20-f106.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "angle arc marks at A and C are very small; 2π/3 label sits slightly farther from A than in the original; minor proportion differences only",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "angle arcs at A and C slightly smaller; 2/3π label positioned slightly farther from the arc at A; otherwise matches",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle arc marks at A and C are very small; 2π/3 label sits slightly farther from A than in the original; minor proportion differences only | j2: angle arcs at A and C slightly smaller; 2/3π label positioned slightly farther from the arc at A; otherwise matches",
+ "confirm_rescued": false
+}

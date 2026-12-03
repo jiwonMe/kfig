@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p11-q27-f50",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-기하-p11-q27-f50.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "BC is noticeably tilted (C much higher than B), whereas BC is nearly horizontal in the original; the overall proportions are slightly wider; AP and DP are drawn thicker than the other solid edges, while the original uses uniform weight; the right-angle cube mark at D is small",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "BC slopes upward toward C instead of being nearly horizontal (C sits noticeably higher than B), which changes the base proportions; outer edges AB, AC, BC are drawn thin while AP and DP are bold, whereas the original uses uniform bold solid edges",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: BC is noticeably tilted (C much higher than B), whereas BC is nearly horizontal in the original; the overall proportions are slightly wider; AP and DP are drawn thicker than the other solid edges, while the original uses uniform weight; the right-angle cube mark at D is small | j2: BC slopes upward toward C instead of being nearly horizontal (C sits noticeably higher than B), which changes the base proportions; outer edges AB, AC, BC are drawn thin while AP and DP are bold, whereas the original uses uniform bold solid edges",
+ "confirm_rescued": false
+}

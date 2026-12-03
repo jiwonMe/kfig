@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p8-q19-f22",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-sept-나형-p8-q19-f22.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag illustration is simplified: the neck ruffle and rope are drawn differently, with the rope wrapping the neck as a band instead of the original's separate knots. Cards have only a single border and drop shadow, while the original has a double-frame inner border with gray shading. The bag shape is slightly wider at the bottom. Same six cards numbered 1-6 in a 2x3 arrangement.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is somewhat different: the neck is narrower and taller, and the body is more bell-shaped. The cards have rounded single borders with drop shadows instead of the original's double-bordered gray frames. The rope is drawn as a simpler gray band and does not loop around the neck the way the original does. The gathered top is less detailed. All six cards, the numbers 1–6 and their 2×3 arrangement are correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag illustration is simplified: the neck ruffle and rope are drawn differently, with the rope wrapping the neck as a band instead of the original's separate knots. Cards have only a single border and drop shadow, while the original has a double-frame inner border with gray shading. The bag shape is slightly wider at the bottom. Same six cards numbered 1-6 in a 2x3 arrangement. | j2: Bag shape is somewhat different: the neck is narrower and taller, and the body is more bell-shaped. The cards have rounded single borders with drop shadows instead of the original's double-bordered gray frames. The rope is drawn as a simpler gray band and does not loop around the neck the way the original does. The gathered top is less detailed. All six cards, the numbers 1–6 and their 2×3 arrangement are correct.",
+ "confirm_rescued": false
+}

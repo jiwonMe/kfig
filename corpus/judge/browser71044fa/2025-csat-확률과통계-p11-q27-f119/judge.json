@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-확률과통계-p11-q27-f119",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-csat-확률과통계-p11-q27-f119.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Cards are plain rounded rectangles with a drop shadow rather than framed plates with corner dots and a shaded bottom band; the bag neck and drawstring are simplified, with a straight cord instead of a twisted rope; the cards are slightly larger and closer together; the bag shape is a bit narrower at the top.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape and cards match in count, numbers and 2-3 arrangement. Cards are plain rounded rectangles with a drop shadow; the original's cards have a frame, grey bottom band and corner rivets. The rope is simplified to a thin grey band with a different tie and tassel. Cards sit slightly lower and are a bit larger relative to the bag.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cards are plain rounded rectangles with a drop shadow rather than framed plates with corner dots and a shaded bottom band; the bag neck and drawstring are simplified, with a straight cord instead of a twisted rope; the cards are slightly larger and closer together; the bag shape is a bit narrower at the top. | j2: Bag shape and cards match in count, numbers and 2-3 arrangement. Cards are plain rounded rectangles with a drop shadow; the original's cards have a frame, grey bottom band and corner rivets. The rope is simplified to a thin grey band with a different tie and tassel. Cards sit slightly lower and are a bit larger relative to the bag.",
+ "confirm_rescued": false
+}

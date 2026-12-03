@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-나형-p12-q29-f7",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-csat-나형-p12-q29-f7.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs slightly: the bottom row is a straight line of three instead of the original staggered layout. The bag neck and string are drawn differently, with the cord running outward to the left instead of hanging down. The die's front face shows 4 dots arranged as an irregular pattern, but the original front face also shows 4 and the right face 5, so the counts match. Balls are placed lower in the bag. These are cosmetic differences only: the same items, numbers (3,4,4,4,3) and counts are conveyed.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Balls are arranged in a more regular grid; in the original the lower row is staggered, with the middle 4 placed lower. The bag shape is wider and flatter with a narrower neck. The rope is drawn as a thin band instead of a twisted cord. The dice face counts match (1 on top, 4 on the left, 5 on the right). Only minor cosmetic differences.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs slightly: the bottom row is a straight line of three instead of the original staggered layout. The bag neck and string are drawn differently, with the cord running outward to the left instead of hanging down. The die's front face shows 4 dots arranged as an irregular pattern, but the original front face also shows 4 and the right face 5, so the counts match. Balls are placed lower in the bag. These are cosmetic differences only: the same items, numbers (3,4,4,4,3) and counts are conveyed. | j2: Balls are arranged in a more regular grid; in the original the lower row is staggered, with the middle 4 placed lower. The bag shape is wider and flatter with a narrower neck. The rope is drawn as a thin band instead of a twisted cord. The dice face counts match (1 on top, 4 on the left, 5 on the right). Only minor cosmetic differences.",
+ "confirm_rescued": false
+}

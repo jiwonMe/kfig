@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p10-q25-f83",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-sept-기하-p10-q25-f83.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ellipse proportions differ slightly (original a≈297, b≈220 px, ratio ~1.35; redraw ~1.36 but foci F/F' placed relatively closer to ellipse ends — F at ~0.66a vs original ~0.67a, fine); P lies slightly differently relative to y-axis; label font slightly bolder than original; ellipse line weight thinner than original's bold curve",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "ellipse stroke slightly thinner than original; otherwise none",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ellipse proportions differ slightly (original a≈297, b≈220 px, ratio ~1.35; redraw ~1.36 but foci F/F' placed relatively closer to ellipse ends — F at ~0.66a vs original ~0.67a, fine); P lies slightly differently relative to y-axis; label font slightly bolder than original; ellipse line weight thinner than original's bold curve | j2: ellipse stroke slightly thinner than original; otherwise none",
+ "confirm_rescued": false
+}

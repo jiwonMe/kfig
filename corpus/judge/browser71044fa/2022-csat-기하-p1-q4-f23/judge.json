@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p1-q4-f23",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p1-q4-f23.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Y-axis labels 1, 2, 3 sit very close to the y-axis and slightly touch the dashed lines. The lower part of the y-axis is a bit longer. Minor proportion differences, e.g. a more compressed horizontal scale.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Y-axis tick labels 1, 2, 3 sit very close to or touch the dashed lines and y-axis (the label '2' slightly overlaps its dashed line). The horizontal line through (1,1) extends slightly less far right than in the original. Minor cosmetic differences in proportions.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Y-axis labels 1, 2, 3 sit very close to the y-axis and slightly touch the dashed lines. The lower part of the y-axis is a bit longer. Minor proportion differences, e.g. a more compressed horizontal scale. | j2: Y-axis tick labels 1, 2, 3 sit very close to or touch the dashed lines and y-axis (the label '2' slightly overlaps its dashed line). The horizontal line through (1,1) extends slightly less far right than in the original. Minor cosmetic differences in proportions.",
+ "confirm_rescued": false
+}

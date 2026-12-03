@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p2-q7-f135",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-csat-기하-p2-q7-f135.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "slight proportion differences (upper parabola slightly wider relative to axes); fonts slightly different from original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Slight proportion differences: the upper parabola is a bit narrower relative to the frame and its left branch ends lower than the label. Label spacing differs slightly from the original. All objects, the shading, and the labels match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: slight proportion differences (upper parabola slightly wider relative to axes); fonts slightly different from original | j2: Slight proportion differences: the upper parabola is a bit narrower relative to the frame and its left branch ends lower than the label. Label spacing differs slightly from the original. All objects, the shading, and the labels match.",
+ "confirm_rescued": false
+}

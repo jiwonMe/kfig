@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p6-q16-f19",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-sept-가형-p6-q16-f19.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Proportions differ: P_n is relatively closer to O and the P spacing is wider than in the original, so the triangles are taller and steeper; the curve is drawn with the same thin weight as the other lines, whereas the original curve is bold; the x-axis label sits close to P_{n+2}, which looks slightly crowded.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The proportions differ: the curve rises more steeply relative to x, and P_n sits closer to O, so the triangles are taller and narrower. The x label is crowded next to P_{n+2}. The curve stroke is thinner than in the original, where the curve is drawn bolder. The equation label 'y = √3x' runs to the right edge.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Proportions differ: P_n is relatively closer to O and the P spacing is wider than in the original, so the triangles are taller and steeper; the curve is drawn with the same thin weight as the other lines, whereas the original curve is bold; the x-axis label sits close to P_{n+2}, which looks slightly crowded. | j2: The proportions differ: the curve rises more steeply relative to x, and P_n sits closer to O, so the triangles are taller and narrower. The x label is crowded next to P_{n+2}. The curve stroke is thinner than in the original, where the curve is drawn bolder. The equation label 'y = √3x' runs to the right edge.",
+ "confirm_rescued": false
+}

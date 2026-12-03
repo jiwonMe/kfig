@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-확률과통계-p10-q26-f54",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-확률과통계-p10-q26-f54.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat rows instead of the original scattered layout. Bags are wider and flatter, with a different neck and drawstring rendering. Black balls use gradient shading instead of KICE's flat solid black. Die pips are drawn differently but appear to show the same faces.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Ball counts per bag match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are arranged in neat rows instead of scattered as in the original. Bags are wider and flatter, with a different neck and rope rendering. Black balls are gradient-shaded grey spheres rather than solid black. The die's left-face pips are hard to verify as 4 and look sparse/irregular. Labels A and B sit lower and farther from the bags.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball counts match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls sit in neat rows instead of the original scattered layout. Bags are wider and flatter, with a different neck and drawstring rendering. Black balls use gradient shading instead of KICE's flat solid black. Die pips are drawn differently but appear to show the same faces. | j2: Ball counts per bag match (A: 2 white, 4 black; B: 3 white, 3 black), but the balls are arranged in neat rows instead of scattered as in the original. Bags are wider and flatter, with a different neck and rope rendering. Black balls are gradient-shaded grey spheres rather than solid black. The die's left-face pips are hard to verify as 4 and look sparse/irregular. Labels A and B sit lower and farther from the bags.",
+ "confirm_rescued": false
+}

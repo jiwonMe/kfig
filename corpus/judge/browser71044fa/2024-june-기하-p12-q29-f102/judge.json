@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p12-q29-f102",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-june-기하-p12-q29-f102.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels C1 and C2 sit slightly further left of their curve tops than in the original. Aspect ratio is slightly wider, a minor difference.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor proportion differences: the F' and F positions are slightly shifted, and the hyperbola branches are slightly narrower. C1 and C2 labels sit slightly further from the curve tops. Otherwise matches.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Labels C1 and C2 sit slightly further left of their curve tops than in the original. Aspect ratio is slightly wider, a minor difference. | j2: Minor proportion differences: the F' and F positions are slightly shifted, and the hyperbola branches are slightly narrower. C1 and C2 labels sit slightly further from the curve tops. Otherwise matches.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2025-sept-미적분-p10-q26-f134",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-sept-미적분-p10-q26-f134.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis line is missing (only an arrowhead and a stray tick remain); the oblique lines x=√(π/6), x=√(π/2) and the line through the curve's end are broken into disconnected fragments; the x-axis does not extend left past O, and the curve starts left of O instead of at the origin; stray line fragments float near O and at the top right; the solid's proportions and position are shifted; the O label is detached from the axis intersection",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 4.0,
+   "overall": 3.0,
+   "problems": "y-axis line missing (only a small arrow fragment and a tick near O remain); the x-axis does not extend left through O; the lines x=√(π/6) and x=√(π/2) are broken into disconnected fragments with floating stubs at the top; the curve starts left of O instead of at O; the base segment between the lines does not lie on the x-axis; the solid's position relative to the axes is distorted; the O label is detached from any axis",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The y-axis line is missing; only a tiny arrow fragment near the y label remains. The x-axis does not extend left through O, leaving only a small stub. The diagonal lines at x=√(π/6), x=√(π/2) and the curve's end are broken into disconnected fragments, with stray segments at the top right. The O label is detached from any axis. The curve starts left of O instead of at O. The left end of the solid's top edge is clipped or missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 5.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis line missing (only arrowhead fragment and a stray tick near O remain); the x=√(π/6) and x=√(π/2) guide lines and the far parallel lines are broken into disconnected fragments; the curve extends left past O instead of starting at the origin; the x-axis left of the solid is missing; the curve's far loop lacks its connection to the base line; O label is detached from the axes; overall 3D layout is fragmented",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: y-axis line is missing (only an arrowhead and a stray tick remain); the oblique lines x=√(π/6), x=√(π/2) and the line through the curve's end are broken into disconnected fragments; the x-axis does not extend left past O, and the curve starts left of O instead of at the origin; stray line fragments float near O and at the top right; the solid's proportions and position are shifted; the O label is detached from the axis intersection | j2: y-axis line missing (only a small arrow fragment and a tick near O remain); the x-axis does not extend left through O; the lines x=√(π/6) and x=√(π/2) are broken into disconnected fragments with floating stubs at the top; the curve starts left of O instead of at O; the base segment between the lines does not lie on the x-axis; the solid's position relative to the axes is distorted; the O label is detached from any axis || c1: The y-axis line is missing; only a tiny arrow fragment near the y label remains. The x-axis does not extend left through O, leaving only a small stub. The diagonal lines at x=√(π/6), x=√(π/2) and the curve's end are broken into disconnected fragments, with stray segments at the top right. The O label is detached from any axis. The curve starts left of O instead of at O. The left end of the solid's top edge is clipped or missing. | c2: y-axis line missing (only arrowhead fragment and a stray tick near O remain); the x=√(π/6) and x=√(π/2) guide lines and the far parallel lines are broken into disconnected fragments; the curve extends left past O instead of starting at the origin; the x-axis left of the solid is missing; the curve's far loop lacks its connection to the base line; O label is detached from the axes; overall 3D layout is fragmented",
+ "confirm_rescued": false
+}

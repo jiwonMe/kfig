@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p5-q14-f2",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-csat-가형-p5-q14-f2.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Left vertical ellipsis sits under B₁ instead of under the R labels; F₁ label in R₁ is placed to the left of the point rather than below-left; the rectangle border is slightly thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "top rectangle aspect slightly different (wider/shorter) than original; F1/F2 labels placed left of vertex rather than below-left; left vertical dots shifted right under B1 instead of at far left with R labels; shading slightly lighter",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Left vertical ellipsis sits under B₁ instead of under the R labels; F₁ label in R₁ is placed to the left of the point rather than below-left; the rectangle border is slightly thinner than in the original | j2: top rectangle aspect slightly different (wider/shorter) than original; F1/F2 labels placed left of vertex rather than below-left; left vertical dots shifted right under B1 instead of at far left with R labels; shading slightly lighter",
+ "confirm_rescued": false
+}

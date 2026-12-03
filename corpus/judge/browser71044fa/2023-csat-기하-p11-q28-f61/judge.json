@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-기하-p11-q28-f61",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-기하-p11-q28-f61.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Label C is on the left branch's upper end instead of beside the right branch; F label sits above the x-axis instead of below it as in the original; the line through A and P extends further up-left above A than in the original; minor proportion differences in the hyperbola branches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label C is placed at the top-left of the left branch instead of next to the right branch; F label is above the x-axis instead of below it; the line through A extends slightly beyond the hyperbola top compared with the original; hyperbola branches are slightly narrower.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Label C is on the left branch near its top instead of the right branch; F label is placed above the x-axis instead of below; the line through A and P extends slightly higher above A than in the original; proportions are otherwise close",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Label C is placed at the top-left on the left branch; the original puts it at the upper right beside the right branch. Label F sits above the x-axis instead of below it as in the original. The hyperbola branches extend slightly less far than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Label C is on the left branch's upper end instead of beside the right branch; F label sits above the x-axis instead of below it as in the original; the line through A and P extends further up-left above A than in the original; minor proportion differences in the hyperbola branches | j2: Label C is placed at the top-left of the left branch instead of next to the right branch; F label is above the x-axis instead of below it; the line through A extends slightly beyond the hyperbola top compared with the original; hyperbola branches are slightly narrower. || c1: Label C is on the left branch near its top instead of the right branch; F label is placed above the x-axis instead of below; the line through A and P extends slightly higher above A than in the original; proportions are otherwise close | c2: Label C is placed at the top-left on the left branch; the original puts it at the upper right beside the right branch. Label F sits above the x-axis instead of below it as in the original. The hyperbola branches extend slightly less far than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q27-f115",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-csat-기하-p11-q27-f115.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Ellipse slightly smaller and shifted a bit right; the dashed lines are drawn over the shaded ellipse slightly more visibly; the label font is bolder serif. All minor.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Minor: the ellipse appears slightly narrower and placed slightly differently, and its tangency to AC/AD/CD looks marginally less exact; small proportional shifts in vertex positions; the label font is slightly bolder.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ellipse slightly smaller and shifted a bit right; the dashed lines are drawn over the shaded ellipse slightly more visibly; the label font is bolder serif. All minor. | j2: Minor: the ellipse appears slightly narrower and placed slightly differently, and its tangency to AC/AD/CD looks marginally less exact; small proportional shifts in vertex positions; the label font is slightly bolder.",
+ "confirm_rescued": false
+}

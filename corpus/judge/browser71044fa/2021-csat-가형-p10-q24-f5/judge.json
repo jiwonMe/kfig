@@ -1,0 +1,56 @@
+{
+ "fid": "2021-csat-가형-p10-q24-f5",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-csat-가형-p10-q24-f5.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Triangle is noticeably taller: angle CAB is about 41° versus about 34° in the original, which changes the overall proportions. The θ label is crammed into the tiny angle at A, touching the lines, instead of sitting below with a curved arrow pointing to the angle as in the original. Angle GAB is slightly larger than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Triangle proportions differ: angle CAB is noticeably steeper (~41° vs ~34°), so C sits much higher relative to AB; θ label is crammed inside the narrow angle at A, touching or colliding with lines AF/AD, instead of sitting below with an arrow pointer; the small angle arc mark at A is missing",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Angle CAB is noticeably steeper (~41° vs ~34° in the original), so the triangle is taller and the overall proportions differ. The θ label is crammed inside the narrow angle at A, colliding with lines AF and AD. The small angle arc and the leader arrow pointing to θ below the base are missing.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Triangle is noticeably taller: angle CAB is about 41° versus about 34° in the original, so the overall proportions differ. The θ label is crammed inside the narrow angle at A, colliding with the lines, and the original's small angle arc and pointer arrow with θ placed below AB are missing. Lines are somewhat thinner than the KICE original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Triangle is noticeably taller: angle CAB is about 41° versus about 34° in the original, which changes the overall proportions. The θ label is crammed into the tiny angle at A, touching the lines, instead of sitting below with a curved arrow pointing to the angle as in the original. Angle GAB is slightly larger than in the original. | j2: Triangle proportions differ: angle CAB is noticeably steeper (~41° vs ~34°), so C sits much higher relative to AB; θ label is crammed inside the narrow angle at A, touching or colliding with lines AF/AD, instead of sitting below with an arrow pointer; the small angle arc mark at A is missing || c1: Angle CAB is noticeably steeper (~41° vs ~34° in the original), so the triangle is taller and the overall proportions differ. The θ label is crammed inside the narrow angle at A, colliding with lines AF and AD. The small angle arc and the leader arrow pointing to θ below the base are missing. | c2: Triangle is noticeably taller: angle CAB is about 41° versus about 34° in the original, so the overall proportions differ. The θ label is crammed inside the narrow angle at A, colliding with the lines, and the original's small angle arc and pointer arrow with θ placed below AB are missing. Lines are somewhat thinner than the KICE original.",
+ "confirm_rescued": false
+}

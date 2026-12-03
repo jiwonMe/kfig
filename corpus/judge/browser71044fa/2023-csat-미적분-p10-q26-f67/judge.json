@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-미적분-p10-q26-f67",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-미적분-p10-q26-f67.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Messy top-right region: extra dashed line and doubled lines near the top corner of the right face, so the top-surface curve does not match the original's single smooth edge. Overall proportions differ somewhat (solid taller and narrower). Solid edges are thinner than the original's bold outline. The x=π/3 label is shifted left, away from the foot of the x=π/3 line.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Near the top-right corner, the top edges and the y-axis crowd together, with an extra dashed segment that is not in the original. Proportions are somewhat altered: the solid is taller and narrower, and the right face is larger relative to the base. The 'x=π/3' label sits noticeably left of the line's foot rather than directly below it. The y-axis arrow and label extend well beyond the solid, unlike the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Extra dashed segment and a doubled line near the top-right corner of the far square face, which the original does not have; overall line weights are thinner than the original; the x=π/3 line is drawn heavier than the other edges; the y-axis arrow extends noticeably beyond the solid.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Stray dashed segment near the top vertex that is not in the original. The y-axis extends well beyond the solid, with the y label placed far up-right. The overall shape is somewhat more vertically stretched. The x=π/3 line is drawn noticeably heavier than the other lines. The x=π/3 label is shifted left of the line foot. The shading tones differ slightly.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Messy top-right region: extra dashed line and doubled lines near the top corner of the right face, so the top-surface curve does not match the original's single smooth edge. Overall proportions differ somewhat (solid taller and narrower). Solid edges are thinner than the original's bold outline. The x=π/3 label is shifted left, away from the foot of the x=π/3 line. | j2: Near the top-right corner, the top edges and the y-axis crowd together, with an extra dashed segment that is not in the original. Proportions are somewhat altered: the solid is taller and narrower, and the right face is larger relative to the base. The 'x=π/3' label sits noticeably left of the line's foot rather than directly below it. The y-axis arrow and label extend well beyond the solid, unlike the original. || c1: Extra dashed segment and a doubled line near the top-right corner of the far square face, which the original does not have; overall line weights are thinner than the original; the x=π/3 line is drawn heavier than the other edges; the y-axis arrow extends noticeably beyond the solid. | c2: Stray dashed segment near the top vertex that is not in the original. The y-axis extends well beyond the solid, with the y label placed far up-right. The overall shape is somewhat more vertically stretched. The x=π/3 line is drawn noticeably heavier than the other lines. The x=π/3 label is shifted left of the line foot. The shading tones differ slightly.",
+ "confirm_rescued": true
+}

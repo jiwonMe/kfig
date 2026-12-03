@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p1-q4-f129",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-sept-기하-p1-q4-f129.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "minor: open circles at (1,2), (1,1), (2,0) and (0,-2) slightly larger/bolder than in the original; label font slightly bolder",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Points are slightly smaller and the open circle at (0,-2) sits slightly differently; the -2 label on the y-axis is close to the axis. Otherwise the re-drawing is essentially identical.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: minor: open circles at (1,2), (1,1), (2,0) and (0,-2) slightly larger/bolder than in the original; label font slightly bolder | j2: Points are slightly smaller and the open circle at (0,-2) sits slightly differently; the -2 label on the y-axis is close to the axis. Otherwise the re-drawing is essentially identical.",
+ "confirm_rescued": false
+}

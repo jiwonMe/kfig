@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p8-q19-f4",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-csat-가형-p8-q19-f4.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Bag shape differs: a wider, flatter body with the rope extending outward to the left instead of hanging down. The balls are arranged in a tighter cluster that differs slightly from the original layout, though the counts and numbers match (3,4,4,4,3). The die is similar but positioned higher and smaller. These are cosmetic illustration differences.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement differs slightly: the original has staggered positions, while the redraw places the balls in two neater rows. Bag shape is wider and flatter, with a different neck and rope. Die faces match (1 on top, 4 and 6 on the sides), and the die is slightly smaller. Ball numbers and counts match (3,4,4,4,3).",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag shape differs: a wider, flatter body with the rope extending outward to the left instead of hanging down. The balls are arranged in a tighter cluster that differs slightly from the original layout, though the counts and numbers match (3,4,4,4,3). The die is similar but positioned higher and smaller. These are cosmetic illustration differences. | j2: Ball arrangement differs slightly: the original has staggered positions, while the redraw places the balls in two neater rows. Bag shape is wider and flatter, with a different neck and rope. Die faces match (1 on top, 4 and 6 on the sides), and the die is slightly smaller. Ball numbers and counts match (3,4,4,4,3).",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-csat-가형-p3-q10-f1",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-csat-가형-p3-q10-f1.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Angle arc at A is much smaller than in the original; the π/3 label sits farther from vertex A and less clearly tied to the angle; line weights are slightly thinner.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The angle arc at A is much smaller than in the original and barely visible. The π/3 label sits farther from the angle mark at A, so its attachment to the angle is less clear. Point positions differ slightly, with A placed a little lower on the circle.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Angle arc at A is much smaller than in the original; the π/3 label sits farther from vertex A and less clearly tied to the angle; line weights are slightly thinner. | j2: The angle arc at A is much smaller than in the original and barely visible. The π/3 label sits farther from the angle mark at A, so its attachment to the angle is less clear. Point positions differ slightly, with A placed a little lower on the circle.",
+ "confirm_rescued": false
+}

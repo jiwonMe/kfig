@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-확률과통계-p9-q24-f109",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-sept-확률과통계-p9-q24-f109.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "cells drawn as squares whereas the original's cells are slightly wider than tall (about 1.2:1); line weight slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "cells are square in the redraw, but the original cells are wider than tall (overall aspect about 2.45:1 vs 2:1); line weight is slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: cells drawn as squares whereas the original's cells are slightly wider than tall (about 1.2:1); line weight slightly thinner | j2: cells are square in the redraw, but the original cells are wider than tall (overall aspect about 2.45:1 vs 2:1); line weight is slightly thinner than the original",
+ "confirm_rescued": false
+}

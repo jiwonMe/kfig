@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p12-q30-f133",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-sept-기하-p12-q30-f133.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "E label sits directly above the point rather than up-left of it as in the original; labels use a bolder serif font than the original's lighter font; the triangle sides are drawn slightly thinner than in the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Proportions are slightly different: the original's triangle is a bit taller relative to its width (A at about 500/495 versus 335/335), which is negligible. The font is a slightly bolder serif. The E label sits a bit higher above its dot.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: E label sits directly above the point rather than up-left of it as in the original; labels use a bolder serif font than the original's lighter font; the triangle sides are drawn slightly thinner than in the original | j2: Proportions are slightly different: the original's triangle is a bit taller relative to its width (A at about 500/495 versus 335/335), which is negligible. The font is a slightly bolder serif. The E label sits a bit higher above its dot.",
+ "confirm_rescued": false
+}

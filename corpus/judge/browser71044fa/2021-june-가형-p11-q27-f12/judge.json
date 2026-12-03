@@ -1,0 +1,56 @@
+{
+ "fid": "2021-june-가형-p11-q27-f12",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-june-가형-p11-q27-f12.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Ball set matches: white 1,2,3,4 and black 3,4,5,6, 8 balls total. Arrangement differs from the original: it is a neat 3-row grid instead of the original scattered layout, and positions changed (e.g., black 4 is in the center instead of left, black 5 is bottom-left instead of center). Balls are larger relative to the bag. The bag shape differs: narrow neck with a flared trapezoid top and a wide flat bottom, unlike the original rounded sack. The rope is drawn as a thin flat strap rather than a twisted cord hanging down the left side. The ruffled opening looks different.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original, though the multiset is the same (white 1,2,3,4; black 3,4,5,6). Bag silhouette is a different shape: narrow neck flaring into a wide flat-bottomed body instead of the rounded sack. Drawstring/rope is simplified, with a different knot and position. Balls are relatively larger and more tightly grouped.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball contents match (white 1,2,3,4; black 3,4,5,6), but the arrangement differs: the redraw uses a neat 3-row grid instead of the original's scattered layout. The bag silhouette is different, with a narrower neck and a wider, flatter bottom. The rope is drawn as a thin flat cord going left, not the original's twisted rope hanging down the side. The ruffled top is less detailed than the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Same ball set (white 1,2,3,4; black 3,4,5,6), but the balls are arranged differently (rows instead of scattered layout). The bag silhouette differs: narrower neck and a flatter, wider trapezoid body. The drawstring is drawn as a flat grey band rather than a twisted rope.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 7.0,
+ "pass_without_confirm": false,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Ball set matches: white 1,2,3,4 and black 3,4,5,6, 8 balls total. Arrangement differs from the original: it is a neat 3-row grid instead of the original scattered layout, and positions changed (e.g., black 4 is in the center instead of left, black 5 is bottom-left instead of center). Balls are larger relative to the bag. The bag shape differs: narrow neck with a flared trapezoid top and a wide flat bottom, unlike the original rounded sack. The rope is drawn as a thin flat strap rather than a twisted cord hanging down the left side. The ruffled opening looks different. | j2: Ball arrangement differs from the original, though the multiset is the same (white 1,2,3,4; black 3,4,5,6). Bag silhouette is a different shape: narrow neck flaring into a wide flat-bottomed body instead of the rounded sack. Drawstring/rope is simplified, with a different knot and position. Balls are relatively larger and more tightly grouped. || c1: Ball contents match (white 1,2,3,4; black 3,4,5,6), but the arrangement differs: the redraw uses a neat 3-row grid instead of the original's scattered layout. The bag silhouette is different, with a narrower neck and a wider, flatter bottom. The rope is drawn as a thin flat cord going left, not the original's twisted rope hanging down the side. The ruffled top is less detailed than the original. | c2: Same ball set (white 1,2,3,4; black 3,4,5,6), but the balls are arranged differently (rows instead of scattered layout). The bag silhouette differs: narrower neck and a flatter, wider trapezoid body. The drawstring is drawn as a flat grey band rather than a twisted rope.",
+ "confirm_rescued": true
+}

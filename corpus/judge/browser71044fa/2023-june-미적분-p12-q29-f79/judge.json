@@ -1,0 +1,56 @@
+{
+ "fid": "2023-june-미적분-p12-q29-f79",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-june-미적분-p12-q29-f79.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The θ angle mark at P is drawn very small and reads more like a tiny right-angle box than the original arc between PH and PA. The θ label sits farther from P than in the original. The g(θ) label sits higher in the shaded triangle. Otherwise the configuration and proportions match closely.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Angle θ at P is drawn as a tiny box-like mark resembling a right-angle symbol instead of a small arc, and the θ label sits farther from the vertex; outer frame and arc lines are noticeably heavier than the original; g(θ) label sits higher in the shaded triangle; small proportion shifts (P slightly lower on the arc, S slightly left).",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The angle-θ arc at P is drawn very small and almost looks like a right-angle mark. The θ label sits noticeably far from vertex P compared with the original. Otherwise the figure is faithful, with minor line-weight differences.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The angle θ at P is drawn as a small square-like (right-angle-style) mark instead of an arc, which could misread as a right angle. The θ label sits farther from P than in the original. Line weights are slightly heavier overall.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The θ angle mark at P is drawn very small and reads more like a tiny right-angle box than the original arc between PH and PA. The θ label sits farther from P than in the original. The g(θ) label sits higher in the shaded triangle. Otherwise the configuration and proportions match closely. | j2: Angle θ at P is drawn as a tiny box-like mark resembling a right-angle symbol instead of a small arc, and the θ label sits farther from the vertex; outer frame and arc lines are noticeably heavier than the original; g(θ) label sits higher in the shaded triangle; small proportion shifts (P slightly lower on the arc, S slightly left). || c1: The angle-θ arc at P is drawn very small and almost looks like a right-angle mark. The θ label sits noticeably far from vertex P compared with the original. Otherwise the figure is faithful, with minor line-weight differences. | c2: The angle θ at P is drawn as a small square-like (right-angle-style) mark instead of an arc, which could misread as a right angle. The θ label sits farther from P than in the original. Line weights are slightly heavier overall.",
+ "confirm_rescued": false
+}

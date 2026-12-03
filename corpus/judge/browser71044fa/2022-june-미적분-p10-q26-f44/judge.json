@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-미적분-p10-q26-f44",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-june-미적분-p10-q26-f44.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "In R1 the π/4 label sits very close to the baseline O1A1 and its arrow is cramped. The dots beside A2 are placed tight against the A2 label. The angle-mark arcs at O1 and O2 are smaller than in the original. Font and spacing differ slightly from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The π/4 label sits close under the base line, slightly tighter than in the original. The angle-arc markers are smaller. The ellipsis dots are spaced differently. All other content matches.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: In R1 the π/4 label sits very close to the baseline O1A1 and its arrow is cramped. The dots beside A2 are placed tight against the A2 label. The angle-mark arcs at O1 and O2 are smaller than in the original. Font and spacing differ slightly from the original. | j2: The π/4 label sits close under the base line, slightly tighter than in the original. The angle-arc markers are smaller. The ellipsis dots are spaced differently. All other content matches.",
+ "confirm_rescued": false
+}

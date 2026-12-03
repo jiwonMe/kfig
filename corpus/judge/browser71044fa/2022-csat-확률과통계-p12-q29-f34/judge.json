@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p12-q29-f34",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-확률과통계-p12-q29-f34.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "graph line slightly heavier than original; vertical scale a bit compressed (1/4 height relative to x-units shorter); x label placed below axis rather than at arrow end; y-axis extends less above 1/4 level",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "x-axis label sits slightly below the axis rather than at the arrow tip; the graph line is somewhat thicker than in the original; the overall vertical scale is slightly compressed",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: graph line slightly heavier than original; vertical scale a bit compressed (1/4 height relative to x-units shorter); x label placed below axis rather than at arrow end; y-axis extends less above 1/4 level | j2: x-axis label sits slightly below the axis rather than at the arrow tip; the graph line is somewhat thicker than in the original; the overall vertical scale is slightly compressed",
+ "confirm_rescued": false
+}

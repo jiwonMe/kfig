@@ -1,0 +1,39 @@
+{
+ "fid": "2024-csat-기하-p11-q28-f94",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-csat-기하-p11-q28-f94.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "H label is overlapped by the dashed line and point (collision); B label sits above-left of its point instead of below-right; F′ label placement shifted; minor proportion differences in the ellipses and planes",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Label B sits above-left of its point, crowding the dashed segment PH rather than sitting below-right as in the original; label H overlaps the dashed line and the segment HQ near its point; label F′ sits left of its point; minor proportion differences in the ellipses and planes",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: H label is overlapped by the dashed line and point (collision); B label sits above-left of its point instead of below-right; F′ label placement shifted; minor proportion differences in the ellipses and planes | j2: Label B sits above-left of its point, crowding the dashed segment PH rather than sitting below-right as in the original; label H overlaps the dashed line and the segment HQ near its point; label F′ sits left of its point; minor proportion differences in the ellipses and planes",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-확률과통계-p10-q26-f33",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-확률과통계-p10-q26-f33.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original's rounder shape; the rope is a single long strand extending far left and outside the bag outline, whereas the original has two short tasseled rope ends; card bottom decorative pattern is missing and cards are rounded with a drop shadow; neck ruffle is drawn with a different style and without the original's shading.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Bag is wider and flatter than the original's rounder shape. The rope is a single long strand running off far to the left instead of two short knotted rope ends hanging down. The cards are rounded rectangles with drop shadows and lack the patterned bottom strip of the original. The neck and gathered top are simplified. The same 10 cards, numbered 1–10 in a 2×5 arrangement, are conveyed correctly.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag is wider and flatter than the original's rounder shape; the rope is a single long strand extending far left and outside the bag outline, whereas the original has two short tasseled rope ends; card bottom decorative pattern is missing and cards are rounded with a drop shadow; neck ruffle is drawn with a different style and without the original's shading. | j2: Bag is wider and flatter than the original's rounder shape. The rope is a single long strand running off far to the left instead of two short knotted rope ends hanging down. The cards are rounded rectangles with drop shadows and lack the patterned bottom strip of the original. The neck and gathered top are simplified. The same 10 cards, numbered 1–10 in a 2×5 arrangement, are conveyed correctly.",
+ "confirm_rescued": false
+}

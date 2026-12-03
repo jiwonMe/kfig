@@ -1,0 +1,56 @@
+{
+ "fid": "2025-june-확률과통계-p11-q27-f126",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-june-확률과통계-p11-q27-f126.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Six chairs with labels 4, 2, 6, 5 are arranged in a circle as in the original, with the two front chairs unlabeled. The chair design is different: simple folding chairs instead of the armchair-style folding lawn chairs. The chair legs look awkward and spindly, with odd perspective. Labels 6 and 5 are drawn upright rather than rotated with the chair backs. The floor shadow is a large ellipse that extends past the chairs instead of the original's subtle shadow.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Chairs are drawn as folding chairs with separate rounded backs, not the original's armchair-style frames with armrests; the shaded floor ellipse is much larger and extends beyond the chairs; numbers 6 and 5 are upright rather than rotated with the chair backs; the side chairs' legs splay oddly; line style is lighter and more cartoon-like than the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Six chairs are present in the same circular arrangement with numbers 4, 2, 6 and 5 on the visible backs, which conveys the same information. The original shows folding lawn chairs with armrests; the redraw shows plain folding chairs without armrests. Chairs 4 and 2 in the redraw face the viewer, upright and frontal, rather than angled toward the center as in the original. The chairs' perspective and orientations differ overall. The legs are drawn as thick double lines that splay awkwardly, and chairs 6 and 5 look distorted. The shadow ellipse is much larger and extends past the chairs. The numbers are not rotated to follow the angle of the chair backs, which is a minor difference.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Chairs are drawn as folding chairs with gaps under the backs, unlike the original's armchair-style lawn chairs with armrests. Chair 5 and 6 numbers are upright rather than rotated as in the original. The chairs are spread wider, so they look less like a compact circle facing the center, and the shaded floor ellipse is much larger. Number font differs slightly (non-bold). The arrangement of six chairs, four numbered (4, 2, 6, 5) and two unnumbered seen from behind at the bottom, is preserved.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.5,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Six chairs with labels 4, 2, 6, 5 are arranged in a circle as in the original, with the two front chairs unlabeled. The chair design is different: simple folding chairs instead of the armchair-style folding lawn chairs. The chair legs look awkward and spindly, with odd perspective. Labels 6 and 5 are drawn upright rather than rotated with the chair backs. The floor shadow is a large ellipse that extends past the chairs instead of the original's subtle shadow. | j2: Chairs are drawn as folding chairs with separate rounded backs, not the original's armchair-style frames with armrests; the shaded floor ellipse is much larger and extends beyond the chairs; numbers 6 and 5 are upright rather than rotated with the chair backs; the side chairs' legs splay oddly; line style is lighter and more cartoon-like than the original. || c1: Six chairs are present in the same circular arrangement with numbers 4, 2, 6 and 5 on the visible backs, which conveys the same information. The original shows folding lawn chairs with armrests; the redraw shows plain folding chairs without armrests. Chairs 4 and 2 in the redraw face the viewer, upright and frontal, rather than angled toward the center as in the original. The chairs' perspective and orientations differ overall. The legs are drawn as thick double lines that splay awkwardly, and chairs 6 and 5 look distorted. The shadow ellipse is much larger and extends past the chairs. The numbers are not rotated to follow the angle of the chair backs, which is a minor difference. | c2: Chairs are drawn as folding chairs with gaps under the backs, unlike the original's armchair-style lawn chairs with armrests. Chair 5 and 6 numbers are upright rather than rotated as in the original. The chairs are spread wider, so they look less like a compact circle facing the center, and the shaded floor ellipse is much larger. Number font differs slightly (non-bold). The arrangement of six chairs, four numbered (4, 2, 6, 5) and two unnumbered seen from behind at the bottom, is preserved.",
+ "confirm_rescued": false
+}

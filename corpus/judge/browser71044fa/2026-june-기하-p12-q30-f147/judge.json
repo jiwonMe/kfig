@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-기하-p12-q30-f147",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-june-기하-p12-q30-f147.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Vertex labels placed diagonally outside the corners rather than level with them as in the original; line weight slightly thinner. Both are cosmetic.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 10.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Labels sit diagonally off the corners (A and D slightly above, B and C slightly below) rather than level beside the corners as in the original; otherwise none.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Vertex labels placed diagonally outside the corners rather than level with them as in the original; line weight slightly thinner. Both are cosmetic. | j2: Labels sit diagonally off the corners (A and D slightly above, B and C slightly below) rather than level beside the corners as in the original; otherwise none.",
+ "confirm_rescued": false
+}

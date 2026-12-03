@@ -1,0 +1,56 @@
+{
+ "fid": "2023-csat-기하-p3-q10-f58",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-기하-p3-q10-f58.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 5.0,
+   "problems": "The parabola y=-x^2+k stops at the line x=2. In the original it continues right and crosses below the x-axis. The cubic also ends at the top of x=2 instead of continuing beyond it, so the right-hand curve extensions are missing. The horizontal scale is compressed, so the figure is narrower than the original. Label B sits above the intersection point rather than beside it.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "The parabola y=-x^2+k is cut off at x=2 instead of continuing down past the x-axis. The cubic stops at the line x=2 instead of crossing it and extending above. Proportions are compressed: the figure is narrower and the cubic's local max near O is flattened. The B label sits up inside the shaded region near the cubic rather than just right of the intersection. The y=-x^2+k label nearly touches the parabola's vertex. The x=2 label is detached from the end of the line.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 5.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 5.0,
+   "problems": "Parabola y=-x^2+k stops at the line x=2 instead of continuing past it down below the x-axis. The cubic is truncated at x=2 instead of extending above and past the line. The B label sits cramped against the cubic curve near the vertical line. Vertical proportions are compressed: the region B is much shorter relative to the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 5.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 6.0,
+   "problems": "Parabola y=-x^2+k stops at the line x=2 instead of continuing down through the x-axis; the cubic ends at the top of x=2 instead of crossing it and continuing upward; overall proportions are horizontally compressed; label B sits higher than in the original, away from the intersection",
+   "raw_ok": true
+  }
+ ],
+ "score": 5.5,
+ "confirm_score": 5.5,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The parabola y=-x^2+k stops at the line x=2. In the original it continues right and crosses below the x-axis. The cubic also ends at the top of x=2 instead of continuing beyond it, so the right-hand curve extensions are missing. The horizontal scale is compressed, so the figure is narrower than the original. Label B sits above the intersection point rather than beside it. | j2: The parabola y=-x^2+k is cut off at x=2 instead of continuing down past the x-axis. The cubic stops at the line x=2 instead of crossing it and extending above. Proportions are compressed: the figure is narrower and the cubic's local max near O is flattened. The B label sits up inside the shaded region near the cubic rather than just right of the intersection. The y=-x^2+k label nearly touches the parabola's vertex. The x=2 label is detached from the end of the line. || c1: Parabola y=-x^2+k stops at the line x=2 instead of continuing past it down below the x-axis. The cubic is truncated at x=2 instead of extending above and past the line. The B label sits cramped against the cubic curve near the vertical line. Vertical proportions are compressed: the region B is much shorter relative to the original. | c2: Parabola y=-x^2+k stops at the line x=2 instead of continuing down through the x-axis; the cubic ends at the top of x=2 instead of crossing it and continuing upward; overall proportions are horizontally compressed; label B sits higher than in the original, away from the intersection",
+ "confirm_rescued": false
+}

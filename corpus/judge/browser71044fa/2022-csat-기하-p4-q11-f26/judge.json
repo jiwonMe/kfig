@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p4-q11-f26",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p4-q11-f26.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Curve and line strokes are slightly thinner than the original. The y=f(x) label sits slightly higher and closer to the y-axis label. Proportions are otherwise very close.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly thinner line weights than the original; minor proportion differences (the figure is slightly taller); the right branch of the curve looks slightly kinked/polygonal",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Curve and line strokes are slightly thinner than the original. The y=f(x) label sits slightly higher and closer to the y-axis label. Proportions are otherwise very close. | j2: slightly thinner line weights than the original; minor proportion differences (the figure is slightly taller); the right branch of the curve looks slightly kinked/polygonal",
+ "confirm_rescued": false
+}

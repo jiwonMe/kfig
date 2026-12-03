@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q27-f29",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p11-q27-f29.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Front face is wider relative to the receding depth than in the original, so the cube looks shallower. The H label sits below-right of vertex H, among the dashed lines, instead of upper-left as in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Depth offset of the back face is smaller relative to cube width, so the cube looks flatter and wider than the original. The H label sits below-right of its vertex instead of upper-left. Cube edges are thinner than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Front face is wider relative to the receding depth than in the original, so the cube looks shallower. The H label sits below-right of vertex H, among the dashed lines, instead of upper-left as in the original. | j2: Depth offset of the back face is smaller relative to cube width, so the cube looks flatter and wider than the original. The H label sits below-right of its vertex instead of upper-left. Cube edges are thinner than in the original.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p10-q26-f73",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-june-기하-p10-q26-f73.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "ellipse and quadrilateral strokes slightly thinner than original; minor proportion differences (ellipse slightly flatter), otherwise faithful",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "ellipse and axes drawn with slightly thinner lines than the original; otherwise the configuration, points and shading match",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: ellipse and quadrilateral strokes slightly thinner than original; minor proportion differences (ellipse slightly flatter), otherwise faithful | j2: ellipse and axes drawn with slightly thinner lines than the original; otherwise the configuration, points and shading match",
+ "confirm_rescued": false
+}

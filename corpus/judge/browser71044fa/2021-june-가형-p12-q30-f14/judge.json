@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p12-q30-f14",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-june-가형-p12-q30-f14.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "y-label placed right of the arrow instead of left; aspect slightly more compressed vertically; dashes slightly longer and heavier than the original",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y-axis label placed right of the arrow instead of left; vertical scale slightly compressed relative to the original; dashed lines are slightly heavier with longer dashes; arrowheads are larger and filled",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: y-label placed right of the arrow instead of left; aspect slightly more compressed vertically; dashes slightly longer and heavier than the original | j2: y-axis label placed right of the arrow instead of left; vertical scale slightly compressed relative to the original; dashed lines are slightly heavier with longer dashes; arrowheads are larger and filled",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2024-csat-확률과통계-p11-q28-f96",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-csat-확률과통계-p11-q28-f96.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Boxes are narrower/taller than the original, with smaller front faces and steeper perspective; box B's inner-edge rendering (rectangular notch) differs from the original's interior lines; the bag's drawstring and rope are drawn differently; the cards lack the original's gray bordered fill; labels A and B are somewhat larger",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Box B interior edges are drawn oddly (short vertical plus horizontal notch near the back instead of the original's inner wall/floor lines); box proportions are somewhat taller and narrower; the bag's shape and drawstring differ (the cord hangs differently); ball arrangement looks like a regular 3x3 grid per colour rather than the original's packing, so the exact count may differ slightly; the A/B labels are noticeably larger than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Boxes are narrower/taller than the original, with smaller front faces and steeper perspective; box B's inner-edge rendering (rectangular notch) differs from the original's interior lines; the bag's drawstring and rope are drawn differently; the cards lack the original's gray bordered fill; labels A and B are somewhat larger | j2: Box B interior edges are drawn oddly (short vertical plus horizontal notch near the back instead of the original's inner wall/floor lines); box proportions are somewhat taller and narrower; the bag's shape and drawstring differ (the cord hangs differently); ball arrangement looks like a regular 3x3 grid per colour rather than the original's packing, so the exact count may differ slightly; the A/B labels are noticeably larger than in the original",
+ "confirm_rescued": false
+}

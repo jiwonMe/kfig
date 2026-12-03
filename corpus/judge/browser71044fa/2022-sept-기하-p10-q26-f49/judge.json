@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p10-q26-f49",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-기하-p10-q26-f49.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "slightly heavier line weights than the original; equation label spacing differs slightly (y^2 = 4px with spaces)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Curve and line weights are slightly heavier than the original; the equation label is typeset with wider spacing ('y^2 = 4px'); minor differences in proportions, but none significant.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: slightly heavier line weights than the original; equation label spacing differs slightly (y^2 = 4px with spaces) | j2: Curve and line weights are slightly heavier than the original; the equation label is typeset with wider spacing ('y^2 = 4px'); minor differences in proportions, but none significant.",
+ "confirm_rescued": false
+}

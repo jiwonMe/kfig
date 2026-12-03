@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-확률과통계-p11-q28-f65",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-확률과통계-p11-q28-f65.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "slightly different aspect ratio (peak relatively higher); x label placed slightly below axis; otherwise matches",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "slightly different aspect ratio (peak relatively higher); x label placed a bit lower; otherwise matches",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: slightly different aspect ratio (peak relatively higher); x label placed slightly below axis; otherwise matches | j2: slightly different aspect ratio (peak relatively higher); x label placed a bit lower; otherwise matches",
+ "confirm_rescued": false
+}

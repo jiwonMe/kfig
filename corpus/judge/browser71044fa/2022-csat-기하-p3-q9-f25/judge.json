@@ -1,0 +1,56 @@
+{
+ "fid": "2022-csat-기하-p3-q9-f25",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p3-q9-f25.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Both exponential curves start much further right than in the original, so their left portions are missing. The upper curve begins abruptly just below its label. The horizontal extent is narrower overall, and the left part of the x-axis is truncated. Label Q is placed above-left of the intersection, whereas the original puts it below. The curve labels sit outside and above the curves rather than beside them as in the original. Line weights are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves are truncated on the left: the upper curve starts well right of the original and does not extend to the frame edge, and the lower curve starts near the left label instead of the left edge. The x-axis is also shortened on the left. Q is placed above-left of the intersection, whereas the original puts it below-right. The equation labels sit outside and above the curves rather than beside them as in the original. Overall proportions are narrower than the original. Line weights are thinner than the KICE style.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Upper curve is truncated on the left, starting near the label instead of extending to the top-left like the original; the curves start further right overall, so the curve extents differ; Q label is placed above-left of the intersection instead of below-left as in the original; the curve labels float above the curve starts rather than sitting beside the curves; the x-axis starts further right; line weights are thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "Curves start much further right than in the original, so the left part of the figure is truncated and the x-axis starts later. The Q label is placed above-left of the intersection; the original puts it below-left. The upper curve's label sits at the curve's endpoint above the plot rather than beside the curve. The label 'y=2x+k' crowds the y-axis arrow and the line's end. The original's proportions (wider span, curves extending to the left edge) are not preserved.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Both exponential curves start much further right than in the original, so their left portions are missing. The upper curve begins abruptly just below its label. The horizontal extent is narrower overall, and the left part of the x-axis is truncated. Label Q is placed above-left of the intersection, whereas the original puts it below. The curve labels sit outside and above the curves rather than beside them as in the original. Line weights are thinner than in the original. | j2: Curves are truncated on the left: the upper curve starts well right of the original and does not extend to the frame edge, and the lower curve starts near the left label instead of the left edge. The x-axis is also shortened on the left. Q is placed above-left of the intersection, whereas the original puts it below-right. The equation labels sit outside and above the curves rather than beside them as in the original. Overall proportions are narrower than the original. Line weights are thinner than the KICE style. || c1: Upper curve is truncated on the left, starting near the label instead of extending to the top-left like the original; the curves start further right overall, so the curve extents differ; Q label is placed above-left of the intersection instead of below-left as in the original; the curve labels float above the curve starts rather than sitting beside the curves; the x-axis starts further right; line weights are thinner | c2: Curves start much further right than in the original, so the left part of the figure is truncated and the x-axis starts later. The Q label is placed above-left of the intersection; the original puts it below-left. The upper curve's label sits at the curve's endpoint above the plot rather than beside the curve. The label 'y=2x+k' crowds the y-axis arrow and the line's end. The original's proportions (wider span, curves extending to the left edge) are not preserved.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-기하-p11-q27-f60",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-기하-p11-q27-f60.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Plane parallelogram is narrower and relatively taller than the original. Line AB is noticeably steeper. The plane outline is drawn as thick as the lines, while the original uses a thin outline.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Plane parallelogram is narrower and more steeply slanted than the original (aspect ratio about 2.2 vs 2.8), so relative proportions shift somewhat. Plane edges are drawn with the same heavy weight as the lines, whereas the original uses thin edges for the plane.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Plane parallelogram is narrower and relatively taller than the original. Line AB is noticeably steeper. The plane outline is drawn as thick as the lines, while the original uses a thin outline. | j2: Plane parallelogram is narrower and more steeply slanted than the original (aspect ratio about 2.2 vs 2.8), so relative proportions shift somewhat. Plane edges are drawn with the same heavy weight as the lines, whereas the original uses thin edges for the plane.",
+ "confirm_rescued": false
+}

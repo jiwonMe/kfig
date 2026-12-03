@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p4-q11-f99",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-june-기하-p4-q11-f99.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The curve labels are placed above the ends of the curves, not beside them, and y=x^2 sits slightly left of the parabola's end. Proportions are slightly different, with the parabola a little narrower. Otherwise the drawing is faithful.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "The y=x^2 label sits above and left of the parabola's end, close to the y=2tx-1 label, rather than at the curve's right tip as in the original. Proportions differ slightly: the parabola is a bit narrower and the plot slightly more compact. Label spacing is in TeX style ('y = x^2' with spaces), which is minor.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The curve labels are placed above the ends of the curves, not beside them, and y=x^2 sits slightly left of the parabola's end. Proportions are slightly different, with the parabola a little narrower. Otherwise the drawing is faithful. | j2: The y=x^2 label sits above and left of the parabola's end, close to the y=2tx-1 label, rather than at the curve's right tip as in the original. Proportions differ slightly: the parabola is a bit narrower and the plot slightly more compact. Label spacing is in TeX style ('y = x^2' with spaces), which is minor.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2022-sept-미적분-p10-q26-f55",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-미적분-p10-q26-f55.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The y-axis is broken: it shows as a detached arrow in the upper right and does not pass through O. The axes do not meet at O, and the x-axis starts from the solid's corner instead of from the origin. The lines x=1 and x=2 are drawn wrongly: x=1 appears as a line running across the solid, and x=2 is drawn as a short disconnected segment. The extended lines past the curve are missing. The label 'O' collides with 'x = 1'. The curve label y=√((3x+1)/x²) overlaps the solid and the curve, and its 'y' collides with the drawing. The thin y-axis line through the solid is misplaced. Overall the figure is cramped and the layout proportions differ from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The y-axis is broken: it appears only as a detached arrow in the top-right corner and is not drawn through O. The origin O is misplaced at the base of the solid instead of being separated from it. The x-axis does not start at O. The lines x=1 and x=2 are truncated or missing; x=1 has no visible line through the base, and x=2 is a stray fragment. The curve y=sqrt((3x+1)/x^2) is clipped and its label overlaps the solid and the curve. The labels 'x=1' and 'O' collide at the corner. The overall proportions and placement of the solid relative to the axes differ from the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is drawn as a detached arrow in the top-right corner instead of passing through O; the axes do not extend through O as in the original; the line x=1 and the line x=2 are short and misplaced (the x=2 line fragment is detached); the curve label y=sqrt((3x+1)/x^2) overlaps the solid and the curve; the O and x=1 labels are crowded at the solid's corner; the solid's proportions differ; the original's long ground lines extending to the right are missing or truncated",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is drawn as a detached arrow in the top-right corner instead of passing through O; origin O is misplaced and the x-axis does not extend back through it; the lines x=1 and x=2 are truncated or displaced (the x=2 line is broken into a stray fragment); the curve label y=√((3x+1)/x²) overlaps the solid and the curve instead of sitting at the lower right; the 'x=1' label collides with O; the proportions of the solid are distorted (narrower and taller); there is an extra line crossing the solid",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: The y-axis is broken: it shows as a detached arrow in the upper right and does not pass through O. The axes do not meet at O, and the x-axis starts from the solid's corner instead of from the origin. The lines x=1 and x=2 are drawn wrongly: x=1 appears as a line running across the solid, and x=2 is drawn as a short disconnected segment. The extended lines past the curve are missing. The label 'O' collides with 'x = 1'. The curve label y=√((3x+1)/x²) overlaps the solid and the curve, and its 'y' collides with the drawing. The thin y-axis line through the solid is misplaced. Overall the figure is cramped and the layout proportions differ from the original. | j2: The y-axis is broken: it appears only as a detached arrow in the top-right corner and is not drawn through O. The origin O is misplaced at the base of the solid instead of being separated from it. The x-axis does not start at O. The lines x=1 and x=2 are truncated or missing; x=1 has no visible line through the base, and x=2 is a stray fragment. The curve y=sqrt((3x+1)/x^2) is clipped and its label overlaps the solid and the curve. The labels 'x=1' and 'O' collide at the corner. The overall proportions and placement of the solid relative to the axes differ from the original. || c1: y-axis is drawn as a detached arrow in the top-right corner instead of passing through O; the axes do not extend through O as in the original; the line x=1 and the line x=2 are short and misplaced (the x=2 line fragment is detached); the curve label y=sqrt((3x+1)/x^2) overlaps the solid and the curve; the O and x=1 labels are crowded at the solid's corner; the solid's proportions differ; the original's long ground lines extending to the right are missing or truncated | c2: y-axis is drawn as a detached arrow in the top-right corner instead of passing through O; origin O is misplaced and the x-axis does not extend back through it; the lines x=1 and x=2 are truncated or displaced (the x=2 line is broken into a stray fragment); the curve label y=√((3x+1)/x²) overlaps the solid and the curve instead of sitting at the lower right; the 'x=1' label collides with O; the proportions of the solid are distorted (narrower and taller); there is an extra line crossing the solid",
+ "confirm_rescued": false
+}

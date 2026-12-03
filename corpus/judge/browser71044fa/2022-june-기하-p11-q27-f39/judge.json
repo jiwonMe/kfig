@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p11-q27-f39",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-june-기하-p11-q27-f39.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Triangle ORS is flatter than in the original (R sits relatively higher: OR < OS, whereas the original has OR > OS). The R label is placed left of the y-axis instead of right. The hyperbola branches are slightly wider and flatter.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Figure is somewhat vertically compressed (R sits relatively higher, so the shaded triangles are flatter than the original). Label R is placed left of the y-axis instead of right. Hyperbola branches are slightly less extended.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Triangle ORS is flatter than in the original (R sits relatively higher: OR < OS, whereas the original has OR > OS). The R label is placed left of the y-axis instead of right. The hyperbola branches are slightly wider and flatter. | j2: Figure is somewhat vertically compressed (R sits relatively higher, so the shaded triangles are flatter than the original). Label R is placed left of the y-axis instead of right. Hyperbola branches are slightly less extended.",
+ "confirm_rescued": false
+}

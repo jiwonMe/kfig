@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-가형-p11-q28-f20",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-sept-가형-p11-q28-f20.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "semicircle arc drawn thinner than the original's bold outline; θ angle arc at O is faint or unclear; θ label sits farther left of O; R label is placed right of the point instead of upper-left; Q label is slightly detached from the point",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "The angle arc marking θ at O appears missing or barely visible; only the 2θ arc is drawn. The semicircle arc is thinner than the bold arc in the original. The shading is slightly lighter.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: semicircle arc drawn thinner than the original's bold outline; θ angle arc at O is faint or unclear; θ label sits farther left of O; R label is placed right of the point instead of upper-left; Q label is slightly detached from the point | j2: The angle arc marking θ at O appears missing or barely visible; only the 2θ arc is drawn. The semicircle arc is thinner than the bold arc in the original. The shading is slightly lighter.",
+ "confirm_rescued": false
+}

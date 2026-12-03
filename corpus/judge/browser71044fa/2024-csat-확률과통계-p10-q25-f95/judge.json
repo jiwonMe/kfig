@@ -1,0 +1,39 @@
+{
+ "fid": "2024-csat-확률과통계-p10-q25-f95",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-csat-확률과통계-p10-q25-f95.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Card tilts and positions differ slightly from the original. Card 3 is tilted in the redraw but nearly upright in the original. Card 4 is less tilted. The numerals are smaller relative to the cards than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Digits stay upright instead of rotating with their cards and are smaller than in the original. Some tilt angles differ: card 3 is nearly upright in the original but noticeably rotated in the redraw, and card 5 is also more rotated. The vertical zigzag is slightly flatter.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card tilts and positions differ slightly from the original. Card 3 is tilted in the redraw but nearly upright in the original. Card 4 is less tilted. The numerals are smaller relative to the cards than in the original. | j2: Digits stay upright instead of rotating with their cards and are smaller than in the original. Some tilt angles differ: card 3 is nearly upright in the original but noticeably rotated in the redraw, and card 5 is also more rotated. The vertical zigzag is slightly flatter.",
+ "confirm_rescued": false
+}

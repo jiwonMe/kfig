@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-확률과통계-p11-q28-f127",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-june-확률과통계-p11-q28-f127.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration is reduced to a crude abstract shape that does not read as a bird. The 오백원 text is not boxed as in the original. Coin shading and gradient are missing, and the coins are plain flat circles. The 500 face uses a serif font with a dotted rim, which looks different from the original. Items, count, arrangement, and labels are all conveyed correctly.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 6.0,
+   "overall": 7.0,
+   "problems": "Crane illustration on the front faces is a crude abstract shape rather than a recognisable crane; the original coins have a double rim, the redraw's is simpler; '오백원' text is plain and unboxed; minor font differences on the back face. Counts, arrangement, numbers and captions all match.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Crane illustration is reduced to a crude abstract shape that does not read as a bird. The 오백원 text is not boxed as in the original. Coin shading and gradient are missing, and the coins are plain flat circles. The 500 face uses a serif font with a dotted rim, which looks different from the original. Items, count, arrangement, and labels are all conveyed correctly. | j2: Crane illustration on the front faces is a crude abstract shape rather than a recognisable crane; the original coins have a double rim, the redraw's is simpler; '오백원' text is plain and unboxed; minor font differences on the back face. Counts, arrangement, numbers and captions all match.",
+ "confirm_rescued": false
+}

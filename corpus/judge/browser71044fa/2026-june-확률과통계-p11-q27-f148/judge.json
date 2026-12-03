@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-확률과통계-p11-q27-f148",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-june-확률과통계-p11-q27-f148.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small chairs are slightly larger relative to the table than in the original. The outline lines are slightly thinner. The subtle inner shading gradient on the chairs is absent and replaced by a flat gray fill.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 9.0,
+   "overall": 9.0,
+   "problems": "Small circles are slightly larger relative to the table than in the original. The original's small circles have a subtle gradient or rim shading; the re-drawing uses flat gray fill.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Small chairs are slightly larger relative to the table than in the original. The outline lines are slightly thinner. The subtle inner shading gradient on the chairs is absent and replaced by a flat gray fill. | j2: Small circles are slightly larger relative to the table than in the original. The original's small circles have a subtle gradient or rim shading; the re-drawing uses flat gray fill.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2025-csat-기하-p11-q28-f116",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-csat-기하-p11-q28-f116.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Missing the sphere's light gray gradient shading. Point C sits slightly above the left end of the equator instead of at it. Label A is placed to the right of the point rather than below it. Line weights differ slightly from the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "sphere's gray gradient shading missing; A label placed outside sphere to the right rather than below-left of the point; C label below the point instead of beside it; circle O slightly differently proportioned (bottom extends lower)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Missing the sphere's light gray gradient shading. Point C sits slightly above the left end of the equator instead of at it. Label A is placed to the right of the point rather than below it. Line weights differ slightly from the original. | j2: sphere's gray gradient shading missing; A label placed outside sphere to the right rather than below-left of the point; C label below the point instead of beside it; circle O slightly differently proportioned (bottom extends lower)",
+ "confirm_rescued": false
+}

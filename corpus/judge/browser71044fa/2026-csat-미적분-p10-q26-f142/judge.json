@@ -1,0 +1,56 @@
+{
+ "fid": "2026-csat-미적분-p10-q26-f142",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-csat-미적분-p10-q26-f142.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis line missing (only a short detached arrow remains); x-axis does not pass through O and starts at the solid; lines x=1 and x=2 are reduced to short detached segments instead of long lines crossing the region; the curve does not start on the x-axis near O; the solid's proportions are distorted (squashed and wider); the curve label is placed on the left near O instead of on the right end of the curve; O is not at the axes' intersection",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is missing; only a detached arrow remains near the y label. The x-axis does not pass through O, which floats unattached. The x=1 and x=2 lines appear only as short detached stubs and do not extend through the solid. The solid's proportions and orientation differ, and its base sits on a different line. The curve label is placed at the left near O instead of the right. The curve start point is not at the axis. Overall, the 3D configuration is broken.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is missing: only a detached arrow fragment is drawn near the top, and the line through O is absent. The x-axis does not start at O; it begins near the solid. The lines x=1 and x=2 are only short stubs and do not extend across the region. The proportions of the solid differ: it is squashed, and the right-hand face is lighter or shaded differently. The curve's start and its relation to O differ. The curve label is placed on the left instead of the right. The O label is detached from any axis intersection.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis line missing (only a detached arrow remains); x-axis truncated, so it no longer passes through O; lines x=1 and x=2 reduced to short detached stubs and not extended across the base; the curve's starting point is misplaced; the solid's proportions and orientation are distorted (top curve compressed); the label y=√x+x ln x is moved to the left side near O instead of the right; the O label is not at the axes' intersection",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: y-axis line missing (only a short detached arrow remains); x-axis does not pass through O and starts at the solid; lines x=1 and x=2 are reduced to short detached segments instead of long lines crossing the region; the curve does not start on the x-axis near O; the solid's proportions are distorted (squashed and wider); the curve label is placed on the left near O instead of on the right end of the curve; O is not at the axes' intersection | j2: y-axis is missing; only a detached arrow remains near the y label. The x-axis does not pass through O, which floats unattached. The x=1 and x=2 lines appear only as short detached stubs and do not extend through the solid. The solid's proportions and orientation differ, and its base sits on a different line. The curve label is placed at the left near O instead of the right. The curve start point is not at the axis. Overall, the 3D configuration is broken. || c1: y-axis is missing: only a detached arrow fragment is drawn near the top, and the line through O is absent. The x-axis does not start at O; it begins near the solid. The lines x=1 and x=2 are only short stubs and do not extend across the region. The proportions of the solid differ: it is squashed, and the right-hand face is lighter or shaded differently. The curve's start and its relation to O differ. The curve label is placed on the left instead of the right. The O label is detached from any axis intersection. | c2: y-axis line missing (only a detached arrow remains); x-axis truncated, so it no longer passes through O; lines x=1 and x=2 reduced to short detached stubs and not extended across the base; the curve's starting point is misplaced; the solid's proportions and orientation are distorted (top curve compressed); the label y=√x+x ln x is moved to the left side near O instead of the right; the O label is not at the axes' intersection",
+ "confirm_rescued": false
+}

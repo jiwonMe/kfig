@@ -1,0 +1,39 @@
+{
+ "fid": "2025-sept-기하-p11-q28-f131",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-sept-기하-p11-q28-f131.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Sphere is somewhat smaller relative to the axes, with a longer z-axis above it. P and Q labels sit beside their points instead of above them. O label is placed to the right of the origin rather than below-left. Sphere shading is slightly darker.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "P and Q labels sit beside their points rather than above them as in the original; O label is placed lower-right of the origin instead of lower-left; the sphere is slightly smaller relative to the axes, so the z-axis extends further above it; the sphere's shading is somewhat darker",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Sphere is somewhat smaller relative to the axes, with a longer z-axis above it. P and Q labels sit beside their points instead of above them. O label is placed to the right of the origin rather than below-left. Sphere shading is slightly darker. | j2: P and Q labels sit beside their points rather than above them as in the original; O label is placed lower-right of the origin instead of lower-left; the sphere is slightly smaller relative to the axes, so the z-axis extends further above it; the sphere's shading is somewhat darker",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-기하-p11-q27-f137",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-csat-기하-p11-q27-f137.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Cylinder is taller and narrower than the original, and the ellipses are noticeably flatter. Point A sits lower on the left side, near the ellipse's horizontal axis. The BC edge is almost vertical. Label C₁ is placed below the bottom ellipse's centre instead of at its lower left. Label C₂ is placed left of the top ellipse instead of at its upper left. Label A is below the point rather than to its left. Lines are thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Cylinder is somewhat taller relative to its width and the ellipses are flatter than in the original; BC is drawn vertical instead of slightly slanted; C1 label sits below the centre of the base instead of at the lower left; C2 label sits beside the ellipse at mid-height instead of above-left; A label is placed below the point, close to the base ellipse, instead of to its left.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Cylinder is taller and narrower than the original, and the ellipses are noticeably flatter. Point A sits lower on the left side, near the ellipse's horizontal axis. The BC edge is almost vertical. Label C₁ is placed below the bottom ellipse's centre instead of at its lower left. Label C₂ is placed left of the top ellipse instead of at its upper left. Label A is below the point rather than to its left. Lines are thinner than in the original. | j2: Cylinder is somewhat taller relative to its width and the ellipses are flatter than in the original; BC is drawn vertical instead of slightly slanted; C1 label sits below the centre of the base instead of at the lower left; C2 label sits beside the ellipse at mid-height instead of above-left; A label is placed below the point, close to the base ellipse, instead of to its left.",
+ "confirm_rescued": false
+}

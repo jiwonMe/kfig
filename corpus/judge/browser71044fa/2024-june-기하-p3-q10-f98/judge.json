@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p3-q10-f98",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-june-기하-p3-q10-f98.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Right branch of the curve ends much lower than in the original, where it rises past the local maximum height; the y=f(x) label is consequently placed lower. Q label sits above-left of the axis crossing instead of below-right as in the original. The x-axis segment from O to Q is drawn noticeably thicker than the rest of the axis.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "right branch of the curve stops well below the local-maximum height, while in the original it rises above it; the y=f(x) label sits lower as a result; Q label is placed above the axis to the left of the curve instead of below-right; the axis line inside the shaded region looks slightly bolder",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Right branch of the curve ends much lower than in the original, where it rises past the local maximum height; the y=f(x) label is consequently placed lower. Q label sits above-left of the axis crossing instead of below-right as in the original. The x-axis segment from O to Q is drawn noticeably thicker than the rest of the axis. | j2: right branch of the curve stops well below the local-maximum height, while in the original it rises above it; the y=f(x) label sits lower as a result; Q label is placed above the axis to the left of the curve instead of below-right; the axis line inside the shaded region looks slightly bolder",
+ "confirm_rescued": false
+}

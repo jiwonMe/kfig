@@ -1,0 +1,39 @@
+{
+ "fid": "2025-june-미적분-p10-q26-f128",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-june-미적분-p10-q26-f128.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The labels y=5t and y=t sit above their lines, while in the original they sit below. Label B is placed left of the point rather than right. The curve label is placed higher, above the curve end. The horizontal lines and axes are slightly thinner than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line labels y=5t and y=t sit above their lines instead of below them as in the original; label B is placed left of the point instead of right; curve label is positioned higher and further right; the horizontal lines end before the right edge, slightly shorter than in the original; the lines are slightly thinner.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The labels y=5t and y=t sit above their lines, while in the original they sit below. Label B is placed left of the point rather than right. The curve label is placed higher, above the curve end. The horizontal lines and axes are slightly thinner than in the original. | j2: Line labels y=5t and y=t sit above their lines instead of below them as in the original; label B is placed left of the point instead of right; curve label is positioned higher and further right; the horizontal lines end before the right edge, slightly shorter than in the original; the lines are slightly thinner.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2023-csat-확률과통계-p10-q26-f64",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-csat-확률과통계-p10-q26-f64.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs from the original: the original has scattered placement (black 1 top-center, white 1 and white 2 mid-left, black 2s at right and bottom), while the re-drawing uses neat rows. Counts and colours match: white 1, white 2, black 1, and three black 2s. The bag is wider and flatter than the original's round shape. The rope runs horizontally to the left instead of hanging down. The cosmetic rendering of the neck and rope differs.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Balls are arranged in two neat rows (3 top, 3 bottom) rather than the original's scattered layout; the counts and colours match (white 1, white 2, black 1, three black 2). The rope hangs outside the bag differently, extending to the upper left rather than draping down over the bag. The bag shape is wider and flatter, and the neck/ruffle styling differs.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs from the original: the original has scattered placement (black 1 top-center, white 1 and white 2 mid-left, black 2s at right and bottom), while the re-drawing uses neat rows. Counts and colours match: white 1, white 2, black 1, and three black 2s. The bag is wider and flatter than the original's round shape. The rope runs horizontally to the left instead of hanging down. The cosmetic rendering of the neck and rope differs. | j2: Balls are arranged in two neat rows (3 top, 3 bottom) rather than the original's scattered layout; the counts and colours match (white 1, white 2, black 1, three black 2). The rope hangs outside the bag differently, extending to the upper left rather than draping down over the bag. The bag shape is wider and flatter, and the neck/ruffle styling differs.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p8-q20-f11",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-june-가형-p8-q20-f11.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle-bisector dots sit slightly farther from A than in the original; left ⋮ continuation marks are shifted right toward the figure; the small shaded segment under D2C2 is faint or hard to see; minor proportion differences (B1 is less far left relative to the circle)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "In R2 the small circular segment below chord D2C2 is not shaded (it is gray in the original); the angle-mark dots sit slightly farther from A; the left vertical ellipsis is shifted right (it is under the R labels in the original)",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle-bisector dots sit slightly farther from A than in the original; left ⋮ continuation marks are shifted right toward the figure; the small shaded segment under D2C2 is faint or hard to see; minor proportion differences (B1 is less far left relative to the circle) | j2: In R2 the small circular segment below chord D2C2 is not shaded (it is gray in the original); the angle-mark dots sit slightly farther from A; the left vertical ellipsis is shifted right (it is under the R labels in the original)",
+ "confirm_rescued": false
+}

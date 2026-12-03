@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p7-q17-f10",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-june-가형-p7-q17-f10.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Card numerals are noticeably smaller relative to the cards than in the original. Card tilts and spacing differ slightly, and the cards sit closer together in a more regular zigzag. Card 5's tilt direction differs slightly. Overall the same 7 cards are shown in the same alternating up/down arrangement with drop shadows.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Card rotations differ somewhat from the original (e.g., card 3 and card 7 are tilted while they are near-upright in the original). Number font is smaller relative to the card size. The shadow is heavier than in the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Card numerals are noticeably smaller relative to the cards than in the original. Card tilts and spacing differ slightly, and the cards sit closer together in a more regular zigzag. Card 5's tilt direction differs slightly. Overall the same 7 cards are shown in the same alternating up/down arrangement with drop shadows. | j2: Card rotations differ somewhat from the original (e.g., card 3 and card 7 are tilted while they are near-upright in the original). Number font is smaller relative to the card size. The shadow is heavier than in the original.",
+ "confirm_rescued": false
+}

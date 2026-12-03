@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-확률과통계-p12-q30-f43",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-june-확률과통계-p12-q30-f43.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag shape is somewhat more trapezoidal with a flatter bottom; the drawstring rope is rendered as simplified flat bands instead of a twisted rope; ball 2 sits lower relative to ball 3 than in the original; the ruffled top is a simpler outline",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "Bag body is more pear-shaped and narrower at the top than the original's rounder sack. The drawstring is a simplified flat band rather than a twisted rope, and it hangs at a different angle. The ruffled top is wider and stylized differently. The balls are slightly repositioned: 1 sits closer to 2, and 3 sits higher. These are minor cosmetic differences, and the same three numbered balls are conveyed.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Bag shape is somewhat more trapezoidal with a flatter bottom; the drawstring rope is rendered as simplified flat bands instead of a twisted rope; ball 2 sits lower relative to ball 3 than in the original; the ruffled top is a simpler outline | j2: Bag body is more pear-shaped and narrower at the top than the original's rounder sack. The drawstring is a simplified flat band rather than a twisted rope, and it hangs at a different angle. The ruffled top is wider and stylized differently. The balls are slightly repositioned: 1 sits closer to 2, and 3 sits higher. These are minor cosmetic differences, and the same three numbered balls are conveyed.",
+ "confirm_rescued": false
+}

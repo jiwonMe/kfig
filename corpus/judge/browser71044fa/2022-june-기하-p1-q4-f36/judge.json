@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p1-q4-f36",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-june-기하-p1-q4-f36.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "The y=f(x) label sits above the dashed line toward the middle instead of beside the right branch. The '-2' label on the y-axis sits noticeably below the filled point. Dashes are heavier and longer than in the original.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 6.0,
+   "style": 7.0,
+   "overall": 6.0,
+   "problems": "The y-axis tick label −2 sits well below the filled point (0,−2) and does not line up with it. The x-labels 1 and 2 are offset to the sides of the dashed lines rather than directly under the points. The dashed lines are heavier and longer-dashed than in the original. The y=f(x) label is placed lower, just above the y=1 dashed line.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The y=f(x) label sits above the dashed line toward the middle instead of beside the right branch. The '-2' label on the y-axis sits noticeably below the filled point. Dashes are heavier and longer than in the original. | j2: The y-axis tick label −2 sits well below the filled point (0,−2) and does not line up with it. The x-labels 1 and 2 are offset to the sides of the dashed lines rather than directly under the points. The dashed lines are heavier and longer-dashed than in the original. The y=f(x) label is placed lower, just above the y=1 dashed line.",
+ "confirm_rescued": false
+}

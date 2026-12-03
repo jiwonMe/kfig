@@ -1,0 +1,39 @@
+{
+ "fid": "2022-csat-기하-p11-q28-f30",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-csat-기하-p11-q28-f30.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Left parabola y^2=-4x starts lower and further right (x-axis extends less far left), so its left branch is shorter than in the original; overall aspect ratio is wider and shorter; the y-axis label sits beside the arrowhead instead of at its top; the label y^2=-4x is placed above the curve's end rather than below it; minor spacing differences in the equation labels.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y-axis does not extend below the x-axis as it does in the original; the figure is somewhat wider/flatter overall; the (y−a)²=4px label sits above the curve end rather than beside it; line weights are slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Left parabola y^2=-4x starts lower and further right (x-axis extends less far left), so its left branch is shorter than in the original; overall aspect ratio is wider and shorter; the y-axis label sits beside the arrowhead instead of at its top; the label y^2=-4x is placed above the curve's end rather than below it; minor spacing differences in the equation labels. | j2: y-axis does not extend below the x-axis as it does in the original; the figure is somewhat wider/flatter overall; the (y−a)²=4px label sits above the curve end rather than beside it; line weights are slightly thinner",
+ "confirm_rescued": false
+}

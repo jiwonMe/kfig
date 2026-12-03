@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-기하-p5-q13-f100",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-june-기하-p5-q13-f100.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "Label E sits to the left of line AC instead of to the right as in the original; otherwise only minor proportion differences.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "E label sits left of line AC, whereas the original places it to the right; the small circle appears slightly smaller relative to the figure; otherwise only minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Label E sits to the left of line AC instead of to the right as in the original; otherwise only minor proportion differences. | j2: E label sits left of line AC, whereas the original places it to the right; the small circle appears slightly smaller relative to the figure; otherwise only minor proportion differences",
+ "confirm_rescued": false
+}

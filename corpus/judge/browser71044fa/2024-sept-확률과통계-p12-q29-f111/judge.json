@@ -1,0 +1,56 @@
+{
+ "fid": "2024-sept-확률과통계-p12-q29-f111",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-sept-확률과통계-p12-q29-f111.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow between the cards is malformed: it is an open 'つ'-like hook with no clear arrowhead, not the elliptical loop with an arrowhead from the original. Card borders are a darker, heavier gray than the original's light gray frame. Card corners are rounder and the frames thicker.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The flip arrow between the cards is badly rendered. It reads as a hook shaped like 'つ' instead of the original's horizontal elliptical loop with a clear arrowhead, so the flipping meaning is weakened. The card frames are a much darker gray and heavier than the original's light gray border.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "Flip arrow between the cards is malformed: it is an open hook-like curve with no clear arrowhead, not the horizontal elliptical loop with a leftward arrowhead in the original, so the flip meaning is unclear; card borders are a darker, heavier gray than the original's light gray frame",
+   "raw_ok": true
+  },
+  {
+   "geometry": 6.0,
+   "labels": 9.0,
+   "style": 6.0,
+   "overall": 6.0,
+   "problems": "The flip arrow between the cards is malformed. It is drawn as an open 'つ'-like curve with no clear arrowhead, instead of the original's elliptical loop with a left-pointing arrowhead. The card borders are a darker gray with heavier black outlines than the original's light gray frame.",
+   "raw_ok": true
+  }
+ ],
+ "score": 6.0,
+ "confirm_score": 6.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: Flip arrow between the cards is malformed: it is an open 'つ'-like hook with no clear arrowhead, not the elliptical loop with an arrowhead from the original. Card borders are a darker, heavier gray than the original's light gray frame. Card corners are rounder and the frames thicker. | j2: The flip arrow between the cards is badly rendered. It reads as a hook shaped like 'つ' instead of the original's horizontal elliptical loop with a clear arrowhead, so the flipping meaning is weakened. The card frames are a much darker gray and heavier than the original's light gray border. || c1: Flip arrow between the cards is malformed: it is an open hook-like curve with no clear arrowhead, not the horizontal elliptical loop with a leftward arrowhead in the original, so the flip meaning is unclear; card borders are a darker, heavier gray than the original's light gray frame | c2: The flip arrow between the cards is malformed. It is drawn as an open 'つ'-like curve with no clear arrowhead, instead of the original's elliptical loop with a left-pointing arrowhead. The card borders are a darker gray with heavier black outlines than the original's light gray frame.",
+ "confirm_rescued": false
+}

@@ -1,0 +1,56 @@
+{
+ "fid": "2024-csat-미적분-p10-q26-f97",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-csat-미적분-p10-q26-f97.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is missing except for a tiny fragment near the label and a stub at O; the x-axis does not extend through O and starts mid-figure; the lines x=3/4π and x=5/4π are broken into disconnected segments; the solid sits much closer to the origin and the proportions differ; the dashed ellipse arc is misplaced; the x=3/4π and x=5/4π labels nearly collide; the curve label overlaps the x-axis; the shading of the middle cross-section differs",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The y-axis is broken: only a short arrow fragment near the top and a tiny tick near O remain, and the axis line through O is missing. The x-axis is incomplete: it starts at the solid instead of passing through O. The lines x=3π/4 and x=5π/4 are drawn as disconnected segments, with gaps where they pass behind or through the solid, so they no longer read as continuous lines. The solid is shifted and its proportions are distorted relative to the axes. The labels x=3π/4 and x=5π/4 nearly collide with each other and with their lines. The O label is detached from the axes. The curve label overlaps the x-axis line.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The y-axis is broken into disconnected fragments: a small arrow piece near the y label and a tiny tick near O, with no continuous line through the origin. The x-axis does not extend left to O; it starts near the solid's base. The lines x=3π/4 and x=5π/4 are broken into separate segments and are partly hidden or missing. The solid is shifted and the overall layout is distorted, with O isolated far from the axes. The labels x=3/4π and x=5/4π nearly collide with each other. The label y=√((1−2x)cos x) overlaps the x-axis and the dashed curve region.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "y-axis is mostly missing (only a short arrow fragment near the y label and a tiny tick at O); the x-axis does not extend left to O, so O is detached from both axes; the lines x=3/4π and x=5/4π are broken into disconnected segments with gaps; the line x=5/4π does not pass through the solid properly; the solid sits too far left relative to the axes and proportions are distorted; the labels x=3/4π and x=5/4π are crowded and almost touch; the curve label overlaps the x-axis line; the dashed base curve is positioned differently from the original",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: y-axis is missing except for a tiny fragment near the label and a stub at O; the x-axis does not extend through O and starts mid-figure; the lines x=3/4π and x=5/4π are broken into disconnected segments; the solid sits much closer to the origin and the proportions differ; the dashed ellipse arc is misplaced; the x=3/4π and x=5/4π labels nearly collide; the curve label overlaps the x-axis; the shading of the middle cross-section differs | j2: The y-axis is broken: only a short arrow fragment near the top and a tiny tick near O remain, and the axis line through O is missing. The x-axis is incomplete: it starts at the solid instead of passing through O. The lines x=3π/4 and x=5π/4 are drawn as disconnected segments, with gaps where they pass behind or through the solid, so they no longer read as continuous lines. The solid is shifted and its proportions are distorted relative to the axes. The labels x=3π/4 and x=5π/4 nearly collide with each other and with their lines. The O label is detached from the axes. The curve label overlaps the x-axis line. || c1: The y-axis is broken into disconnected fragments: a small arrow piece near the y label and a tiny tick near O, with no continuous line through the origin. The x-axis does not extend left to O; it starts near the solid's base. The lines x=3π/4 and x=5π/4 are broken into separate segments and are partly hidden or missing. The solid is shifted and the overall layout is distorted, with O isolated far from the axes. The labels x=3/4π and x=5/4π nearly collide with each other. The label y=√((1−2x)cos x) overlaps the x-axis and the dashed curve region. | c2: y-axis is mostly missing (only a short arrow fragment near the y label and a tiny tick at O); the x-axis does not extend left to O, so O is detached from both axes; the lines x=3/4π and x=5/4π are broken into disconnected segments with gaps; the line x=5/4π does not pass through the solid properly; the solid sits too far left relative to the axes and proportions are distorted; the labels x=3/4π and x=5/4π are crowded and almost touch; the curve label overlaps the x-axis line; the dashed base curve is positioned differently from the original",
+ "confirm_rescued": false
+}

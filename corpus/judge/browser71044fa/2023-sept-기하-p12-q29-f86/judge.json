@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-기하-p12-q29-f86",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-sept-기하-p12-q29-f86.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Sphere outlines are noticeably heavier than in the original; the tangency at O looks cluttered, with the small sphere's bottom appearing to overlap the big sphere slightly; the O label sits right of the z-axis instead of left; minor differences in axis angles",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "small sphere's outline dips into the large sphere near O, giving an overlapping arc instead of a single tangency point; O label sits to the right of the z-axis instead of the left; sphere outlines are heavier than the original; small sphere is slightly smaller relative to the large one",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Sphere outlines are noticeably heavier than in the original; the tangency at O looks cluttered, with the small sphere's bottom appearing to overlap the big sphere slightly; the O label sits right of the z-axis instead of left; minor differences in axis angles | j2: small sphere's outline dips into the large sphere near O, giving an overlapping arc instead of a single tangency point; O label sits to the right of the z-axis instead of the left; sphere outlines are heavier than the original; small sphere is slightly smaller relative to the large one",
+ "confirm_rescued": false
+}

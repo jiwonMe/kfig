@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-확률과통계-p10-q26-f87",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-sept-확률과통계-p10-q26-f87.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 10.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "chairs lack the darker inner ring/rim shading of the original (flat gray fill); chairs slightly larger relative to the table",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 10.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "The small chair circles are proportionally larger relative to the table than in the original. The chairs lack the original's darker inner ring/rim shading, so they appear as flat gray fills. Spacing between the chairs and the table differs slightly from the original.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: chairs lack the darker inner ring/rim shading of the original (flat gray fill); chairs slightly larger relative to the table | j2: The small chair circles are proportionally larger relative to the table than in the original. The chairs lack the original's darker inner ring/rim shading, so they appear as flat gray fills. Spacing between the chairs and the table differs slightly from the original.",
+ "confirm_rescued": false
+}

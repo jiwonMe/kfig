@@ -1,0 +1,39 @@
+{
+ "fid": "2023-june-기하-p5-q13-f72",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-june-기하-p5-q13-f72.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "The curve labels y=16^x and y=2^x sit at the very top ends of the curves, close together side by side, rather than offset to the left of each curve as in the original. Label A is placed below-right of the point rather than to its right. The curves end at a lower height, so the figure is slightly more compact. Curve strokes are slightly thinner than the original's.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Curve labels y=16^x and y=2^x sit at the top ends of the curves and close together, rather than to the left of each curve partway down as in the original; label A sits below-right of the point instead of to its right; curve strokes slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The curve labels y=16^x and y=2^x sit at the very top ends of the curves, close together side by side, rather than offset to the left of each curve as in the original. Label A is placed below-right of the point rather than to its right. The curves end at a lower height, so the figure is slightly more compact. Curve strokes are slightly thinner than the original's. | j2: Curve labels y=16^x and y=2^x sit at the top ends of the curves and close together, rather than to the left of each curve partway down as in the original; label A sits below-right of the point instead of to its right; curve strokes slightly thinner than the original",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2021-sept-나형-p2-q6-f21",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-sept-나형-p2-q6-f21.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits very close to the decreasing segment (near-touching), whereas the original places it clearly to the right; plotted lines are slightly thinner and the dots smaller than in the original; the '2' tick label is offset a little right of the point (2,0)",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "y=f(x) label sits very close to the descending segment, nearly touching it (the original places it clear of the line); curve lines are slightly thinner and the dots slightly smaller than in the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: y=f(x) label sits very close to the decreasing segment (near-touching), whereas the original places it clearly to the right; plotted lines are slightly thinner and the dots smaller than in the original; the '2' tick label is offset a little right of the point (2,0) | j2: y=f(x) label sits very close to the descending segment, nearly touching it (the original places it clear of the line); curve lines are slightly thinner and the dots slightly smaller than in the original",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p12-q29-f52",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-기하-p12-q29-f52.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Points P and Q are drawn slightly larger than in the original. Line weight is slightly thinner. The rectangle is slightly wider relative to its height (about 2:1 versus 1.9:1 in the original). All of these are minor.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 9.0,
+   "problems": "Slightly thinner line weight and a different label font; otherwise matches the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 9.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Points P and Q are drawn slightly larger than in the original. Line weight is slightly thinner. The rectangle is slightly wider relative to its height (about 2:1 versus 1.9:1 in the original). All of these are minor. | j2: Slightly thinner line weight and a different label font; otherwise matches the original",
+ "confirm_rescued": false
+}

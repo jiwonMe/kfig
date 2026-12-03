@@ -1,0 +1,39 @@
+{
+ "fid": "2026-csat-확률과통계-p10-q25-f140",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-csat-확률과통계-p10-q25-f140.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball sets match (white 1–5, black 2–6), but they sit in a regular 3-row grid instead of the original's scattered arrangement. The bag is much wider and flatter than the original's rounded sack. The rope hangs differently, as a single thin cord without the braided loops.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball sets match (white 1–5, black 2–6), but they sit in a regular 3-row grid rather than the original's scattered layout. The bag is much wider and squatter than the original. The rope and tie are drawn differently: a single thin cord to the left instead of a twisted rope hanging down the side.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball sets match (white 1–5, black 2–6), but they sit in a regular 3-row grid instead of the original's scattered arrangement. The bag is much wider and flatter than the original's rounded sack. The rope hangs differently, as a single thin cord without the braided loops. | j2: Ball sets match (white 1–5, black 2–6), but they sit in a regular 3-row grid rather than the original's scattered layout. The bag is much wider and squatter than the original. The rope and tie are drawn differently: a single thin cord to the left instead of a twisted rope hanging down the side.",
+ "confirm_rescued": false
+}

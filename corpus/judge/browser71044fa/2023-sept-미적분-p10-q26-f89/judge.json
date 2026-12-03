@@ -1,0 +1,56 @@
+{
+ "fid": "2023-sept-미적분-p10-q26-f89",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-sept-미적분-p10-q26-f89.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "x-axis and y-axis do not pass through O: the axes are missing near the origin and the y-axis floats above the solid. The curve does not start at O, and O is not at the axis intersection. The lines x=1 and x=2 are truncated stubs that do not extend across the figure as in the original. The solid's proportions and placement differ: it is too close to O, and its top edges and face shapes are distorted. Labels x=1 and x=2 collide with the stub lines. The curve passes through the solid oddly. A stray mark appears at the left.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Axes are largely missing or broken: the x-axis does not pass through O and the y-axis appears only as a fragment above the solid. The curve does not start at O; it begins detached from the O label. The lines x=1 and x=2 are reduced to tiny stubs instead of long parallel lines, and a stray mark appears at far left. The solid's shape and proportions differ: the top edges are straight rather than following the curve, and the cross-section placement is different. The curve passes through the solid in the wrong place. Label 'x = 1' collides with its line stub. The y-axis extension lines are missing.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The x-axis does not pass through O, and the axis lines to the left of O are missing; the y-axis starts mid-figure instead of at O. The curve starts away from O and does not follow the original path. The lines x=1 and x=2 are short stubs rather than long lines across the plane, and their labels collide with or sit on those lines. The solid's proportions differ: its top looks roof-like and the curved top edge is lost. The extra parallel lines in the base plane are missing. The cross-section and its dashed line are placed differently. A stray mark appears at the left.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 4.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "Axes are largely missing or broken: the x-axis does not pass through O, the y-axis does not start at O, and the axis line extending left through O is absent. The curve does not start at O; it begins at a point detached from the O label. The x=1 and x=2 lines are tiny stubs instead of long parallel lines, and the extra lines through the solid are missing. The solid's proportions and orientation differ: the top is a roof-like peak and the curved top edge is lost. The x=1 label collides with its line stub, and a stray mark appears at the left. Overall the 3D configuration does not match the original.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: x-axis and y-axis do not pass through O: the axes are missing near the origin and the y-axis floats above the solid. The curve does not start at O, and O is not at the axis intersection. The lines x=1 and x=2 are truncated stubs that do not extend across the figure as in the original. The solid's proportions and placement differ: it is too close to O, and its top edges and face shapes are distorted. Labels x=1 and x=2 collide with the stub lines. The curve passes through the solid oddly. A stray mark appears at the left. | j2: Axes are largely missing or broken: the x-axis does not pass through O and the y-axis appears only as a fragment above the solid. The curve does not start at O; it begins detached from the O label. The lines x=1 and x=2 are reduced to tiny stubs instead of long parallel lines, and a stray mark appears at far left. The solid's shape and proportions differ: the top edges are straight rather than following the curve, and the cross-section placement is different. The curve passes through the solid in the wrong place. Label 'x = 1' collides with its line stub. The y-axis extension lines are missing. || c1: The x-axis does not pass through O, and the axis lines to the left of O are missing; the y-axis starts mid-figure instead of at O. The curve starts away from O and does not follow the original path. The lines x=1 and x=2 are short stubs rather than long lines across the plane, and their labels collide with or sit on those lines. The solid's proportions differ: its top looks roof-like and the curved top edge is lost. The extra parallel lines in the base plane are missing. The cross-section and its dashed line are placed differently. A stray mark appears at the left. | c2: Axes are largely missing or broken: the x-axis does not pass through O, the y-axis does not start at O, and the axis line extending left through O is absent. The curve does not start at O; it begins at a point detached from the O label. The x=1 and x=2 lines are tiny stubs instead of long parallel lines, and the extra lines through the solid are missing. The solid's proportions and orientation differ: the top is a roof-like peak and the curved top edge is lost. The x=1 label collides with its line stub, and a stray mark appears at the left. Overall the 3D configuration does not match the original.",
+ "confirm_rescued": false
+}

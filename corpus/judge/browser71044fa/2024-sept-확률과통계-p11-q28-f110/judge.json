@@ -1,0 +1,39 @@
+{
+ "fid": "2024-sept-확률과통계-p11-q28-f110",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-sept-확률과통계-p11-q28-f110.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement in bag B differs slightly (3 and 4 shifted right, 2 positioned closer to 1); in bag A, balls 2 and 3 are roughly level instead of 3 being lower-left; die faces show 4 and 5 pips on the sides, matching the original; drawstring and neck rendering are simplified; labels A and B are smaller",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball arrangement in both bags differs slightly (in A, ball 2 sits level with 3 rather than higher; in B, the balls are more tightly clustered). The die's front face shows 4 pips instead of 4 arranged as in the original, and the right face shows 5 instead of 6 (the original right face has 6 pips arranged diagonally), a minor difference in a decorative die. The bag shape is wider at the bottom and the drawstring is simplified. Otherwise the same items, counts and labels are present.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement in bag B differs slightly (3 and 4 shifted right, 2 positioned closer to 1); in bag A, balls 2 and 3 are roughly level instead of 3 being lower-left; die faces show 4 and 5 pips on the sides, matching the original; drawstring and neck rendering are simplified; labels A and B are smaller | j2: Ball arrangement in both bags differs slightly (in A, ball 2 sits level with 3 rather than higher; in B, the balls are more tightly clustered). The die's front face shows 4 pips instead of 4 arranged as in the original, and the right face shows 5 instead of 6 (the original right face has 6 pips arranged diagonally), a minor difference in a decorative die. The bag shape is wider at the bottom and the drawstring is simplified. Otherwise the same items, counts and labels are present.",
+ "confirm_rescued": false
+}

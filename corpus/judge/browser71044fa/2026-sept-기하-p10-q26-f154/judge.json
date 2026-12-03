@@ -1,0 +1,39 @@
+{
+ "fid": "2026-sept-기하-p10-q26-f154",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-sept-기하-p10-q26-f154.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs: the original has slanted edges (AD and BC tilt downward to the right), while the redraw uses an oblique projection with horizontal AD, BC and FG; the box looks wider and flatter; vertical edges are relatively shorter; the solid's appearance changes, though all edges, dashed hidden lines and the thick FH segment are preserved",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "Projection differs from the original: in the original, edges AD and BC slope (BC descends to the right, AD rises slightly), whereas in the redraw they are horizontal (oblique projection). The redrawn box also looks wider and less deep. Same vertices, hidden edges, and bold diagonal FH are present, and the labels are correct.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Projection differs: the original has slanted edges (AD and BC tilt downward to the right), while the redraw uses an oblique projection with horizontal AD, BC and FG; the box looks wider and flatter; vertical edges are relatively shorter; the solid's appearance changes, though all edges, dashed hidden lines and the thick FH segment are preserved | j2: Projection differs from the original: in the original, edges AD and BC slope (BC descends to the right, AD rises slightly), whereas in the redraw they are horizontal (oblique projection). The redrawn box also looks wider and less deep. Same vertices, hidden edges, and bold diagonal FH are present, and the labels are correct.",
+ "confirm_rescued": false
+}

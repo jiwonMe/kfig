@@ -1,0 +1,39 @@
+{
+ "fid": "2026-june-미적분-p11-q27-f150",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2026-june-미적분-p11-q27-f150.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 8.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Image 2 draws a solid line at the boundary between the light and dark shading, where the original has only a change in shade; the dark shading is noticeably lighter than in the original; the dashed dimension arc has heavier, longer dashes, and the label 2 sits below the arc instead of interrupting it",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 8.0,
+   "problems": "extra solid line drawn at the boundary between light and dark shaded bands (original has only a shade change); dark shading noticeably lighter than original; f(θ) label sits lower, near AB rather than centered in dark region",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Image 2 draws a solid line at the boundary between the light and dark shading, where the original has only a change in shade; the dark shading is noticeably lighter than in the original; the dashed dimension arc has heavier, longer dashes, and the label 2 sits below the arc instead of interrupting it | j2: extra solid line drawn at the boundary between light and dark shaded bands (original has only a shade change); dark shading noticeably lighter than original; f(θ) label sits lower, near AB rather than centered in dark region",
+ "confirm_rescued": false
+}

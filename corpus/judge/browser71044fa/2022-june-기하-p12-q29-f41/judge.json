@@ -1,0 +1,39 @@
+{
+ "fid": "2022-june-기하-p12-q29-f41",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-june-기하-p12-q29-f41.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "In the original the slanted line runs past the left vertical line at the bottom; in the redraw it ends exactly at that line. The dashed lines are longer-dashed than in the original. The proportions are slightly different, with the parabolas a bit narrower relative to the axes.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Line ends exactly on the vertical line at the bottom instead of slightly crossing it; dashed lines use longer dashes; curves are slightly thinner than the original",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: In the original the slanted line runs past the left vertical line at the bottom; in the redraw it ends exactly at that line. The dashed lines are longer-dashed than in the original. The proportions are slightly different, with the parabolas a bit narrower relative to the axes. | j2: Line ends exactly on the vertical line at the bottom instead of slightly crossing it; dashed lines use longer dashes; curves are slightly thinner than the original",
+ "confirm_rescued": false
+}

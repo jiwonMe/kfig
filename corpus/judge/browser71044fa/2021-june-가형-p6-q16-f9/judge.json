@@ -1,0 +1,39 @@
+{
+ "fid": "2021-june-가형-p6-q16-f9",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2021-june-가형-p6-q16-f9.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "The line x=k sits farther right relative to the y-axis than in the original. The vertical gap between the two curves is smaller. Q, R and P are placed below-right of their points instead of above-left. The two curve labels sit above the curve ends rather than beside them, so the attachment is slightly loose. The curves are drawn with thinner strokes than the original's bold curves.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 7.0,
+   "labels": 7.0,
+   "style": 8.0,
+   "overall": 7.0,
+   "problems": "x=k line sits farther right of the y-axis than in the original. The two curves are vertically closer together: at the y-axis their height ratio is about 1.7 versus about 2.2 in the original. Q, R and P labels sit below-right of their points instead of above-left as in the original. Curve strokes are slightly thinner than the original's bold curves.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: The line x=k sits farther right relative to the y-axis than in the original. The vertical gap between the two curves is smaller. Q, R and P are placed below-right of their points instead of above-left. The two curve labels sit above the curve ends rather than beside them, so the attachment is slightly loose. The curves are drawn with thinner strokes than the original's bold curves. | j2: x=k line sits farther right of the y-axis than in the original. The two curves are vertically closer together: at the y-axis their height ratio is about 1.7 versus about 2.2 in the original. Q, R and P labels sit below-right of their points instead of above-left as in the original. Curve strokes are slightly thinner than the original's bold curves.",
+ "confirm_rescued": false
+}

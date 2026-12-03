@@ -1,0 +1,56 @@
+{
+ "fid": "2025-csat-미적분-p10-q26-f121",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2025-csat-미적분-p10-q26-f121.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "x-axis drawn only partially (missing segment through O); y-axis missing, with only a short arrow near the top; O label floats alone with no axes through it; the x=1 line is broken, appearing as a short stray segment near its label and detached from the solid; the x=1 line in the base plane is misplaced; the long line extending to the top right is wrong (the original has two parallel lines in the y-direction); the line extending past x=e is missing; proportions differ",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "x-axis is missing except for a short arrow segment near x=e, and the axis line through O is absent; the y-axis line through O is missing, leaving only a short arrow near the top of the solid; O floats unattached; the x=1 line is broken, with only a tiny stub at the lower left detached from the solid; the x=1 line inside the base runs oddly; the curve in the base plane extends far up beyond the figure; the x=1 label sits on a stray stub; overall layout of the axes is wrong",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "x-axis and y-axis lines are missing; only short arrow stubs remain, and the axis through O is absent. The O label floats with no axes through it. The x=1 line is missing; a tiny stray segment sits beside the 'x = 1' label, which is detached from the solid. The y-axis arrow is placed at the top of the solid instead of on a separate axis line. The curve in the xy-plane is extended oddly to the top of the figure, and the line beyond the x=1 line is missing. The overall solid position relative to the axes is lost.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 3.0,
+   "labels": 3.0,
+   "style": 5.0,
+   "overall": 3.0,
+   "problems": "The x-axis and y-axis lines through O are missing, so O floats isolated. The x=1 line is broken: only a short stub sits near its label, detached from the solid. The y-axis arrow sits at the top of the solid instead of on the axis through O. The x-axis arrow only starts near x=e. There is an extra long curve extending above the figure. The two parallel lines through x=1 and x=e behind the solid differ from the original. The x=1 label is misplaced and nearly collides with its stub.",
+   "raw_ok": true
+  }
+ ],
+ "score": 3.0,
+ "confirm_score": 3.0,
+ "pass_without_confirm": false,
+ "pass": false,
+ "cause": "judged_below_7",
+ "cause_without_confirm": "judged_below_7",
+ "problems": "j1: x-axis drawn only partially (missing segment through O); y-axis missing, with only a short arrow near the top; O label floats alone with no axes through it; the x=1 line is broken, appearing as a short stray segment near its label and detached from the solid; the x=1 line in the base plane is misplaced; the long line extending to the top right is wrong (the original has two parallel lines in the y-direction); the line extending past x=e is missing; proportions differ | j2: x-axis is missing except for a short arrow segment near x=e, and the axis line through O is absent; the y-axis line through O is missing, leaving only a short arrow near the top of the solid; O floats unattached; the x=1 line is broken, with only a tiny stub at the lower left detached from the solid; the x=1 line inside the base runs oddly; the curve in the base plane extends far up beyond the figure; the x=1 label sits on a stray stub; overall layout of the axes is wrong || c1: x-axis and y-axis lines are missing; only short arrow stubs remain, and the axis through O is absent. The O label floats with no axes through it. The x=1 line is missing; a tiny stray segment sits beside the 'x = 1' label, which is detached from the solid. The y-axis arrow is placed at the top of the solid instead of on a separate axis line. The curve in the xy-plane is extended oddly to the top of the figure, and the line beyond the x=1 line is missing. The overall solid position relative to the axes is lost. | c2: The x-axis and y-axis lines through O are missing, so O floats isolated. The x=1 line is broken: only a short stub sits near its label, detached from the solid. The y-axis arrow sits at the top of the solid instead of on the axis through O. The x-axis arrow only starts near x=e. There is an extra long curve extending above the figure. The two parallel lines through x=1 and x=e behind the solid differ from the original. The x=1 label is misplaced and nearly collides with its stub.",
+ "confirm_rescued": false
+}

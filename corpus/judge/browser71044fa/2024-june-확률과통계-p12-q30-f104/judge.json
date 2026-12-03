@@ -1,0 +1,39 @@
+{
+ "fid": "2024-june-확률과통계-p12-q30-f104",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2024-june-확률과통계-p12-q30-f104.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 7.0,
+   "labels": 9.0,
+   "style": 7.0,
+   "overall": 7.0,
+   "problems": "Ball arrangement differs: a regular 3-row grid instead of the original scattered layout, with balls placed in different relative positions. Bag shape differs: more triangular/pear-shaped with a narrow neck, and the drawstring is drawn differently. The ball numbers and colours match the original: white 1, 2, 3, 4 and dark 4, 5, 6, 7.",
+   "raw_ok": true
+  },
+  {
+   "geometry": 8.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "Ball layout is a regular 3-row grid instead of the original scattered arrangement, though the same balls are present: white 1,2,3,4 and dark 4,5,6,7. The bag is more bell/trapezoid-shaped than the original's rounded sack. The rope and tie details are simplified and less textured.",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 7.5,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: Ball arrangement differs: a regular 3-row grid instead of the original scattered layout, with balls placed in different relative positions. Bag shape differs: more triangular/pear-shaped with a narrow neck, and the drawstring is drawn differently. The ball numbers and colours match the original: white 1, 2, 3, 4 and dark 4, 5, 6, 7. | j2: Ball layout is a regular 3-row grid instead of the original scattered arrangement, though the same balls are present: white 1,2,3,4 and dark 4,5,6,7. The bag is more bell/trapezoid-shaped than the original's rounded sack. The rope and tie details are simplified and less textured.",
+ "confirm_rescued": false
+}

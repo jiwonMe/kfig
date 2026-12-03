@@ -1,0 +1,39 @@
+{
+ "fid": "2023-sept-미적분-p12-q29-f92",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2023-sept-미적분-p12-q29-f92.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "label f(x)=e^x+x sits very close to the curve, nearly touching it at the 'f'; the label is slightly larger and more spaced than in the original; minor proportion differences in curve extent",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 9.0,
+   "overall": 8.0,
+   "problems": "function label f(x)=e^x+x touches/abuts the curve at its left edge; label spacing wider than original; minor proportion differences",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: label f(x)=e^x+x sits very close to the curve, nearly touching it at the 'f'; the label is slightly larger and more spaced than in the original; minor proportion differences in curve extent | j2: function label f(x)=e^x+x touches/abuts the curve at its left edge; label spacing wider than original; minor proportion differences",
+ "confirm_rescued": false
+}

@@ -1,0 +1,39 @@
+{
+ "fid": "2022-sept-기하-p4-q12-f47",
+ "solve_ok": true,
+ "render_ok": true,
+ "status_render_ok": true,
+ "png_exists": true,
+ "error": null,
+ "render_path": "/workspace/kice-figure/gen/browser71044fa/pngs/2022-sept-기하-p4-q12-f47.png",
+ "residual": null,
+ "solve_ms": null,
+ "render_ms": null,
+ "calls": [
+  {
+   "geometry": 9.0,
+   "labels": 8.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc at A is very small compared to the original; the π/3 label sits slightly farther from the arc; line weights are slightly thinner",
+   "raw_ok": true
+  },
+  {
+   "geometry": 9.0,
+   "labels": 9.0,
+   "style": 8.0,
+   "overall": 8.0,
+   "problems": "angle arc at A is noticeably smaller than in the original; label font is bolder/serif rather than the original's lighter style; lines slightly thinner",
+   "raw_ok": true
+  }
+ ],
+ "confirm_calls": [],
+ "score": 8.0,
+ "confirm_score": null,
+ "pass_without_confirm": true,
+ "pass": true,
+ "cause": null,
+ "cause_without_confirm": null,
+ "problems": "j1: angle arc at A is very small compared to the original; the π/3 label sits slightly farther from the arc; line weights are slightly thinner | j2: angle arc at A is noticeably smaller than in the original; label font is bolder/serif rather than the original's lighter style; lines slightly thinner",
+ "confirm_rescued": false
+}
