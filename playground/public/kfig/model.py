@@ -1010,7 +1010,7 @@ class Panel:
     # ---------------------------------------------------- solve
     def solve(self, starts=30, seed=0):
         if runtime.PYODIDE:
-            starts = min(starts, 12)
+            starts = min(starts, 22)
         self.polys = []
         self.base = None
         for st in self.draws:
@@ -1071,8 +1071,8 @@ class Panel:
             try:
                 # homotopy: shape conventions first (facts weak), then facts dominate
                 self.hard_w = 1.0
-                cap_a = 10 if runtime.PYODIDE else 15
-                cap_b = 22 if runtime.PYODIDE else 30
+                cap_a = 13 if runtime.PYODIDE else 15
+                cap_b = 26 if runtime.PYODIDE else 30
                 s0 = least_squares(self.residuals, x0, method="trf", max_nfev=cap_a * (nv + 1), xtol=1e-6, ftol=1e-6, gtol=1e-6)
                 self.hard_w = 10.0
                 sol = least_squares(self.residuals, s0.x, method="trf", max_nfev=cap_b * (nv + 1), xtol=1e-9, ftol=1e-9, gtol=1e-9)

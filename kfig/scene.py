@@ -281,7 +281,9 @@ class Scene:
                     np.linalg.norm(np.asarray(p, float) - self.P(np.zeros(3))) < 1e-6:
                 d["onaxis"] = "O"                                                # 3D origin: same convention
             self.labels.append(Label(tex, "point", d))
-        if getattr(self, "_xsec_footprint", None) and getattr(self, "xsec_shadow", None) is None:
+        if is_pyodide():
+            pass  # Pyodide GEOS: skip floor-line clipping (would TopologyException)
+        elif getattr(self, "_xsec_footprint", None) and getattr(self, "xsec_shadow", None) is None:
             self._hide_floor_lines_py()
         elif getattr(self, "xsec_shadow", None) is not None:
             try:
@@ -743,33 +745,35 @@ class Scene:
                 band = [S[k][q % m] for q in range(i, j + 2)] + [S[k + 1][q % m] for q in range(j + 1, i - 1, -1)]
                 self.prims.append(Prim([self.P(p) for p in band], closed=True, width=0.35, fill=light, stroke=light, layer=0))
                 i = j + 1
-        from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
+        shadow = None
+        if is_pyodide():
+            self.xsec_shadow = None
+            self._pyodide_xsec_footprint(S)
+        else:
+            from .shapely_robust import prep_shadow, robust_polygon, safe_unary_union
 
-        polys = []
-        for k in range(len(xs) - 1):
-            for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
-                quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
-                pg = robust_polygon(quad)
+            polys = []
+            for k in range(len(xs) - 1):
+                for i in range(m - (0 if closed_sec and shape != "semicircle" else 1)):
+                    quad = [self.P(S[k][i]), self.P(S[k + 1][i]), self.P(S[k + 1][(i + 1) % m]), self.P(S[k][(i + 1) % m])]
+                    pg = robust_polygon(quad)
+                    if pg is not None:
+                        polys.append(pg)
+            for x0 in (a, b):
+                pg = robust_polygon([self.P(p) for p in sec(x0)])
                 if pg is not None:
                     polys.append(pg)
-        for x0 in (a, b):
-            pg = robust_polygon([self.P(p) for p in sec(x0)])
-            if pg is not None:
-                polys.append(pg)
-        shadow = None
-        try:
-            shadow = safe_unary_union(polys)
-            if shadow is not None:
-                shadow = prep_shadow(shadow)
-                old = getattr(self, "xsec_shadow", None)
-                try:
-                    self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
-                except Exception:
-                    self.xsec_shadow = shadow
-        except Exception:
-            pass
-        if is_pyodide() and getattr(self, "xsec_shadow", None) is None:
-            self._pyodide_xsec_footprint(S)
+            try:
+                shadow = safe_unary_union(polys)
+                if shadow is not None:
+                    shadow = prep_shadow(shadow)
+                    old = getattr(self, "xsec_shadow", None)
+                    try:
+                        self.xsec_shadow = shadow if old is None else safe_unary_union([old, shadow])
+                    except Exception:
+                        self.xsec_shadow = shadow
+            except Exception:
+                pass
         cap_front = {a: float(np.dot(V(-1, 0, 0), w3)) < 0, b: float(np.dot(V(1, 0, 0), w3)) < 0}
         for x0 in (a, b):                                       # end sections
             if cap_front[x0]:

@@ -10,7 +10,9 @@ GRID = 1e-5 if runtime.PYODIDE else 1e-6
 
 
 def is_pyodide() -> bool:
-    return runtime.PYODIDE or os.environ.get("KFIG_PYODIDE") == "1"
+    import sys
+
+    return sys.platform == "emscripten" or runtime.PYODIDE or os.environ.get("KFIG_PYODIDE") == "1"
 
 
 def _snap(v: float) -> float:
@@ -187,15 +189,59 @@ def prep_shadow(shadow):
         return shadow
 
 
+def _shadow_exterior_ring(shadow):
+    if shadow is None:
+        return None
+    try:
+        if getattr(shadow, "is_empty", False):
+            return None
+        g = shadow
+        if hasattr(g, "geoms"):
+            g = max((x for x in g.geoms if not x.is_empty), key=lambda x: x.area, default=None)
+        if g is None:
+            return None
+        if hasattr(g, "exterior"):
+            return [list(c) for c in g.exterior.coords]
+    except Exception:
+        return None
+    return None
+
+
 def _clip_line_python(pts2d, shadow, n=48):
     """Clip polyline to parts outside shadow using point sampling (no GEOS difference)."""
     import numpy as np
+
+    if shadow is None or getattr(shadow, "is_empty", True) or len(pts2d) < 2:
+        return [pts2d]
+    sh = prep_shadow(shadow)
+    ring = _shadow_exterior_ring(sh) if is_pyodide() else None
+    if ring and len(ring) >= 3:
+        pts = [np.asarray(p, float) for p in pts2d]
+        segs = []
+        for i in range(len(pts) - 1):
+            a, b = pts[i], pts[i + 1]
+            ts = np.linspace(0.0, 1.0, n)
+            inside = [point_in_polygon(a + t * (b - a), ring) for t in ts]
+            run = [a]
+            cur_out = not inside[0]
+            for j, t in enumerate(ts[1:], start=1):
+                p = a + t * (b - a)
+                out = not inside[j]
+                if out != cur_out:
+                    run.append(p)
+                    if len(run) > 1:
+                        segs.append(run)
+                    run = [p]
+                    cur_out = out
+                else:
+                    run.append(p)
+            if len(run) > 1:
+                segs.append(run)
+        return segs if segs else [pts2d]
+
     from shapely.geometry import Point
     from shapely.prepared import prep
 
-    if shadow is None or shadow.is_empty or len(pts2d) < 2:
-        return [pts2d]
-    sh = prep_shadow(shadow)
     try:
         shp = prep(sh)
     except Exception:
@@ -208,13 +254,15 @@ def _clip_line_python(pts2d, shadow, n=48):
         inside = []
         for t in ts:
             p = a + t * (b - a)
-        try:
-            inside.append(shp.intersects(Point(float(p[0]), float(p[1]))))
-        except Exception:
             try:
-                inside.append(shp.contains(Point(float(p[0]), float(p[1]))))
+                inside.append(shp.intersects(Point(float(p[0]), float(p[1]))))
             except Exception:
-                inside.append(False)
+                try:
+                    inside.append(shp.contains(Point(float(p[0]), float(p[1]))))
+                except Exception:
+                    inside.append(False)
+        if not inside:
+            continue
         run = [a]
         cur_out = not inside[0]
         for j, t in enumerate(ts[1:], start=1):
